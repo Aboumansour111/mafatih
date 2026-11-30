@@ -29,6 +29,7 @@ flutter:
   assets:
     - assets/images/
     - lib/data/duas.json
+    - lib/data/dua_corrections.json
     - lib/data/categories.json
     - lib/data/ziyarat.json
     - lib/data/quran.json
@@ -54,5 +55,3 @@ flutter:
     - family: Estedad
       fonts:
         - asset: assets/fonts/Estedad.ttf
-
-    
