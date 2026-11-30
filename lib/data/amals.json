@@ -18980,6 +18980,45 @@
       "source": "کانال مفاتیح یمانی / الأعمال العبادية",
       "status": "متن عربی از کانال — اضافه‌شده",
       "source_url": "https://t.me/s/MAFATIH10313/1001"
+    },
+    {
+      "id": "ph_اذان_مهدیین",
+      "title": "اذان مهدیین",
+      "sections": [
+        {
+          "arabic": "",
+          "translation": "متن این مورد هنوز اضافه نشده است. تیتر ثبت شد تا بعداً تکمیل شود."
+        }
+      ],
+      "source": "تیتر ثبت‌شده — متن از منبع مجاز اضافه شود",
+      "source_url": "https://yamani13.com/azan/",
+      "status": "placeholder — نیاز به متن"
+    },
+    {
+      "id": "ph_متن_شهادتین",
+      "title": "متن شهادتین",
+      "sections": [
+        {
+          "arabic": "",
+          "translation": "متن این مورد هنوز اضافه نشده است. تیتر ثبت شد تا بعداً تکمیل شود."
+        }
+      ],
+      "source": "تیتر ثبت‌شده — متن از منبع مجاز اضافه شود",
+      "source_url": "https://yamani13.com/shahadateyn%20",
+      "status": "placeholder — نیاز به متن"
+    },
+    {
+      "id": "ph_درسنامه_نماز",
+      "title": "درسنامه نماز",
+      "sections": [
+        {
+          "arabic": "",
+          "translation": "متن این مورد هنوز اضافه نشده است. تیتر ثبت شد تا بعداً تکمیل شود."
+        }
+      ],
+      "source": "تیتر ثبت‌شده — متن از منبع مجاز اضافه شود",
+      "source_url": "https://yamani13.com/namaz/",
+      "status": "placeholder — نیاز به متن"
     }
   ],
   "schema_version": 2,
