@@ -11,10 +11,23 @@ import '../models/ziyarat.dart';
 class ContentService {
   Future<List<Dua>> loadDuas() async {
     final String jsonString = await rootBundle.loadString('lib/data/duas.json');
-
     final List<dynamic> jsonList = json.decode(jsonString);
 
-    return jsonList.map((item) => Dua.fromJson(item)).toList();
+    final String correctionsString =
+        await rootBundle.loadString('lib/data/dua_corrections.json');
+    final Map<String, dynamic> corrections = json.decode(correctionsString);
+
+    final correctedList = jsonList.map((item) {
+      if (item is Map<String, dynamic>) {
+        final correction = corrections[item['id']];
+        if (correction is Map<String, dynamic>) {
+          return <String, dynamic>{...item, ...correction};
+        }
+      }
+      return item;
+    }).toList();
+
+    return correctedList.map((item) => Dua.fromJson(item)).toList();
   }
 
   Future<List<Amal>> loadAmals() async {
