@@ -1,0 +1,1072 @@
+# erfan.ir (Ansarian) translation fill — log
+
+Source: https://erfan.ir/mafatih<N>/ (static HTML, cached in /workspace/work/erfan_cache, parsed to /workspace/work/erfan_parsed.json). Only real erfan text was used; no machine translation. Non-erfan items untouched.
+
+## duas.json
+Summary: items_filled=118, sections_filled=772, condensed_replaced=16, neighbor_windows=1, amal_items_rebuilt=0, amal_items_prose_expanded=0, amal_paragraphs_expanded=0, items_partial=37, items_unmatched=22
+
+### Items filled / corrected
+- azkar_hifz_yamani «اذکار توصیه شده سید یمانی (ع) برای حفظ»: filled 1, condensed replaced 0, erfan pages 511
+- dua_azkar_rajab_sahifa «اذکار روزانه ماه رجب (توصیه صحیفه)»: filled 31, condensed replaced 1, erfan pages 83,88,93,94,97,796,809,1011 — STILL MISSING 6
+- dua_parishani «اعمال درمان پریشانی و ترس مداوم»: filled 1, condensed replaced 0, erfan pages 600
+- dua_goshayesh_zanashuyi «اعمال گشایش روابط زناشویی و دفع بسته شدن زوجین»: filled 3, condensed replaced 0, erfan pages 468,473 — STILL MISSING 2
+- dua_ayat_baad_fariza «آیات بعد از هر فریضه (صحیفه مهدویه)»: filled 0, condensed replaced 1, erfan pages 51
+- dua_ayat_rizq «آیات طلب روزی (طلاق ۲–۳)»: filled 3, condensed replaced 0, erfan pages 63
+- dua_tasbih_seshanbe «تسبیح روز سه‌شنبه»: filled 3, condensed replaced 0, erfan pages 14
+- dua_tasbih_shanbe «تسبیح روز شنبه»: filled 2, condensed replaced 0, erfan pages 11
+- dua_tasbih_yekshanbe «تسبیح روز یکشنبه»: filled 2, condensed replaced 0, erfan pages 12
+- taqibat_subh «تعقیب نماز صبح»: filled 2, condensed replaced 0, erfan pages 753
+- taqibat_zuhr «تعقیب نماز ظهر»: filled 1, condensed replaced 0, erfan pages 3
+- dua_arafeh «تکمله دعای امام حسین (ع) در روز عرفه»: filled 10, condensed replaced 0, erfan pages 158 — STILL MISSING 2
+- dua_jawshan_saghir «جوشن صغیر»: filled 25, condensed replaced 0, erfan pages 49 — STILL MISSING 1
+- dua_jawshan_kabir «جوشن کبیر»: filled 93, condensed replaced 0, erfan pages 48 — STILL MISSING 2
+- dua_hirz_amir «حرز امیرالمؤمنین (ع) — وسعت رزق و دفع شر»: filled 0, condensed replaced 1, erfan pages 481
+- hirz_shorur «حرز جهت حفظ از جمیع شرور (به‌خصوص شر شیاطین جنی)»: filled 0, condensed replaced 1, erfan pages 500
+- dua_ch_032 «حرز حضرت فاطمه زهرا سلام الله علیها»: filled 1, condensed replaced 0, erfan pages 499 — STILL MISSING 1
+- dua_hizb_bahr «حزب بحر»: filled 3, condensed replaced 0, erfan pages 17 — STILL MISSING 1
+- khawas_kursi «خواص آیة‌الکرسی»: filled 3, condensed replaced 1, erfan pages 538,549,553,557
+- khawas_surahs «خواص بعضی سوره‌ها»: filled 2, condensed replaced 0, erfan pages 577,600 — STILL MISSING 3
+- dua_baraat_al_dhimma «دعا برای برائت ذمه و ادای دین و مظالم»: filled 0, condensed replaced 1, erfan pages 378
+- dua_fakk_al_sihr «دعا برای گشودن سحر و حسد»: filled 4, condensed replaced 0, erfan pages 114 — STILL MISSING 1
+- dua_al_khawf «دعا در حال خوف»: filled 4, condensed replaced 0, erfan pages 61
+- dua_majlis_hussein «دعا در مجالس امام حسین (ع)»: filled 1, condensed replaced 0, erfan pages 247
+- dua_maqatel «دعا مقاتل»: filled 13, condensed replaced 0, erfan pages 58,61,62,66 — STILL MISSING 6
+- dua_qunut «دعاهای قنوت»: filled 0, condensed replaced 1, erfan pages 378 — STILL MISSING 1
+- dua_abu_hamza «دعای ابوحمزه ثمالی»: filled 47, condensed replaced 0, erfan pages 116
+- dua_ism_azam_amir «دعای اسم اعظم امیرالمؤمنین (ع) — هر روز»: filled 0, condensed replaced 1, erfan pages 53 — STILL MISSING 1
+- dua_hifz_2 «دعای امیرالمؤمنین (ع) برای حفظ»: filled 1, condensed replaced 0, erfan pages 511
+- dua_hifz_1 «دعای امیرالمومنین (ع) برای حفظ»: filled 1, condensed replaced 0, erfan pages 511
+- dua_laylat_mabit «دعای امیرالمؤمنین (ع) شب مَبیت — هر صبح و شام»: filled 1, condensed replaced 0, erfan pages 568
+- dua_joshan_saghir «دعای جوشن صغیر»: filled 25, condensed replaced 0, erfan pages 49 — STILL MISSING 1
+- dua_joshane_kabir «دعای جوشن کبیر»: filled 93, condensed replaced 0, erfan pages 48 — STILL MISSING 2
+- dua_hijab_ali «دعای حجاب امیرالمومنین (ع)»: filled 4, condensed replaced 1, erfan pages 530,538,549,553,557
+- dua_zahra_panjshanbe «دعای حضرت زهرا (س) در روز پنجشنبه»: filled 0, condensed replaced 1, erfan pages 349 — STILL MISSING 1
+- dua_zahra_arbia «دعای حضرت زهرا (س) در روز چهارشنبه»: filled 0, condensed replaced 1, erfan pages 349 — STILL MISSING 1
+- dua_zahra_doshanbe «دعای حضرت زهرا (س) در روز دوشنبه»: filled 4, condensed replaced 0, erfan pages 13
+- dua_zahra_seshanbe «دعای حضرت زهرا (س) در روز سه‌شنبه»: filled 4, condensed replaced 0, erfan pages 13
+- dua_dafe_tab «دعای دفع تب»: filled 4, condensed replaced 1, erfan pages 530,538,549,553,557
+- dua_zakhireh «دعای ذخیره»: filled 2, condensed replaced 0, erfan pages 577,600 — STILL MISSING 1
+- dua_rizq «دعای رزق»: filled 4, condensed replaced 1, erfan pages 530,538,549,553,557
+- dua_ch_027 «دعای رسول الله(ص) در روز عرفه»: filled 25, condensed replaced 0, erfan pages 160 — STILL MISSING 14
+- dua_panjshanbe «دعای روز پنجشنبه»: filled 2, condensed replaced 0, erfan pages 16
+- dua_chaharshanbe «دعای روز چهارشنبه»: filled 2, condensed replaced 0, erfan pages 15
+- dua_arbia_amir «دعای روز چهارشنبه امیرالمؤمنین (ع)»: filled 2, condensed replaced 0, erfan pages 15
+- dua_doshanbe «دعای روز دوشنبه»: filled 4, condensed replaced 0, erfan pages 13
+- dua_seshanbe «دعای روز سه‌شنبه»: filled 3, condensed replaced 0, erfan pages 14
+- dua_seshanbe_amir «دعای روز سه‌شنبه امیرالمؤمنین (ع)»: filled 3, condensed replaced 0, erfan pages 14
+- dua_shanbe «دعای روز شنبه»: filled 2, condensed replaced 0, erfan pages 11
+- dua_shanbe_amir «دعای روز شنبه امیرالمؤمنین (ع)»: filled 2, condensed replaced 0, erfan pages 11
+- dua_shanbe_mafatih «دعای روز شنبه (مفاتیح)»: filled 2, condensed replaced 0, erfan pages 11
+- dua_yekshanbe «دعای روز یکشنبه»: filled 2, condensed replaced 0, erfan pages 12
+- dua_yekshanbe_amir «دعای روز یکشنبه امیرالمؤمنین (ع)»: filled 2, condensed replaced 0, erfan pages 12
+- dua_samat «دعای سمات»: filled 7, condensed replaced 0, erfan pages 43 — STILL MISSING 1
+- dua_sayfi_saghir «دعای سیفی صغیر»: filled 27, condensed replaced 0, erfan pages 50,51,52,53 — STILL MISSING 3
+- dua_ch_023 «دعای شب سی‌ام ماه رمضان»: filled 5, condensed replaced 0, erfan pages 107 — STILL MISSING 1
+- dua_shifa_sar «دعای شفا درد سر»: filled 1, condensed replaced 0, erfan pages 455
+- dua_aliya_mazamin «دعای عالیه المضامین (بعد از زیارت)»: filled 9, condensed replaced 0, erfan pages 335
+- dua_adilah «دعای عدیله»: filled 7, condensed replaced 0, erfan pages 47 — STILL MISSING 1
+- dua_arafeh_hussain «دعای عرفه امام حسین (ع)»: filled 10, condensed replaced 0, erfan pages 158 — STILL MISSING 2
+- dua_arafa_hussein «دعای عرفه امام حسین (ع)»: filled 10, condensed replaced 0, erfan pages 158 — STILL MISSING 2
+- dua_asharat «دعای عشرات»: filled 17, condensed replaced 0, erfan pages 42,43 — STILL MISSING 2
+- dua_ch_030 «دعای عظیم الشان توصیه شده از امام رضا علیه السلام»: filled 8, condensed replaced 0, erfan pages 327,329 — STILL MISSING 1
+- dua_ahd «دعای عهد»: filled 9, condensed replaced 0, erfan pages 314
+- dua_ch_025 «دعای قنوت امام محمد جواد علیه السلام»: filled 9, condensed replaced 0, erfan pages 514 — STILL MISSING 1
+- dua_mubin «دعای مبین»: filled 11, condensed replaced 0, erfan pages 46
+- dua_mujir «دعای مجیر»: filled 11, condensed replaced 0, erfan pages 46
+- dua_yastashir «دعای یستشیر»: filled 9, condensed replaced 0, erfan pages 45
+- dua_zikr_akhir_panjshanbe «ذکر آخر روز پنج‌شنبه»: filled 2, condensed replaced 0, erfan pages 11
+- zekr_afzayesh_rizq_1 «ذکر افزایش رزق و روزی»: filled 1, condensed replaced 0, erfan pages 485 — STILL MISSING 2
+- zekr_afzayesh_rizq_2 «ذکر جهت افزایش رزق و روزی»: filled 3, condensed replaced 0, erfan pages 63
+- dua_zikr_safar «ذکر روزانه ماه صفر»: filled 1, condensed replaced 0, erfan pages 184 — STILL MISSING 1
+- salawat_zarrab «صلوات ابوالحسن ضراب اصفهانی»: filled 6, condensed replaced 0, erfan pages 20,31 — STILL MISSING 2
+- dua_salawat_sajjad_seshanbe «صلوات بر امام سجاد (ع) در روز سه‌شنبه»: filled 5, condensed replaced 0, erfan pages 20 — STILL MISSING 1
+- dua_salawat_wali_amr «صلوات بر ولی امر منتظر (ع)»: filled 3, condensed replaced 0, erfan pages 322 — STILL MISSING 1
+- dua_salawat_muhammad «صلوات برای سرور محمد (ص) و آل محمد»: filled 1, condensed replaced 0, erfan pages 199 — STILL MISSING 1
+- dua_salawat_askari «صلوات خاص امام حسن عسکری (ع)»: filled 5, condensed replaced 0, erfan pages 20 — STILL MISSING 1
+- dua_salawat_fulk «صلوات کشتی نجات»: filled 5, condensed replaced 0, erfan pages 20 — STILL MISSING 1
+- dua_awza_panjshanbe «عوذه روز پنجشنبه»: filled 2, condensed replaced 0, erfan pages 16
+- dua_awza_chaharshanbe «عوذه روز چهارشنبه»: filled 2, condensed replaced 0, erfan pages 15
+- dua_awza_doshanbe «عوذه روز دوشنبه»: filled 4, condensed replaced 0, erfan pages 13
+- dua_awza_seshanbe «عوذه روز سه‌شنبه»: filled 3, condensed replaced 0, erfan pages 14
+- dua_munajat_taibin «مناجات التائبین»: filled 1, condensed replaced 0, erfan pages 514
+- dua_munajat_raghibin «مناجات الراغبین»: filled 6, condensed replaced 0, erfan pages 514
+- dua_munajat_zahideen «مناجات الزاهدین (از صحیفه سجادیه - توصیه شده در صحیفه مهدویه)»: filled 7, condensed replaced 0, erfan pages 66
+- dua_munajat_shakin «مناجات الشاکین»: filled 6, condensed replaced 0, erfan pages 514
+- dua_munajat_mutasim «مناجات المعتصمین»: filled 6, condensed replaced 0, erfan pages 514
+- dua_munajat_muftaqirin «مناجات المفتقرین»: filled 6, condensed replaced 0, erfan pages 514
+- munajat_taibin «مناجات تائبین»: filled 1, condensed replaced 0, erfan pages 514
+- munajat_taebin «مناجات تائبین (توبه‌کنندگان)»: filled 7, condensed replaced 0, erfan pages 66
+- munajat_khaifin «مناجات خائفین»: filled 2, condensed replaced 0, erfan pages 514
+- munajat_khaefin «مناجات خائفین (ترسیدگان)»: filled 6, condensed replaced 0, erfan pages 68
+- munajat_zakerin «مناجات ذاکرین»: filled 3, condensed replaced 0, erfan pages 78 — STILL MISSING 2
+- munajat_rajin «مناجات راجین (امیدواران)»: filled 6, condensed replaced 0, erfan pages 69
+- munajat_raghibin «مناجات راغبین»: filled 2, condensed replaced 0, erfan pages 514
+- munajat_zahidin «مناجات زاهدین»: filled 1, condensed replaced 0, erfan pages 514
+- munajat_zahedin «مناجات زاهدین (پارسایان)»: filled 3, condensed replaced 0, erfan pages 80
+- munajat_shakirin «مناجات شاکرین»: filled 1, condensed replaced 0, erfan pages 514
+- munajat_shakerin «مناجات شاکرین (سپاس‌گزاران)»: filled 1, condensed replaced 0, erfan pages 514
+- munajat_shakin «مناجات شاکین (شکایت‌کنندگان)»: filled 7, condensed replaced 0, erfan pages 66
+- munajat_arefin «مناجات عارفین»: filled 2, condensed replaced 0, erfan pages 514
+- munajat_mutawassilin «مناجات متوسلین»: filled 6, condensed replaced 0, erfan pages 514
+- munajat_motavasselin «مناجات متوسلین (توسل‌جویان)»: filled 3, condensed replaced 0, erfan pages 75
+- munajat_muhibbin «مناجات محبین»: filled 2, condensed replaced 0, erfan pages 514
+- munajat_mohebbin «مناجات محبین (شیفتگان)»: filled 5, condensed replaced 0, erfan pages 74
+- munajat_muridin «مناجات مریدین»: filled 2, condensed replaced 0, erfan pages 514
+- munajat_moridin «مناجات مریدین (ارادتمندان)»: filled 8, condensed replaced 0, erfan pages 73
+- munajat_mutiin «مناجات مطیعین»: filled 2, condensed replaced 0, erfan pages 514
+- munajat_motieen «مناجات مطیعین (فرمانبران)»: filled 4, condensed replaced 0, erfan pages 72
+- munajat_mutasimin «مناجات معتصمین»: filled 2, condensed replaced 0, erfan pages 514
+- munajat_motasemin «مناجات معتصمین (پناه‌جویان)»: filled 3, condensed replaced 0, erfan pages 75
+- munajat_muftaqirin «مناجات مفتقرین»: filled 2, condensed replaced 0, erfan pages 514
+- munajat_moftagherin «مناجات مفتقرین (نیازمندان)»: filled 6, condensed replaced 0, erfan pages 76
+- namaz_jawad «نماز امام جواد (ع)»: filled 1, condensed replaced 0, erfan pages 25
+- namaz_kazem «نماز امام کاظم (ع)»: filled 0, condensed replaced 1, erfan pages 282 — STILL MISSING 1
+- namaz_hadi «نماز امام هادی (ع)»: filled 1, condensed replaced 0, erfan pages 25
+- namaz_wahshat «نماز وحشت»: filled 9, condensed replaced 1, erfan pages 12,13,17,42
+- nawafil_yawmiyya «نوافل یومیه»: filled 0, condensed replaced 1, erfan pages 378
+
+### Items with untranslated Arabic that could not be matched to erfan
+- istighfar_subh «استغفار بعد از نماز صبح»: 1 section(s), e.g. «اَللّٰهُمَّ بَلِّغْ مَوْلايَ صاحِبَ الزَّمانِ صَلَواتُ اللّٰهِ عَلَيْهِ، عَنْ جَ»
+- khawas_ayat «خواص بعضی آیات»: 3 section(s), e.g. «اللّهمَّ أَنْتَ الْحَيُّ الَّذِي لَايُوصَفُ، وَ الْإِيمانُ يُعْرَفُ مِنْهُ، مِنْ»
+- dua_reza_li_mahdi «دعای امام رضا (ع) برای امام مهدی (ع)»: 1 section(s), e.g. «جُمعه را به جهت، عذری نتوانستی بخوانی، هرگز این صلوات را ترک نکن به جهت امری که »
+- dua_hajat_sadiq «دعای برای همه حاجات (از امام صادق ع)»: 1 section(s), e.g. «الْأَرْضُ بِنُورِكُمْ، وَ فازَ الْفائِزُونَ بِوَلايَتِكُمْ، بِكُمْ يُسْلَكُ إِلَ»
+- dua_ch_036 «دعاى پيغمبر اكرم صلى الله عليه و آله و سلم براى امان از شرّ جن و انس»: 1 section(s), e.g. «الْحَقِّ.  یَا مَنْ هُوَ فِی عَهْدِهِ وَفِیٌّ، یَا مَنْ هُوَ فِی وَفَائِهِ قَوِی»
+- dua_ashr_awakhir «دعای دهه آخر ماه رمضان»: 1 section(s), e.g. «وَ التَّوْفِیقَ لِمَا وَفَّقْتَ لَهُ مُحَمَّدا وَ آلَ مُحَمَّدٍ، عَلَیْهِ وَ عَل»
+- dua_yawm_thalith_shaban «دعای روز سوم شعبان (ولادت امام حسین ع)»: 1 section(s), e.g. «أَوأَوْسَعُ فَضْلاً، وَ أَعْظَمُ حِلْماً مِنْ أَنْ تُقايِسَنِى بِفِعْلِى وَ خَطِ»
+- dua_yawm_al_ghadeer «دعای روز غدیر»: 1 section(s), e.g. «كَانَ مُؤْمِنا كَمَنْ كَانَ فَاسِقا لا يَسْتَوُونَ؟! أَمَّا الَّذِينَ آمَنُوا وَ»
+- dua_laylat_al_qadr «دعای شب قدر»: 1 section(s), e.g. «إِنِ اسْتَطَعْتُمْ أَنْ تَنْفُذُوا مِنْ أَقْطَارِ السَّمَاوَاتِ وَ الْأَرْضِ فَا»
+- dua_ch_035 «دعای شیخ ناظم عقیلی حفظه الله»: 1 section(s), e.g. «صَلَوَاتُكَ عَلَيْهِمْ أَجْمَعِينَ. اَللّٰهُمَّ صَلِّ عَلَىٰ حُجَّتِكَ وَ وَلِيّ»
+- dua_sabah_ali «دعای صباح»: 5 section(s), e.g. «دعای صباح امیر المومنین (عَلَيهِ السَّلَامُ) فاضل المالکی الشیخ المقدسی بسْمِ ال»
+- dua_eid_fitr «دعای عید فطر»: 1 section(s), e.g. «بارِئُ يَا اللّٰهُ، يَا بَدِيعُ يَا اللّٰهُ، يَا هادِى يَا اللّٰهُ، يَا كافِى يَ»
+- dua_ch_033 «دعای مظلوم علیه ظالم»: 1 section(s), e.g. «صَلَوَاتُكَ عَلَيْهِمْ أَجْمَعِينَ. اَللّٰهُمَّ صَلِّ عَلَىٰ حُجَّتِكَ وَ وَلِيّ»
+- dua_makarim «دعای مکارم الاخلاق»: 1 section(s), e.g. «وَ عَظِيمِ جَرِيرَتِهِ، فَقَدِ اسْتَجَرْتُ بِكَ مِنْ ذُنُوبِى، وَ لَجَأْتُ إِلَي»
+- dua_zikr_wahid_qahhar «ذکر توفیق فرایض و حصار از شیطان»: 1 section(s), e.g. «فَإِنَّ رَجائِى قَدْ أَشْع»
+- dua_awza_jome «عوذه روز جمعه»: 1 section(s), e.g. «اَلْحَمْدُ لِلّٰهِ الَّذِي جَعَلَ رِزْقِي فِي يَدَيْهِ، وَ لَمْ يَجْعَلْ رِزْقِي»
+- dua_awza_shanbe «عوذه روز شنبه»: 1 section(s), e.g. «اَلْحَمْدُ لِلّٰهِ الَّذِي جَعَلَ رِزْقِي فِي يَدَيْهِ، وَ لَمْ يَجْعَلْ رِزْقِي»
+- munajat_shabaniyeh «مناجات شعبانیه»: 5 section(s), e.g. «وَتَعْرِفُ ضَمِيرِى، وَ لَا يَخْفىٰ عَلَيْكَ أَمْرُ مُنْقَلَبِى وَ مَثْواىَ، وَ »
+- dua_munajat_shabaniya «مناجات شعبانیه»: 5 section(s), e.g. «وَتَعْرِفُ ضَمِيرِى، وَ لَا يَخْفىٰ عَلَيْكَ أَمْرُ مُنْقَلَبِى وَ مَثْواىَ، وَ »
+- munajat_shabaniyya «مناجات شعبانیه»: 5 section(s), e.g. «وَتَعْرِفُ ضَمِيرِى، وَ لَا يَخْفىٰ عَلَيْكَ أَمْرُ مُنْقَلَبِى وَ مَثْواىَ، وَ »
+- namaz_askari «نماز امام عسکری (ع)»: 1 section(s), e.g. «عَلىٰ مُحَمَّدِ بْنِ عَلِيٍّ إِمَامِ الْمُؤْمِنِينَ، وَ وَارِثِ الْمُرْسَلِينَ، »
+- namaz_rasul «نماز حضرت رسول (ص)»: 1 section(s), e.g. «لَا إِلٰهَ إِلّا اللّٰهُ، رَبُّنا وَ رَبُّ آبائِنَا الْأَوَّلِينَ، لَا إِلٰهَ إِ»
+- dua_azkar_rajab_sahifa «اذکار روزانه ماه رجب (توصیه صحیفه)» (partial): 6 section(s) left, e.g. «خابَ الْوافِدُونَ عَلَىٰ غَيْرِكَ، وَ خَسِرَ الْمُتَعَرِّضُونَ إِلّا لَكَ، وَضاع»
+- dua_goshayesh_zanashuyi «اعمال گشایش روابط زناشویی و دفع بسته شدن زوجین» (partial): 2 section(s) left, e.g. «3- به نام خدا و به خدا، پناه می برم به همه کلمات کامل خدا، که از آن ها نمی گذرد »
+- dua_arafeh «تکمله دعای امام حسین (ع) در روز عرفه» (partial): 2 section(s) left, e.g. «وَ خَطِیئَةٍ، یَا غِیَاثَ الْمُسْتَغِیثِینَ، یَا صَرِیخَ الْمُسْتَصْرِخِینَ، یَا»
+- dua_jawshan_saghir «جوشن صغیر» (partial): 1 section(s) left, e.g. «اَناةٍ لا یَعْجَلُ صَلِّ عَلی مُحَمَّدٍ وَ آلِ مُحَمَّدٍ واجْعَلْنی لِنَعْماَّئِ»
+- dua_jawshan_kabir «جوشن کبیر» (partial): 2 section(s) left, e.g. «بِسم اللّه الرَحمنِ الرَحیم»
+- dua_ch_032 «حرز حضرت فاطمه زهرا سلام الله علیها» (partial): 1 section(s) left, e.g. «دوم: حرز حضرت فاطمه (عَلَيهَا السَّلَامُ):»
+- dua_hizb_bahr «حزب بحر» (partial): 1 section(s) left, e.g. «امیر المؤمنین (عَلَيهِ السَّلَامُ) است که حضرت به اصرار وی دعای کمیل را انشاء و »
+- khawas_surahs «خواص بعضی سوره‌ها» (partial): 3 section(s) left, e.g. «اللّهمَّ أَنْتَ الْحَيُّ الَّذِي لَايُوصَفُ، وَ الْإِيمانُ يُعْرَفُ مِنْهُ، مِنْ»
+- dua_fakk_al_sihr «دعا برای گشودن سحر و حسد» (partial): 1 section(s) left, e.g. «أَحَداً مِمَّنْ بَلَّغْتَهُ إِیَّاهَا، وَ أَکْرَمْتَهُ بِهَا، وَ اجْعَلْنِی فِیه»
+- dua_maqatel «دعا مقاتل» (partial): 6 section(s) left, e.g. «إِلَهِی فَکَمَا فَلَقْتَ الْبَحْرَ لِمُوسَی عَلَيهِ السَّلَامُ وَ نَجَّیْتَهُ، أ»
+- dua_qunut «دعاهای قنوت» (partial): 1 section(s) left, e.g. «وعَلَيْكَ بِصَلاةِ الليْلِ، وَ عَلَيْكَ بِصَلاةِ الليْلِ، وَ عَلَيْكَ بِصَلاةِ ا»
+- dua_ism_azam_amir «دعای اسم اعظم امیرالمؤمنین (ع) — هر روز» (partial): 1 section(s) left, e.g. «عَلىٰ نَبِيٍّ مَحْبُورٍ. اَلْحَمْدُ لِلّٰهِ الَّذِي هُوَ بِالْعِزِّ مَذْكُورٌ، و»
+- dua_joshan_saghir «دعای جوشن صغیر» (partial): 1 section(s) left, e.g. «اَناةٍ لا یَعْجَلُ صَلِّ عَلی مُحَمَّدٍ وَ آلِ مُحَمَّدٍ واجْعَلْنی لِنَعْماَّئِ»
+- dua_joshane_kabir «دعای جوشن کبیر» (partial): 2 section(s) left, e.g. «بِسم اللّه الرَحمنِ الرَحیم»
+- dua_zahra_panjshanbe «دعای حضرت زهرا (س) در روز پنجشنبه» (partial): 1 section(s) left, e.g. «أُعِيذُ نَفْسِي، وَ ما رَزَقَنِي رَبِّي، بِاللّٰهِ الْواحِدِ الصَّمَدِ، الَّذِي »
+- dua_zahra_arbia «دعای حضرت زهرا (س) در روز چهارشنبه» (partial): 1 section(s) left, e.g. «أُعِيذُ نَفْسِي، وَ ما رَزَقَنِي رَبِّي، بِاللّٰهِ الْواحِدِ الصَّمَدِ، الَّذِي »
+- dua_zakhireh «دعای ذخیره» (partial): 1 section(s) left, e.g. «اللّهمَّ فاطِرَ السَّمواتِ وَ الاَرْضِ، عالِمَ الْغَیْبِ وَ الشَّهادَةِ، الرَّحْ»
+- dua_ch_027 «دعای رسول الله(ص) در روز عرفه» (partial): 14 section(s) left, e.g. «صُنْعِكَ وَ سَوابِغِ نِعَمِكَ، فَابْتَدَعْتَ خَلْقِى مِنْ مَنِيٍّ يُمْنىٰ، وَ أَ»
+- dua_samat «دعای سمات» (partial): 1 section(s) left, e.g. «وَ بِكَلِماتِكَ الَّتِى تَفَضَّلْتَ بِها عَلىٰ أَهْلِ السَّماواتِ وَ الْأَرْضِ، »
+- dua_sayfi_saghir «دعای سیفی صغیر» (partial): 3 section(s) left, e.g. «يَا مَنْ ذَلَّتْ لَهُ رِقابُ الْجَبابِرَةِ، وَ خَضَعَتْ لَدَيْهِ أَعْناقُ الْأَك»
+- dua_ch_023 «دعای شب سی‌ام ماه رمضان» (partial): 1 section(s) left, e.g. «عَفْوَکَ عَفْوَکَ.»
+- dua_adilah «دعای عدیله» (partial): 1 section(s) left, e.g. «شَهِدَ لِذاتِهِ، وَ شَهِدَتْ لَهُ الْمَلائِكَةُ وَ أُولُوا الْعِلْمِ مِنْ عِبادِ»
+- dua_arafeh_hussain «دعای عرفه امام حسین (ع)» (partial): 2 section(s) left, e.g. «وَ خَطِیئَةٍ، یَا غِیَاثَ الْمُسْتَغِیثِینَ، یَا صَرِیخَ الْمُسْتَصْرِخِینَ، یَا»
+- dua_arafa_hussein «دعای عرفه امام حسین (ع)» (partial): 2 section(s) left, e.g. «وَ خَطِیئَةٍ، یَا غِیَاثَ الْمُسْتَغِیثِینَ، یَا صَرِیخَ الْمُسْتَصْرِخِینَ، یَا»
+- dua_asharat «دعای عشرات» (partial): 2 section(s) left, e.g. «اَللّٰهُمَّ لَكَ الْحَمْدُ غَافِرَ الذَّنْبِ، وَ قَابِلَ التَّوْبِ، شَدِيدَ الْع»
+- dua_ch_030 «دعای عظیم الشان توصیه شده از امام رضا علیه السلام» (partial): 1 section(s) left, e.g. «رَمَضانَ حَتَّىٰ تُبَلِّغَناهُ مِنْ قابِلٍ عَلَىٰ أَحْسَنِ حالٍ، وَ تُعَرِّفَنِي»
+- dua_ch_025 «دعای قنوت امام محمد جواد علیه السلام» (partial): 1 section(s) left, e.g. «الْوُقُوفَ بَيْنَ يَدَيْكَ، وَ الاْفاضَةَ اِلَيْكَ، وَ اَظْفِرْنى بِالنُّجْحِ بِ»
+- zekr_afzayesh_rizq_1 «ذکر افزایش رزق و روزی» (partial): 2 section(s) left, e.g. «اللّهمَّ ارْزُقْنِي مِنْفَضْلِكَ الْوَاسِعِ، الْحَلالِ الطَّيِّبِ، رِزْقاً واسِع»
+- dua_zikr_safar «ذکر روزانه ماه صفر» (partial): 1 section(s) left, e.g. «أَرْحَمَ الرَّاحِمِینَ. سپس سوره «تَوحید» را یازده مرتبه: بخوان، و سوره «قَدر» و»
+- salawat_zarrab «صلوات ابوالحسن ضراب اصفهانی» (partial): 2 section(s) left, e.g. «الَلّٰهُمَّ أَذِلَّ كُلَّ مَنْ نَاوَاهُ، وَ أَهْلِكْ كُلَّ مَنْ عَادَاهُ، وَ امْ»
+- dua_salawat_sajjad_seshanbe «صلوات بر امام سجاد (ع) در روز سه‌شنبه» (partial): 1 section(s) left, e.g. «الَلّٰهُمَّ أَذِلَّ كُلَّ مَنْ نَاوَاهُ، وَ أَهْلِكْ كُلَّ مَنْ عَادَاهُ، وَ امْ»
+- dua_salawat_wali_amr «صلوات بر ولی امر منتظر (ع)» (partial): 1 section(s) left, e.g. «صلوات بر ولی الامر المنتظر (عَلَيهِ السَّلَامُ)»
+- dua_salawat_muhammad «صلوات برای سرور محمد (ص) و آل محمد» (partial): 1 section(s) left, e.g. «اللّهمَّ أَعْطِ مُحَمَّدا الْوَسِیلَةَ، وَ الشَّرَفَ وَ الْفَضِيلَةَ، وَ الْمَنْ»
+- dua_salawat_askari «صلوات خاص امام حسن عسکری (ع)» (partial): 1 section(s) left, e.g. «الَلّٰهُمَّ أَذِلَّ كُلَّ مَنْ نَاوَاهُ، وَ أَهْلِكْ كُلَّ مَنْ عَادَاهُ، وَ امْ»
+- dua_salawat_fulk «صلوات کشتی نجات» (partial): 1 section(s) left, e.g. «الَلّٰهُمَّ أَذِلَّ كُلَّ مَنْ نَاوَاهُ، وَ أَهْلِكْ كُلَّ مَنْ عَادَاهُ، وَ امْ»
+- munajat_zakerin «مناجات ذاکرین» (partial): 2 section(s) left, e.g. «بِسْمِ اللّه الرَّحْمَنِ الرَّحِیمِ»
+- namaz_kazem «نماز امام کاظم (ع)» (partial): 1 section(s) left, e.g. «الدَّاعِي إِلَيْكَ، وَ الدَّالِّ عَلَيْكَ، الَّذِي نَصَبْتَهُ عَلَماً لِعِبادِكَ»
+
+## ziyarat.json
+Summary: items_filled=49, sections_filled=248, condensed_replaced=6, neighbor_windows=5, amal_items_rebuilt=0, amal_items_prose_expanded=0, amal_paragraphs_expanded=0, items_partial=32, items_unmatched=8
+
+### Items filled / corrected
+- ziyarat_adab «آداب زیارت»: filled 6, condensed replaced 0, erfan pages 190
+- ziyarat_adab_hussein «آداب زیارت امام حسین (ع)»: filled 1, condensed replaced 0, erfan pages 1002 — STILL MISSING 1
+- ziyarat_niyabat «آداب زیارت به نیابت»: filled 4, condensed replaced 0, erfan pages 339 — STILL MISSING 2
+- ziyarat_adab_sardab «آداب سرداب مطهر»: filled 4, condensed replaced 0, erfan pages 310 — STILL MISSING 4
+- ziyarat_idhn_dukhul «اذن دخول حرم‌های شریفه»: filled 3, condensed replaced 0, erfan pages 192
+- ziyarat_rawda «اعمال روضه منوره»: filled 1, condensed replaced 0, erfan pages 196 — STILL MISSING 1
+- ziyarat_masjid_sahla «اعمال مسجد سهله»: filled 2, condensed replaced 0, erfan pages 243,244 — STILL MISSING 2
+- ziyarat_dua_baad_aemma «دعاهای بعد از زیارت ائمه»: filled 12, condensed replaced 0, erfan pages 335
+- ziyarat_dua_baad_amir «دعای بعد از زیارت امیرالمؤمنین (ع)»: filled 5, condensed replaced 0, erfan pages 216,217,218 — STILL MISSING 1
+- ziyarat_ch_012 «دعای علقمه (صفوان)»: filled 12, condensed replaced 0, erfan pages 274
+- ziyarat_jamie_other «زیارات جامعه دیگر»: filled 5, condensed replaced 0, erfan pages 320 — STILL MISSING 1
+- ziyarat_hussein_mutlaqa «زیارات مطلقه امام حسین (ع)»: filled 1, condensed replaced 1, erfan pages 258,259 — STILL MISSING 3
+- ziyarat_amir_mutlaqa «زیارات مطلقه امیرالمؤمنین (ع)»: filled 47, condensed replaced 1, erfan pages 214,216,217,218,222,223,225 — STILL MISSING 8
+- ziyarat_arbaeen «زیارت اربعین»: filled 4, condensed replaced 0, erfan pages 278 — STILL MISSING 2
+- ziyarat_hasan_doshanbe «زیارت امام حسن (ع) — دوشنبه»: filled 1, condensed replaced 0, erfan pages 37 — STILL MISSING 3
+- ziyarat_askari «زیارت امام حسن عسکری (ع)»: filled 13, condensed replaced 0, erfan pages 304,305 — STILL MISSING 3
+- ziyarat_hasan_hussein_doshanbe «زیارت امام حسن و حسین (ع) در روز دوشنبه»: filled 2, condensed replaced 0, erfan pages 37 — STILL MISSING 8
+- ziyarat_hussein_doshanbe «زیارت امام حسین (ع) — دوشنبه»: filled 1, condensed replaced 0, erfan pages 37 — STILL MISSING 5
+- ziyarat_hussein_arafa «زیارت امام حسین (ع) — روز عرفه»: filled 3, condensed replaced 0, erfan pages 271,1002 — STILL MISSING 3
+- ziyarat_hussein_nisf_rajab «زیارت امام حسین (ع) — نیمه رجب»: filled 1, condensed replaced 0, erfan pages 259 — STILL MISSING 2
+- ziyarat_hussein_nisf_shaban «زیارت امام حسین (ع) — نیمه شعبان»: filled 4, condensed replaced 0, erfan pages 259,266 — STILL MISSING 4
+- ziyarat_imam_reza «زیارت امام رضا (ع)»: filled 6, condensed replaced 0, erfan pages 294,295 — STILL MISSING 5
+- ziyarat_sajjad_baqir_sadiq_seshanbe «زیارت امام سجاد و باقر و صادق (ع) در روز سه‌شنبه»: filled 4, condensed replaced 0, erfan pages 37,225 — STILL MISSING 5
+- ziyarat_sajjad_baqir_sadiq «زیارت امام سجاد و باقر و صادق (ع) — سه‌شنبه»: filled 4, condensed replaced 0, erfan pages 37,225 — STILL MISSING 5
+- ziyarat_kazem_reza_jawad_hadi «زیارت امام کاظم و رضا و جواد و هادی (ع) — چهارشنبه»: filled 3, condensed replaced 0, erfan pages 37,294 — STILL MISSING 7
+- ziyarat_amir_yekshanbe «زیارت امیرالمؤمنین (ع) — یکشنبه»: filled 2, condensed replaced 0, erfan pages 37,38 — STILL MISSING 4
+- ziyarat_anbia «زیارت انبیا و امامزادگان»: filled 10, condensed replaced 0, erfan pages 306,327 — STILL MISSING 1
+- ziyarat_ch_013 «زیارت پیامبر (ص)»: filled 1, condensed replaced 0, erfan pages 31
+- ziyarat_abbas «زیارت حضرت عباس (ع)»: filled 4, condensed replaced 0, erfan pages 263
+- ziyarat_abdulazim «زیارت حضرت عبدالعظیم حسنی»: filled 7, condensed replaced 0, erfan pages 327
+- ziyarat_masumeh «زیارت حضرت معصومه (س)»: filled 6, condensed replaced 0, erfan pages 306
+- ziyarat_rasul «زیارت رسول خدا (ص)»: filled 1, condensed replaced 0, erfan pages 31
+- ziyarat_rasul_baeed «زیارت رسول خدا (ص) از بعید»: filled 4, condensed replaced 0, erfan pages 198 — STILL MISSING 3
+- ziyarat_rasul_shanbe «زیارت رسول خدا (ص) — شنبه»: filled 1, condensed replaced 0, erfan pages 31
+- ziyarat_sar_hussein_najaf «زیارت سر امام حسین (ع) نزد قبر امیرالمؤمنین»: filled 3, condensed replaced 0, erfan pages 217
+- ziyarat_sayyid_muhammad «زیارت سید محمد فرزند امام هادی (ع)»: filled 7, condensed replaced 0, erfan pages 310
+- ziyarat_shuhada_uhud «زیارت شهدای احد»: filled 2, condensed replaced 0, erfan pages 206
+- ziyarat_fatima_bint_asad «زیارت فاطمه بنت اسد»: filled 4, condensed replaced 0, erfan pages 203
+- ziyarat_qobur_momenin «زیارت قبور مؤمنان»: filled 1, condensed replaced 0, erfan pages 329
+- ziyarat_kazemain «زیارت کاظمین (ع)»: filled 7, condensed replaced 1, erfan pages 282,283,290,971 — STILL MISSING 3
+- ziyarat_muslim_aqil «زیارت مسلم بن عقیل»: filled 7, condensed replaced 0, erfan pages 241
+- ziyarat_ch_010 «زیارت‌نامهٔ امام حسن مجتبی⁽ع⁾»: filled 1, condensed replaced 0, erfan pages 37 — STILL MISSING 3
+- ziyarat_wareth «زیارت وارث»: filled 0, condensed replaced 1, erfan pages 259 — STILL MISSING 2
+- ziyarat_warith_full «زیارت وارث (کامل)»: filled 0, condensed replaced 1, erfan pages 259 — STILL MISSING 2
+- ziyarat_wada_aemma «زیارت وداع ائمه»: filled 1, condensed replaced 0, erfan pages 251 — STILL MISSING 2
+- ziyarat_salawat_hujaj «صلوات بر حجج طاهره»: filled 5, condensed replaced 0, erfan pages 322
+- ziyarat_fazilat_amir «فضیلت زیارت امیرالمؤمنین (ع)»: filled 13, condensed replaced 0, erfan pages 210,214 — STILL MISSING 3
+- ziyarat_fazilat_madina «فضیلت زیارت پیامبر و فاطمه و ائمه بقیع»: filled 2, condensed replaced 1, erfan pages 195,196 — STILL MISSING 1
+- ziyarat_munajat_kufa «مناجات امیرالمؤمنین در مسجد کوفه»: filled 10, condensed replaced 0, erfan pages 101 — STILL MISSING 1
+
+### Items with untranslated Arabic that could not be matched to erfan
+- ziyarat_adab_safar «آداب سفر»: 2 section(s), e.g. «اللّهمَّ إِنِّی أَسْتَوْدِعُکَ الْیَوْمَ نَفْسِی وَ أَهْلِی، وَ مَالِی وَ وُلْدِ»
+- ziyarat_masjid_kufa «اعمال مسجد کوفه»: 1 section(s), e.g. «الصِّدِّيقِ الْأَكْبَرِ، وَ الْفارُوقِ الْمُبِينِ الَّذِي أَخَذْتَ بَيْعَتَهُ (أ»
+- ziyarat_sahib_zaman «زیارات حضرت صاحب‌الامر (عج)»: 2 section(s), e.g. «اَلسَّلامُ عَلَيْكَ يَا حُجَّةَ اللّٰهِ فِى أَرْضِه؛ اَلسَّلامُ عَلَيْكَ يَا عَي»
+- ziyarat_askari_panjshanbe «زیارت امام حسن عسکری (ع) — پنجشنبه»: 6 section(s), e.g. «اَلسَّلامُ عَلَيْكَ يَا حُجَّةَ اللّٰهِ فِى أَرْضِه؛ اَلسَّلامُ عَلَيْكَ يَا عَي»
+- ziyarat_hussein_eid «زیارت امام حسین (ع) — عید فطر و قربان»: 2 section(s), e.g. «اَلسَّلامُ عَلَيْكَ يَا وارِثَ آدَمَ صَفْوَةِ اللّٰهِ، اَلسَّلامُ عَلَيْكَ يَا و»
+- ziyarat_hamza «زیارت حضرت حمزه»: 2 section(s), e.g. «اللّهمَّ صَلِّ عَلَی مُحَمَّدٍ وَ آلِ مُحَمَّدٍ. اللّهمَّ إِنِّی تَعَرَّضْتُ لِر»
+- ziyarat_mahdi_jome «زیارت حضرت صاحب‌الزمان (عج) — جمعه»: 2 section(s), e.g. «اَلسَّلامُ عَلَيْكَ يَا حُجَّةَ اللّٰهِ فِى أَرْضِه؛ اَلسَّلامُ عَلَيْكَ يَا عَي»
+- ziyarat_shuhada_karbala «زیارت شهدای کربلا»: 1 section(s), e.g. «نَزَلْتُ، وَ بِحَبْلِكَ اعْتَصَمْتُ، وَ لِرَحْمَتِكَ تَعَرَّضْتُ، وَ بِوَلِیِّكَ»
+- ziyarat_adab_hussein «آداب زیارت امام حسین (ع)» (partial): 1 section(s) left, e.g. «عَلَيْكَ يَا وارِثَ الْحَسَنِ الرَّضِيِّ اَلسَّلامُ عَلَيْكَ يَا وَارِثَ فاطِمَة»
+- ziyarat_niyabat «آداب زیارت به نیابت» (partial): 2 section(s) left, e.g. «اللّهمَّ صَلِّ عَلَی مُحَمَّدٍ وَ آلِ مُحَمَّدٍ، وَ اجْعَلْ جَائِزَتَهُ فِی مَوْ»
+- ziyarat_adab_sardab «آداب سرداب مطهر» (partial): 4 section(s) left, e.g. «فَتُغَشِّيَني رَحْمَتَكَ؛ يَا وَلِيُّ يَا حَمِيدُ. اللّهمَّ صَلِّ عَلَىٰ (مُحَمّ»
+- ziyarat_rawda «اعمال روضه منوره» (partial): 1 section(s) left, e.g. «وَ صَمِيمِ قَلْبِهِ، وَ فِلْذَةِ كَبِدِهِ، وَ النُّخْبَةِ (وَالتَّحِیَّةِ) مِنْك»
+- ziyarat_masjid_sahla «اعمال مسجد سهله» (partial): 2 section(s) left, e.g. «بِسْمِ اللّٰهِ، وَ بِاللّٰهِ، وَ مِنَ اللّٰهِ، وَ إِلَى اللّٰهِ، وَ مَا شاءَ الل»
+- ziyarat_dua_baad_amir «دعای بعد از زیارت امیرالمؤمنین (ع)» (partial): 1 section(s) left, e.g. «اَللّٰهُمَّ إِنَّكَ تَرىٰ مَكَانِي، وَ تَسْمَعُ كَلامِي، وَ لَا يَخْفىٰ عَلَيْكَ»
+- ziyarat_jamie_other «زیارات جامعه دیگر» (partial): 1 section(s) left, e.g. «يَا مَوالِيَّ، كُونُوا شُفَعائِي فِي حَطِّ وِزْرِي وَ خَطايايَ، آمَنْتُ بِاللّٰه»
+- ziyarat_hussein_mutlaqa «زیارات مطلقه امام حسین (ع)» (partial): 3 section(s) left, e.g. «اَلسَّلامُ عَلَيْكَ يَا حُجَّةَ اللّٰهِ وَ ابْنَ حُجَّتِهِ، اَلسَّلامُ عَلَيْكَ »
+- ziyarat_amir_mutlaqa «زیارات مطلقه امیرالمؤمنین (ع)» (partial): 8 section(s) left, e.g. «أَیُّهَا الرَّاکِبُ الْمُجِدُّ رُوَیْدا *** بِقُلُوبٍ تَقَلَّبَتْ فِی جَوَاهَا»
+- ziyarat_arbaeen «زیارت اربعین» (partial): 2 section(s) left, e.g. «اَلسَّلامُ عَلَىٰ وَلِيِّ اللّٰهِ وَحَبِيبِه؛ اَلسَّلامُ عَلَىٰ خَلِيلِ اللّٰهِ »
+- ziyarat_hasan_doshanbe «زیارت امام حسن (ع) — دوشنبه» (partial): 3 section(s) left, e.g. «السَّلامُ عَلَیْکَ یَا ابْنَ رَسُولِ رَبِّ الْعَالَمِینَ؛ السَّلامُ عَلَیْکَ یَا»
+- ziyarat_askari «زیارت امام حسن عسکری (ع)» (partial): 3 section(s) left, e.g. «أَشْهَدُ يامَوْلايَ أَنَّكَ أَقَمْتَ الصَّلاةَ، وَ آتَيْتَ الزَّكَاةَ، وَ أَمَرْ»
+- ziyarat_hasan_hussein_doshanbe «زیارت امام حسن و حسین (ع) در روز دوشنبه» (partial): 8 section(s) left, e.g. «السَّلامُ عَلَیْکَ یَا ابْنَ رَسُولِ رَبِّ الْعَالَمِینَ؛ السَّلامُ عَلَیْکَ یَا»
+- ziyarat_hussein_doshanbe «زیارت امام حسین (ع) — دوشنبه» (partial): 5 section(s) left, e.g. «زیارت حضرت حسین (عَلَيهِ السَّلَامُ) در روز دوشنبه السَّلامُ عَلَیْکَ یَا ابْنَ »
+- ziyarat_hussein_arafa «زیارت امام حسین (ع) — روز عرفه» (partial): 3 section(s) left, e.g. «يَا مَوْلايَ يَا أَبا»
+- ziyarat_hussein_nisf_rajab «زیارت امام حسین (ع) — نیمه رجب» (partial): 2 section(s) left, e.g. «اَلسَّلامُ عَلَيْكُمْ يَا آلَ اللّٰهِ؛ اَلسَّلامُ عَلَيْكُمْ يَا صَفْوَةَ اللّٰه»
+- ziyarat_hussein_nisf_shaban «زیارت امام حسین (ع) — نیمه شعبان» (partial): 4 section(s) left, e.g. «وَ أَشْهَدُ أَنَّكَ قَدْ بَلَّغْتَ عَنِ اللّٰهِ، وَ عَنْ جَدِّكَ رَسُولِ اللّٰهِ»
+- ziyarat_imam_reza «زیارت امام رضا (ع)» (partial): 5 section(s) left, e.g. «أَشْهَدُ أَنْ لَا إِلٰهَ إِلّا اللّٰهُ وَحْدَهُ لَاشَرِيكَ لَهُ، وَ أَشْهَدُ أَن»
+- ziyarat_sajjad_baqir_sadiq_seshanbe «زیارت امام سجاد و باقر و صادق (ع) در روز سه‌شنبه» (partial): 5 section(s) left, e.g. «اَلسَّلامُ عَلَيْكُمْ يَا خُزَّانَ عِلْمِ اللّٰهِ، اَلسَّلامُ عَلَيْكُمْ يَا تَر»
+- ziyarat_sajjad_baqir_sadiq «زیارت امام سجاد و باقر و صادق (ع) — سه‌شنبه» (partial): 5 section(s) left, e.g. «اَلسَّلامُ عَلَيْكُمْ يَا خُزَّانَ عِلْمِ اللّٰهِ، اَلسَّلامُ عَلَيْكُمْ يَا تَر»
+- ziyarat_kazem_reza_jawad_hadi «زیارت امام کاظم و رضا و جواد و هادی (ع) — چهارشنبه» (partial): 7 section(s) left, e.g. «اَلسَّلامُ عَلَيْكَ يَا حُجَّةَ اللّٰهِ فِى أَرْضِه؛ اَلسَّلامُ عَلَيْكَ يَا عَي»
+- ziyarat_amir_yekshanbe «زیارت امیرالمؤمنین (ع) — یکشنبه» (partial): 4 section(s) left, e.g. «اَلسَّلامُ عَلَیْکِ يَا مُمْتَحَنَةُ، امْتَحَنَكِ الَّذِى خَلَقَكِ قَبْلَ أَنْ ي»
+- ziyarat_anbia «زیارت انبیا و امامزادگان» (partial): 1 section(s) left, e.g. «اَلسَّلامُ عَلَیْکَ يَا أَبَا الْقاسِمِ ابْنَ السِّبْطِ الْمُنْتَجَبِ الْمُجْتَب»
+- ziyarat_rasul_baeed «زیارت رسول خدا (ص) از بعید» (partial): 3 section(s) left, e.g. «اَلسَّلامُ عَلَیْکَ وَ عَلَىٰ أَهْلِ بَيْتِكَ، الطَّيِّبِينَ الطَّاهِرِينَ، الْه»
+- ziyarat_kazemain «زیارت کاظمین (ع)» (partial): 3 section(s) left, e.g. «بِسْمِ اللّٰهِ وَ بِاللّٰهِ، وَ فِي سَبِيلِ اللّٰهِ، وَ عَلَىٰ»
+- ziyarat_ch_010 «زیارت‌نامهٔ امام حسن مجتبی⁽ع⁾» (partial): 3 section(s) left, e.g. «السَّلامُ عَلَیْکَ یَا ابْنَ رَسُولِ رَبِّ الْعَالَمِینَ؛ السَّلامُ عَلَیْکَ یَا»
+- ziyarat_wareth «زیارت وارث» (partial): 2 section(s) left, e.g. «بِأَبِي أَنْتَ وَ أُمِّي يَا ابْنَ رَسُولِ اللّٰهِ، بِأَبِي أَنْتَ وَ أُمِّي يَا»
+- ziyarat_warith_full «زیارت وارث (کامل)» (partial): 2 section(s) left, e.g. «بِأَبِي أَنْتَ وَ أُمِّي يَا ابْنَ رَسُولِ اللّٰهِ، بِأَبِي أَنْتَ وَ أُمِّي يَا»
+- ziyarat_wada_aemma «زیارت وداع ائمه» (partial): 2 section(s) left, e.g. «اَلسَّلامُ عَلَيْكَ يَا حُجَّةَ اللّٰهِ وَ ابْنَ حُجَّتِهِ، اَلسَّلامُ عَلَيْكَ »
+- ziyarat_fazilat_amir «فضیلت زیارت امیرالمؤمنین (ع)» (partial): 3 section(s) left, e.g. «أَیُّهَا الرَّاکِبُ الْمُجِدُّ رُوَیْدا *** بِقُلُوبٍ تَقَلَّبَتْ فِی جَوَاهَا»
+- ziyarat_fazilat_madina «فضیلت زیارت پیامبر و فاطمه و ائمه بقیع» (partial): 1 section(s) left, e.g. «اَللّٰهُمَّ فَاجْعَلْ صَلَوَاتِكَ وَ صَلَوَاتِ مَلائِكَتِكَ الْمُقَرَّبِينَ، وَ »
+- ziyarat_munajat_kufa «مناجات امیرالمؤمنین در مسجد کوفه» (partial): 1 section(s) left, e.g. «إِلٰهِى إِنَّ مَنِ انْتَهَجَ بِكَ لَمُسْتَنِيرٌ، وَ إِنَّ مَنِ اعْتَصَمَ بِكَ لَ»
+
+## amals.json
+Summary: items_filled=88, sections_filled=43, condensed_replaced=88, neighbor_windows=0, amal_items_rebuilt=195, amal_items_prose_expanded=166, amal_paragraphs_expanded=295, items_partial=0, items_unmatched=1
+
+### Amal items rebuilt from their erfan page (condensed → full)
+- amal_065 «آداب افطار کردن و افطاری دادن» — rebuilt from erfan 831 (506->1677 chars, overlap 0.96)
+- adab_bit_khala «آداب بیت‌الخلاء» — rebuilt from erfan 341 (237->1352 chars, overlap 0.78)
+- adab_nawm_mulhaq «آداب خواب (ملحقات)» — rebuilt from erfan 381 (561->3121 chars, overlap 0.77)
+- ziyarat_ahl_qubur_adab «آداب زیارت اهل قبور» — rebuilt from erfan 329 (253->6580 chars, overlap 0.79)
+- mulhaq_b561 «آداب سرمه کشیدن» — rebuilt from erfan 385 (182->394 chars, overlap 0.71)
+- amal_226 «آداب گرفتن آب نیسان» — rebuilt from erfan 186 (400->4524 chars, overlap 0.85)
+- adab_namaz «آداب نماز» — rebuilt from erfan 345 (524->6187 chars, overlap 0.75)
+- mulhaq_c680 «ادعیة الوسائل الی المسائل و آن ده مناجات است» — rebuilt from erfan 514 (275->13608 chars, overlap 0.67)
+- amal_256 «اذکار بعد از نماز عصر» — rebuilt from erfan 4 (531->1052 chars, overlap 0.65)
+- mulhaq_adhkar_waswasa «اذکار حدیث نفس و دفع وسوسه» — rebuilt from erfan 418 (226->1597 chars, overlap 0.84)
+- mulhaq_istiqa_ghayr «استخاره نمودن برای غیر» — rebuilt from erfan 561 (224->1339 chars, overlap 0.87)
+- mulhaq_b589 «استغفاری که سبب زیادی علم یا مال می شود» — rebuilt from erfan 410 (296->353 chars, overlap 0.89); app Arabic was abbreviated, full erfan Arabic used
+- amal_024 «اعمال ایام البیض ماه رجب» — rebuilt from erfan 91 (383->743 chars, overlap 0.81)
+- amal_118 «اعمال دهه آخر رمضان» — rebuilt from erfan 132 (725->4196 chars, overlap 0.65); app Arabic was abbreviated, full erfan Arabic used
+- amal_186 «اعمال روز آخر ذی‌الحجه» — rebuilt from erfan 166 (130->735 chars, overlap 0.69)
+- amal_rajab_ruz1 «اعمال روز اول رجب» — rebuilt from erfan 89 (420->2054 chars, overlap 0.82)
+- amal_043 «اعمال روز اول ماه شعبان» — rebuilt from erfan 103 (289->9618 chars, overlap 1.00)
+- amal_190 «اعمال روز اول محرم» — rebuilt from erfan 167 (745->1767 chars, overlap 0.83)
+- amal_185 «اعمال روز بیست و پنجم ذی‌الحجه» — rebuilt from erfan 652 (238->492 chars, overlap 0.74)
+- amal_218 «اعمال روز سوم جمادی‌الآخر، روز شهادت حضرت فاطمه زهرا(س)» — rebuilt from erfan 181 (961->1171 chars, overlap 0.92)
+- amal_101 «اعمال روز ششم رمضان» — rebuilt from erfan 646 (162->208 chars, overlap 0.92)
+- amal_125 «اعمال روز قدر» — rebuilt from erfan 861 (227->526 chars, overlap 0.83)
+- amal_054 «اعمال روزهای آخر ماه شعبان» — rebuilt from erfan 643 (329->1095 chars, overlap 0.88)
+- amal_132 «اعمال شب آخر رمضان» — rebuilt from erfan 143 (666->2814 chars, overlap 0.81)
+- amal_129 «اعمال شب بیست و هفتم رمضان» — rebuilt from erfan 140 (180->1233 chars, overlap 0.76)
+- amal_268 «اعمال شب جمعه» — rebuilt from erfan 19 (457->11540 chars, overlap 0.91)
+- amal_195 «اعمال شب عاشورا» — rebuilt from erfan 168 (611->1247 chars, overlap 0.87)
+- amal_116 «اعمال شب نوزدهم رمضان» — rebuilt from erfan 130 (373->701 chars, overlap 0.85)
+- amal_104 «اعمال شب نیمه رمضان» — rebuilt from erfan 127 (269->1094 chars, overlap 0.83)
+- amal_223 «اعمال عید نوروز» — rebuilt from erfan 184 (426->1663 chars, overlap 0.81)
+- amal_215 «اعمال ماه ربیع‌الثانی» — rebuilt from erfan 179 (222->290 chars, overlap 0.87)
+- amal_shaban_mawlid «اعمال میلاد امام زمان (عج)» — rebuilt from erfan 819 (354->1403 chars, overlap 0.77)
+- mulhaq_safe_beasts «ایمنی از درندگان» — rebuilt from erfan 540 (166->406 chars, overlap 0.85)
+- mulhaq_safe_burn_drown «ایمنی از سوختن و غرق شدن» — rebuilt from erfan 538 (168->471 chars, overlap 0.80)
+- mulhaq_pesar_haml «برای پسر شدن حمل» — rebuilt from erfan 554 (236->339 chars, overlap 0.97)
+- mulhaq_c586 «برای ثالول» — rebuilt from erfan 463 (307->872 chars, overlap 0.86); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_c600 «برای جرب و دمل و قوباء» — rebuilt from erfan 468 (236->527 chars, overlap 0.76)
+- mulhaq_c580 «برای درد سینه» — rebuilt from erfan 460 (140->411 chars, overlap 0.90)
+- mulhaq_c582 «برای سُرفه و درد شکم» — rebuilt from erfan 729 (111->616 chars, overlap 0.74)
+- mulhaq_c584 «برای قولنج» — rebuilt from erfan 462 (242->387 chars, overlap 0.78)
+- mulhaq_c592 «برای گشایش در کار» — rebuilt from erfan 54 (261->1144 chars, overlap 0.87)
+- mulhaq_c588 «برای ورم های بدن» — rebuilt from erfan 464 (110->220 chars, overlap 0.87)
+- mulhaq_c604 «به جهت درد زانو» — rebuilt from erfan 470 (334->899 chars, overlap 0.76)
+- mulhaq_c602 «به جهت درد عورت» — rebuilt from erfan 469 (229->604 chars, overlap 0.82)
+- amal_227 «بهترین زمان حجامت بر اساس روایات» — rebuilt from erfan 915 (346->507 chars, overlap 0.93)
+- mulhaq_wasaya «تأکید در امر وصیت» — rebuilt from erfan 578 (353->4682 chars, overlap 0.88)
+- amal_080 «تسبیحات سحر» — rebuilt from erfan 119 (190->904 chars, overlap 0.81)
+- amal_084 «تسبیحات هر روز ماه رمضان» — rebuilt from erfan 121 (1157->7973 chars, overlap 0.86); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_d662 «تشیع جنازه» — rebuilt from erfan 586 (249->2678 chars, overlap 0.81)
+- mulhaq_taawidh_sahr «تعویذ بطلان سحر» — rebuilt from erfan 473 (241->2689 chars, overlap 0.81)
+- mulhaq_taawidh_tab «تعویذهای تب» — rebuilt from erfan 467 (289->3965 chars, overlap 0.68)
+- amal_141 «تکبیرهای عید فطر» — rebuilt from erfan 874 (194->318 chars, overlap 0.91)
+- mulhaq_jaridatayn «تکفین میت در جریدتین» — rebuilt from erfan 584 (385->972 chars, overlap 0.64)
+- talqin_mayyit «تلقین میت» — rebuilt from erfan 593 (410->2448 chars, overlap 0.80)
+- mulhaq_c636 «توسل به حضرت پیغمبر (صَلَّى اللّه عَلَيْهِ وَ آلِهِ وَسَلَّمَ) وعلی (عَلَيهِ …» — rebuilt from erfan 489 (318->895 chars, overlap 0.77)
+- amal_010 «ثواب خواندن سوره توحید در ماه رجب» — rebuilt from erfan 799 (447->840 chars, overlap 0.96)
+- hirz_imam_jawad «حرز امام جواد (ع)» — rebuilt from erfan 505 (126->149 chars, overlap 0.74)
+- hirz_imam_hadi «حرز امام هادی (ع)» — rebuilt from erfan 506 (175->326 chars, overlap 0.67)
+- hirz_ayn «حرز چشم‌زخم» — rebuilt from erfan 477 (336->1708 chars, overlap 0.74)
+- mulhaq_c654 «حکایت عبدالرحمن بن سیابه و وصیت امام صادق (عَلَيهِ السَّلَامُ) به او» — rebuilt from erfan 498 (248->2138 chars, overlap 0.73)
+- mulhaq_hanut_namaz «حنوط و نماز میت» — rebuilt from erfan 585 (216->3727 chars, overlap 0.71)
+- mulhaq_ch_khatm_muqatil «ختم دعای مقاتل» — rebuilt from erfan 58 (264->847 chars, overlap 0.68)
+- amal_056 «خطبه حضرت رسول(ص) در فضیلت ماه رمضان» — rebuilt from erfan 108 (443->7731 chars, overlap 0.81)
+- mulhaq_khutba_fitr «خطبه روز عید فطر» — rebuilt from erfan 333 (653->7525 chars, overlap 0.89)
+- mulhaq_aqiq «خواص انگشتر عقیق» — rebuilt from erfan 573 (405->656 chars, overlap 0.82)
+- mulhaq_d636 «خواص حَمد وبعضی از سوره های مختصر» — rebuilt from erfan 537 (129->153 chars, overlap 0.89)
+- mulhaq_khawas_musabbihat «خواص مسبحات» — rebuilt from erfan 534 (180->257 chars, overlap 0.96)
+- mulhaq_khayrat_amwat «خیرات برای اموات» — rebuilt from erfan 414 (389->2356 chars, overlap 0.81)
+- mulhaq_b567 «دعا برای ایمنی از شر درندگان، گزندگان، شیطان، غولان و دزدان» — rebuilt from erfan 390 (342->1133 chars, overlap 0.80); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_b551 «دعا برای برادران مومن در سجده» — rebuilt from erfan 371 (177->739 chars, overlap 0.65); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_b541 «دعا برای رفع پشیمانی و بیماری» — rebuilt from erfan 366 (92->523 chars, overlap 0.71)
+- dua_li_mayyit «دعا برای میت» — rebuilt from erfan 592 (316->450 chars, overlap 0.62)
+- mulhaq_dua_bala «دعا هنگام دیدن صاحبان بلا» — rebuilt from erfan 553 (286->381 chars, overlap 0.83)
+- amal_005 «دعاهای امام زمان(عج) برای ماه رجب» — rebuilt from erfan 796 (264->3272 chars, overlap 0.72)
+- mulhaq_b583 «دعاهای ماثوره در هر روز» — rebuilt from erfan 407 (278->714 chars, overlap 0.97)
+- amal_tolue_ghorub «دعاهای وقت طلوع و غروب آفتاب» — rebuilt from erfan 378 (187->1469 chars, overlap 0.72)
+- amal_077 «دعای ابوحمزه ثمالی» — rebuilt from erfan 116 (479->26568 chars, overlap 0.73)
+- amal_093 «دعای آغاز ماه رمضان پیامبر(ص)» — rebuilt from erfan 846 (53->940 chars, overlap 0.88)
+- mulhaq_c652 «دعای الحاح» — rebuilt from erfan 497 (191->557 chars, overlap 0.69)
+- amal_086 «دعای اللهم انی اسالک من فضلک» — rebuilt from erfan 840 (29->3557 chars, overlap 0.82)
+- amal_083 «دعای اللهم هذا شهر رمضان» — rebuilt from erfan 838 (212->9243 chars, overlap 0.76)
+- mulhaq_c678 «دعای امام باقر (عَلَيهِ السَّلَامُ) برای کفایت مهمات» — rebuilt from erfan 513 (136->589 chars, overlap 0.68)
+- amal_115 «دعای امام سجاد(ع) در شب قدر» — rebuilt from erfan 860 (300->831 chars, overlap 0.65); app Arabic was abbreviated, full erfan Arabic used
+- amal_168 «دعای آمرزش در شب‌های جمعه و شب عرفه» — rebuilt from erfan 768 (286->3011 chars, overlap 0.70); app Arabic was abbreviated, full erfan Arabic used
+- amal_068 «دعای بخشش گناهان چهل ساله» — rebuilt from erfan 834 (181->367 chars, overlap 0.70)
+- mulhaq_c598 «دعای برص (پیسی)» — rebuilt from erfan 728 (358->1256 chars, overlap 0.85)
+- amal_baad_tasbih_zahra «دعای بعد از تسبیحات حضرت زهرا» — rebuilt from erfan 744 (186->1053 chars, overlap 0.71)
+- mulhaq_dua_before_sleep «دعای پیش از خواب» — rebuilt from erfan 570 (293->446 chars, overlap 0.81)
+- amal_hafizeh_baad_namaz «دعای تقویت حافظه بعد از نماز» — rebuilt from erfan 742 (262->351 chars, overlap 0.80)
+- mulhaq_b507 «دعای تکبیرات» — rebuilt from erfan 346 (253->1487 chars, overlap 0.84)
+- amal_161 «دعای جبرییل برای حضرت عیسی» — rebuilt from erfan 889 (329->1149 chars, overlap 0.78)
+- amal_yusuf_zendan «دعای حضرت یوسف (ع) در زندان» — rebuilt from erfan 741 (167->239 chars, overlap 0.79)
+- mulhaq_b559 «دعای حفظ از خراب و دزد» — rebuilt from erfan 384 (161->431 chars, overlap 0.82)
+- mulhaq_dua_khatna «دعای ختنه» — rebuilt from erfan 557 (289->672 chars, overlap 0.69)
+- dua_daf_sharr «دعای دفع شر» — rebuilt from erfan 475 (204->734 chars, overlap 0.71)
+- dua_daf_iblis «دعای دفع شر ابلیس» — rebuilt from erfan 530 (196->555 chars, overlap 0.63)
+- mulhaq_raf_faramoshi «دعای رفع فراموشی» — rebuilt from erfan 574 (378->531 chars, overlap 0.74)
+- amal_181 «دعای روز عید غدیر هنگام ملاقات» — rebuilt from erfan 896 (347->432 chars, overlap 0.95)
+- mulhaq_dua_royat_janaza «دعای رویت جنازه» — rebuilt from erfan 587 (308->633 chars, overlap 0.65)
+- mulhaq_c594 «دعای زحیر» — rebuilt from erfan 726 (179->385 chars, overlap 0.69)
+- mulhaq_b571 «دعای ساعت اول» — rebuilt from erfan 393 (298->549 chars, overlap 0.85)
+- mulhaq_b575 «دعای ساعت پنجم» — rebuilt from erfan 397 (274->591 chars, overlap 0.74); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_b579 «دعای ساعت یازدهم» — rebuilt from erfan 403 (239->526 chars, overlap 0.69)
+- amal_123 «دعای سلامتی امام زمان(عج)» — rebuilt from erfan 866 (247->414 chars, overlap 0.93); app Arabic was abbreviated, full erfan Arabic used
+- amal_127 «دعای شب بیست و چهارم رمضان» — rebuilt from erfan 137 (90->867 chars, overlap 0.71); app Arabic was abbreviated, full erfan Arabic used
+- amal_120 «دعای شب بیست و دوم رمضان» — rebuilt from erfan 134 (145->888 chars, overlap 0.63)
+- amal_131 «دعای شب بیست و نهم رمضان» — rebuilt from erfan 142 (200->755 chars, overlap 0.64)
+- amal_130 «دعای شب بیست و هشتم رمضان» — rebuilt from erfan 141 (88->883 chars, overlap 0.68)
+- mulhaq_b521 «دعای شیبه هذلی» — rebuilt from erfan 354 (306->1201 chars, overlap 0.76)
+- mulhaq_c570 «دعای عافیت» — rebuilt from erfan 451 (173->484 chars, overlap 0.70); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_b543 «دعای عهد بهشتی» — rebuilt from erfan 367 (382->1081 chars, overlap 0.85); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_dua_faraj_afat «دعای فرج از آفات» — rebuilt from erfan 566 (225->860 chars, overlap 0.74)
+- amal_094 «دعای قبل از تلاوت قرآن امام صادق(ع)» — rebuilt from erfan 847 (366->799 chars, overlap 0.81)
+- mulhaq_c596 «دعای قرقره شکم» — rebuilt from erfan 727 (251->594 chars, overlap 0.78)
+- mulhaq_c576 «دعای مادر برای مرض فرزند خود» — rebuilt from erfan 454 (217->275 chars, overlap 0.86)
+- mulhaq_dua_motalea «دعای مطالعه» — rebuilt from erfan 549 (139->232 chars, overlap 0.86)
+- mulhaq_b527 «دعای مکنون وفضیلت آن» — rebuilt from erfan 357 (189->1257 chars, overlap 0.72); app Arabic was abbreviated, full erfan Arabic used
+- amal_087 «دعای هر روز ماه رمضان برای بخشش گناهان» — rebuilt from erfan 841 (60->413 chars, overlap 0.71)
+- amal_090 «دعای هلال صحیفه مکرمه» — rebuilt from erfan 123 (226->1863 chars, overlap 0.62); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_c646 «دعای (یا من اظهر الجمیل)» — rebuilt from erfan 494 (177->563 chars, overlap 0.72); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_c568 «دعای (یا من کبس الارض)» — rebuilt from erfan 450 (264->321 chars, overlap 0.98)
+- amal_004 «دعای یا من یملک حوائج السائلین» — rebuilt from erfan 1009 (231->431 chars, overlap 0.67)
+- mulhaq_d652 «ذم تشبه به کفار و میل به آنها» — rebuilt from erfan 563 (296->2042 chars, overlap 0.89)
+- amal_006 «زیارت رجبیه (الحمدلله الذی اشهدنا)» — rebuilt from erfan 85 (186->1839 chars, overlap 0.81)
+- mulhaq_b547 «سجده امام موسی کاظم و بعض اصحاب آن حضرت» — rebuilt from erfan 369 (218->1677 chars, overlap 0.72)
+- mulhaq_shahadat_40 «شهادت چهل نفر در حق میت» — rebuilt from erfan 588 (231->520 chars, overlap 0.79)
+- amal_036 «صدقه در ماه شعبان» — rebuilt from erfan 812 (315->610 chars, overlap 0.92)
+- amal_salat_ghafila «صلاة الغفيلة (نماز غفیله)» — rebuilt from erfan 746 (478->1284 chars, overlap 0.83)
+- amal_085 «صلوات کبیر هر روز ماه رمضان» — rebuilt from erfan 839 (29->5753 chars, overlap 1.00)
+- salawat_mukhtasar «صلوات‌های موجز» — rebuilt from erfan 676 (134->1106 chars, overlap 0.84); app Arabic was abbreviated, full erfan Arabic used
+- amal_040 «صلوات هر روز ماه شعبان» — rebuilt from erfan 100 (317->1794 chars, overlap 0.82)
+- mulhaq_b569 «صلواتی که فضیلت بسیاری برای آن نقل شده» — rebuilt from erfan 391 (400->1210 chars, overlap 0.86)
+- mulhaq_b581 «صیغه استغفار و فضیلت آن» — rebuilt from erfan 406 (235->362 chars, overlap 0.87)
+- amal_182 «صیغه عقد اخوت و برادری» — rebuilt from erfan 164 (283->1261 chars, overlap 0.96)
+- mulhaq_c606 «عوذات درد چشم» — rebuilt from erfan 471 (296->1920 chars, overlap 0.81)
+- awdha_ihtilam «عوذه احتلام» — rebuilt from erfan 383 (99->149 chars, overlap 0.79)
+- mulhaq_awdha_panjshanbe «عوذه روز پنجشنبه» — rebuilt from erfan 16 (155->1267 chars, overlap 0.72); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_awdha_jome «عوذه روز جمعه» — rebuilt from erfan 17 (173->1298 chars, overlap 0.78); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_awdha_doshanbe «عوذه روز دوشنبه» — rebuilt from erfan 13 (238->1759 chars, overlap 0.76)
+- mulhaq_awdha_shanbe «عوذه روز شنبه» — rebuilt from erfan 11 (226->968 chars, overlap 0.72)
+- mulhaq_c642 «عوذه کیک (کک) و درندگان» — rebuilt from erfan 492 (113->315 chars, overlap 0.71)
+- mulhaq_ahd_mayyit «عهدنامه میت» — rebuilt from erfan 579 (325->1839 chars, overlap 0.78); app Arabic was abbreviated, full erfan Arabic used
+- ghusl_mayyit «غسل میت» — rebuilt from erfan 583 (432->727 chars, overlap 0.84)
+- mulhaq_c626 «فصل چهارم :ادعیه قبل از نماز و بعد از آن» — rebuilt from erfan 678 (474->2332 chars, overlap 0.86); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_c644 «فصل دهم: ذکر سی دعای مختصر برای حوائج دنیا وآخرت» — rebuilt from erfan 493 (231->31819 chars, overlap 0.70); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_c632 «فصل هفتم :دعا های وارده برای دفع غم واندوه وخوف» — rebuilt from erfan 487 (414->7021 chars, overlap 0.80)
+- mulhaq_c614 «فضیلت اسفند» — rebuilt from erfan 476 (173->249 chars, overlap 0.86)
+- mulhaq_b537 «فضیلت (بسم اللّه الرحمن الرحیم و لاحول ولا قوة الا باللّه)» — rebuilt from erfan 363 (195->688 chars, overlap 0.76)
+- mulhaq_b515 «فضیلت تسبیح تربت» — rebuilt from erfan 351 (430->2027 chars, overlap 0.89)
+- amal_063 «فضیلت تلاوت قرآن در ماه رمضان» — rebuilt from erfan 644 (323->667 chars, overlap 0.80)
+- mulhaq_b525 «فضیلت تهلیل ماثور» — rebuilt from erfan 356 (325->587 chars, overlap 0.86)
+- mulhaq_b517 «فضیلت حَمد و آیَةُ الکُرسی و آیه ی شهادت و آیه ملک بعد از هر نماز» — rebuilt from erfan 352 (284->2767 chars, overlap 0.82)
+- mulhaq_fazilat_zalzala «فضیلت سوره زلزال» — rebuilt from erfan 543 (312->647 chars, overlap 0.74)
+- amal_001 «فضیلت ماه رجب» — rebuilt from erfan 82 (427->2340 chars, overlap 0.80)
+- mulhaq_bismillah_door «فضیلت نوشتن بسم‌الله بر در خانه» — rebuilt from erfan 567 (238->409 chars, overlap 0.81)
+- amal_156 «فضیلت و اعمال روز دحوالارض» — rebuilt from erfan 879 (908->4039 chars, overlap 0.88); app Arabic was abbreviated, full erfan Arabic used
+- amal_155 «فضیلت و اعمال شب دحوالارض» — rebuilt from erfan 154 (411->540 chars, overlap 1.00)
+- amal_167 «فضیلت و اعمال شب عرفه» — rebuilt from erfan 158 (381->10012 chars, overlap 0.82)
+- amal_112 «قرآن به سر گرفتن» — rebuilt from erfan 857 (338->1283 chars, overlap 0.80)
+- mulhaq_c670 «قنوت امام حسین (عَلَيهِ السَّلَامُ)» — rebuilt from erfan 509 (315->664 chars, overlap 0.69); app Arabic was abbreviated, full erfan Arabic used
+- kafan_mayyit «کفن میت» — rebuilt from erfan 582 (216->938 chars, overlap 0.80)
+- mulhaq_b603 «کلامی در وظیفه خواهنده اجابت» — rebuilt from erfan 437 (250->3009 chars, overlap 0.69)
+- amal_072 «کیفیت هزار رکعت نماز ماه رمضان» — rebuilt from erfan 113 (355->1532 chars, overlap 0.81)
+- mulhaq_d654 «مذمت تراشیدن ریش» — rebuilt from erfan 564 (233->801 chars, overlap 0.83)
+- mulhaq_d656 «مذمت تکیه به ظالم» — rebuilt from erfan 565 (207->541 chars, overlap 0.89)
+- mulhaq_b501 «مطلب هشتم: آداب زیارت به نیابت» — rebuilt from erfan 339 (2692->4773 chars, overlap 1.00); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_c684 «منا جات استقاله (چشم پوشی)» — rebuilt from erfan 516 (250->1568 chars, overlap 0.77); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_c682 «مناجات استخاره» — rebuilt from erfan 515 (250->1318 chars, overlap 0.72)
+- mulhaq_c686 «مناجات سفر» — rebuilt from erfan 517 (102->1096 chars, overlap 0.79)
+- amal_041 «مناجات شعبانیه» — rebuilt from erfan 101 (217->6534 chars, overlap 0.82)
+- mulhaq_d620 «مناجات طلب توبه» — rebuilt from erfan 520 (120->1252 chars, overlap 0.69); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_d622 «مناجات طلب حج» — rebuilt from erfan 521 (255->1245 chars, overlap 0.68)
+- mulhaq_c688 «مناجات طلب روزی» — rebuilt from erfan 518 (260->1811 chars, overlap 0.80)
+- mulhaq_b565 «نافله صبح» — rebuilt from erfan 388 (281->1626 chars, overlap 0.78)
+- amal_ch_276 «نافله نماز ظهر» — rebuilt from erfan 374 (285->1012 chars, overlap 0.77)
+- mulhaq_b585 «نامه یوشیع بن نون» — rebuilt from erfan 408 (228->858 chars, overlap 0.95)
+- amal_228 «نحسی ماه حزیران» — rebuilt from erfan 916 (210->344 chars, overlap 0.81)
+- mulhaq_namaz_aarabi «نماز اعرابی» — rebuilt from erfan 411 (274->2172 chars, overlap 0.80); app Arabic was abbreviated, full erfan Arabic used
+- amal_namaz_baqir «نماز امام باقر (ع)» — rebuilt from erfan 606 (272->1020 chars, overlap 0.65)
+- amal_namaz_jawad «نماز امام جواد (ع)» — rebuilt from erfan 610 (280->703 chars, overlap 0.81); app Arabic was abbreviated, full erfan Arabic used
+- amal_namaz_hasan «نماز امام حسن (ع)» — rebuilt from erfan 603 (281->735 chars, overlap 0.69)
+- mulhaq_c556 «نماز امام زمان (عَلَيهِ السَّلَامُ) در شب جُمعه» — rebuilt from erfan 442 (442->3199 chars, overlap 0.76)
+- amal_namaz_sajjad «نماز امام سجاد (ع)» — rebuilt from erfan 605 (142->618 chars, overlap 0.65)
+- amal_namaz_sadiq «نماز امام صادق (ع)» — rebuilt from erfan 607 (199->565 chars, overlap 0.61)
+- amal_namaz_askari_prayer «نماز امام عسکری (ع)» — rebuilt from erfan 612 (420->1469 chars, overlap 0.85)
+- amal_namaz_jafar «نماز جعفر طیار» — rebuilt from erfan 27 (479->4142 chars, overlap 0.85)
+- amal_namaz_rasul «نماز حضرت رسول (ص)» — rebuilt from erfan 22 (452->2190 chars, overlap 0.83)
+- amal_namaz_fatima «نماز حضرت زهرا (س)» — rebuilt from erfan 24 (2044->3933 chars, overlap 0.84)
+- mulhaq_c558 «نماز خوف از ظالم» — rebuilt from erfan 443 (282->559 chars, overlap 0.77); app Arabic was abbreviated, full erfan Arabic used
+- mulhaq_namaz_rizq «نماز زیاد شدن روزی» — rebuilt from erfan 428 (199->1324 chars, overlap 0.77)
+- amal_147 «نماز عید فطر» — rebuilt from erfan 151 (393->1278 chars, overlap 0.84)
+- mulhaq_namaz_dayn «نماز قضای دین و کفایت ظلم سلطان» — rebuilt from erfan 424 (271->1136 chars, overlap 0.80)
+- amal_160 «نماز مشتمل بر آیه «و واعدنا موسی»» — rebuilt from erfan 156 (229->464 chars, overlap 0.82)
+- mulhaq_navishta_mayyit «نوشته‌ای که همراه میت می‌گذارند» — rebuilt from erfan 580 (241->1607 chars, overlap 0.89)
+- amal_081 «نیت روزه و شب‌زنده‌داری» — rebuilt from erfan 827 (159->306 chars, overlap 0.83)
+
+### Amal items with condensed prose paragraphs replaced by full erfan paragraphs
+- mulhaq_ahkam_dafn «احکام دفن اموات» (erfan 590): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_114 «احیای شب قدر» (erfan 129): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- adab_ihtidar «آداب احتضار» (erfan 581): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- adab_istiqa «آداب استخاره» (erfan 420): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- dafn_mayyit «آداب دفن میت» (erfan 590): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- adab_safar_amal «آداب سفر» (erfan 189): 6 replaced, 0 duplicate summaries dropped, 0 not matched
+- adab_masjid «آداب مسجد رفتن» (erfan 344): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- adab_dukhul_masjid «آداب ورود به مسجد» (erfan 344): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- adab_dukhul_manzil «آداب ورود و خروج خانه» (erfan 483): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- adab_wudu «آداب وضو» (erfan 343): 2 replaced, 1 duplicate summaries dropped, 0 not matched
+- adab_wudu_mulhaq «آداب وضو (ملحقات)» (erfan 343): 2 replaced, 1 duplicate summaries dropped, 0 not matched
+- mulhaq_b555 «آداب وقت خواب و دعاهای آن» (erfan 482): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- dua_alam «ادعیه آلام و اسقام» (erfan 490): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_adeya_baad_salat_layl «ادعیه بعد از نماز شب (هدایت و روزی)» (erfan 386): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- dua_shifa_marad «ادعیه شفا از بیماری» (erfan 490): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_istiqa_tasbih «استخاره به تسبیح (امام عصر عج)» (erfan 420): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_istiqa_jawahir «استخاره صاحب جواهر» (erfan 420): 2 replaced, 1 duplicate summaries dropped, 0 not matched
+- amal_008 «استغفار مخصوص ماه رجب» (erfan 797): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_um_dawood «اعمال أم داود (نیمه رجب)» (erfan 809): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- amal_ch_271 «اعمال ذی‌القعده و ذی‌الحجه (توصیه یمانی)» (erfan 648): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_157 «اعمال روز آخر ذی‌القعده» (erfan 648): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_163 «اعمال روز اول ذی‌الحجه» (erfan 157): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_021 «اعمال روز اول ماه رجب» (erfan 88): 3 replaced, 0 duplicate summaries dropped, 1 not matched
+- amal_044 «اعمال روز سوم ماه شعبان» (erfan 104): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_196 «اعمال روز عاشورا» (erfan 169): 3 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_arafah «اعمال روز عرفه (۹ ذی‌الحجه)» (erfan 159): 4 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_145 «اعمال روز عید فطر» (erfan 150): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_174 «اعمال روز عید قربان» (erfan 161): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_mubahila «اعمال روز مباهله (۲۴ ذی‌الحجه)» (erfan 165): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_026 «اعمال روز نیمه رجب» (erfan 809): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- amal_053 «اعمال روز نیمه شعبان» (erfan 105): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_213 «اعمال روز هفدهم ربیع‌الاول» (erfan 178): 3 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_197 «اعمال ساعات آخر روز عاشورا» (erfan 169): 1 replaced, 1 duplicate summaries dropped, 0 not matched
+- amal_ramadan_sahar «اعمال سحر رمضان» (erfan 114): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_073 «اعمال سحرهای ماه رمضان» (erfan 114): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_rajab_shab1 «اعمال شب اول رجب» (erfan 88): 3 replaced, 0 duplicate summaries dropped, 1 not matched
+- amal_020 «اعمال شب اول ماه رجب» (erfan 88): 3 replaced, 0 duplicate summaries dropped, 1 not matched
+- amal_140 «اعمال شب عید فطر» (erfan 148): 4 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_025 «اعمال شب نیمه رجب» (erfan 92): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_laylat_qadr «اعمال شب‌های قدر» (erfan 129): 6 replaced, 1 duplicate summaries dropped, 1 not matched
+- amal_eid_fitr «اعمال عید فطر» (erfan 150): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_bayn_tulu_ghurub «اعمال مابین طلوع و غروب» (erfan 699): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- amal_149 «اعمال ماه ذی‌القعده» (erfan 648): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_dhu_qada «اعمال ماه ذی‌قعده» (erfan 648): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_225 «اعمال ماه‌های رومی» (erfan 917): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_109 «اعمال مشترک شب‌های قدر» (erfan 129): 6 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_064 «اعمال مشترک شب‌های ماه رمضان» (erfan 825): 1 replaced, 1 duplicate summaries dropped, 0 not matched
+- amal_002 «اعمال مشترک ماه رجب» (erfan 83): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_057 «اعمال مشترک ماه رمضان» (erfan 120): 2 replaced, 0 duplicate summaries dropped, 2 not matched
+- amal_034 «اعمال مشترک ماه شعبان» (erfan 99): 4 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_rajab_mushtarak «اعمال مشترکه ماه رجب» (erfan 83): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_ramadan_mushtarak «اعمال مشترکه ماه رمضان» (erfan 120): 2 replaced, 0 duplicate summaries dropped, 2 not matched
+- amal_shaban_mushtarak «اعمال مشترکه ماه شعبان» (erfan 99): 4 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_rajab_nisf «اعمال نیمه رجب» (erfan 809): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- amal_shaban_nisf «اعمال نیمه شعبان» (erfan 105): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_220 «اعمال هر ماه نو و نماز اول ماه» (erfan 912): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- mulhaq_c572 «ایضا برای رفع مرض» (erfan 449): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c574 «ایضا دعاهای عافیت از علل و اسقام» (erfan 449): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_b601 «ایضاً نماز حاجت به سندهای معتبر» (erfan 436): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_safe_morning «ایمنی از سوختن و هر بدی در صبح و شام» (erfan 568): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c612 «آیه سخره» (erfan 474): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_dayn2 «برای ادای قرض» (erfan 533): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c578 «برای درد دهان» (erfan 490): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c610 «برای دفع شیطان و جادوگران و جنیان» (erfan 474): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c616 «برای دفع وسوسه شیطان» (erfan 478): 1 replaced, 1 duplicate summaries dropped, 0 not matched
+- amal_035 «بهترین دعا و ذکر ماه شعبان» (erfan 811): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_b513 «تسبیح حضرت زهرا (عَلَيهَا السَّلَامُ)» (erfan 350): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_b533 «تعقیبات مختصه نماز صبح» (erfan 361): 3 replaced, 0 duplicate summaries dropped, 1 not matched
+- mulhaq_b511 «تعقیبات مشترکه» (erfan 349): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- mulhaq_taawidh_head «تعویذ درد سر و درد گوش» (erfan 490): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_d648 «تفال به قرآن مجید و استخاره به آن» (erfan 558): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_tafaul_quran «تفال و استخاره به قرآن» (erfan 558): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_019 «ثواب حج و عمره در ماه رجب» (erfan 1011): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_009 «ثواب ذکر لا اله الا الله در ماه رجب» (erfan 798): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_018 «ثواب زیارت امام رضا(ع) در ماه رجب» (erfan 1011): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_d642 «جهت خواب دیدن پیغمبر یا امامان (عَلَيهِم السَّلَامُ) یا والدین یا یکی از اموات» (erfan 545): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c664 «حرز امام رضا (عَلَيهِ السَّلَامُ) و حکایت عجایب آن» (erfan 503): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c660 «حرز امام موسی کاظم (عَلَيهِ السَّلَامُ)» (erfan 502): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_khawas_tawhid_100 «خواص توحید و صد آیه از قرآن» (erfan 536): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_khawas_qadr_tawhid_kursi «خواص قدر و توحید و آیة‌الکرسی» (erfan 535): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- mulhaq_b545 «در فضیلت و کیفیت سجده شکر» (erfan 370): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- mulhaq_b549 «دعاهای سجده شکر» (erfan 370): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- amal_003 «دعاهای هر روز ماه رجب» (erfan 83): 3 replaced, 0 duplicate summaries dropped, 0 not matched
+- dua_ada_dayn «دعای ادای دین» (erfan 533): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_dua_istiqa_quran «دعای استخاره به قرآن» (erfan 558): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- mulhaq_b587 «دعای (اعددت لکل هول) و فضیلت آن» (erfan 409): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_172 «دعای امام حسین(ع) در روز عرفه» (erfan 159): 4 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c648 «دعای امام حسین (عَلَيهِ السَّلَامُ) در روز عاشورا» (erfan 169): 3 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_015 «دعای آمرزش گناهان در ماه رجب» (erfan 797): 3 replaced, 0 duplicate summaries dropped, 2 not matched
+- dua_takhir_ajal «دعای تأخیر اجل» (erfan 360): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c674 «دعای تجربه شده برای محفوظ بودن» (erfan 409): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_dua_tamjid «دعای تمجید حق تعالی» (erfan 405): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- dua_tamjid «دعای تمجید روزانه» (erfan 405): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_142 «دعای حاجت شب عید فطر» (erfan 148): 4 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_dua_ghaybat «دعای زمان غیبت» (erfan 569): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_b573 «دعای ساعت چهارم» (erfan 392): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_b577 «دعای ساعت ششم» (erfan 392): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_126 «دعای شب بیست و سوم رمضان» (erfan 135): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_224 «دعای لحظه تحویل سال» (erfan 914): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_184 «دعای مباهله» (erfan 165): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_133 «دعای وداع رمضان» (erfan 870): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_dua_wada_ramadan «دعای وداع ماه رمضان (ملحقات)» (erfan 870): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- dua_ya_man_arju «دعای یا من ارجوه» (erfan 86): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_007 «دعای یا من ارجوه لکل خیر» (erfan 86): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_162 «ذکر لا اله الا الله دهه اول ذی‌الحجه» (erfan 798): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c662 «رقعة الجیب» (erfan 503): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_ruqya_hajat2 «رقعه حاجت» (erfan 337): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- amal_201 «روز سوم صفر» (erfan 656): 1 replaced, 1 duplicate summaries dropped, 0 not matched
+- amal_209 «روز نهم ربیع‌الاول» (erfan 906): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_152 «روز یازدهم ذی‌القعده» (erfan 648): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_039 «روزه در ماه شعبان» (erfan 98): 4 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_192 «روزه در ماه محرم» (erfan 901): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_191 «روزه روز اول محرم» (erfan 901): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_214 «روزه هفدهم ربیع‌الاول» (erfan 178): 3 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_171 «زیارت امام حسین(ع) در روز عرفه» (erfan 159): 4 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_106 «زیارت امام حسین(ع) در شب نیمه رمضان» (erfan 853): 1 replaced, 1 duplicate summaries dropped, 0 not matched
+- mulhaq_b597 «ساعات استخاره» (erfan 420): 2 replaced, 0 duplicate summaries dropped, 1 not matched
+- amal_122 «سوره عنکبوت و روم در شب بیست و سوم» (erfan 135): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_three_sleep «سه مطلب پرفایده برای وقت خواب» (erfan 482): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_206 «شب اول ربیع‌الاول» (erfan 176): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_212 «شب هفدهم ربیع‌الاول» (erfan 178): 3 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_124 «صد رکعت نماز شب بیست و سوم» (erfan 135): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_170 «صلوات روز عرفه» (erfan 159): 4 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_um_dawud «عمل ام‌داوود (از مفاتیح)» (erfan 93): 1 replaced, 1 duplicate summaries dropped, 1 not matched
+- amal_027 «عمل و دعای ام داود» (erfan 93): 1 replaced, 1 duplicate summaries dropped, 1 not matched
+- dua_sahm «عوذه درد و سختی» (erfan 490): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_b557 «عوذه عقرب» (erfan 480): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_ghusl_jome «غسل جمعه و دعای آن» (erfan 1004): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- ghusl_jome «غسل جمعه و دعای آن» (erfan 1004): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_b503 «فصل اول: اعمال مابین الطلوعین» (erfan 340): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c628 «فصل پنجم: دعاهای وارده برای رزق و روزی» (erfan 485): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c622 «فصل دوم :بعضی از دعاهای وقت خوابیدن و بیدار شدن» (erfan 482): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c624 «فصل سوم :دعاهای وقت بیرون آمدن از منزل» (erfan 483): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_c638 «فصل هشتم : دعاهای وارده برای رفع دردها وبیماری ها» (erfan 490): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_b523 «فضیلت تسبیحات اربعه» (erfan 355): 3 replaced, 1 duplicate summaries dropped, 0 not matched
+- mulhaq_b535 «فضیلت سوره قَدر و طریق تفریق 76 مرتبه مرتبه آن بر شبانه روز» (erfan 362): 3 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_153 «فضیلت شب نیمه ذی‌القعده» (erfan 648): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_033 «فضیلت ماه شعبان» (erfan 98): 3 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_b505 «فضیلت مسواک» (erfan 342): 1 replaced, 1 duplicate summaries dropped, 0 not matched
+- amal_159 «فضیلت و اعمال دهه اول ذی‌الحجه» (erfan 157): 3 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_169 «فضیلت و اعمال روز عرفه» (erfan 159): 4 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_183 «فضیلت و اعمال روز مباهله» (erfan 165): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_b595 «کیفیت استخاره به تسبیح منسوب به امام عصر» (erfan 420): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_229 «ماه‌های رومی» (erfan 917): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_b499 «مطلب ششم: رقعه ای که برای حاجت می نویسند و در آب جاری یا چاه می اندازند» (erfan 337): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- mulhaq_namaz_istiqa «نماز استخاره ذات الرقاع» (erfan 419): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- mulhaq_c550 «نماز استغاثه» (erfan 438): 1 replaced, 1 duplicate summaries dropped, 0 not matched
+- amal_namaz_hussein «نماز امام حسین (ع)» (erfan 604): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_namaz_reza_prayer «نماز امام رضا (ع)» (erfan 609): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_namaz_ali «نماز امیرالمؤمنین (ع)» (erfan 23): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_namaz_parents «نماز برای والدین و اولاد و اموات» (erfan 413): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_namaz_hajat_jome «نماز حاجت در شب جمعه و عید قربان» (erfan 435): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_namaz_hajat «نماز حاجت (ملحقات)» (erfan 436): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_143 «نماز حاجت و آمرزش گناهان شب عید فطر» (erfan 148): 4 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_150 «نماز روز یکشنبه ذی‌القعده» (erfan 648): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_022 «نماز سلمان در روز اول ماه رجب» (erfan 90): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- namaz_salman_rajab «نماز سلمان در ماه رجب» (erfan 90): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_144 «نماز شب عید فطر» (erfan 148): 4 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_namaz_laylat_dafn «نماز لیلة الدفن» (erfan 413): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- namaz_mayyit_full «نماز میت (کامل)» (erfan 413): 1 replaced, 1 duplicate summaries dropped, 0 not matched
+- namaz_mayyit «نماز میت و آداب اموات» (erfan 413): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_namaz_hadye «نماز هدیه معصومین (ع)» (erfan 412): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- mulhaq_b591 «نماز هدیه معصومین (عَلَيهِمَا السَّلَامُ)» (erfan 412): 1 replaced, 0 duplicate summaries dropped, 0 not matched
+- amal_138 «نمازهای شب‌های رمضان» (erfan 146): 1 replaced, 0 duplicate summaries dropped, 2 not matched
+- amal_nawafil_salat_layl «نوافل و صلاة اللیل (نماز شب)» (erfan 386): 1 replaced, 0 duplicate summaries dropped, 1 not matched
+- amal_ramadan_wada «وداع ماه رمضان» (erfan 870): 2 replaced, 0 duplicate summaries dropped, 0 not matched
+
+### Items filled / corrected
+- mulhaq_ahkam_dafn «احکام دفن اموات»: filled 0, condensed replaced 1, erfan pages 590
+- adab_ihtidar «آداب احتضار»: filled 0, condensed replaced 1, erfan pages 581
+- dafn_mayyit «آداب دفن میت»: filled 0, condensed replaced 1, erfan pages 590
+- adab_dukhul_masjid «آداب ورود به مسجد»: filled 0, condensed replaced 1, erfan pages 344
+- adab_wudu «آداب وضو»: filled 0, condensed replaced 1, erfan pages 343
+- adab_wudu_mulhaq «آداب وضو (ملحقات)»: filled 0, condensed replaced 1, erfan pages 343
+- mulhaq_b555 «آداب وقت خواب و دعاهای آن»: filled 0, condensed replaced 1, erfan pages 482
+- mulhaq_adhkar_sobh_sham «اذکار و دعاهای هر صبح و شام»: filled 0, condensed replaced 1, erfan pages 89
+- amal_ramadan_iftar «اعمال افطار»: filled 0, condensed replaced 2, erfan pages 832
+- amal_096 «اعمال روز اول رمضان»: filled 1, condensed replaced 0, erfan pages 147
+- amal_021 «اعمال روز اول ماه رجب»: filled 0, condensed replaced 1, erfan pages 88
+- amal_044 «اعمال روز سوم ماه شعبان»: filled 1, condensed replaced 0, erfan pages 104
+- amal_174 «اعمال روز عید قربان»: filled 1, condensed replaced 0, erfan pages 161
+- amal_053 «اعمال روز نیمه شعبان»: filled 3, condensed replaced 0, erfan pages 105
+- amal_rajab_shab1 «اعمال شب اول رجب»: filled 0, condensed replaced 1, erfan pages 88
+- amal_ramadan_shab1 «اعمال شب اول رمضان»: filled 1, condensed replaced 0, erfan pages 147
+- amal_020 «اعمال شب اول ماه رجب»: filled 0, condensed replaced 1, erfan pages 88
+- amal_140 «اعمال شب عید فطر»: filled 0, condensed replaced 2, erfan pages 148
+- amal_laylat_qadr «اعمال شب‌های قدر»: filled 0, condensed replaced 1, erfan pages 129
+- amal_eid_adha «اعمال عید قربان (۱۰ ذی‌الحجه)»: filled 1, condensed replaced 0, erfan pages 161
+- amal_between_tulu «اعمال ما بین‌الطلوعین»: filled 0, condensed replaced 1, erfan pages 340
+- mulhaq_bayn_ghurub_nawm «اعمال مابین غروب تا خواب»: filled 1, condensed replaced 1, erfan pages 10
+- amal_shawal «اعمال ماه شوال»: filled 0, condensed replaced 1, erfan pages 148
+- amal_109 «اعمال مشترک شب‌های قدر»: filled 1, condensed replaced 1, erfan pages 129
+- amal_002 «اعمال مشترک ماه رجب»: filled 3, condensed replaced 0, erfan pages 83,1009
+- amal_057 «اعمال مشترک ماه رمضان»: filled 1, condensed replaced 2, erfan pages 120
+- amal_dhu_hijja_mushtarak «اعمال مشترکه ماه ذی‌الحجه»: filled 1, condensed replaced 0, erfan pages 890
+- amal_rajab_mushtarak «اعمال مشترکه ماه رجب»: filled 3, condensed replaced 0, erfan pages 83,1009
+- amal_ramadan_mushtarak «اعمال مشترکه ماه رمضان»: filled 1, condensed replaced 2, erfan pages 120
+- amal_shaban_nisf «اعمال نیمه شعبان»: filled 3, condensed replaced 0, erfan pages 105
+- amal_laylat_nisf_month «اعمال نیمه هر ماه»: filled 1, condensed replaced 0, erfan pages 92
+- amal_082 «اعمال و دعاهای مشترک روزهای رمضان»: filled 0, condensed replaced 3, erfan pages 120
+- mulhaq_c574 «ایضا دعاهای عافیت از علل و اسقام»: filled 0, condensed replaced 1, erfan pages 449
+- mulhaq_c612 «آیه سخره»: filled 0, condensed replaced 1, erfan pages 474
+- mulhaq_dayn2 «برای ادای قرض»: filled 1, condensed replaced 0, erfan pages 533
+- amal_taqibat_moshtarak «تعقیبات مشترک نمازها (کامل)»: filled 0, condensed replaced 2, erfan pages 2
+- amal_175 «تکبیرهای عید قربان»: filled 1, condensed replaced 0, erfan pages 161
+- amal_067 «ثواب افطاری دادن»: filled 0, condensed replaced 2, erfan pages 832
+- amal_075 «ثواب سوره قدر در سحر و افطار»: filled 0, condensed replaced 2, erfan pages 832
+- mulhaq_d628 «حجاب امام موسی بن جعفر (عَلَيهِ السَّلَامُ)»: filled 0, condensed replaced 1, erfan pages 527
+- mulhaq_hirz_askari «حرز امام حسن عسکری (ع)»: filled 0, condensed replaced 1, erfan pages 507
+- mulhaq_hirz_sajjad «حرز امام زین العابدین (ع)»: filled 0, condensed replaced 1, erfan pages 57
+- mulhaq_hirz_qaem «حرز حضرت قائم (عج)»: filled 0, condensed replaced 1, erfan pages 508
+- mulhaq_b549 «دعاهای سجده شکر»: filled 0, condensed replaced 2, erfan pages 370
+- amal_139 «دعاهای مختصر روزهای ماه رمضان»: filled 0, condensed replaced 1, erfan pages 147
+- amal_003 «دعاهای هر روز ماه رجب»: filled 0, condensed replaced 1, erfan pages 83
+- dua_ada_dayn «دعای ادای دین»: filled 0, condensed replaced 1, erfan pages 533
+- mulhaq_b587 «دعای (اعددت لکل هول) و فضیلت آن»: filled 1, condensed replaced 0, erfan pages 409
+- amal_095 «دعای بعد از ختم قرآن امام صادق(ع)»: filled 1, condensed replaced 0, erfan pages 124
+- amal_ch_282 «دعای پیش از افطار»: filled 0, condensed replaced 2, erfan pages 832
+- mulhaq_c674 «دعای تجربه شده برای محفوظ بودن»: filled 1, condensed replaced 0, erfan pages 409
+- amal_142 «دعای حاجت شب عید فطر»: filled 0, condensed replaced 2, erfan pages 148
+- amal_137 «دعای ختم قرآن»: filled 1, condensed replaced 0, erfan pages 124
+- amal_ch_280 «دعای دهه اول ذی الحجه»: filled 0, condensed replaced 1, erfan pages 890
+- amal_238 «دعای روز یکشنبه»: filled 1, condensed replaced 0, erfan pages 12
+- mulhaq_b573 «دعای ساعت چهارم»: filled 0, condensed replaced 1, erfan pages 392
+- amal_078 «دعای سحر دیگر»: filled 0, condensed replaced 1, erfan pages 116
+- amal_055 «دعای شب آخر شعبان و شب اول رمضان»: filled 0, condensed replaced 1, erfan pages 107
+- dua_ya_man_arju «دعای یا من ارجوه»: filled 1, condensed replaced 1, erfan pages 86
+- amal_007 «دعای یا من ارجوه لکل خیر»: filled 1, condensed replaced 1, erfan pages 86
+- mulhaq_ruqya_hajat2 «رقعه حاجت»: filled 0, condensed replaced 1, erfan pages 337
+- mulhaq_three_sleep «سه مطلب پرفایده برای وقت خواب»: filled 0, condensed replaced 1, erfan pages 482
+- amal_um_dawud «عمل ام‌داوود (از مفاتیح)»: filled 2, condensed replaced 0, erfan pages 93
+- amal_027 «عمل و دعای ام داود»: filled 2, condensed replaced 0, erfan pages 93
+- mulhaq_c618 «عوذات عقرب و مار»: filled 0, condensed replaced 2, erfan pages 480
+- mulhaq_b557 «عوذه عقرب»: filled 0, condensed replaced 1, erfan pages 480
+- amal_ghusl_jome «غسل جمعه و دعای آن»: filled 0, condensed replaced 1, erfan pages 1004
+- ghusl_jome «غسل جمعه و دعای آن»: filled 0, condensed replaced 1, erfan pages 1004
+- amal_097 «غسل روز اول رمضان»: filled 1, condensed replaced 0, erfan pages 147
+- mulhaq_c620 «فصل اول:ادعیه صبح و شام»: filled 0, condensed replaced 2, erfan pages 10,89
+- mulhaq_b503 «فصل اول: اعمال مابین الطلوعین»: filled 0, condensed replaced 3, erfan pages 340
+- mulhaq_c628 «فصل پنجم: دعاهای وارده برای رزق و روزی»: filled 0, condensed replaced 1, erfan pages 485
+- mulhaq_c622 «فصل دوم :بعضی از دعاهای وقت خوابیدن و بیدار شدن»: filled 0, condensed replaced 1, erfan pages 482
+- mulhaq_b553 «فصل سوم: اعمال مابین غروب آفتاب تا وقت خواب»: filled 0, condensed replaced 5, erfan pages 10,89,389
+- mulhaq_b509 «فضیلت تعقیب»: filled 1, condensed replaced 0, erfan pages 349
+- amal_079 «مختصرترین دعای سحر»: filled 0, condensed replaced 2, erfan pages 114,116
+- mulhaq_b499 «مطلب ششم: رقعه ای که برای حاجت می نویسند و در آب جاری یا چاه می اندازند»: filled 1, condensed replaced 0, erfan pages 337
+- amal_namaz_hussein «نماز امام حسین (ع)»: filled 0, condensed replaced 3, erfan pages 998
+- amal_namaz_reza_prayer «نماز امام رضا (ع)»: filled 1, condensed replaced 0, erfan pages 609
+- amal_namaz_mahdi «نماز امام زمان (عج)»: filled 1, condensed replaced 0, erfan pages 26
+- amal_namaz_kazim «نماز امام کاظم (ع)»: filled 0, condensed replaced 1, erfan pages 671
+- amal_namaz_ali «نماز امیرالمؤمنین (ع)»: filled 1, condensed replaced 0, erfan pages 23
+- amal_143 «نماز حاجت و آمرزش گناهان شب عید فطر»: filled 0, condensed replaced 2, erfan pages 148
+- amal_ch_292 «نماز روایت شده از امام موسی کاظم(ع)»: filled 0, condensed replaced 1, erfan pages 671
+- amal_099 «نماز روز اول رمضان»: filled 1, condensed replaced 0, erfan pages 147
+- amal_022 «نماز سلمان در روز اول ماه رجب»: filled 0, condensed replaced 2, erfan pages 90
+- namaz_salman_rajab «نماز سلمان در ماه رجب»: filled 0, condensed replaced 2, erfan pages 90
+- amal_144 «نماز شب عید فطر»: filled 0, condensed replaced 2, erfan pages 148
+
+### Items with untranslated Arabic that could not be matched to erfan
+- amal_salat_kusuf «صلاة الکسوف (نماز آیات)»: 2 section(s), e.g. «روایت شده: هر که را به خدا حاجتی باشد، و بخواهد برآورده گردد، چهار رکعت نماز بجا»
+
+### Condensed amal items NOT rebuilt (reason counts): shared erfan page: 295, no erfan page: 5, existing arabic not on erfan page: 8, page mismatch: 18
+- mulhaq_ahkam_dafn «احکام دفن اموات»: erfan page 590 shared by 2 amal items
+- amal_114 «احیای شب قدر»: erfan page 129 shared by 3 amal items
+- amal_047 «احیای شب نیمه شعبان»: erfan page 818 shared by 7 amal items
+- adab_ihtidar «آداب احتضار»: erfan page 581 shared by 2 amal items
+- adab_istiqa «آداب استخاره»: erfan page 420 shared by 6 amal items
+- tashyee_janaza «آداب تشییع جنازه»: erfan page 589 shared by 2 amal items
+- mulhaq_d664 «آداب حمل جنازه»: erfan page 589 shared by 2 amal items
+- dafn_mayyit «آداب دفن میت»: erfan page 590 shared by 2 amal items
+- adab_safar_amal «آداب سفر»: erfan page 189 shared by 2 amal items
+- mulhaq_d646 «آداب عقیقه»: erfan page 556 shared by 2 amal items
+- adab_taam «آداب غذا خوردن»: no erfan page
+- adab_libas «آداب لباس پوشیدن»: no erfan page
+- mulhaq_d660 «آداب مختصر وتلقین کلمات فرج به او»: erfan page 581 shared by 2 amal items
+- adab_masjid «آداب مسجد رفتن»: erfan page 344 shared by 2 amal items
+- mulhaq_aqiqa «آداب و دعای عقیقه»: erfan page 556 shared by 2 amal items
+- adab_dukhul_masjid «آداب ورود به مسجد»: erfan page 344 shared by 2 amal items
+- adab_dukhul_manzil «آداب ورود و خروج خانه»: erfan page 483 shared by 2 amal items
+- adab_wudu «آداب وضو»: erfan page 343 shared by 2 amal items
+- adab_wudu_mulhaq «آداب وضو (ملحقات)»: erfan page 343 shared by 2 amal items
+- mulhaq_b555 «آداب وقت خواب و دعاهای آن»: erfan page 482 shared by 3 amal items
+- dua_alam «ادعیه آلام و اسقام»: erfan page 490 shared by 6 amal items
+- amal_adeya_baad_salat_layl «ادعیه بعد از نماز شب (هدایت و روزی)»: erfan page 386 shared by 13 amal items
+- dua_saa_at_yawm «ادعیه ساعات روز»: erfan page 401 shared by 2 amal items
+- dua_shifa_marad «ادعیه شفا از بیماری»: erfan page 490 shared by 6 amal items
+- mulhaq_adhkar_sobh_sham «اذکار و دعاهای هر صبح و شام»: erfan page 389 shared by 4 amal items
+- mulhaq_istiqa_tasbih «استخاره به تسبیح (امام عصر عج)»: erfan page 420 shared by 6 amal items
+- mulhaq_istiqa_jawahir «استخاره صاحب جواهر»: erfan page 420 shared by 6 amal items
+- amal_008 «استغفار مخصوص ماه رجب»: erfan page 797 shared by 2 amal items
+- mulhaq_d668 «اسناد حدیث کساء»: erfan page 692 shared by 6 amal items
+- amal_arbaein_safar «اعمال اربعین در ماه صفر»: erfan page 174 shared by 3 amal items
+- amal_ramadan_iftar «اعمال افطار»: erfan page 832 shared by 4 amal items
+- amal_um_dawood «اعمال أم داود (نیمه رجب)»: erfan page 809 shared by 3 amal items
+- amal_awwal_shahr «اعمال اول هر ماه»: erfan page 913 shared by 2 amal items
+- amal_fatimiyya «اعمال ایام فاطمیه»: erfan page 182 shared by 2 amal items
+- amal_qabl_al_nawm_sahifa «اعمال پیش از خواب (صحیفه)»: no erfan page
+- amal_ch_271 «اعمال ذی‌القعده و ذی‌الحجه (توصیه یمانی)»: erfan page 648 shared by 7 amal items
+- amal_157 «اعمال روز آخر ذی‌القعده»: erfan page 648 shared by 7 amal items
+- amal_arbaeen_amal «اعمال روز اربعین (۲۰ صفر)»: erfan page 174 shared by 3 amal items
+- amal_163 «اعمال روز اول ذی‌الحجه»: erfan page 157 shared by 2 amal items
+- amal_207 «اعمال روز اول ربیع‌الاول»: erfan page 905 shared by 2 amal items
+- amal_096 «اعمال روز اول رمضان»: erfan page 147 shared by 5 amal items
+- amal_021 «اعمال روز اول ماه رجب»: erfan page 88 shared by 3 amal items
+- amal_219 «اعمال روز بیستم جمادی‌الآخر، روز ولادت حضرت فاطمه زهرا(س)»: erfan page 182 shared by 2 amal items
+- amal_044 «اعمال روز سوم ماه شعبان»: existing arabic not on erfan page
+- amal_196 «اعمال روز عاشورا»: erfan page 169 shared by 3 amal items
+- amal_arafah «اعمال روز عرفه (۹ ذی‌الحجه)»: erfan page 159 shared by 5 amal items
+- amal_145 «اعمال روز عید فطر»: erfan page 150 shared by 2 amal items
+- amal_174 «اعمال روز عید قربان»: erfan page 161 shared by 3 amal items
+- amal_mubahila «اعمال روز مباهله (۲۴ ذی‌الحجه)»: erfan page 165 shared by 3 amal items
+- amal_031 «اعمال روز مبعث»: erfan page 97 shared by 4 amal items
+- amal_rajab_mabath «اعمال روز مبعث»: erfan page 97 shared by 4 amal items
+- amal_026 «اعمال روز نیمه رجب»: erfan page 809 shared by 3 amal items
+- amal_053 «اعمال روز نیمه شعبان»: erfan page 105 shared by 2 amal items
+- amal_213 «اعمال روز هفدهم ربیع‌الاول»: erfan page 178 shared by 4 amal items
+- amal_197 «اعمال ساعات آخر روز عاشورا»: erfan page 169 shared by 3 amal items
+- amal_ramadan_sahar «اعمال سحر رمضان»: erfan page 114 shared by 3 amal items
+- amal_073 «اعمال سحرهای ماه رمضان»: erfan page 114 shared by 3 amal items
+- amal_rajab_shab1 «اعمال شب اول رجب»: erfan page 88 shared by 3 amal items
+- amal_ramadan_shab1 «اعمال شب اول رمضان»: erfan page 147 shared by 5 amal items
+- amal_020 «اعمال شب اول ماه رجب»: erfan page 88 shared by 3 amal items
+- amal_188 «اعمال شب اول محرم»: erfan page 899 shared by 3 amal items
+- amal_088 «اعمال شب اول و رؤیت هلال رمضان»: erfan page 842 shared by 3 amal items
+- amal_102 «اعمال شب سیزدهم رمضان»: erfan page 126 shared by 2 amal items
+- amal_045 «اعمال شب سیزدهم ماه شعبان»: erfan page 126 shared by 2 amal items
+- amal_140 «اعمال شب عید فطر»: erfan page 148 shared by 5 amal items
+- amal_029 «اعمال شب مبعث»: erfan page 97 shared by 4 amal items
+- amal_025 «اعمال شب نیمه رجب»: erfan page 92 shared by 2 amal items
+- amal_laylat_qadr «اعمال شب‌های قدر»: erfan page 129 shared by 3 amal items
+- amal_108 «اعمال شب هفدهم رمضان»: page mismatch (overlap 0.43)
+- amal_ghadir «اعمال عید غدیر (۱۸ ذی‌الحجه)»: erfan page 162 shared by 3 amal items
+- amal_eid_fitr «اعمال عید فطر»: erfan page 150 shared by 2 amal items
+- amal_eid_adha «اعمال عید قربان (۱۰ ذی‌الحجه)»: erfan page 161 shared by 3 amal items
+- amal_rajab_laylat_raghaib «اعمال لیلة الرغائب»: erfan page 87 shared by 2 amal items
+- amal_017 «اعمال لیله الرغائب»: erfan page 87 shared by 2 amal items
+- amal_between_tulu «اعمال ما بین‌الطلوعین»: erfan page 340 shared by 3 amal items
+- adab_bayn_tuluayn «اعمال ما بین‌الطلوعین (ملحقات)»: erfan page 340 shared by 3 amal items
+- mulhaq_bayn_ghurub_nawm «اعمال مابین غروب تا خواب»: erfan page 389 shared by 4 amal items
+- amal_jamadi2 «اعمال ماه جمادی‌الآخر»: erfan page 180 shared by 2 amal items
+- amal_217 «اعمال ماه جمادی‌الآخر و نماز چهار رکعتی آن»: erfan page 180 shared by 2 amal items
+- amal_216 «اعمال ماه جمادی‌الاول»: erfan page 660 shared by 2 amal items
+- amal_jamadi1 «اعمال ماه جمادی‌الاول»: erfan page 660 shared by 2 amal items
+- amal_149 «اعمال ماه ذی‌القعده»: erfan page 648 shared by 7 amal items
+- amal_dhu_qada «اعمال ماه ذی‌قعده»: erfan page 648 shared by 7 amal items
+- amal_rabi1 «اعمال ماه ربیع‌الاول»: erfan page 905 shared by 2 amal items
+- amal_shawal «اعمال ماه شوال»: erfan page 148 shared by 5 amal items
+- amal_safar «اعمال ماه صفر»: erfan page 173 shared by 2 amal items
+- amal_muharram «اعمال ماه محرم»: erfan page 899 shared by 3 amal items
+- amal_225 «اعمال ماه‌های رومی»: erfan page 917 shared by 2 amal items
+- amal_109 «اعمال مشترک شب‌های قدر»: erfan page 129 shared by 3 amal items
+- amal_002 «اعمال مشترک ماه رجب»: erfan page 83 shared by 3 amal items
+- amal_057 «اعمال مشترک ماه رمضان»: erfan page 120 shared by 3 amal items
+- amal_034 «اعمال مشترک ماه شعبان»: erfan page 99 shared by 2 amal items
+- amal_dhu_hijja_mushtarak «اعمال مشترکه ماه ذی‌الحجه»: erfan page 890 shared by 2 amal items
+- amal_rajab_mushtarak «اعمال مشترکه ماه رجب»: erfan page 83 shared by 3 amal items
+- amal_ramadan_mushtarak «اعمال مشترکه ماه رمضان»: erfan page 120 shared by 3 amal items
+- amal_shaban_mushtarak «اعمال مشترکه ماه شعبان»: erfan page 99 shared by 2 amal items
+- amal_mawlid_nabi «اعمال میلاد پیامبر (ص)»: erfan page 178 shared by 4 amal items
+- amal_rajab_nisf «اعمال نیمه رجب»: erfan page 809 shared by 3 amal items
+- amal_shaban_nisf «اعمال نیمه شعبان»: erfan page 105 shared by 2 amal items
+- amal_laylat_nisf_month «اعمال نیمه هر ماه»: erfan page 92 shared by 2 amal items
+- amal_082 «اعمال و دعاهای مشترک روزهای رمضان»: erfan page 120 shared by 3 amal items
+- amal_058 «اعمال هر شب و روز ماه رمضان»: erfan page 146 shared by 3 amal items
+- amal_220 «اعمال هر ماه نو و نماز اول ماه»: erfan page 912 shared by 3 amal items
+- amal_074 «اهمیت سحری خوردن»: erfan page 114 shared by 3 amal items
+- mulhaq_c572 «ایضا برای رفع مرض»: erfan page 449 shared by 2 amal items
+- mulhaq_d640 «ایضاً خواص سور و آیات»: erfan page 536 shared by 3 amal items
+- mulhaq_c574 «ایضا دعاهای عافیت از علل و اسقام»: erfan page 449 shared by 2 amal items
+- mulhaq_b601 «ایضاً نماز حاجت به سندهای معتبر»: erfan page 436 shared by 2 amal items
+- mulhaq_safe_morning «ایمنی از سوختن و هر بدی در صبح و شام»: page mismatch (overlap 0.49)
+- mulhaq_c612 «آیه سخره»: erfan page 474 shared by 2 amal items
+- mulhaq_dayn2 «برای ادای قرض»: erfan page 533 shared by 2 amal items
+- mulhaq_dream_prophet «برای خواب دیدن پیامبر یا امامان»: erfan page 545 shared by 2 amal items
+- mulhaq_dream_matlab «برای خواب دیدن مطلب خود»: page mismatch (overlap 0.54)
+- mulhaq_c578 «برای درد دهان»: erfan page 490 shared by 6 amal items
+- mulhaq_c610 «برای دفع شیطان و جادوگران و جنیان»: erfan page 474 shared by 2 amal items
+- mulhaq_c616 «برای دفع وسوسه شیطان»: existing arabic not on erfan page
+- mulhaq_d638 «برای رام شدن اسب سرکش»: page mismatch (overlap 0.45)
+- mulhaq_c590 «برای سهولت زایمان»: page mismatch (overlap 0.57)
+- mulhaq_namaz_layl «برخاستن از خواب و نماز شب (ملحقات)»: erfan page 386 shared by 13 amal items
+- amal_051 «بهترین دعا برای شب نیمه شعبان»: erfan page 818 shared by 7 amal items
+- amal_035 «بهترین دعا و ذکر ماه شعبان»: erfan page 811 shared by 2 amal items
+- amal_048 «بهترین عمل در شب نیمه شعبان»: erfan page 818 shared by 7 amal items
+- mulhaq_b513 «تسبیح حضرت زهرا (عَلَيهَا السَّلَامُ)»: existing arabic not on erfan page
+- mulhaq_b533 «تعقیبات مختصه نماز صبح»: existing arabic not on erfan page
+- mulhaq_b511 «تعقیبات مشترکه»: erfan page 349 shared by 3 amal items
+- mulhaq_taawidh_head «تعویذ درد سر و درد گوش»: erfan page 490 shared by 6 amal items
+- mulhaq_d648 «تفال به قرآن مجید و استخاره به آن»: erfan page 558 shared by 3 amal items
+- mulhaq_tafaul_quran «تفال و استخاره به قرآن»: erfan page 558 shared by 3 amal items
+- amal_175 «تکبیرهای عید قربان»: erfan page 161 shared by 3 amal items
+- amal_067 «ثواب افطاری دادن»: erfan page 832 shared by 4 amal items
+- amal_019 «ثواب حج و عمره در ماه رجب»: erfan page 1011 shared by 3 amal items
+- amal_009 «ثواب ذکر لا اله الا الله در ماه رجب»: erfan page 798 shared by 2 amal items
+- amal_018 «ثواب زیارت امام رضا(ع) در ماه رجب»: erfan page 1011 shared by 3 amal items
+- amal_075 «ثواب سوره قدر در سحر و افطار»: erfan page 832 shared by 4 amal items
+- mulhaq_d642 «جهت خواب دیدن پیغمبر یا امامان (عَلَيهِم السَّلَامُ) یا والدین یا یکی از اموات»: erfan page 545 shared by 2 amal items
+- mulhaq_d630 «حجاب امام جواد (عَلَيهِ السَّلَامُ)»: erfan page 527 shared by 2 amal items
+- mulhaq_d628 «حجاب امام موسی بن جعفر (عَلَيهِ السَّلَامُ)»: erfan page 527 shared by 2 amal items
+- mulhaq_d670 «حدیث کساء و آثار شگفت»: erfan page 692 shared by 6 amal items
+- mulhaq_hirz_sadiq «حرز امام جعفر صادق (ع)»: erfan page 501 shared by 2 amal items
+- mulhaq_c658 «حرز امام جعفر صادق (عَلَيهِ السَّلَامُ)»: erfan page 501 shared by 2 amal items
+- mulhaq_hirz_askari «حرز امام حسن عسکری (ع)»: erfan page 507 shared by 2 amal items
+- mulhaq_c666 «حرز امام حسن عسگری (عَلَيهِ السَّلَامُ)»: erfan page 507 shared by 2 amal items
+- mulhaq_hirz_reza «حرز امام رضا (ع)»: erfan page 503 shared by 3 amal items
+- mulhaq_c664 «حرز امام رضا (عَلَيهِ السَّلَامُ) و حکایت عجایب آن»: erfan page 503 shared by 3 amal items
+- mulhaq_hirz_sajjad «حرز امام زین العابدین (ع)»: existing arabic not on erfan page
+- mulhaq_hirz_kazem «حرز امام موسی کاظم (ع)»: erfan page 502 shared by 2 amal items
+- mulhaq_c660 «حرز امام موسی کاظم (عَلَيهِ السَّلَامُ)»: erfan page 502 shared by 2 amal items
+- mulhaq_hirz_fatima «حرز حضرت فاطمه (س)»: erfan page 499 shared by 2 amal items
+- mulhaq_c656 «حرز حضرت فاطمه (عَلَيهَا السَّلَامُ)»: erfan page 499 shared by 2 amal items
+- mulhaq_hirz_qaem «حرز حضرت قائم (عج)»: erfan page 508 shared by 2 amal items
+- mulhaq_c668 «حرز حضرت مولانا القائم (عَلَيهِ السَّلَامُ)»: erfan page 508 shared by 2 amal items
+- mulhaq_hirz_shuroor «حرز حفظ از جمیع شرور و شیاطین»: erfan page 500 shared by 3 amal items
+- mulhaq_ch_hirz_jin «حرز حفظ از شر جنیان»: erfan page 500 shared by 3 amal items
+- hirz_safar «حرز سفر»: erfan page 189 shared by 2 amal items
+- amal_ch_337 «ختم سوره قدر»: erfan page 362 shared by 2 amal items
+- mulhaq_khawas_tawhid_100 «خواص توحید و صد آیه از قرآن»: erfan page 536 shared by 3 amal items
+- mulhaq_khawas_qadr_tawhid_kursi «خواص قدر و توحید و آیة‌الکرسی»: page mismatch (overlap 0.50)
+- mulhaq_b545 «در فضیلت و کیفیت سجده شکر»: erfan page 370 shared by 2 amal items
+- mulhaq_d644 «دستورالعمل حضرت عیسی (عَلَيهِ السَّلَامُ) برای رفع زردی صورت و ورم آن»: page mismatch (overlap 0.55)
+- mulhaq_dua_hafiza «دعا برای تقویت حافظه»: erfan page 444 shared by 2 amal items
+- mulhaq_d632 «دعا برای رفع شدت»: erfan page 427 shared by 3 amal items
+- mulhaq_d634 «دعا رزق و غیره»: erfan page 485 shared by 4 amal items
+- amal_089 «دعاهای دیدن هلال رمضان»: erfan page 842 shared by 3 amal items
+- mulhaq_saat_day «دعاهای ساعات روز»: erfan page 401 shared by 2 amal items
+- mulhaq_b549 «دعاهای سجده شکر»: erfan page 370 shared by 2 amal items
+- amal_139 «دعاهای مختصر روزهای ماه رمضان»: erfan page 147 shared by 5 amal items
+- amal_003 «دعاهای هر روز ماه رجب»: erfan page 83 shared by 3 amal items
+- dua_ada_dayn «دعای ادای دین»: erfan page 533 shared by 2 amal items
+- mulhaq_dua_istiqa_quran «دعای استخاره به قرآن»: erfan page 558 shared by 3 amal items
+- amal_ch_277 «دعای استهلال ماه صفر»: erfan page 842 shared by 3 amal items
+- mulhaq_b587 «دعای (اعددت لکل هول) و فضیلت آن»: erfan page 409 shared by 2 amal items
+- amal_172 «دعای امام حسین(ع) در روز عرفه»: erfan page 159 shared by 5 amal items
+- mulhaq_c648 «دعای امام حسین (عَلَيهِ السَّلَامُ) در روز عاشورا»: erfan page 169 shared by 3 amal items
+- mulhaq_c634 «دعای امان از شر جن وانس»: erfan page 510 shared by 4 amal items
+- amal_100 «دعای امان از فتنه و گمراهی»: erfan page 510 shared by 4 amal items
+- amal_015 «دعای آمرزش گناهان در ماه رجب»: erfan page 797 shared by 2 amal items
+- amal_095 «دعای بعد از ختم قرآن امام صادق(ع)»: erfan page 124 shared by 2 amal items
+- amal_ch_282 «دعای پیش از افطار»: erfan page 832 shared by 4 amal items
+- dua_takhir_ajal «دعای تأخیر اجل»: erfan page 360 shared by 2 amal items
+- mulhaq_c674 «دعای تجربه شده برای محفوظ بودن»: erfan page 409 shared by 2 amal items
+- mulhaq_dua_tamjid «دعای تمجید حق تعالی»: erfan page 405 shared by 2 amal items
+- dua_tamjid «دعای تمجید روزانه»: erfan page 405 shared by 2 amal items
+- mulhaq_b539 «دعای جامع دنیا و آخرت»: page mismatch (overlap 0.45)
+- amal_142 «دعای حاجت شب عید فطر»: erfan page 148 shared by 5 amal items
+- mulhaq_ar_dua_hazin «دعای حزین پس از نماز شب»: erfan page 386 shared by 13 amal items
+- mulhaq_c672 «دعای حضرت رسول (ص) برای امان از جن و انس»: erfan page 510 shared by 4 amal items
+- mulhaq_c676 «دعای حضرت رسول (صَلَّى اللّه عَلَيْهِ وَ آلِهِ وَسَلَّمَ)»: erfan page 510 shared by 4 amal items
+- amal_137 «دعای ختم قرآن»: erfan page 124 shared by 2 amal items
+- amal_ch_280 «دعای دهه اول ذی الحجه»: erfan page 890 shared by 2 amal items
+- dua_rizq_mulhaq «دعای رزق (ملحقات)»: erfan page 485 shared by 4 amal items
+- amal_136 «دعای روز سی‌ام رمضان»: erfan page 144 shared by 2 amal items
+- amal_238 «دعای روز یکشنبه»: erfan page 12 shared by 2 amal items
+- mulhaq_d650 «دعای رویت جهود و ترسا و گبر»: page mismatch (overlap 0.50)
+- mulhaq_dua_ghaybat «دعای زمان غیبت»: erfan page 569 shared by 2 amal items
+- dua_hayat_qalb «دعای زنده شدن دل»: page mismatch (overlap 0.58)
+- mulhaq_b573 «دعای ساعت چهارم»: erfan page 392 shared by 2 amal items
+- mulhaq_b577 «دعای ساعت ششم»: erfan page 392 shared by 2 amal items
+- amal_078 «دعای سحر دیگر»: erfan page 118 shared by 2 amal items
+- mulhaq_c650 «دعای سریع الاجابه»: page mismatch (overlap 0.57)
+- amal_128 «دعای شب بیست و پنجم رمضان»: page mismatch (overlap 0.59)
+- amal_126 «دعای شب بیست و سوم رمضان»: erfan page 135 shared by 3 amal items
+- amal_135 «دعای شب سی‌ام رمضان»: erfan page 144 shared by 2 amal items
+- amal_030 «دعای شب مبعث»: erfan page 97 shared by 4 amal items
+- mulhaq_b531 «دعای طول عمر»: erfan page 360 shared by 2 amal items
+- amal_184 «دعای مباهله»: erfan page 165 shared by 3 amal items
+- amal_133 «دعای وداع رمضان»: erfan page 870 shared by 3 amal items
+- mulhaq_dua_wada_ramadan «دعای وداع ماه رمضان (ملحقات)»: erfan page 870 shared by 3 amal items
+- dua_ya_man_arju «دعای یا من ارجوه»: erfan page 86 shared by 2 amal items
+- amal_007 «دعای یا من ارجوه لکل خیر»: erfan page 86 shared by 2 amal items
+- mulhaq_dua_ghaybat2 «دعایی که در زمان غیبت باید خواند»: erfan page 569 shared by 2 amal items
+- mulhaq_b599 «دو نماز دیگر»: erfan page 419 shared by 2 amal items
+- amal_050 «ذکر برآورده شدن حاجات و بخشش گناهان در شب نیمه شعبان»: erfan page 818 shared by 7 amal items
+- amal_162 «ذکر لا اله الا الله دهه اول ذی‌الحجه»: erfan page 798 shared by 2 amal items
+- amal_037 «ذکر ماه شعبان»: erfan page 811 shared by 2 amal items
+- mulhaq_c662 «رقعة الجیب»: erfan page 503 shared by 3 amal items
+- ruqya_hajat «رقعه برای حاجت»: erfan page 692 shared by 6 amal items
+- mulhaq_ruqya_hajat2 «رقعه حاجت»: erfan page 337 shared by 3 amal items
+- mulhaq_ruqya_hajat_water «رقعه حاجت (آب جاری یا چاه)»: erfan page 337 shared by 3 amal items
+- amal_203 «روز اربعین»: erfan page 174 shared by 3 amal items
+- amal_204 «روز بیست و هشتم صفر»: page mismatch (overlap 0.55)
+- amal_152 «روز یازدهم ذی‌القعده»: erfan page 648 shared by 7 amal items
+- amal_039 «روزه در ماه شعبان»: erfan page 98 shared by 2 amal items
+- amal_192 «روزه در ماه محرم»: erfan page 901 shared by 2 amal items
+- amal_191 «روزه روز اول محرم»: erfan page 901 shared by 2 amal items
+- amal_214 «روزه هفدهم ربیع‌الاول»: erfan page 178 shared by 4 amal items
+- amal_171 «زیارت امام حسین(ع) در روز عرفه»: erfan page 159 shared by 5 amal items
+- amal_154 «زیارت امام رضا(ع) در بیست و سوم ذی‌القعده»: existing arabic not on erfan page
+- amal_049 «زیارت امام زمان در شب نیمه شعبان»: erfan page 818 shared by 7 amal items
+- mulhaq_b597 «ساعات استخاره»: erfan page 420 shared by 6 amal items
+- amal_122 «سوره عنکبوت و روم در شب بیست و سوم»: erfan page 135 shared by 3 amal items
+- mulhaq_three_sleep «سه مطلب پرفایده برای وقت خواب»: erfan page 482 shared by 3 amal items
+- amal_212 «شب هفدهم ربیع‌الاول»: erfan page 178 shared by 4 amal items
+- amal_124 «صد رکعت نماز شب بیست و سوم»: erfan page 135 shared by 3 amal items
+- amal_salat_kusuf «صلاة الکسوف (نماز آیات)»: no erfan page
+- amal_170 «صلوات روز عرفه»: erfan page 159 shared by 5 amal items
+- amal_um_dawud «عمل ام‌داوود (از مفاتیح)»: erfan page 93 shared by 2 amal items
+- amal_027 «عمل و دعای ام داود»: erfan page 93 shared by 2 amal items
+- mulhaq_c618 «عوذات عقرب و مار»: erfan page 480 shared by 2 amal items
+- dua_sahm «عوذه درد و سختی»: erfan page 490 shared by 6 amal items
+- mulhaq_awdha_chaharshanbe «عوذه روز چهارشنبه»: erfan page 448 shared by 2 amal items
+- mulhaq_awdha_yekshanbe «عوذه روز یکشنبه»: erfan page 12 shared by 2 amal items
+- mulhaq_b557 «عوذه عقرب»: erfan page 480 shared by 2 amal items
+- awdha_general «عوذه‌های عمومی»: erfan page 500 shared by 3 amal items
+- amal_ghusl_jome «غسل جمعه و دعای آن»: erfan page 1004 shared by 2 amal items
+- ghusl_jome «غسل جمعه و دعای آن»: erfan page 1004 shared by 2 amal items
+- amal_097 «غسل روز اول رمضان»: erfan page 147 shared by 5 amal items
+- mulhaq_c620 «فصل اول:ادعیه صبح و شام»: erfan page 389 shared by 4 amal items
+- mulhaq_b503 «فصل اول: اعمال مابین الطلوعین»: erfan page 340 shared by 3 amal items
+- mulhaq_c628 «فصل پنجم: دعاهای وارده برای رزق و روزی»: erfan page 485 shared by 4 amal items
+- mulhaq_b563 «فصل چهارم: برخواستن از خواب و نماز شب»: erfan page 386 shared by 13 amal items
+- mulhaq_c622 «فصل دوم :بعضی از دعاهای وقت خوابیدن و بیدار شدن»: erfan page 482 shared by 3 amal items
+- mulhaq_b553 «فصل سوم: اعمال مابین غروب آفتاب تا وقت خواب»: erfan page 389 shared by 4 amal items
+- mulhaq_c624 «فصل سوم :دعاهای وقت بیرون آمدن از منزل»: erfan page 483 shared by 2 amal items
+- mulhaq_c630 «فصل ششم: ذکر دو دعا برای ادای رزق»: erfan page 485 shared by 4 amal items
+- mulhaq_c638 «فصل هشتم : دعاهای وارده برای رفع دردها وبیماری ها»: erfan page 490 shared by 6 amal items
+- mulhaq_b519 «فضیلت آیَةُ الکُرسی بعد از هر نماز»: erfan page 349 shared by 3 amal items
+- mulhaq_b523 «فضیلت تسبیحات اربعه»: existing arabic not on erfan page
+- mulhaq_b509 «فضیلت تعقیب»: erfan page 349 shared by 3 amal items
+- mulhaq_b529 «فضیلت سوره تَوحید بعد از هر نماز»: erfan page 536 shared by 3 amal items
+- mulhaq_b535 «فضیلت سوره قَدر و طریق تفریق 76 مرتبه مرتبه آن بر شبانه روز»: erfan page 362 shared by 2 amal items
+- amal_153 «فضیلت شب نیمه ذی‌القعده»: erfan page 648 shared by 7 amal items
+- amal_033 «فضیلت ماه شعبان»: erfan page 98 shared by 2 amal items
+- mulhaq_b505 «فضیلت مسواک»: erfan page 342 shared by 2 amal items
+- adab_miswak «فضیلت و آداب مسواک»: erfan page 342 shared by 2 amal items
+- amal_159 «فضیلت و اعمال دهه اول ذی‌الحجه»: erfan page 157 shared by 2 amal items
+- amal_169 «فضیلت و اعمال روز عرفه»: erfan page 159 shared by 5 amal items
+- amal_178 «فضیلت و اعمال روز عید غدیر»: erfan page 162 shared by 3 amal items
+- amal_183 «فضیلت و اعمال روز مباهله»: erfan page 165 shared by 3 amal items
+- amal_046 «فضیلت و اعمال شب نیمه شعبان»: erfan page 818 shared by 7 amal items
+- mulhaq_b595 «کیفیت استخاره به تسبیح منسوب به امام عصر»: erfan page 420 shared by 6 amal items
+- amal_249 «کیفیت نماز شب»: erfan page 386 shared by 13 amal items
+- amal_229 «ماه‌های رومی»: erfan page 917 shared by 2 amal items
+- mulhaq_d666 «متن و ترجمه»: erfan page 692 shared by 6 amal items
+- amal_187 «محرم؛ ماه حزن اهل بیت(ع)»: erfan page 899 shared by 3 amal items
+- amal_079 «مختصرترین دعای سحر»: erfan page 118 shared by 2 amal items
+- mulhaq_b497 «مطلب چهارم: دعایی که بعد از زیارت هر امام خوانده می شود (دعای عالیه المضامین)»: erfan page 692 shared by 6 amal items
+- mulhaq_b495 «مطلب سوم :زیارت جامعه ائمه (عَلَيهِمَا السَّلَامُ)»: erfan page 692 shared by 6 amal items
+- mulhaq_b499 «مطلب ششم: رقعه ای که برای حاجت می نویسند و در آب جاری یا چاه می اندازند»: erfan page 337 shared by 3 amal items
+- mulhaq_b593 «معنی استخاره و کیفیت آن»: erfan page 420 shared by 6 amal items
+- mulhaq_d626 «مناجات شکر خدا»: page mismatch (overlap 0.56)
+- mulhaq_d624 «مناجات کشف ظلم»: page mismatch (overlap 0.55)
+- amal_199 «نحوست ماه صفر و راه رفع آن»: erfan page 173 shared by 2 amal items
+- mulhaq_namaz_istiqa «نماز استخاره ذات الرقاع»: erfan page 419 shared by 2 amal items
+- mulhaq_c550 «نماز استغاثه»: erfan page 438 shared by 2 amal items
+- mulhaq_c552 «نماز استغناثه دیگر»: erfan page 438 shared by 2 amal items
+- amal_namaz_reza_prayer «نماز امام رضا (ع)»: page mismatch (overlap 0.53)
+- amal_namaz_mahdi «نماز امام زمان (عج)»: page mismatch (overlap 0.59)
+- amal_namaz_kazim «نماز امام کاظم (ع)»: erfan page 671 shared by 2 amal items
+- amal_namaz_ali «نماز امیرالمؤمنین (ع)»: page mismatch (overlap 0.56)
+- namaz_ayat «نماز آیات (زلزله، کسوف و خسوف)»: no erfan page
+- mulhaq_namaz_parents «نماز برای والدین و اولاد و اموات»: erfan page 413 shared by 4 amal items
+- mulhaq_c560 «نماز به جهت ذهن و حافظه»: erfan page 444 shared by 2 amal items
+- mulhaq_namaz_hajat_other «نماز حاجت دیگر (ملحقات)»: erfan page 427 shared by 3 amal items
+- mulhaq_namaz_hajat «نماز حاجت (ملحقات)»: erfan page 436 shared by 2 amal items
+- amal_143 «نماز حاجت و آمرزش گناهان شب عید فطر»: erfan page 148 shared by 5 amal items
+- amal_070 «نماز دو رکعتی ماه رمضان»: erfan page 146 shared by 3 amal items
+- mulhaq_namaz_usr «نماز رفع عسر و سختی»: erfan page 427 shared by 3 amal items
+- amal_ch_292 «نماز روایت شده از امام موسی کاظم(ع)»: erfan page 671 shared by 2 amal items
+- amal_099 «نماز روز اول رمضان»: erfan page 147 shared by 5 amal items
+- amal_222 «نماز روز اول ماه قمری»: erfan page 913 shared by 2 amal items
+- amal_180 «نماز روز عید غدیر»: erfan page 162 shared by 3 amal items
+- amal_150 «نماز روز یکشنبه ذی‌القعده»: erfan page 648 shared by 7 amal items
+- amal_022 «نماز سلمان در روز اول ماه رجب»: erfan page 90 shared by 2 amal items
+- namaz_salman_rajab «نماز سلمان در ماه رجب»: erfan page 90 shared by 2 amal items
+- amal_134 «نماز شب آخر رمضان»: erfan page 386 shared by 13 amal items
+- amal_ch_334 «نماز شب اول جمادی‌الثانی»: erfan page 386 shared by 13 amal items
+- amal_ch_290 «نماز شب اول ماه جمادی الثانی ؛ حفظ تا سال بعد و اجر شهید ...»: erfan page 912 shared by 3 amal items
+- amal_221 «نماز شب اول ماه قمری»: erfan page 912 shared by 3 amal items
+- amal_189 «نماز شب اول محرم»: erfan page 386 shared by 13 amal items
+- amal_269 «نماز شب دوشنبه»: erfan page 386 shared by 13 amal items
+- amal_ch_297 «نماز شب شانزدهم ماه مبارک شعبان روایت‌شده از رسول الله (ص) در کتاب بلد الامین»: erfan page 386 shared by 13 amal items
+- amal_144 «نماز شب عید فطر»: erfan page 148 shared by 5 amal items
+- amal_105 «نماز شب نیمه رمضان»: erfan page 386 shared by 13 amal items
+- mulhaq_namaz_gorosne «نماز گرسنه»: existing arabic not on erfan page
+- mulhaq_namaz_laylat_dafn «نماز لیلة الدفن»: erfan page 413 shared by 4 amal items
+- namaz_mayyit_full «نماز میت (کامل)»: erfan page 413 shared by 4 amal items
+- namaz_mayyit «نماز میت و آداب اموات»: erfan page 413 shared by 4 amal items
+- mulhaq_namaz_hadye «نماز هدیه معصومین (ع)»: erfan page 412 shared by 2 amal items
+- mulhaq_b591 «نماز هدیه معصومین (عَلَيهِمَا السَّلَامُ)»: erfan page 412 shared by 2 amal items
+- mulhaq_c566 «نمازهای ایام هفته»: erfan page 448 shared by 2 amal items
+- amal_052 «نمازهای شب نیمه شعبان»: erfan page 818 shared by 7 amal items
+- amal_138 «نمازهای شب‌های رمضان»: erfan page 146 shared by 3 amal items
+- amal_014 «نمازی برابر با شصت حج و شصت عمره در ماه رجب»: erfan page 1011 shared by 3 amal items
+- nawafil_mulhaq «نوافل در باقیات الصالحات»: erfan page 386 shared by 13 amal items
+- amal_nawafil_salat_layl «نوافل و صلاة اللیل (نماز شب)»: erfan page 386 shared by 13 amal items
+- amal_ramadan_wada «وداع ماه رمضان»: erfan page 870 shared by 3 amal items
