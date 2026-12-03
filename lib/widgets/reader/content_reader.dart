@@ -29,7 +29,7 @@ class ReaderSection {
   bool get isInstruction => arabic.trim().isEmpty;
 }
 
-enum ReaderKind { dua, ziyarat, amal }
+enum ReaderKind { dua, ziyarat, amal, quran }
 
 extension on ReaderKind {
   String get label {
@@ -40,6 +40,8 @@ extension on ReaderKind {
         return 'زیارت';
       case ReaderKind.amal:
         return 'اعمال';
+      case ReaderKind.quran:
+        return 'قرآن کریم';
     }
   }
 }
@@ -583,7 +585,9 @@ class _ContentReaderState extends State<ContentReader> {
           ),
           const SizedBox(height: 10),
           Text(
-            'التماس دعا',
+            widget.kind == ReaderKind.quran
+                ? 'صَدَقَ اللّٰهُ الْعَلِيُّ الْعَظِيمُ'
+                : 'التماس دعا',
             textDirection: TextDirection.rtl,
             style: TextStyle(
               fontFamily: uiFont,
