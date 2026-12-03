@@ -7,6 +7,7 @@ import '../models/category.dart';
 import '../models/dua.dart';
 import '../models/quran.dart';
 import '../models/ziyarat.dart';
+import '../utils/persian_sort.dart';
 
 class ContentService {
   Future<List<Dua>> loadDuas() async {
@@ -27,7 +28,10 @@ class ContentService {
       return item;
     }).toList();
 
-    return correctedList.map((item) => Dua.fromJson(item)).toList();
+    return sortByPersianTitle(
+      correctedList.map((item) => Dua.fromJson(item)),
+      (d) => d.title,
+    );
   }
 
   Future<List<Amal>> loadAmals() async {
@@ -47,7 +51,10 @@ class ContentService {
       throw const FormatException('فرمت amals.json نامعتبر است.');
     }
 
-    return jsonList.map((item) => Amal.fromJson(item)).toList();
+    return sortByPersianTitle(
+      jsonList.map((item) => Amal.fromJson(item)),
+      (a) => a.title,
+    );
   }
 
   Future<List<Category>> loadCategories() async {
@@ -63,7 +70,10 @@ class ContentService {
 
     final List<dynamic> jsonResult = json.decode(data);
 
-    return jsonResult.map((item) => Ziyarat.fromJson(item)).toList();
+    return sortByPersianTitle(
+      jsonResult.map((item) => Ziyarat.fromJson(item)),
+      (z) => z.title,
+    );
   }
 
   Future<List<QuranSurah>> loadQuran() async {

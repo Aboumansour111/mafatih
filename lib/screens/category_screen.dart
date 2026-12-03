@@ -9,6 +9,7 @@ import '../services/content_service.dart';
 import '../services/favorite_service.dart';
 import '../utils/app_routes.dart';
 import '../theme/app_tokens.dart';
+import '../utils/persian_sort.dart';
 import '../widgets/empty_state.dart';
 import '../widgets/favorite_button.dart';
 import '../widgets/motion.dart';
@@ -131,7 +132,10 @@ class _CategoryScreenState extends State<CategoryScreen> {
           final otherDuas = duas.where((d) => d.category == 'other').toList();
           final otherAmals = amals.where((a) => a.category == 'other').toList();
 
-          final items = <dynamic>[...otherDuas, ...otherAmals];
+          final items = sortByPersianTitle<dynamic>(
+            <dynamic>[...otherDuas, ...otherAmals],
+            (item) => (item.title as String?) ?? '',
+          );
 
           if (items.isEmpty) {
             return const EmptyState(
@@ -412,7 +416,13 @@ class _CategoryScreenState extends State<CategoryScreen> {
     final ziyarat = await _contentService.loadZiyarat();
     final quran = await _contentService.loadQuran();
 
-    return [...duas, ...amals, ...ziyarat, ...quran];
+    // محتوا به ترتیب الفبایی فارسی؛ سوره‌ها به ترتیب طبیعی در انتها
+    final content = sortByPersianTitle<dynamic>(
+      <dynamic>[...duas, ...amals, ...ziyarat],
+      (item) => (item.title as String?) ?? '',
+    );
+
+    return [...content, ...quran];
   }
 
   String _getContentFavoriteId(dynamic item) {
