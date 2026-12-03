@@ -44,6 +44,9 @@ class ReaderPalette {
     this.cardShadow,
   });
 
+  /// صفحهٔ یکپارچه و مینیمال (حالت‌های روشن و کرم)
+  bool get continuous => !isDark;
+
   /// طلایی روی هدر سبز تیره؛ در حالت‌های روشن کمی روشن‌تر تا بدرخشد.
   Color get headerGold => isDark ? gold : const Color(0xffdcbc6a);
 
@@ -51,7 +54,7 @@ class ReaderPalette {
 
   static const ReaderPalette light = ReaderPalette(
     isDark: false,
-    background: Color(0xfff5f3ee),
+    background: Color(0xfffcfbf8),
     ink: Color(0xff15211e),
     translation: Color(0xff4d5b57),
     muted: Color(0xff88928e),
@@ -63,14 +66,11 @@ class ReaderPalette {
     noteIcon: Color(0xff0b6457),
     headerGradient: [Color(0xff0f7364), Color(0xff073f38)],
     sheet: Color(0xffffffff),
-    card: Color(0xffffffff),
-    cardBorder: Color(0x33a8842f),
-    cardShadow: Color(0x140b3a33),
   );
 
   static const ReaderPalette sepia = ReaderPalette(
     isDark: false,
-    background: Color(0xfff3ecdf),
+    background: Color(0xfff8f2e6),
     ink: Color(0xff2a1f15),
     translation: Color(0xff665441),
     muted: Color(0xff978670),
@@ -82,9 +82,6 @@ class ReaderPalette {
     noteIcon: Color(0xff8f6a1c),
     headerGradient: [Color(0xff0d6559), Color(0xff06352f)],
     sheet: Color(0xfffffaf1),
-    card: Color(0xfffffbf3),
-    cardBorder: Color(0x4da27b27),
-    cardShadow: Color(0x1a5a4120),
   );
 
   static const ReaderPalette night = ReaderPalette(
@@ -371,4 +368,61 @@ class HeaderOrnamentPainter extends CustomPainter {
       old.goldColor != goldColor ||
       old.medallionTop != medallionTop ||
       old.medallionBottomInset != medallionBottomInset;
+}
+
+/// جداکنندهٔ مدرن صفحهٔ یکپارچه: خط مویی — شمارهٔ فراز — خط مویی
+class ModernDivider extends StatelessWidget {
+  final int? number;
+  final Color line;
+  final Color accent;
+  final String fontFamily;
+  final double topGap;
+
+  const ModernDivider({
+    super.key,
+    required this.number,
+    required this.line,
+    required this.accent,
+    required this.fontFamily,
+    this.topGap = 30,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    Widget hair() => Expanded(child: Container(height: 1, color: line));
+    return Padding(
+      padding: EdgeInsets.only(top: topGap, bottom: 22),
+      child: Row(
+        children: [
+          hair(),
+          if (number != null)
+            Container(
+              margin: const EdgeInsets.symmetric(horizontal: 12),
+              constraints: const BoxConstraints(minWidth: 30),
+              height: 26,
+              padding: const EdgeInsets.symmetric(horizontal: 9),
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: accent.withValues(alpha: 0.08),
+                borderRadius: BorderRadius.circular(13),
+              ),
+              child: Text(
+                toPersianDigits(number!),
+                textDirection: TextDirection.rtl,
+                style: TextStyle(
+                  fontFamily: fontFamily,
+                  fontSize: 12,
+                  height: 1,
+                  fontWeight: FontWeight.w700,
+                  color: accent,
+                ),
+              ),
+            )
+          else
+            const SizedBox(width: 12),
+          hair(),
+        ],
+      ),
+    );
+  }
 }

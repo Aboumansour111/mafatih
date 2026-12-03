@@ -391,7 +391,20 @@ class _ContentReaderState extends State<ContentReader> {
     final section = widget.sections[index];
     final prev = index > 0 ? widget.sections[index - 1] : null;
     Widget? before;
-    if (prev != null) {
+    if (palette.continuous) {
+      if (!section.isInstruction) {
+        before = ModernDivider(
+          number: widget.sections.length > 2 ? _numbers[index] : null,
+          line: palette.ink.withValues(alpha: 0.08),
+          accent: palette.primary,
+          fontFamily: uiFont,
+          topGap: index == 0 ? 4 : 30,
+        );
+        if (index == 0 && widget.sections.length <= 2) before = null;
+      } else if (prev != null) {
+        before = const SizedBox(height: 26);
+      }
+    } else if (prev != null) {
       before = (!prev.isInstruction && !section.isInstruction)
           ? SectionSeparator(color: palette.gold)
           : const SizedBox(height: 22);
@@ -472,7 +485,9 @@ class _ContentReaderState extends State<ContentReader> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        if (number != null && widget.sections.length > 2)
+        if (number != null &&
+            widget.sections.length > 2 &&
+            !palette.continuous)
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
             child: Center(
@@ -519,10 +534,13 @@ class _ContentReaderState extends State<ContentReader> {
               ? Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    Padding(
-                      padding: const EdgeInsets.symmetric(vertical: 14),
-                      child: GoldHairline(color: palette.gold, width: 120),
-                    ),
+                    if (palette.continuous)
+                      const SizedBox(height: 16)
+                    else
+                      Padding(
+                        padding: const EdgeInsets.symmetric(vertical: 14),
+                        child: GoldHairline(color: palette.gold, width: 120),
+                      ),
                     Text(
                       section.translation.trim(),
                       textDirection: TextDirection.rtl,
@@ -884,8 +902,10 @@ class _Bismillah extends StatelessWidget {
           Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              EightPointStar(size: 10, color: palette.gold),
-              const SizedBox(width: 14),
+              if (!palette.continuous) ...[
+                EightPointStar(size: 10, color: palette.gold),
+                const SizedBox(width: 14),
+              ],
               Flexible(
                 child: Text(
                   text,
@@ -901,12 +921,16 @@ class _Bismillah extends StatelessWidget {
                   ),
                 ),
               ),
-              const SizedBox(width: 14),
-              EightPointStar(size: 10, color: palette.gold),
+              if (!palette.continuous) ...[
+                const SizedBox(width: 14),
+                EightPointStar(size: 10, color: palette.gold),
+              ],
             ],
           ),
-          const SizedBox(height: 6),
-          GoldHairline(color: palette.gold, width: 180),
+          if (!palette.continuous) ...[
+            const SizedBox(height: 6),
+            GoldHairline(color: palette.gold, width: 180),
+          ],
         ],
       ),
     );
