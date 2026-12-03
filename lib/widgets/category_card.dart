@@ -31,6 +31,9 @@ class _CategoryCardState extends State<CategoryCard> {
       case 'quran':
         return Icons.menu_book_rounded;
 
+      case 'maaref':
+        return Icons.lightbulb_rounded;
+
       case 'favorite':
         return Icons.favorite_rounded;
 
@@ -52,6 +55,9 @@ class _CategoryCardState extends State<CategoryCard> {
 
       case 'quran':
         return 'قرآن کریم';
+
+      case 'maaref':
+        return 'احادیث، سخنان و توصیه‌ها';
 
       case 'favorite':
         return 'ذخیره‌شده‌ها';
