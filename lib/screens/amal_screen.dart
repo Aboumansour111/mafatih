@@ -71,7 +71,8 @@ class _AmalScreenState extends State<AmalScreen> {
       if (section.arabic.trim().isNotEmpty) {
         buffer.writeln(section.arabic.trim());
       }
-      if (showTranslation && section.translation.trim().isNotEmpty) {
+      if ((showTranslation || section.arabic.trim().isEmpty) &&
+        section.translation.trim().isNotEmpty) {
         buffer.writeln();
         buffer.writeln('ترجمه:');
         buffer.writeln(section.translation.trim());
@@ -103,7 +104,8 @@ class _AmalScreenState extends State<AmalScreen> {
     if (section.arabic.trim().isNotEmpty) {
       buffer.writeln(section.arabic.trim());
     }
-    if (showTranslation && section.translation.trim().isNotEmpty) {
+    if ((showTranslation || section.arabic.trim().isEmpty) &&
+        section.translation.trim().isNotEmpty) {
       buffer.writeln();
       buffer.writeln('ترجمه:');
       buffer.writeln(section.translation.trim());
@@ -352,7 +354,8 @@ class _AmalScreenState extends State<AmalScreen> {
     final hasRepeat = (section.repeatLabel ?? '').trim().isNotEmpty;
     final hasArabic = section.arabic.trim().isNotEmpty;
     final hasTranslation =
-        showTranslation && section.translation.trim().isNotEmpty;
+        (showTranslation || section.arabic.trim().isEmpty) &&
+        section.translation.trim().isNotEmpty;
 
     return GestureDetector(
       onLongPress: () => _copySectionText(section, index),
