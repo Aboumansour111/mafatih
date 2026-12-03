@@ -249,7 +249,6 @@ class _HeroAndToday extends StatelessWidget {
   Widget build(BuildContext context) {
     final now = DateTime.now();
     final g = _greeting(now);
-    final hijri = HijriDate.from(now);
     final top = MediaQuery.paddingOf(context).top;
 
     const todayH = 196.0 + 12 + 124;
@@ -328,11 +327,6 @@ class _HeroAndToday extends StatelessWidget {
                       HeroStat(
                         icon: Icons.wb_sunny_outlined,
                         label: persianDateLabel(now),
-                      ),
-                      HeroStat(
-                        icon: Icons.nights_stay_outlined,
-                        label:
-                            '${faDigits(hijri.day)} ${hijri.monthName} ${faDigits(hijri.year)}',
                       ),
                     ],
                   ),
