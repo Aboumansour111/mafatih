@@ -1,14 +1,15 @@
 import 'package:flutter/material.dart';
 
-import '../theme/arabic_text.dart';
-import '../widgets/empty_state.dart';
-import '../widgets/motion.dart';
-import '../widgets/ui_kit.dart';
 import '../models/quran.dart';
-import '../services/content_service.dart';
+import '../services/library_service.dart';
+import '../theme/app_tokens.dart';
+import '../widgets/empty_state.dart';
 import '../widgets/favorite_button.dart';
-import 'quran_reader_screen.dart';
+import '../widgets/motion.dart';
+import '../widgets/shell_kit.dart';
+import '../widgets/ui_kit.dart';
 
+/// صفحه قرآن: هدر جمع‌شونده، چرخ‌وفلک سوره‌های پرخوانده، فیلتر و شبکه دوستونه
 class QuranScreen extends StatefulWidget {
   const QuranScreen({super.key});
 
@@ -16,211 +17,439 @@ class QuranScreen extends StatefulWidget {
   State<QuranScreen> createState() => _QuranScreenState();
 }
 
+enum _Filter { all, juz30, short, long }
+
 class _QuranScreenState extends State<QuranScreen> {
-  late final Future<List<QuranSurah>> _future = ContentService().loadQuran();
+  late final Future<LibraryData> _future = Library.load();
+  final PageController _pager = PageController(viewportFraction: 0.84);
+  int _page = 0;
+  _Filter _filter = _Filter.all;
+
+  static const _featured = [36, 1, 97, 112, 78, 89, 113, 114];
+
+  @override
+  void dispose() {
+    _pager.dispose();
+    super.dispose();
+  }
+
+  bool _match(QuranSurah s) {
+    switch (_filter) {
+      case _Filter.all:
+        return true;
+      case _Filter.juz30:
+        return s.number >= 78;
+      case _Filter.short:
+        return s.versesCount <= 11;
+      case _Filter.long:
+        return s.versesCount >= 20;
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: Brand.background(context),
-      body: Backdrop(
-        child: EntranceScope(
-          child: FutureBuilder<List<QuranSurah>>(
-            future: _future,
-            builder: (context, snapshot) {
-              final surahs = snapshot.data ?? const <QuranSurah>[];
+    final top = MediaQuery.paddingOf(context).top;
+    final canPop = Navigator.of(context).canPop();
+    return Directionality(
+      textDirection: TextDirection.rtl,
+      child: Scaffold(
+        backgroundColor: Brand.background(context),
+        body: FutureBuilder<LibraryData>(
+          future: _future,
+          builder: (context, snap) {
+            if (snap.hasError) {
+              return EmptyState(
+                icon: Icons.error_outline_rounded,
+                isError: true,
+                title: 'خطا در بارگذاری قرآن',
+                message: '${snap.error}',
+              );
+            }
+            final lib = snap.data;
+            final all = [...?lib?.quran]
+              ..sort((a, b) => a.number.compareTo(b.number));
+            final featured = [
+              for (final n in _featured)
+                if (lib?.surah(n) != null) lib!.surah(n)!,
+            ];
+            final list = all.where(_match).toList();
+            final totalVerses = all.fold<int>(0, (a, s) => a + s.versesCount);
 
-              return CustomScrollView(
+            return EntranceScope(
+              resetKey: _filter,
+              child: CustomScrollView(
                 physics: const BouncingScrollPhysics(),
                 slivers: [
-                  // =====================================================
-                  // هدر قرآن
-                  // =====================================================
-                  const SliverToBoxAdapter(child: _QuranHero()),
-
-                  const SliverToBoxAdapter(child: SizedBox(height: 26)),
-
-                  SliverToBoxAdapter(
-                    child: SectionLabel(
-                      title: 'سوره‌های قرآن',
-                      subtitle: 'سوره مورد نظر خود را برای مطالعه انتخاب کنید',
-                      trailing: surahs.isEmpty
+                  SliverPersistentHeader(
+                    pinned: true,
+                    delegate: CollapsingHero(
+                      title: 'قرآن کریم',
+                      eyebrow: 'تلاوت و تدبر',
+                      icon: Icons.menu_book_rounded,
+                      topPadding: top,
+                      canPop: canPop,
+                      expandedHeight: 238,
+                      bigGlyph: 'القرآن',
+                      actions: const [ThemeGlassButton()],
+                      footer: lib == null
                           ? null
-                          : TagPill(label: '${faDigits(surahs.length)} سوره'),
+                          : ListView(
+                              scrollDirection: Axis.horizontal,
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 22,
+                              ),
+                              children: [
+                                HeroStat(
+                                  icon: Icons.menu_book_rounded,
+                                  label: '${faDigits(all.length)} سوره',
+                                ),
+                                const SizedBox(width: 8),
+                                HeroStat(
+                                  icon: Icons.format_list_numbered_rounded,
+                                  label: '${faDigits(totalVerses)} آیه',
+                                ),
+                              ],
+                            ),
                     ),
                   ),
-
-                  const SliverToBoxAdapter(child: SizedBox(height: 16)),
-
-                  // =====================================================
-                  // لیست سوره‌ها
-                  // =====================================================
-                  SliverPadding(
-                    padding: const EdgeInsets.fromLTRB(16, 0, 16, 20),
-                    sliver: _buildList(context, snapshot, surahs),
-                  ),
-
-                  // =====================================================
-                  // پایین صفحه
-                  // =====================================================
+                  if (lib == null)
+                    const SliverFillRemaining(child: SoftLoader())
+                  else ...[
+                    const SliverToBoxAdapter(child: SizedBox(height: 22)),
+                    const SliverToBoxAdapter(
+                      child: BlockHeader(
+                        caption: 'برای شروع',
+                        title: 'پرخوانده‌ترین سوره‌ها',
+                      ),
+                    ),
+                    SliverToBoxAdapter(
+                      child: SizedBox(
+                        height: 214,
+                        child: PageView.builder(
+                          controller: _pager,
+                          padEnds: false,
+                          physics: const BouncingScrollPhysics(),
+                          itemCount: featured.length,
+                          onPageChanged: (i) => setState(() => _page = i),
+                          itemBuilder: (context, i) => Padding(
+                            padding: EdgeInsets.only(
+                              right: i == 0 ? 16 : 6,
+                              left: 6,
+                            ),
+                            child: _FeaturedSurah(
+                              surah: featured[i],
+                              colors: Palettes.all[i % Palettes.all.length],
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                    SliverToBoxAdapter(
+                      child: Padding(
+                        padding: const EdgeInsets.only(top: 14, bottom: 18),
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            for (var i = 0; i < featured.length; i++)
+                              AnimatedContainer(
+                                duration: AppMotion.medium,
+                                margin: const EdgeInsets.symmetric(
+                                  horizontal: 3,
+                                ),
+                                width: i == _page ? 22 : 7,
+                                height: 7,
+                                decoration: BoxDecoration(
+                                  borderRadius: BorderRadius.circular(4),
+                                  color: i == _page
+                                      ? Brand.accent(context)
+                                      : Brand.accent(
+                                          context,
+                                        ).withValues(alpha: 0.2),
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                    ),
+                    SliverPersistentHeader(
+                      pinned: true,
+                      delegate: ChipBarDelegate(
+                        background: Brand.background(context),
+                        child: PillRow(
+                          children: [
+                            ChoicePill(
+                              label: 'همه سوره‌ها',
+                              selected: _filter == _Filter.all,
+                              count: all.length,
+                              onTap: () =>
+                                  setState(() => _filter = _Filter.all),
+                            ),
+                            ChoicePill(
+                              label: 'جزء سی‌ام',
+                              selected: _filter == _Filter.juz30,
+                              count: all.where((s) => s.number >= 78).length,
+                              onTap: () =>
+                                  setState(() => _filter = _Filter.juz30),
+                            ),
+                            ChoicePill(
+                              label: 'کوتاه',
+                              selected: _filter == _Filter.short,
+                              count: all.where((s) => s.versesCount <= 11).length,
+                              onTap: () =>
+                                  setState(() => _filter = _Filter.short),
+                            ),
+                            ChoicePill(
+                              label: 'بلند',
+                              selected: _filter == _Filter.long,
+                              count: all.where((s) => s.versesCount >= 20).length,
+                              onTap: () =>
+                                  setState(() => _filter = _Filter.long),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                    SliverPadding(
+                      padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+                      sliver: SliverGrid(
+                        gridDelegate:
+                            const SliverGridDelegateWithFixedCrossAxisCount(
+                              crossAxisCount: 2,
+                              mainAxisSpacing: 12,
+                              crossAxisSpacing: 12,
+                              mainAxisExtent: 168,
+                            ),
+                        delegate: SliverChildBuilderDelegate(
+                          (context, i) => StaggeredEntrance(
+                            index: i,
+                            child: _SurahTile(surah: list[i]),
+                          ),
+                          childCount: list.length,
+                        ),
+                      ),
+                    ),
+                  ],
                   SliverToBoxAdapter(
-                    child: Padding(
-                      padding: EdgeInsets.only(
-                        left: 20,
-                        right: 20,
-                        bottom: 30 + MediaQuery.paddingOf(context).bottom,
-                      ),
-                      child: OrnamentDivider(
-                        color: Brand.goldOf(context).withValues(alpha: 0.55),
-                        width: 120,
-                      ),
-                    ),
+                    child: SizedBox(height: bottomSpace(context)),
                   ),
                 ],
-              );
-            },
-          ),
+              ),
+            );
+          },
         ),
       ),
     );
   }
+}
 
-  Widget _buildList(
-    BuildContext context,
-    AsyncSnapshot<List<QuranSurah>> snapshot,
-    List<QuranSurah> surahs,
-  ) {
-    if (snapshot.connectionState == ConnectionState.waiting) {
-      return const SliverToBoxAdapter(
-        child: Padding(
-          padding: EdgeInsets.symmetric(vertical: 80),
-          child: SoftLoader(),
-        ),
-      );
-    }
+class _FeaturedSurah extends StatelessWidget {
+  final QuranSurah surah;
+  final List<Color> colors;
+  const _FeaturedSurah({required this.surah, required this.colors});
 
-    if (snapshot.hasError) {
-      return SliverToBoxAdapter(
-        child: EmptyState(
-          icon: Icons.error_outline_rounded,
-          isError: true,
-          title: 'خطا در بارگذاری قرآن',
-          message: '${snapshot.error}',
-        ),
-      );
-    }
-
-    if (surahs.isEmpty) {
-      return const SliverToBoxAdapter(
-        child: EmptyState(
-          icon: Icons.menu_book_outlined,
-          title: 'هنوز سوره‌ای اضافه نشده است.',
-        ),
-      );
-    }
-
-    return SliverList(
-      delegate: SliverChildBuilderDelegate((context, index) {
-        final surah = surahs[index];
-
-        return StaggeredEntrance(
-          index: index,
-          child: _SurahCard(
-            surah: surah,
-            onTap: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (_) => QuranReaderScreen(surah: surah),
+  @override
+  Widget build(BuildContext context) {
+    return GradientCard(
+      width: double.infinity,
+      height: 214,
+      radius: 30,
+      ornament: 220,
+      colors: colors,
+      onTap: () => Item.open(context, surah),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(20, 18, 20, 18),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Container(
+                  height: 30,
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(15),
+                    color: Colors.white.withValues(alpha: 0.16),
+                  ),
+                  child: Text(
+                    'سوره ${faDigits(surah.number)}',
+                    style: const TextStyle(
+                      color: Colors.white,
+                      fontSize: 12,
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
                 ),
-              );
-            },
-          ),
-        );
-      }, childCount: surahs.length),
+                const Spacer(),
+                SizedBox(
+                  width: 40,
+                  height: 40,
+                  child: FavoriteButton(
+                    id: surah.id,
+                    size: 22,
+                    iconColor: Colors.white70,
+                  ),
+                ),
+              ],
+            ),
+            Expanded(
+              child: Align(
+                alignment: AlignmentDirectional.centerEnd,
+                child: Text(
+                  surah.arabicName,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    fontFamily: 'Amiri',
+                    fontSize: 46,
+                    height: 1.3,
+                    color: Brand.goldLight,
+                  ),
+                ),
+              ),
+            ),
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.end,
+              children: [
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        'سوره ${surah.name}',
+                        style: const TextStyle(
+                          color: Colors.white,
+                          fontSize: 22,
+                          fontWeight: FontWeight.w900,
+                          height: 1.4,
+                        ),
+                      ),
+                      Text(
+                        '${faDigits(surah.versesCount)} آیه',
+                        style: TextStyle(
+                          color: Colors.white.withValues(alpha: 0.75),
+                          fontSize: 12.5,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                Container(
+                  width: 46,
+                  height: 46,
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Colors.white,
+                  ),
+                  child: Icon(
+                    Icons.play_arrow_rounded,
+                    color: colors[1],
+                    size: 28,
+                    textDirection: TextDirection.rtl,
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
     );
   }
 }
 
-// =============================================================
-// هدر
-// =============================================================
-class _QuranHero extends StatelessWidget {
-  const _QuranHero();
+class _SurahTile extends StatelessWidget {
+  final QuranSurah surah;
+  const _SurahTile({required this.surah});
 
   @override
   Widget build(BuildContext context) {
-    final canPop = Navigator.canPop(context);
-
-    return HeroPanel(
-      borderRadius: const BorderRadius.vertical(bottom: Radius.circular(36)),
-      ornamentSize: 250,
-      ornamentAlignment: const Alignment(-1.3, 0.2),
-      child: SafeArea(
-        bottom: false,
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(18, 10, 18, 26),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Row(
-                textDirection: TextDirection.rtl,
+    final dark = Brand.isDark(context);
+    return PressableScale(
+      pressedScale: 0.96,
+      child: Container(
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(24),
+          color: Brand.card(context),
+          border: Border.all(color: Brand.hairline(context)),
+          boxShadow: Brand.cardShadow(context, k: 0.8),
+        ),
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(24),
+          child: Material(
+            color: Colors.transparent,
+            child: InkWell(
+              onTap: () => Item.open(context, surah),
+              child: Stack(
                 children: [
-                  if (canPop)
-                    GlassButton(
-                      icon: Icons.arrow_forward_rounded,
-                      tooltip: 'بازگشت',
-                      onTap: () => Navigator.of(context).maybePop(),
-                    ),
-                  const Spacer(),
-                  const ThemeGlassButton(),
-                ],
-              ),
-              const SizedBox(height: 18),
-              Row(
-                textDirection: TextDirection.rtl,
-                children: [
-                  Container(
-                    width: 58,
-                    height: 58,
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(19),
-                      color: Colors.white.withValues(alpha: 0.10),
-                      border: Border.all(
-                        color: Brand.goldLight.withValues(alpha: 0.55),
-                        width: 1.2,
+                  Positioned(
+                    left: -40,
+                    bottom: -44,
+                    width: 130,
+                    height: 130,
+                    child: CustomPaint(
+                      painter: RosettePainter(
+                        color: Brand.goldOf(
+                          context,
+                        ).withValues(alpha: dark ? 0.10 : 0.13),
                       ),
                     ),
-                    child: const Icon(
-                      Icons.menu_book_rounded,
-                      color: Brand.goldLight,
-                      size: 30,
-                    ),
                   ),
-                  const SizedBox(width: 14),
-                  Expanded(
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(4, 8, 12, 14),
                     child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.end,
+                      crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        const Text(
-                          'قرآن کریم',
-                          textDirection: TextDirection.rtl,
+                        Row(
+                          children: [
+                            Padding(
+                              padding: const EdgeInsets.only(top: 4),
+                              child: StarBadge(
+                                label: faDigits(surah.number),
+                                size: 38,
+                                fontSize: 12,
+                              ),
+                            ),
+                            const Spacer(),
+                            SizedBox(
+                              width: 42,
+                              height: 42,
+                              child: FavoriteButton(
+                                id: surah.id,
+                                size: 20,
+                                iconColor: Brand.textMuted(context),
+                              ),
+                            ),
+                          ],
+                        ),
+                        Expanded(
+                          child: Center(
+                            child: Text(
+                              surah.arabicName,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                fontFamily: 'Amiri',
+                                fontSize: 27,
+                                height: 1.3,
+                                color: dark ? Brand.goldLight : Brand.goldDeep,
+                              ),
+                            ),
+                          ),
+                        ),
+                        Text(
+                          surah.name,
                           style: TextStyle(
-                            color: Colors.white,
-                            fontSize: 30,
-                            fontWeight: FontWeight.w800,
+                            color: Brand.text(context),
+                            fontWeight: FontWeight.w900,
+                            fontSize: 16,
                             height: 1.4,
                           ),
                         ),
                         Text(
-                          'آرامش دل، نور جان و راهنمای زندگی',
-                          textDirection: TextDirection.rtl,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
+                          '${faDigits(surah.versesCount)} آیه',
                           style: TextStyle(
-                            color: Colors.white.withValues(alpha: 0.78),
-                            fontSize: 13.5,
-                            height: 1.7,
+                            color: Brand.textSoft(context),
+                            fontSize: 12,
                           ),
                         ),
                       ],
@@ -228,114 +457,8 @@ class _QuranHero extends StatelessWidget {
                   ),
                 ],
               ),
-              const SizedBox(height: 18),
-              Container(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 16,
-                  vertical: 8,
-                ),
-                decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(16),
-                  color: Colors.black.withValues(alpha: 0.12),
-                  border: Border.all(
-                    color: Brand.goldLight.withValues(alpha: 0.22),
-                  ),
-                ),
-                child: Row(
-                  textDirection: TextDirection.rtl,
-                  children: [
-                    const OctagramMark(size: 10, color: Brand.goldLight),
-                    Expanded(
-                      child: Text(
-                        'وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا',
-                        textDirection: TextDirection.rtl,
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                          fontFamily: arabicFontOf(context),
-                          color: Brand.goldLight,
-                          fontSize: 20,
-                          height: 1.8,
-                        ),
-                      ),
-                    ),
-                    const OctagramMark(size: 10, color: Brand.goldLight),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-// =============================================================
-// کارت سوره
-// =============================================================
-class _SurahCard extends StatelessWidget {
-  final QuranSurah surah;
-  final VoidCallback onTap;
-
-  const _SurahCard({required this.surah, required this.onTap});
-
-  @override
-  Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 12),
-      child: SurfaceCard(
-        onTap: onTap,
-        radius: 20,
-        padding: const EdgeInsets.fromLTRB(6, 12, 12, 12),
-        child: Row(
-          textDirection: TextDirection.rtl,
-          children: [
-            StarBadge(label: faDigits(surah.number), size: 52, fontSize: 15),
-            const SizedBox(width: 14),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.end,
-                children: [
-                  Text(
-                    surah.name,
-                    textDirection: TextDirection.rtl,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: TextStyle(
-                      color: Brand.text(context),
-                      fontSize: 17,
-                      fontWeight: FontWeight.w800,
-                      height: 1.5,
-                    ),
-                  ),
-                  Text(
-                    '${faDigits(surah.versesCount)} آیه',
-                    textDirection: TextDirection.rtl,
-                    style: TextStyle(
-                      color: Brand.textSoft(context),
-                      fontSize: 12,
-                      height: 1.5,
-                    ),
-                  ),
-                ],
-              ),
             ),
-            if (surah.arabicName.isNotEmpty) ...[
-              const SizedBox(width: 8),
-              Text(
-                surah.arabicName,
-                textDirection: TextDirection.rtl,
-                style: TextStyle(
-                  fontFamily: arabicFontOf(context),
-                  color: Brand.goldOf(context),
-                  fontSize: 19,
-                  height: 1.6,
-                ),
-              ),
-            ],
-            const SizedBox(width: 4),
-            FavoriteButton(id: surah.id, size: 24),
-          ],
+          ),
         ),
       ),
     );

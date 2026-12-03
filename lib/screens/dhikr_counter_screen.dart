@@ -4,9 +4,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../theme/app_fonts.dart';
 import '../theme/app_tokens.dart';
 import '../theme/arabic_text.dart';
 import '../widgets/motion.dart';
+import '../widgets/shell_kit.dart';
 import '../widgets/ui_kit.dart';
 
 class DhikrCounterScreen extends StatefulWidget {
@@ -134,458 +136,470 @@ class _DhikrCounterScreenState extends State<DhikrCounterScreen>
     return (_count % _target) / _target;
   }
 
+  Future<void> _pickDhikr() async {
+    final picked = await showModalBottomSheet<String>(
+      context: context,
+      backgroundColor: Colors.transparent,
+      isScrollControlled: true,
+      builder: (ctx) => Directionality(
+        textDirection: TextDirection.rtl,
+        child: _DhikrSheet(presets: _presets, current: _dhikr),
+      ),
+    );
+    if (picked != null && picked != _dhikr) {
+      HapticFeedback.selectionClick();
+      setState(() => _dhikr = picked);
+      await _persist();
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final dark = Brand.isDark(context);
-    final accent = Brand.accent(context);
-    final gold = Brand.goldOf(context);
     final rounds = _target > 0 ? _count ~/ _target : 0;
     final remaining = _target > 0 ? _target - (_count % _target) : 0;
+    final mq = MediaQuery.of(context);
+    final canPop = Navigator.of(context).canPop();
 
-    return Scaffold(
-      backgroundColor: Brand.background(context),
-      appBar: const PremiumAppBar(
-        title: 'ذکرشمار',
-        subtitle: 'صلوات و اذکار را با شمارنده ثبت کنید',
-        icon: Icons.fingerprint_rounded,
-        actions: [ThemeGlassButton()],
-      ),
-      body: SingleChildScrollView(
-        physics: const BouncingScrollPhysics(),
-        padding: EdgeInsets.fromLTRB(
-          0,
-          22,
-          0,
-          28 + MediaQuery.paddingOf(context).bottom,
-        ),
-        child: Column(
-          children: [
-            // انتخاب ذکر
-            const SectionLabel(title: 'انتخاب ذکر'),
-            const SizedBox(height: 12),
-            SizedBox(
-              height: 44,
-              child: ListView.separated(
-                scrollDirection: Axis.horizontal,
-                reverse: true,
-                padding: const EdgeInsets.symmetric(horizontal: 16),
-                itemCount: _presets.length,
-                separatorBuilder: (_, _) => const SizedBox(width: 8),
-                itemBuilder: (context, index) {
-                  final item = _presets[index];
-                  final selected = item == _dhikr;
-                  return PressableScale(
-                    pressedScale: 0.94,
-                    child: GestureDetector(
-                      onTap: () async {
-                        setState(() => _dhikr = item);
-                        await _persist();
-                      },
-                      child: AnimatedContainer(
-                        duration: AppMotion.medium,
-                        curve: AppMotion.smooth,
-                        padding: const EdgeInsets.symmetric(horizontal: 16),
-                        alignment: Alignment.center,
-                        decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(22),
-                          gradient: selected
-                              ? LinearGradient(
-                                  begin: Alignment.topRight,
-                                  end: Alignment.bottomLeft,
-                                  colors: dark
-                                      ? const [
-                                          Color(0xff16705f),
-                                          Color(0xff0c4a40),
-                                        ]
-                                      : const [Brand.tealBright, Brand.teal],
-                                )
-                              : null,
-                          color: selected ? null : Brand.card(context),
-                          border: Border.all(
-                            color: selected
-                                ? Brand.gold.withValues(alpha: 0.7)
-                                : Brand.hairline(context),
-                          ),
-                        ),
-                        child: Text(
-                          item.length > 28
-                              ? '${item.substring(0, 26)}…'
-                              : item,
-                          textDirection: TextDirection.rtl,
-                          style: TextStyle(
-                            fontSize: 12.5,
-                            height: 1.4,
-                            fontWeight: selected
-                                ? FontWeight.w700
-                                : FontWeight.w500,
-                            color: selected
-                                ? Colors.white
-                                : Brand.text(context),
-                          ),
-                        ),
-                      ),
-                    ),
-                  );
-                },
+    return Directionality(
+      textDirection: TextDirection.rtl,
+      child: AnnotatedRegion<SystemUiOverlayStyle>(
+        value: SystemUiOverlayStyle.light,
+        child: Scaffold(
+          backgroundColor: Brand.ink,
+          body: DecoratedBox(
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: dark
+                    ? const [Color(0xff0c2f29), Color(0xff071a17), Color(0xff040e0c)]
+                    : const [Color(0xff11806f), Color(0xff0a5a4f), Color(0xff053a33)],
               ),
             ),
-            const SizedBox(height: 20),
-
-            // کارت ذکر فعلی
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16),
-              child: SurfaceCard(
-                padding: const EdgeInsets.fromLTRB(18, 14, 18, 16),
-                child: Column(
-                  children: [
-                    OrnamentDivider(
-                      color: gold.withValues(alpha: 0.7),
-                      width: 120,
-                    ),
-                    const SizedBox(height: 6),
-                    AnimatedSize(
-                      duration: AppMotion.medium,
-                      curve: AppMotion.emphasized,
-                      alignment: Alignment.topCenter,
-                      child: SmoothSwitcher(
-                        child: Text(
-                          _dhikr,
-                          key: ValueKey<String>(_dhikr),
-                          textDirection: TextDirection.rtl,
-                          textAlign: TextAlign.center,
-                          style: TextStyle(
-                            fontFamily: arabicFontOf(context),
-                            fontSize: 22,
-                            height: 2.0,
-                            fontWeight: FontWeight.w700,
-                            color: Brand.text(context),
-                          ),
-                        ),
-                      ),
-                    ),
-                  ],
+            child: Stack(
+              fit: StackFit.expand,
+              children: [
+                const Positioned.fill(
+                  child: IslamicPattern(opacity: 0.05, tileSize: 44),
                 ),
-              ),
-            ),
-            const SizedBox(height: 26),
-
-            // کانتر دایره‌ای
-            GestureDetector(
-              onTap: _tap,
-              child: AnimatedBuilder(
-                animation: Listenable.merge([_pulse, _ripple]),
-                builder: (context, child) {
-                  return Transform.scale(
-                    scale: _pulse.value,
-                    child: SizedBox(
-                      width: 280,
-                      height: 280,
-                      child: Stack(
-                        alignment: Alignment.center,
-                        children: [
-                          // موج لمس
-                          if (_ripple.isAnimating)
-                            Opacity(
-                              opacity: (1 - _ripple.value) * 0.55,
-                              child: Container(
-                                width: 206 + 70 * _ripple.value,
-                                height: 206 + 70 * _ripple.value,
-                                decoration: BoxDecoration(
-                                  shape: BoxShape.circle,
-                                  border: Border.all(
-                                    color: _completed ? Brand.gold : accent,
-                                    width: 2,
-                                  ),
-                                ),
-                              ),
-                            ),
-                          child!,
-                        ],
-                      ),
-                    ),
-                  );
-                },
-                child: Stack(
-                  alignment: Alignment.center,
-                  children: [
-                    SizedBox(
-                      width: 262,
-                      height: 262,
-                      child: TweenAnimationBuilder<double>(
-                        tween: Tween<double>(end: _ringValue),
-                        duration: AppMotion.slow,
-                        curve: AppMotion.emphasized,
-                        builder: (context, value, _) {
-                          return CustomPaint(
-                            painter: _CounterRingPainter(
-                              progress: value,
-                              track: Brand.hairline(context).withValues(
-                                alpha: dark ? 0.14 : 0.10,
-                              ),
-                              tick: gold.withValues(alpha: 0.35),
-                              start: _completed ? Brand.goldLight : accent,
-                              end: Brand.gold,
-                            ),
-                          );
-                        },
-                      ),
-                    ),
-                    AnimatedContainer(
-                      duration: AppMotion.slow,
-                      curve: AppMotion.smooth,
-                      width: 200,
-                      height: 200,
+                // هاله نور پشت حلقه
+                Positioned(
+                  top: mq.size.height * 0.18,
+                  left: -mq.size.width * 0.2,
+                  right: -mq.size.width * 0.2,
+                  height: mq.size.width * 1.2,
+                  child: IgnorePointer(
+                    child: DecoratedBox(
                       decoration: BoxDecoration(
                         shape: BoxShape.circle,
-                        gradient: LinearGradient(
-                          begin: Alignment.topRight,
-                          end: Alignment.bottomLeft,
-                          colors: Brand.hero(context),
-                        ),
-                        border: Border.all(
-                          color: _completed
-                              ? Brand.goldLight
-                              : Brand.gold.withValues(alpha: 0.55),
-                          width: _completed ? 2.2 : 1.4,
-                        ),
-                        boxShadow: Brand.sh([
-                          BoxShadow(
-                            color: (_completed ? Brand.gold : Brand.tealDeep)
-                                .withValues(alpha: _completed ? 0.45 : 0.35),
-                            blurRadius: _completed ? 36 : 30,
-                            offset: const Offset(0, 14),
-                          ),
-                        ]),
-                      ),
-                      child: ClipOval(
-                        child: Stack(
-                          alignment: Alignment.center,
-                          children: [
-                            const Positioned.fill(
-                              child: IslamicPattern(
-                                opacity: 0.07,
-                                tileSize: 38,
-                              ),
-                            ),
-                            Positioned.fill(
-                              child: Padding(
-                                padding: const EdgeInsets.all(14),
-                                child: CustomPaint(
-                                  painter: RosettePainter(
-                                    color: Brand.goldLight.withValues(
-                                      alpha: 0.10,
-                                    ),
-                                  ),
-                                ),
-                              ),
-                            ),
-                            Column(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                AnimatedSwitcher(
-                                  duration:
-                                      AppMotion.fast +
-                                      const Duration(milliseconds: 60),
-                                  switchInCurve: AppMotion.emphasized,
-                                  switchOutCurve: Curves.easeIn,
-                                  transitionBuilder: (child, animation) {
-                                    final isIncoming =
-                                        child.key == ValueKey<int>(_count);
-                                    final offset = Tween<Offset>(
-                                      begin: isIncoming
-                                          ? const Offset(0, 0.45)
-                                          : const Offset(0, -0.45),
-                                      end: Offset.zero,
-                                    ).animate(animation);
-                                    return ClipRect(
-                                      child: SlideTransition(
-                                        position: offset,
-                                        child: FadeTransition(
-                                          opacity: animation,
-                                          child: child,
-                                        ),
-                                      ),
-                                    );
-                                  },
-                                  child: Text(
-                                    faDigits(_count),
-                                    key: ValueKey<int>(_count),
-                                    style: const TextStyle(
-                                      color: Colors.white,
-                                      fontSize: 58,
-                                      fontWeight: FontWeight.w900,
-                                      height: 1.25,
-                                    ),
-                                  ),
-                                ),
-                                Text(
-                                  'هدف: ${faDigits(_target)}',
-                                  textDirection: TextDirection.rtl,
-                                  style: const TextStyle(
-                                    color: Brand.goldLight,
-                                    fontSize: 14,
-                                    fontWeight: FontWeight.w700,
-                                  ),
-                                ),
-                                const SizedBox(height: 2),
-                                AnimatedSwitcher(
-                                  duration: AppMotion.medium,
-                                  child: Text(
-                                    _completed
-                                        ? 'تقبّل الله'
-                                        : 'برای شمارش لمس کن',
-                                    key: ValueKey<bool>(_completed),
-                                    textDirection: TextDirection.rtl,
-                                    style: TextStyle(
-                                      color: _completed
-                                          ? Brand.goldLight
-                                          : Colors.white.withValues(
-                                              alpha: 0.7,
-                                            ),
-                                      fontSize: 12,
-                                      fontWeight: _completed
-                                          ? FontWeight.w700
-                                          : FontWeight.w400,
-                                    ),
-                                  ),
-                                ),
-                              ],
-                            ),
+                        gradient: RadialGradient(
+                          colors: [
+                            Brand.goldLight.withValues(alpha: dark ? 0.10 : 0.14),
+                            Brand.goldLight.withValues(alpha: 0),
                           ],
                         ),
                       ),
                     ),
-                  ],
+                  ),
                 ),
-              ),
-            ),
-            const SizedBox(height: 18),
-
-            // آمار کوتاه
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16),
-              child: Row(
-                textDirection: TextDirection.rtl,
-                children: [
-                  Expanded(
-                    child: _StatTile(
-                      label: 'دور کامل',
-                      value: faDigits(rounds),
-                    ),
-                  ),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: _StatTile(
-                      label: 'باقی‌مانده',
-                      value: faDigits(remaining),
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            const SizedBox(height: 26),
-
-            // اهداف
-            const SectionLabel(title: 'هدف شمارش'),
-            const SizedBox(height: 12),
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16),
-              child: PillSelector<int>(
-                value: _target,
-                onChanged: (t) async {
-                  setState(() => _target = t);
-                  await _persist();
-                },
-                segments: [
-                  for (final t in _targets)
-                    PillSegment(value: t, label: faDigits(t)),
-                ],
-              ),
-            ),
-            const SizedBox(height: 24),
-
-            // دکمه‌ها
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16),
-              child: Row(
-                textDirection: TextDirection.rtl,
-                children: [
-                  Expanded(
-                    flex: 3,
-                    child: PressableScale(
-                      child: Container(
-                        height: 56,
-                        decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(18),
-                          gradient: LinearGradient(
-                            begin: Alignment.topRight,
-                            end: Alignment.bottomLeft,
-                            colors: dark
-                                ? const [Color(0xff17786a), Color(0xff0c4a40)]
-                                : const [Brand.tealBright, Brand.tealDeep],
-                          ),
-                          border: Border.all(
-                            color: Brand.gold.withValues(alpha: 0.45),
-                          ),
-                          boxShadow: Brand.sh([
-                            BoxShadow(
-                              color: Brand.teal.withValues(alpha: 0.3),
-                              blurRadius: 16,
-                              offset: const Offset(0, 8),
-                            ),
-                          ]),
-                        ),
-                        child: Material(
-                          color: Colors.transparent,
-                          child: InkWell(
-                            borderRadius: BorderRadius.circular(18),
-                            onTap: _tap,
-                            child: const Row(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              textDirection: TextDirection.rtl,
+                LayoutBuilder(
+                  builder: (context, c) {
+                    final ring = math.min(
+                      c.maxWidth * 0.80,
+                      math.max(220.0, c.maxHeight * 0.40),
+                    );
+                    return SingleChildScrollView(
+                      physics: const BouncingScrollPhysics(),
+                      padding: EdgeInsets.only(
+                        top: mq.padding.top + 8,
+                        bottom: bottomSpace(context),
+                      ),
+                      child: Column(
+                        children: [
+                          _header(canPop),
+                          const SizedBox(height: 6),
+                          _dhikrCard(),
+                          const SizedBox(height: 10),
+                          _counter(ring),
+                          const SizedBox(height: 14),
+                          Padding(
+                            padding: const EdgeInsets.symmetric(horizontal: 18),
+                            child: Row(
                               children: [
-                                Icon(
-                                  Icons.add_rounded,
-                                  color: Colors.white,
-                                  size: 22,
+                                _GlassStat(
+                                  label: 'دور کامل',
+                                  value: faDigits(rounds),
                                 ),
-                                SizedBox(width: 6),
-                                Text(
-                                  'شمارش',
-                                  style: TextStyle(
-                                    color: Colors.white,
-                                    fontSize: 16,
-                                    fontWeight: FontWeight.w800,
-                                  ),
+                                const SizedBox(width: 10),
+                                _GlassStat(
+                                  label: 'باقی‌مانده',
+                                  value: faDigits(remaining),
+                                ),
+                                const SizedBox(width: 10),
+                                _GlassStat(
+                                  label: 'مجموع',
+                                  value: faDigits(_count),
                                 ),
                               ],
                             ),
                           ),
+                          const SizedBox(height: 14),
+                          Padding(
+                            padding: const EdgeInsets.symmetric(horizontal: 18),
+                            child: _TargetSelector(
+                              targets: _targets,
+                              value: _target,
+                              onChanged: (t) async {
+                                HapticFeedback.selectionClick();
+                                setState(() => _target = t);
+                                await _persist();
+                              },
+                            ),
+                          ),
+                        ],
+                      ),
+                    );
+                  },
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _header(bool canPop) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 18),
+      child: Row(
+        children: [
+          if (canPop) ...[
+            GlassButton(
+              tooltip: 'بازگشت',
+              icon: Icons.arrow_back_rounded,
+              onTap: () => Navigator.of(context).maybePop(),
+              size: 44,
+            ),
+            const SizedBox(width: 12),
+          ],
+          const Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  'تسبیح دیجیتال',
+                  style: TextStyle(
+                    color: Brand.goldLight,
+                    fontSize: 12.5,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+                Text(
+                  'ذکرشمار',
+                  style: TextStyle(
+                    fontFamily: AppFonts.display,
+                    color: Colors.white,
+                    fontSize: 32,
+                    height: 1.35,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          GlassButton(
+            tooltip: 'بازنشانی',
+            icon: Icons.restart_alt_rounded,
+            onTap: _reset,
+            size: 44,
+          ),
+          const SizedBox(width: 8),
+          const ThemeGlassButton(),
+        ],
+      ),
+    );
+  }
+
+  Widget _dhikrCard() {
+    final long = _dhikr.length > 60;
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 18),
+      child: PressableScale(
+        pressedScale: 0.98,
+        child: GestureDetector(
+          onTap: _pickDhikr,
+          child: Container(
+            padding: const EdgeInsets.fromLTRB(16, 10, 12, 10),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(24),
+              color: Colors.white.withValues(alpha: 0.08),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.14)),
+            ),
+            child: Row(
+              children: [
+                Expanded(
+                  child: AnimatedSize(
+                    duration: AppMotion.medium,
+                    curve: AppMotion.emphasized,
+                    alignment: Alignment.topCenter,
+                    child: SmoothSwitcher(
+                      child: Text(
+                        _dhikr,
+                        key: ValueKey<String>(_dhikr),
+                        textAlign: TextAlign.center,
+                        maxLines: 3,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontFamily: arabicFontOf(context),
+                          fontSize: long ? 16.5 : 22,
+                          height: 1.9,
+                          fontWeight: FontWeight.w700,
+                          color: Colors.white,
                         ),
                       ),
                     ),
                   ),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    flex: 2,
-                    child: SizedBox(
-                      height: 56,
-                      child: OutlinedButton.icon(
-                        onPressed: _count == 0 ? null : _reset,
-                        icon: const Icon(Icons.refresh_rounded),
-                        label: const Text('بازنشانی'),
-                        style: OutlinedButton.styleFrom(
-                          foregroundColor: accent,
-                          backgroundColor: Brand.card(context),
-                          side: BorderSide(color: Brand.hairline(context)),
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(18),
+                ),
+                const SizedBox(width: 8),
+                Container(
+                  width: 34,
+                  height: 34,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Brand.goldLight.withValues(alpha: 0.16),
+                  ),
+                  child: const Icon(
+                    Icons.swap_vert_rounded,
+                    size: 19,
+                    color: Brand.goldLight,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _counter(double size) {
+    final inner = size * 0.70;
+    return Semantics(
+      button: true,
+      label: 'شمارش',
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: _tap,
+        child: AnimatedBuilder(
+          animation: Listenable.merge([_pulse, _ripple]),
+          builder: (context, child) {
+            return Transform.scale(
+              scale: _pulse.value,
+              child: SizedBox(
+                width: size + 20,
+                height: size + 20,
+                child: Stack(
+                  alignment: Alignment.center,
+                  children: [
+                    if (_ripple.isAnimating)
+                      Opacity(
+                        opacity: (1 - _ripple.value) * 0.6,
+                        child: Container(
+                          width: inner + (size - inner + 30) * _ripple.value,
+                          height: inner + (size - inner + 30) * _ripple.value,
+                          decoration: BoxDecoration(
+                            shape: BoxShape.circle,
+                            border: Border.all(
+                              color: Brand.goldLight,
+                              width: 2,
+                            ),
                           ),
                         ),
                       ),
-                    ),
+                    child!,
+                  ],
+                ),
+              ),
+            );
+          },
+          child: Stack(
+            alignment: Alignment.center,
+            children: [
+              SizedBox(
+                width: size,
+                height: size,
+                child: TweenAnimationBuilder<double>(
+                  tween: Tween<double>(end: _ringValue),
+                  duration: AppMotion.slow,
+                  curve: AppMotion.emphasized,
+                  builder: (context, value, _) {
+                    return CustomPaint(
+                      painter: _CounterRingPainter(
+                        progress: value,
+                        track: Colors.white.withValues(alpha: 0.12),
+                        tick: Brand.goldLight.withValues(alpha: 0.35),
+                        start: Brand.goldLight,
+                        end: const Color(0xfff5e3b5),
+                      ),
+                    );
+                  },
+                ),
+              ),
+              AnimatedContainer(
+                duration: AppMotion.slow,
+                curve: AppMotion.smooth,
+                width: inner,
+                height: inner,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  gradient: RadialGradient(
+                    center: const Alignment(0.3, -0.4),
+                    radius: 1.0,
+                    colors: [
+                      Colors.white.withValues(alpha: 0.20),
+                      Colors.white.withValues(alpha: 0.05),
+                    ],
                   ),
-                ],
+                  border: Border.all(
+                    color: _completed
+                        ? Brand.goldLight
+                        : Colors.white.withValues(alpha: 0.25),
+                    width: _completed ? 2.4 : 1.2,
+                  ),
+                  boxShadow: Brand.sh([
+                    BoxShadow(
+                      color: (_completed ? Brand.gold : Colors.black)
+                          .withValues(alpha: _completed ? 0.45 : 0.25),
+                      blurRadius: 40,
+                      offset: const Offset(0, 18),
+                    ),
+                  ]),
+                ),
+                child: ClipOval(
+                  child: Stack(
+                    alignment: Alignment.center,
+                    children: [
+                      Positioned.fill(
+                        child: Padding(
+                          padding: EdgeInsets.all(inner * 0.08),
+                          child: CustomPaint(
+                            painter: RosettePainter(
+                              color: Brand.goldLight.withValues(alpha: 0.10),
+                            ),
+                          ),
+                        ),
+                      ),
+                      Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          AnimatedSwitcher(
+                            duration:
+                                AppMotion.fast +
+                                const Duration(milliseconds: 60),
+                            switchInCurve: AppMotion.emphasized,
+                            switchOutCurve: Curves.easeIn,
+                            transitionBuilder: (child, animation) {
+                              final isIncoming =
+                                  child.key == ValueKey<int>(_count);
+                              final offset = Tween<Offset>(
+                                begin: isIncoming
+                                    ? const Offset(0, 0.45)
+                                    : const Offset(0, -0.45),
+                                end: Offset.zero,
+                              ).animate(animation);
+                              return ClipRect(
+                                child: SlideTransition(
+                                  position: offset,
+                                  child: FadeTransition(
+                                    opacity: animation,
+                                    child: child,
+                                  ),
+                                ),
+                              );
+                            },
+                            child: Text(
+                              faDigits(_count),
+                              key: ValueKey<int>(_count),
+                              style: TextStyle(
+                                color: Colors.white,
+                                fontSize: inner * 0.30,
+                                fontWeight: FontWeight.w900,
+                                height: 1.25,
+                              ),
+                            ),
+                          ),
+                          Text(
+                            'از ${faDigits(_target)}',
+                            style: const TextStyle(
+                              color: Brand.goldLight,
+                              fontSize: 14,
+                              fontWeight: FontWeight.w800,
+                            ),
+                          ),
+                          const SizedBox(height: 4),
+                          AnimatedSwitcher(
+                            duration: AppMotion.medium,
+                            child: Text(
+                              _completed ? 'تقبّل الله' : 'برای شمارش لمس کن',
+                              key: ValueKey<bool>(_completed),
+                              style: TextStyle(
+                                color: _completed
+                                    ? Brand.goldLight
+                                    : Colors.white.withValues(alpha: 0.65),
+                                fontSize: 12,
+                                fontWeight: _completed
+                                    ? FontWeight.w800
+                                    : FontWeight.w400,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _GlassStat extends StatelessWidget {
+  final String label;
+  final String value;
+  const _GlassStat({required this.label, required this.value});
+
+  @override
+  Widget build(BuildContext context) {
+    return Expanded(
+      child: Container(
+        height: 66,
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(20),
+          color: Colors.white.withValues(alpha: 0.08),
+          border: Border.all(color: Colors.white.withValues(alpha: 0.12)),
+        ),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Text(
+              value,
+              style: const TextStyle(
+                color: Colors.white,
+                fontSize: 20,
+                fontWeight: FontWeight.w900,
+                height: 1.3,
+              ),
+            ),
+            Text(
+              label,
+              style: TextStyle(
+                color: Colors.white.withValues(alpha: 0.65),
+                fontSize: 11.5,
               ),
             ),
           ],
@@ -595,42 +609,183 @@ class _DhikrCounterScreenState extends State<DhikrCounterScreen>
   }
 }
 
-class _StatTile extends StatelessWidget {
-  final String label;
-  final String value;
+class _TargetSelector extends StatelessWidget {
+  final List<int> targets;
+  final int value;
+  final ValueChanged<int> onChanged;
 
-  const _StatTile({required this.label, required this.value});
+  const _TargetSelector({
+    required this.targets,
+    required this.value,
+    required this.onChanged,
+  });
 
   @override
   Widget build(BuildContext context) {
+    final index = targets.indexOf(value);
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+      height: 52,
+      padding: const EdgeInsets.all(4),
       decoration: BoxDecoration(
-        color: Brand.card(context),
-        borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: Brand.hairline(context)),
+        borderRadius: BorderRadius.circular(26),
+        color: Colors.black.withValues(alpha: 0.18),
+        border: Border.all(color: Colors.white.withValues(alpha: 0.10)),
       ),
-      child: Row(
-        textDirection: TextDirection.rtl,
+      child: LayoutBuilder(
+        builder: (context, c) {
+          final w = (c.maxWidth - 0) / (targets.length + 1);
+          return Stack(
+            children: [
+              if (index >= 0)
+                AnimatedPositionedDirectional(
+                  duration: const Duration(milliseconds: 360),
+                  curve: Curves.easeOutCubic,
+                  start: w * (index + 1),
+                  top: 0,
+                  bottom: 0,
+                  width: w,
+                  child: Container(
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(22),
+                      gradient: const LinearGradient(
+                        colors: [Brand.goldLight, Brand.gold],
+                      ),
+                    ),
+                  ),
+                ),
+              Row(
+                children: [
+                  SizedBox(
+                    width: w,
+                    child: Center(
+                      child: Text(
+                        'هدف',
+                        style: TextStyle(
+                          color: Colors.white.withValues(alpha: 0.7),
+                          fontSize: 12.5,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                    ),
+                  ),
+                  for (final t in targets)
+                    GestureDetector(
+                      behavior: HitTestBehavior.opaque,
+                      onTap: () => onChanged(t),
+                      child: SizedBox(
+                        width: w,
+                        child: Center(
+                          child: Text(
+                            faDigits(t),
+                            style: TextStyle(
+                              color: t == value ? Brand.tealInk : Colors.white,
+                              fontSize: 15,
+                              fontWeight: FontWeight.w900,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                ],
+              ),
+            ],
+          );
+        },
+      ),
+    );
+  }
+}
+
+class _DhikrSheet extends StatelessWidget {
+  final List<String> presets;
+  final String current;
+  const _DhikrSheet({required this.presets, required this.current});
+
+  @override
+  Widget build(BuildContext context) {
+    final dark = Brand.isDark(context);
+    return Container(
+      margin: const EdgeInsets.fromLTRB(10, 0, 10, 10),
+      padding: EdgeInsets.fromLTRB(
+        16,
+        10,
+        16,
+        16 + MediaQuery.paddingOf(context).bottom,
+      ),
+      constraints: BoxConstraints(
+        maxHeight: MediaQuery.sizeOf(context).height * 0.8,
+      ),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(30),
+        color: dark ? Brand.darkCard : Brand.ivory,
+      ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          OctagramMark(size: 10, color: Brand.goldOf(context)),
-          const SizedBox(width: 8),
-          Expanded(
-            child: Text(
-              label,
-              textDirection: TextDirection.rtl,
-              style: TextStyle(
-                color: Brand.textSoft(context),
-                fontSize: 12.5,
+          Center(
+            child: Container(
+              width: 44,
+              height: 5,
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(3),
+                color: Brand.textMuted(context).withValues(alpha: 0.4),
               ),
             ),
           ),
+          const SizedBox(height: 14),
           Text(
-            value,
+            'انتخاب ذکر',
             style: TextStyle(
-              color: Brand.accent(context),
-              fontSize: 17,
-              fontWeight: FontWeight.w800,
+              color: Brand.text(context),
+              fontWeight: FontWeight.w900,
+              fontSize: 19,
+            ),
+          ),
+          const SizedBox(height: 12),
+          Flexible(
+            child: ListView.separated(
+              shrinkWrap: true,
+              itemCount: presets.length,
+              separatorBuilder: (_, _) => const SizedBox(height: 8),
+              itemBuilder: (context, i) {
+                final p = presets[i];
+                final sel = p == current;
+                return Material(
+                  color: sel
+                      ? Brand.accent(context).withValues(alpha: 0.12)
+                      : Brand.card(context),
+                  borderRadius: BorderRadius.circular(18),
+                  child: InkWell(
+                    borderRadius: BorderRadius.circular(18),
+                    onTap: () => Navigator.pop(context, p),
+                    child: Padding(
+                      padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
+                      child: Row(
+                        children: [
+                          Expanded(
+                            child: Text(
+                              p,
+                              style: TextStyle(
+                                fontFamily: arabicFontOf(context),
+                                color: Brand.text(context),
+                                fontSize: 17,
+                                height: 1.8,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                          ),
+                          if (sel)
+                            Icon(
+                              Icons.check_circle_rounded,
+                              color: Brand.accent(context),
+                            ),
+                        ],
+                      ),
+                    ),
+                  ),
+                );
+              },
             ),
           ),
         ],

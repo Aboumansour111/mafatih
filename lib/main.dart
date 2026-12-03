@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'screens/home_screen.dart';
+import 'screens/app_shell.dart';
 import 'services/theme_service.dart';
 import 'theme/app_theme.dart';
 
@@ -56,7 +56,7 @@ class _MafatihAppState extends State<MafatihApp> {
         // تغییر نرم و تدریجی بین تم روشن و تاریک
         themeAnimationDuration: const Duration(milliseconds: 450),
         themeAnimationCurve: Curves.easeInOutCubic,
-        home: const HomeScreen(),
+        home: const AppShell(),
       ),
     );
   }
