@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../theme/reading_theme.dart';
+
 import '../models/dua.dart';
 import '../services/favorite_service.dart';
 import '../services/font_size_service.dart';
@@ -117,6 +119,10 @@ class _DuaScreenState extends State<DuaScreen> {
 
   @override
   Widget build(BuildContext context) {
+    return ReadingTheme.apply(context, Builder(builder: _buildPage));
+  }
+
+  Widget _buildPage(BuildContext context) {
     final theme = Theme.of(context);
     final colorScheme = theme.colorScheme;
     final isDark = theme.brightness == Brightness.dark;
@@ -228,9 +234,9 @@ class _DuaScreenState extends State<DuaScreen> {
                                 showTranslation = value;
                               });
                             },
-                            activeThumbColor: Theme.of(context)
-                                .colorScheme
-                                .primary,
+                            activeThumbColor: isDark
+                                ? Theme.of(context).colorScheme.primary
+                                : Colors.white,
                           ),
                         ],
                       ),
@@ -275,11 +281,17 @@ class _DuaScreenState extends State<DuaScreen> {
         ),
         boxShadow: [
           BoxShadow(
-            color: colorScheme.primary.withValues(alpha: isDark ? 0.18 : 0.22),
+            color: colorScheme.primary.withValues(alpha: isDark ? 0.18 : 0.20),
             blurRadius: 25,
             offset: const Offset(0, 10),
           ),
         ],
+        border: isDark
+            ? null
+            : Border.all(
+                color: ReadingTheme.goldSoft.withValues(alpha: 0.7),
+                width: 1.2,
+              ),
       ),
       child: Column(
         children: [
@@ -334,14 +346,16 @@ class _DuaScreenState extends State<DuaScreen> {
           color: colorScheme.surface,
           borderRadius: BorderRadius.circular(26),
           border: Border.all(
-            color: colorScheme.outlineVariant.withValues(alpha: 0.35),
+            color: isDark
+                ? colorScheme.outlineVariant.withValues(alpha: 0.35)
+                : ReadingTheme.line,
           ),
           boxShadow: [
             BoxShadow(
-              color: colorScheme.primary.withValues(
-                alpha: isDark ? 0.045 : 0.035,
-              ),
-              blurRadius: 18,
+              color: isDark
+                  ? colorScheme.primary.withValues(alpha: 0.045)
+                  : const Color(0xff6b5a3a).withValues(alpha: 0.07),
+              blurRadius: isDark ? 18 : 22,
               offset: const Offset(0, 7),
             ),
           ],
@@ -359,8 +373,12 @@ class _DuaScreenState extends State<DuaScreen> {
                     begin: Alignment.topCenter,
                     end: Alignment.bottomCenter,
                     colors: [
-                      colorScheme.primary.withValues(alpha: isDark ? 0.85 : 0.75),
-                      colorScheme.tertiary.withValues(alpha: isDark ? 0.55 : 0.45),
+                      isDark
+                          ? colorScheme.primary.withValues(alpha: 0.85)
+                          : ReadingTheme.gold,
+                      isDark
+                          ? colorScheme.tertiary.withValues(alpha: 0.55)
+                          : ReadingTheme.teal.withValues(alpha: 0.85),
                     ],
                   ),
                 ),
@@ -436,10 +454,17 @@ class _DuaScreenState extends State<DuaScreen> {
                             vertical: 12,
                           ),
                           decoration: BoxDecoration(
-                            color: colorScheme.primary.withValues(
-                              alpha: isDark ? 0.09 : 0.055,
-                            ),
+                            color: isDark
+                                ? colorScheme.primary.withValues(alpha: 0.09)
+                                : ReadingTheme.arabicPanel,
                             borderRadius: BorderRadius.circular(18),
+                            border: isDark
+                                ? null
+                                : Border.all(
+                                    color: ReadingTheme.gold.withValues(
+                                      alpha: 0.22,
+                                    ),
+                                  ),
                           ),
                           child: Text(
                             section.arabic,
@@ -472,7 +497,11 @@ class _DuaScreenState extends State<DuaScreen> {
                                   width: 6,
                                   height: 6,
                                   decoration: BoxDecoration(
-                                    color: colorScheme.primary.withValues(alpha: 0.5),
+                                    color: isDark
+                                        ? colorScheme.primary.withValues(
+                                            alpha: 0.5,
+                                          )
+                                        : ReadingTheme.gold,
                                     shape: BoxShape.circle,
                                   ),
                                 ),

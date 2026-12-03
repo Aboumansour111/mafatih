@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../theme/reading_theme.dart';
+
 import '../models/quran.dart';
 import '../services/font_size_service.dart';
 import '../widgets/favorite_button.dart';
@@ -155,6 +157,10 @@ class _QuranReaderScreenState extends State<QuranReaderScreen> {
 
   @override
   Widget build(BuildContext context) {
+    return ReadingTheme.apply(context, Builder(builder: _buildPage));
+  }
+
+  Widget _buildPage(BuildContext context) {
     final theme = Theme.of(context);
     final colorScheme = theme.colorScheme;
     final isDark = theme.brightness == Brightness.dark;
@@ -407,7 +413,7 @@ class _QuranReaderScreenState extends State<QuranReaderScreen> {
                             showTranslation = value;
                           });
                         },
-                        activeThumbColor: primary,
+                        activeThumbColor: isDark ? primary : Colors.white,
                       ),
                     ],
                   ),
