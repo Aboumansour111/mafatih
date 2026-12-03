@@ -1070,3 +1070,399 @@ Summary: items_filled=88, sections_filled=43, condensed_replaced=88, neighbor_wi
 - nawafil_mulhaq «نوافل در باقیات الصالحات»: erfan page 386 shared by 13 amal items
 - amal_nawafil_salat_layl «نوافل و صلاة اللیل (نماز شب)»: erfan page 386 shared by 13 amal items
 - amal_ramadan_wada «وداع ماه رمضان»: erfan page 870 shared by 3 amal items
+
+
+## Pass 2 — fuzzy global alignment (all erfan sources)
+
+Method: every untranslated / page-ref-only («ص: N») / heading-only / note-only / Arabic-in-translation-field Arabic section of an erfan item was aligned against ALL erfan Ansarian texts: the 1004 cached Mafatih pages, Sahifa Sajjadiyya duas 1–54 (https://erfan.ir/farsi/sahifehN/10011/) and the Quran with Ansarian translation (https://erfan.ir/quran?PageID=N&translate=fa_ansarian, 604 pages). Normalisation drops diacritics/tatweel/hamza and unifies ya/kaf/alef/ta-marbuta; 9-gram seeds over the whole corpus, fuzzy fit with independent edge anchoring (tolerates inserted variant readings), weighted interval scheduling with page-continuity bonus; Quran matches under 60 letters are only used when adjacent ayat match too (no quotations). Runs are re-cut at erfan phrase boundaries; window extends into neighbouring sections when an erfan phrase straddles them (their translation is replaced by the full erfan one; a non-matching old text is kept as its own prose section). Headings/notes that sat in the translation field are kept as separate prose sections; page refs «ص: N» dropped. Arabic preserved (checked by probe coverage per old section). Non-erfan (Yamani/channel) items untouched. Tools: /workspace/work/tools2/ (galign.py, fill2.py, run2.py, rebuild2.py, verify2.py).
+
+
+### duas.json
+
+- Arabic sections needing translation before: 826; erfan phrase pieces filled: 1988; items changed: 106; items with a gap that are now complete: 34
+- Sources used (item×page): {'mafatih': 312, 'quran': 44, 'sahifa': 3}
+- Still untranslated sections: 194 ({'variant_below_threshold': 171, 'not_in_erfan': 23}); Arabic letters {'variant_below_threshold': 33188, 'not_in_erfan': 5212}
+- Items still partial (section counts by reason):
+  - dua_ch_027 «دعای رسول الله(ص) در روز عرفه»: {'variant_below_threshold': 12}
+  - dua_hajat_sadiq «دعای برای همه حاجات (از امام صادق ع)»: {'variant_below_threshold': 6, 'not_in_erfan': 1}
+  - dua_azkar_rajab_sahifa «اذکار روزانه ماه رجب (توصیه صحیفه)»: {'variant_below_threshold': 5, 'not_in_erfan': 1}
+  - dua_ru_yat_al_mahdi «دعا برای رؤیت امام مهدی (ع)»: {'variant_below_threshold': 6}
+  - dua_qadha_hajat_40 «دعا برای قضای حاجت (۴۰ روز)»: {'variant_below_threshold': 6}
+  - dua_istikhara_sahifa33 «دعای استخاره (صحیفه سجادیه ۳۳)»: {'variant_below_threshold': 6}
+  - dua_goshayesh_zanashuyi «اعمال گشایش روابط زناشویی و دفع بسته شدن زوجین»: {'variant_below_threshold': 3, 'not_in_erfan': 2}
+  - dua_abu_hamza «دعای ابوحمزه ثمالی»: {'variant_below_threshold': 5}
+  - dua_yawm_al_ghadeer «دعای روز غدیر»: {'variant_below_threshold': 5}
+  - dua_zikr_wahid_qahhar «ذکر توفیق فرایض و حصار از شیطان»: {'variant_below_threshold': 5}
+  - dua_zikr_safar «ذکر روزانه ماه صفر»: {'variant_below_threshold': 4, 'not_in_erfan': 1}
+  - dua_parishani «اعمال درمان پریشانی و ترس مداوم»: {'variant_below_threshold': 4}
+  - amal_ruz_jome «اعمال روز جمعه»: {'variant_below_threshold': 3, 'not_in_erfan': 1}
+  - amal_shab_jome «اعمال شب جمعه»: {'variant_below_threshold': 3, 'not_in_erfan': 1}
+  - dua_fakk_al_sihr «دعا برای گشودن سحر و حسد»: {'not_in_erfan': 1, 'variant_below_threshold': 3}
+  - dua_reza_li_mahdi «دعای امام رضا (ع) برای امام مهدی (ع)»: {'variant_below_threshold': 4}
+  - dua_zakhireh «دعای ذخیره»: {'variant_below_threshold': 4}
+  - dua_jome_mafatih «دعای روز جمعه»: {'variant_below_threshold': 3, 'not_in_erfan': 1}
+  - dua_jome «دعای روز جمعه»: {'variant_below_threshold': 3, 'not_in_erfan': 1}
+  - dua_jome_ghadah_rida «دعای روز جمعه (هب لی الغداة رضاک)»: {'variant_below_threshold': 3, 'not_in_erfan': 1}
+  - dua_ch_035 «دعای شیخ ناظم عقیلی حفظه الله»: {'variant_below_threshold': 3, 'not_in_erfan': 1}
+  - dua_ch_033 «دعای مظلوم علیه ظالم»: {'variant_below_threshold': 3, 'not_in_erfan': 1}
+  - dua_sahifeh_7 «دعای هفتم صحیفه سجادیه»: {'not_in_erfan': 1, 'variant_below_threshold': 3}
+  - namaz_askari «نماز امام عسکری (ع)»: {'variant_below_threshold': 4}
+  - dua_afzal_zikr «افضل ذکر (توصیه امام مهدی ع)»: {'variant_below_threshold': 2, 'not_in_erfan': 1}
+  - dua_jawshan_saghir «جوشن صغیر»: {'variant_below_threshold': 3}
+  - dua_maqatel «دعا مقاتل»: {'variant_below_threshold': 3}
+  - dua_joshan_saghir «دعای جوشن صغیر»: {'variant_below_threshold': 3}
+  - dua_ch_030 «دعای عظیم الشان توصیه شده از امام رضا علیه السلام»: {'variant_below_threshold': 2, 'not_in_erfan': 1}
+  - namaz_shab «نماز شب (تهجد)»: {'variant_below_threshold': 3}
+  - namaz_wahshat «نماز وحشت»: {'variant_below_threshold': 3}
+  - dua_hizb_bahr «حزب بحر»: {'variant_below_threshold': 2}
+  - dua_ch_036 «دعاى پيغمبر اكرم صلى الله عليه و آله و سلم براى امان از شرّ جن و انس»: {'variant_below_threshold': 2}
+  - dua_yawm_thalith_shaban «دعای روز سوم شعبان (ولادت امام حسین ع)»: {'variant_below_threshold': 2}
+  - dua_samat «دعای سمات»: {'not_in_erfan': 2}
+  - dua_asharat «دعای عشرات»: {'variant_below_threshold': 2}
+  - dua_makarim «دعای مکارم الاخلاق»: {'variant_below_threshold': 2}
+  - salawat_zarrab «صلوات ابوالحسن ضراب اصفهانی»: {'variant_below_threshold': 2}
+  - dua_awza_jome «عوذه روز جمعه»: {'not_in_erfan': 1, 'variant_below_threshold': 1}
+  - dua_awza_shanbe «عوذه روز شنبه»: {'not_in_erfan': 1, 'variant_below_threshold': 1}
+  - munajat_zakerin «مناجات ذاکرین»: {'variant_below_threshold': 2}
+  - namaz_kazem «نماز امام کاظم (ع)»: {'variant_below_threshold': 1, 'not_in_erfan': 1}
+  - dua_ayat_baad_fariza «آیات بعد از هر فریضه (صحیفه مهدویه)»: {'variant_below_threshold': 1}
+  - dua_tasbih_yekshanbe «تسبیح روز یکشنبه»: {'variant_below_threshold': 1}
+  - taqibat_mushtarak «تعقیبات مشترکه نمازها»: {'variant_below_threshold': 1}
+  - dua_arafeh «تکمله دعای امام حسین (ع) در روز عرفه»: {'variant_below_threshold': 1}
+  - dua_jawshan_kabir «جوشن کبیر»: {'variant_below_threshold': 1}
+  - khawas_kursi «خواص آیة‌الکرسی»: {'variant_below_threshold': 1}
+  - dua_baraat_al_dhimma «دعا برای برائت ذمه و ادای دین و مظالم»: {'not_in_erfan': 1}
+  - dua_marifat_al_haqq «دعا برای معرفت حق و اطمینان قلبی»: {'variant_below_threshold': 1}
+  - dua_al_khawf «دعا در حال خوف»: {'variant_below_threshold': 1}
+  - dua_ism_azam_amir «دعای اسم اعظم امیرالمؤمنین (ع) — هر روز»: {'variant_below_threshold': 1}
+  - dua_joshane_kabir «دعای جوشن کبیر»: {'variant_below_threshold': 1}
+  - dua_hijab_ali «دعای حجاب امیرالمومنین (ع)»: {'variant_below_threshold': 1}
+  - dua_dafe_tab «دعای دفع تب»: {'variant_below_threshold': 1}
+  - dua_rizq «دعای رزق»: {'variant_below_threshold': 1}
+  - dua_panjshanbe «دعای روز پنجشنبه»: {'variant_below_threshold': 1}
+  - dua_yekshanbe «دعای روز یکشنبه»: {'variant_below_threshold': 1}
+  - dua_yekshanbe_amir «دعای روز یکشنبه امیرالمؤمنین (ع)»: {'variant_below_threshold': 1}
+  - dua_sayfi_saghir «دعای سیفی صغیر»: {'variant_below_threshold': 1}
+  - dua_ch_023 «دعای شب سی‌ام ماه رمضان»: {'not_in_erfan': 1}
+  - dua_laylat_al_qadr «دعای شب قدر»: {'variant_below_threshold': 1}
+  - dua_arafeh_hussain «دعای عرفه امام حسین (ع)»: {'variant_below_threshold': 1}
+  - dua_arafa_hussein «دعای عرفه امام حسین (ع)»: {'variant_below_threshold': 1}
+  - dua_ch_025 «دعای قنوت امام محمد جواد علیه السلام»: {'variant_below_threshold': 1}
+  - dua_yastashir «دعای یستشیر»: {'variant_below_threshold': 1}
+  - dua_salat_ghaniya «صلاة الغنیة»: {'variant_below_threshold': 1}
+  - salawat_jome «صلوات‌های مخصوص روز جمعه»: {'variant_below_threshold': 1}
+  - dua_awza_panjshanbe «عوذه روز پنجشنبه»: {'variant_below_threshold': 1}
+  - munajat_shabaniyeh «مناجات شعبانیه»: {'variant_below_threshold': 1}
+  - dua_munajat_shabaniya «مناجات شعبانیه»: {'variant_below_threshold': 1}
+  - munajat_shabaniyya «مناجات شعبانیه»: {'variant_below_threshold': 1}
+  - munajat_moridin «مناجات مریدین (ارادتمندان)»: {'variant_below_threshold': 1}
+
+### ziyarat.json
+
+- Arabic sections needing translation before: 294; erfan phrase pieces filled: 566; items changed: 54; items with a gap that are now complete: 18
+- Sources used (item×page): {'mafatih': 139, 'quran': 2}
+- Still untranslated sections: 66 ({'variant_below_threshold': 58, 'not_in_erfan': 8}); Arabic letters {'variant_below_threshold': 9719, 'not_in_erfan': 1509}
+- Items still partial (section counts by reason):
+  - ziyarat_kazemain «زیارت کاظمین (ع)»: {'variant_below_threshold': 4, 'not_in_erfan': 2}
+  - ziyarat_ch_001 «زیارت غدیریه»: {'variant_below_threshold': 5}
+  - ziyarat_amir «زیارت امیرالمؤمنین (ع)»: {'variant_below_threshold': 4}
+  - ziyarat_amir_mutlaqa «زیارات مطلقه امیرالمؤمنین (ع)»: {'variant_below_threshold': 3}
+  - ziyarat_hamza «زیارت حضرت حمزه»: {'variant_below_threshold': 3}
+  - ziyarat_wada_aemma «زیارت وداع ائمه»: {'variant_below_threshold': 3}
+  - ziyarat_rawda «اعمال روضه منوره»: {'variant_below_threshold': 2}
+  - ziyarat_masjid_sahla «اعمال مسجد سهله»: {'variant_below_threshold': 1, 'not_in_erfan': 1}
+  - ziyarat_masjid_kufa «اعمال مسجد کوفه»: {'variant_below_threshold': 2}
+  - ziyarat_hussein_mutlaqa «زیارات مطلقه امام حسین (ع)»: {'variant_below_threshold': 1, 'not_in_erfan': 1}
+  - ziyarat_hasan_hussein_doshanbe «زیارت امام حسن و حسین (ع) در روز دوشنبه»: {'variant_below_threshold': 2}
+  - ziyarat_hussein_doshanbe «زیارت امام حسین (ع) — دوشنبه»: {'variant_below_threshold': 1, 'not_in_erfan': 1}
+  - ziyarat_hussein_nisf_shaban «زیارت امام حسین (ع) — نیمه شعبان»: {'variant_below_threshold': 2}
+  - ziyarat_anbia «زیارت انبیا و امامزادگان»: {'variant_below_threshold': 2}
+  - ziyarat_jamie_kabira «زیارت جامعه کبیره»: {'variant_below_threshold': 2}
+  - ziyarat_rasul_baeed «زیارت رسول خدا (ص) از بعید»: {'variant_below_threshold': 2}
+  - ziyarat_qobur_momenin «زیارت قبور مؤمنان»: {'variant_below_threshold': 2}
+  - ziyarat_adab_sardab «آداب سرداب مطهر»: {'variant_below_threshold': 1}
+  - ziyarat_adab_safar «آداب سفر»: {'variant_below_threshold': 1}
+  - ziyarat_idhn_dukhul «اذن دخول حرم‌های شریفه»: {'variant_below_threshold': 1}
+  - ziyarat_arbaeen «زیارت اربعین»: {'variant_below_threshold': 1}
+  - ziyarat_hasan_doshanbe «زیارت امام حسن (ع) — دوشنبه»: {'not_in_erfan': 1}
+  - ziyarat_askari «زیارت امام حسن عسکری (ع)»: {'variant_below_threshold': 1}
+  - ziyarat_askari_panjshanbe «زیارت امام حسن عسکری (ع) — پنجشنبه»: {'variant_below_threshold': 1}
+  - ziyarat_hussein_arafa «زیارت امام حسین (ع) — روز عرفه»: {'variant_below_threshold': 1}
+  - ziyarat_hussein_nisf_rajab «زیارت امام حسین (ع) — نیمه رجب»: {'variant_below_threshold': 1}
+  - ziyarat_imam_reza «زیارت امام رضا (ع)»: {'variant_below_threshold': 1}
+  - ziyarat_ch_013 «زیارت پیامبر (ص)»: {'variant_below_threshold': 1}
+  - ziyarat_rasul «زیارت رسول خدا (ص)»: {'variant_below_threshold': 1}
+  - ziyarat_rasul_shanbe «زیارت رسول خدا (ص) — شنبه»: {'variant_below_threshold': 1}
+  - ziyarat_sayyid_muhammad «زیارت سید محمد فرزند امام هادی (ع)»: {'not_in_erfan': 1}
+  - ziyarat_shuhada_karbala «زیارت شهدای کربلا»: {'variant_below_threshold': 1}
+  - ziyarat_askariyain «زیارت عسکریین و سرداب سامرا»: {'variant_below_threshold': 1}
+  - ziyarat_ch_010 «زیارت‌نامهٔ امام حسن مجتبی⁽ع⁾»: {'not_in_erfan': 1}
+  - ziyarat_fazilat_amir «فضیلت زیارت امیرالمؤمنین (ع)»: {'variant_below_threshold': 1}
+  - ziyarat_fazilat_madina «فضیلت زیارت پیامبر و فاطمه و ائمه بقیع»: {'variant_below_threshold': 1}
+  - ziyarat_munajat_kufa «مناجات امیرالمؤمنین در مسجد کوفه»: {'variant_below_threshold': 1}
+
+### amals.json
+
+- Arabic sections needing translation before: 46; erfan phrase pieces filled: 98; items changed: 18; items with a gap that are now complete: 5
+- Sources used (item×page): {'mafatih': 21, 'quran': 1}
+- Still untranslated sections: 31 ({'variant_below_threshold': 28, 'not_in_erfan': 3}); Arabic letters {'variant_below_threshold': 5985, 'not_in_erfan': 420}
+- Items still partial (section counts by reason):
+  - amal_salat_kusuf «صلاة الکسوف (نماز آیات)»: {'not_in_erfan': 1, 'variant_below_threshold': 5}
+  - amal_077 «دعای ابوحمزه ثمالی»: {'variant_below_threshold': 4}
+  - mulhaq_khutba_fitr «خطبه روز عید فطر»: {'variant_below_threshold': 3}
+  - amal_qabl_al_nawm_sahifa «اعمال پیش از خواب (صحیفه)»: {'variant_below_threshold': 2}
+  - talqin_mayyit «تلقین میت»: {'variant_below_threshold': 2}
+  - namaz_ayat «نماز آیات (زلزله، کسوف و خسوف)»: {'not_in_erfan': 2}
+  - amal_217 «اعمال ماه جمادی‌الآخر و نماز چهار رکعتی آن»: {'variant_below_threshold': 1}
+  - mulhaq_hirz_sajjad «حرز امام زین العابدین (ع)»: {'variant_below_threshold': 1}
+  - amal_086 «دعای اللهم انی اسالک من فضلک»: {'variant_below_threshold': 1}
+  - amal_083 «دعای اللهم هذا شهر رمضان»: {'variant_below_threshold': 1}
+  - amal_090 «دعای هلال صحیفه مکرمه»: {'variant_below_threshold': 1}
+  - amal_201 «روز سوم صفر»: {'variant_below_threshold': 1}
+  - mulhaq_awdha_panjshanbe «عوذه روز پنجشنبه»: {'variant_below_threshold': 1}
+  - mulhaq_c644 «فصل دهم: ذکر سی دعای مختصر برای حوائج دنیا وآخرت»: {'variant_below_threshold': 1}
+  - amal_167 «فضیلت و اعمال شب عرفه»: {'variant_below_threshold': 1}
+  - amal_046 «فضیلت و اعمال شب نیمه شعبان»: {'variant_below_threshold': 1}
+  - amal_namaz_hussein «نماز امام حسین (ع)»: {'variant_below_threshold': 1}
+  - mulhaq_navishta_mayyit «نوشته‌ای که همراه میت می‌گذارند»: {'variant_below_threshold': 1}
+
+Reasons: variant_below_threshold = the Arabic exists in erfan but only as part of a longer erfan phrase (app abbreviates or splits the text so that no erfan translation fits it exactly), or it is mixed inside Persian instructions; assigning the longer translation would over-translate, so it was left. not_in_erfan = no erfan Mafatih/Sahifa/Quran text contains it (channel/other-book text inside an erfan-labelled item).
+
+
+### amals.json — condensed items (shared erfan pages split by content span) and erfan_id fixes
+
+- Summary: {'full_for_span': 372, 'rebuilt': 166, 'no erfan span found': 38, 'rebuild would drop app Arabic': 10, 'app Arabic not on erfan page': 5}
+- Rebuilt:
+  - amal_114 «احیای شب قدر» [span, recall 0.88]: rebuilt from erfan 129 segs 5-26 (853->2791 chars)
+  - adab_istiqa «آداب استخاره» [span_mapped, recall 0.8]: rebuilt from erfan 420 segs 0-2 (481->785 chars)
+  - dafn_mayyit «آداب دفن میت» [title, recall 0.94]: rebuilt from erfan 590 segs 0-10 (576->2084 chars)
+  - adab_safar_amal «آداب سفر» [title_dupfix, recall 0.28]: rebuilt from erfan 187 segs 0-28 (2888->6658 chars); erfan_id 189->187
+  - mulhaq_d646 «آداب عقیقه» [title, recall 0.82]: rebuilt from erfan 556 segs 0-18 (485->3895 chars)
+  - mulhaq_d660 «آداب مختصر وتلقین کلمات فرج به او» [span_mapped, recall 0.78]: rebuilt from erfan 581 segs 0-1 (106->482 chars)
+  - adab_masjid «آداب مسجد رفتن» [title, recall 0.8]: rebuilt from erfan 344 segs 0-3 (382->1006 chars)
+  - mulhaq_aqiqa «آداب و دعای عقیقه» [span, recall 0.82]: rebuilt from erfan 556 segs 0-17 (485->3735 chars)
+  - adab_dukhul_masjid «آداب ورود به مسجد» [span, recall 0.86]: rebuilt from erfan 344 segs 0-3 (770->1006 chars)
+  - adab_dukhul_manzil «آداب ورود و خروج خانه» [span, recall 0.95]: rebuilt from erfan 483 segs 0-12 (599->904 chars)
+  - adab_wudu «آداب وضو» [span, recall 0.92]: rebuilt from erfan 343 segs 0-22 (1296->1525 chars)
+  - adab_wudu_mulhaq «آداب وضو (ملحقات)» [span, recall 0.92]: rebuilt from erfan 343 segs 0-22 (1296->1525 chars)
+  - mulhaq_b555 «آداب وقت خواب و دعاهای آن» [span, recall 0.85]: rebuilt from erfan 482 segs 2-11 (460->1313 chars)
+  - dua_alam «ادعیه آلام و اسقام» [span, recall 0.81]: rebuilt from erfan 490 segs 1-8 (342->584 chars)
+  - amal_adeya_baad_salat_layl «ادعیه بعد از نماز شب (هدایت و روزی)» [span, recall 0.93]: rebuilt from erfan 386 segs 0-9 (1215->2717 chars)
+  - dua_shifa_marad «ادعیه شفا از بیماری» [span, recall 0.81]: rebuilt from erfan 490 segs 1-8 (342->584 chars)
+  - mulhaq_istiqa_jawahir «استخاره صاحب جواهر» [span, recall 1.0]: rebuilt from erfan 420 segs 1-5 (991->1182 chars)
+  - amal_008 «استغفار مخصوص ماه رجب» [title, recall 0.91]: rebuilt from erfan 797 segs 0-10 (601->798 chars)
+  - amal_ramadan_iftar «اعمال افطار» [span, recall 0.85]: rebuilt from erfan 832 segs 1-6 (268->519 chars)
+  - amal_um_dawood «اعمال أم داود (نیمه رجب)» [span_mapped, recall 0.76]: rebuilt from erfan 809 segs 3-13 (360->1404 chars)
+  - amal_157 «اعمال روز آخر ذی‌القعده» [title_dupfix, recall 0.06]: rebuilt from erfan 651 segs 0-2 (1141->972 chars); erfan_id 648->651
+  - amal_163 «اعمال روز اول ذی‌الحجه» [title, recall 0.94]: rebuilt from erfan 157 segs 0-12 (670->1127 chars)
+  - amal_096 «اعمال روز اول رمضان» [title_dupfix, recall 0.28]: rebuilt from erfan 125 segs 0-29 (244->5854 chars); erfan_id 147->125
+  - amal_021 «اعمال روز اول ماه رجب» [span, recall 0.88]: rebuilt from erfan 88 segs 0-13 (1190->1507 chars)
+  - amal_196 «اعمال روز عاشورا» [title, recall 1.0]: rebuilt from erfan 903 segs 0-40 (1570->10440 chars); erfan_id 169->903
+  - amal_arafah «اعمال روز عرفه (۹ ذی‌الحجه)» [span, recall 0.99]: rebuilt from erfan 159 segs 6-61 (1828->6565 chars)
+  - amal_145 «اعمال روز عید فطر» [title, recall 1.0]: rebuilt from erfan 150 segs 0-40 (845->4863 chars)
+  - amal_174 «اعمال روز عید قربان» [title, recall 0.95]: rebuilt from erfan 161 segs 0-14 (968->1314 chars)
+  - amal_mubahila «اعمال روز مباهله (۲۴ ذی‌الحجه)» [span, recall 0.98]: rebuilt from erfan 165 segs 0-11 (1259->1883 chars)
+  - amal_026 «اعمال روز نیمه رجب» [title, recall 0.79]: rebuilt from erfan 809 segs 0-13 (360->1475 chars)
+  - amal_053 «اعمال روز نیمه شعبان» [title_dupfix, recall 0.03]: rebuilt from erfan 106 segs 0-2 (3265->381 chars); erfan_id 105->106
+  - amal_ramadan_sahar «اعمال سحر رمضان» [span, recall 0.8]: rebuilt from erfan 114 segs 4-15 (732->1195 chars)
+  - amal_073 «اعمال سحرهای ماه رمضان» [title, recall 0.81]: rebuilt from erfan 114 segs 0-20 (732->2755 chars)
+  - amal_rajab_shab1 «اعمال شب اول رجب» [title, recall 0.91]: rebuilt from erfan 88 segs 0-29 (966->4795 chars)
+  - amal_ramadan_shab1 «اعمال شب اول رمضان» [span_mapped, recall 0.78]: rebuilt from erfan 147 segs 0-2 (244->454 chars)
+  - amal_020 «اعمال شب اول ماه رجب» [title, recall 0.91]: rebuilt from erfan 88 segs 0-29 (966->4795 chars)
+  - amal_188 «اعمال شب اول محرم» [title, recall 0.84]: rebuilt from erfan 899 segs 0-8 (339->589 chars)
+  - amal_088 «اعمال شب اول و رؤیت هلال رمضان» [span, recall 0.96]: rebuilt from erfan 122 segs 5-11 (84->1332 chars); erfan_id 842->122
+  - amal_045 «اعمال شب سیزدهم ماه شعبان» [title_dupfix, recall 0.36]: rebuilt from erfan 816 segs 0-0 (374->165 chars); erfan_id 126->816
+  - amal_140 «اعمال شب عید فطر» [title, recall 0.96]: rebuilt from erfan 148 segs 0-40 (986->6228 chars)
+  - amal_108 «اعمال شب هفدهم رمضان» [title, recall 0.43]: rebuilt from erfan 128 segs 0-13 (150->2343 chars)
+  - amal_ghadir «اعمال عید غدیر (۱۸ ذی‌الحجه)» [span, recall 0.85]: rebuilt from erfan 162 segs 3-40 (282->9832 chars)
+  - amal_eid_fitr «اعمال عید فطر» [span, recall 1.0]: rebuilt from erfan 150 segs 0-15 (845->1405 chars)
+  - amal_eid_adha «اعمال عید قربان (۱۰ ذی‌الحجه)» [span, recall 0.82]: rebuilt from erfan 161 segs 3-13 (592->1078 chars)
+  - amal_rajab_laylat_raghaib «اعمال لیلة الرغائب» [span, recall 0.97]: rebuilt from erfan 87 segs 0-5 (661->1333 chars)
+  - amal_017 «اعمال لیله الرغائب» [span, recall 0.97]: rebuilt from erfan 87 segs 0-5 (661->1333 chars)
+  - amal_between_tulu «اعمال ما بین‌الطلوعین» [span, recall 0.87]: rebuilt from erfan 340 segs 4-6 (229->460 chars)
+  - adab_bayn_tuluayn «اعمال ما بین‌الطلوعین (ملحقات)» [span_mapped, recall 0.71]: rebuilt from erfan 340 segs 4-8 (128->698 chars)
+  - mulhaq_bayn_ghurub_nawm «اعمال مابین غروب تا خواب» [span, recall 0.89]: rebuilt from erfan 10 segs 3-16 (423->1618 chars); erfan_id 389->10
+  - amal_jamadi2 «اعمال ماه جمادی‌الآخر» [span_mapped, recall 0.78]: rebuilt from erfan 180 segs 1-17 (373->1994 chars)
+  - amal_shawal «اعمال ماه شوال» [span_mapped, recall 0.71]: rebuilt from erfan 148 segs 1-20 (453->1436 chars)
+  - amal_225 «اعمال ماه‌های رومی» [title, recall 0.99]: rebuilt from erfan 185 segs 0-15 (654->5793 chars); erfan_id 917->185
+  - amal_002 «اعمال مشترک ماه رجب» [title, recall 0.83]: rebuilt from erfan 83 segs 0-87 (1892->14750 chars)
+  - amal_057 «اعمال مشترک ماه رمضان» [span, recall 0.85]: rebuilt from erfan 120 segs 4-23 (1630->1952 chars)
+  - amal_034 «اعمال مشترک ماه شعبان» [title, recall 0.95]: rebuilt from erfan 99 segs 0-44 (1140->10302 chars)
+  - amal_rajab_mushtarak «اعمال مشترکه ماه رجب» [span, recall 0.81]: rebuilt from erfan 83 segs 2-17 (1892->3521 chars)
+  - amal_ramadan_mushtarak «اعمال مشترکه ماه رمضان» [span, recall 0.85]: rebuilt from erfan 120 segs 4-23 (1630->1952 chars)
+  - amal_shaban_mushtarak «اعمال مشترکه ماه شعبان» [span, recall 0.92]: rebuilt from erfan 99 segs 3-18 (1140->1832 chars)
+  - amal_mawlid_nabi «اعمال میلاد پیامبر (ص)» [span, recall 0.87]: rebuilt from erfan 178 segs 2-12 (446->904 chars)
+  - amal_rajab_nisf «اعمال نیمه رجب» [span_mapped, recall 0.76]: rebuilt from erfan 809 segs 3-13 (360->1404 chars)
+  - amal_shaban_nisf «اعمال نیمه شعبان» [span, recall 0.87]: rebuilt from erfan 105 segs 1-21 (3265->3901 chars)
+  - amal_082 «اعمال و دعاهای مشترک روزهای رمضان» [title, recall 0.83]: rebuilt from erfan 120 segs 0-23 (1179->2067 chars)
+  - amal_220 «اعمال هر ماه نو و نماز اول ماه» [title, recall 0.83]: rebuilt from erfan 183 segs 0-12 (399->1803 chars); erfan_id 912->183
+  - mulhaq_c572 «ایضا برای رفع مرض» [span, recall 0.89]: rebuilt from erfan 449 segs 19-31 (477->1707 chars)
+  - mulhaq_b601 «ایضاً نماز حاجت به سندهای معتبر» [span, recall 0.93]: rebuilt from erfan 436 segs 0-3 (641->1453 chars)
+  - mulhaq_c578 «برای درد دهان» [span, recall 0.81]: rebuilt from erfan 490 segs 1-8 (342->584 chars)
+  - mulhaq_c610 «برای دفع شیطان و جادوگران و جنیان» [span, recall 0.86]: rebuilt from erfan 474 segs 0-1 (209->777 chars)
+  - amal_051 «بهترین دعا برای شب نیمه شعبان» [title_dupfix, recall 0.19]: rebuilt from erfan 821 segs 0-9 (398->3483 chars); erfan_id 818->821
+  - amal_035 «بهترین دعا و ذکر ماه شعبان» [title, recall 0.98]: rebuilt from erfan 811 segs 0-7 (405->1116 chars)
+  - amal_048 «بهترین عمل در شب نیمه شعبان» [title, recall 0.98]: rebuilt from erfan 818 segs 0-4 (398->587 chars)
+  - amal_taqibat_moshtarak «تعقیبات مشترک نمازها (کامل)» [span, recall 0.88]: rebuilt from erfan 2 segs 0-11 (2593->3381 chars); erfan_id 348->2
+  - mulhaq_b511 «تعقیبات مشترکه» [span, recall 0.89]: rebuilt from erfan 349 segs 0-8 (554->1958 chars)
+  - mulhaq_taawidh_head «تعویذ درد سر و درد گوش» [span, recall 0.81]: rebuilt from erfan 490 segs 1-8 (342->584 chars)
+  - mulhaq_d648 «تفال به قرآن مجید و استخاره به آن» [title, recall 0.89]: rebuilt from erfan 558 segs 0-2 (322->476 chars)
+  - amal_067 «ثواب افطاری دادن» [title_dupfix, recall 0.11]: rebuilt from erfan 833 segs 0-2 (268->614 chars); erfan_id 832->833
+  - amal_009 «ثواب ذکر لا اله الا الله در ماه رجب» [span, recall 0.97]: rebuilt from erfan 83 segs 48-87 (316->4162 chars); erfan_id 798->83
+  - amal_075 «ثواب سوره قدر در سحر و افطار» [span, recall 0.85]: rebuilt from erfan 832 segs 1-6 (268->519 chars)
+  - mulhaq_d642 «جهت خواب دیدن پیغمبر یا امامان (عَلَيهِم السَّلَامُ) یا والدین یا یکی از اموات» [span, recall 0.87]: rebuilt from erfan 545 segs 0-3 (674->1220 chars)
+  - mulhaq_d630 «حجاب امام جواد (عَلَيهِ السَّلَامُ)» [title, recall 0.64]: rebuilt from erfan 527 segs 0-0 (259->475 chars)
+  - mulhaq_c666 «حرز امام حسن عسگری (عَلَيهِ السَّلَامُ)» [span_mapped, recall 0.74]: rebuilt from erfan 507 segs 0-0 (139->197 chars)
+  - mulhaq_hirz_reza «حرز امام رضا (ع)» [span_mapped, recall 0.71]: rebuilt from erfan 503 segs 3-3 (69->819 chars)
+  - mulhaq_c664 «حرز امام رضا (عَلَيهِ السَّلَامُ) و حکایت عجایب آن» [span, recall 0.83]: rebuilt from erfan 503 segs 2-4 (459->1106 chars)
+  - mulhaq_hirz_kazem «حرز امام موسی کاظم (ع)» [title, recall 0.72]: rebuilt from erfan 502 segs 0-5 (126->1514 chars)
+  - mulhaq_c660 «حرز امام موسی کاظم (عَلَيهِ السَّلَامُ)» [title, recall 0.87]: rebuilt from erfan 502 segs 0-5 (498->1514 chars)
+  - mulhaq_hirz_fatima «حرز حضرت فاطمه (س)» [span_mapped, recall 0.76]: rebuilt from erfan 499 segs 0-0 (124->191 chars)
+  - mulhaq_c656 «حرز حضرت فاطمه (عَلَيهَا السَّلَامُ)» [span_mapped, recall 0.76]: rebuilt from erfan 499 segs 0-0 (124->191 chars)
+  - mulhaq_c668 «حرز حضرت مولانا القائم (عَلَيهِ السَّلَامُ)» [span_mapped, recall 0.73]: rebuilt from erfan 508 segs 0-0 (161->259 chars)
+  - mulhaq_hirz_shuroor «حرز حفظ از جمیع شرور و شیاطین» [span_mapped, recall 0.8]: rebuilt from erfan 500 segs 0-0 (108->556 chars)
+  - mulhaq_ch_hirz_jin «حرز حفظ از شر جنیان» [span, recall 0.84]: rebuilt from erfan 500 segs 0-0 (207->556 chars)
+  - hirz_safar «حرز سفر» [span, recall 0.85]: rebuilt from erfan 189 segs 2-24 (473->2888 chars)
+  - mulhaq_b545 «در فضیلت و کیفیت سجده شکر» [span, recall 0.9]: rebuilt from erfan 368 segs 14-29 (532->2621 chars); erfan_id 370->368
+  - amal_089 «دعاهای دیدن هلال رمضان» [span, recall 0.96]: rebuilt from erfan 122 segs 5-11 (84->1332 chars); erfan_id 842->122
+  - mulhaq_b549 «دعاهای سجده شکر» [title, recall 0.91]: rebuilt from erfan 370 segs 0-41 (825->4906 chars)
+  - amal_ch_277 «دعای استهلال ماه صفر» [span, recall 0.96]: rebuilt from erfan 122 segs 5-11 (84->1332 chars); erfan_id 842->122
+  - amal_172 «دعای امام حسین(ع) در روز عرفه» [span, recall 0.99]: rebuilt from erfan 159 segs 6-61 (1828->6565 chars)
+  - amal_100 «دعای امان از فتنه و گمراهی» [span_mapped, recall 0.72]: rebuilt from erfan 510 segs 0-0 (239->354 chars)
+  - amal_015 «دعای آمرزش گناهان در ماه رجب» [span, recall 0.92]: rebuilt from erfan 83 segs 34-64 (620->3491 chars); erfan_id 797->83
+  - amal_ch_282 «دعای پیش از افطار» [span, recall 0.85]: rebuilt from erfan 832 segs 1-6 (268->519 chars)
+  - dua_takhir_ajal «دعای تأخیر اجل» [span, recall 0.85]: rebuilt from erfan 360 segs 0-1 (545->750 chars)
+  - mulhaq_dua_tamjid «دعای تمجید حق تعالی» [span, recall 0.91]: rebuilt from erfan 680 segs 0-26 (637->4609 chars); erfan_id 405->680
+  - dua_tamjid «دعای تمجید روزانه» [span, recall 0.91]: rebuilt from erfan 405 segs 0-2 (492->925 chars)
+  - amal_142 «دعای حاجت شب عید فطر» [span, recall 0.95]: rebuilt from erfan 148 segs 2-16 (986->1293 chars)
+  - mulhaq_c672 «دعای حضرت رسول (ص) برای امان از جن و انس» [span_mapped, recall 0.74]: rebuilt from erfan 510 segs 0-0 (142->354 chars)
+  - mulhaq_c676 «دعای حضرت رسول (صَلَّى اللّه عَلَيْهِ وَ آلِهِ وَسَلَّمَ)» [span_mapped, recall 0.71]: rebuilt from erfan 510 segs 0-0 (136->354 chars)
+  - amal_137 «دعای ختم قرآن» [title_dupfix, recall 0.06]: rebuilt from erfan 872 segs 0-3 (429->655 chars); erfan_id 124->872
+  - dua_rizq_mulhaq «دعای رزق (ملحقات)» [span_mapped, recall 0.77]: rebuilt from erfan 485 segs 3-16 (176->2426 chars)
+  - amal_136 «دعای روز سی‌ام رمضان» [title_dupfix, recall 0.04]: rebuilt from erfan 145 segs 0-4 (29->819 chars); erfan_id 144->145
+  - mulhaq_dua_ghaybat «دعای زمان غیبت» [span_mapped, recall 0.71]: rebuilt from erfan 569 segs 0-1 (305->398 chars)
+  - mulhaq_b577 «دعای ساعت ششم» [span_mapped, recall 0.78]: rebuilt from erfan 392 segs 6-18 (267->3007 chars)
+  - amal_128 «دعای شب بیست و پنجم رمضان» [title, recall 0.59]: rebuilt from erfan 138 segs 0-0 (85->808 chars)
+  - amal_126 «دعای شب بیست و سوم رمضان» [title_dupfix, recall 0.08]: rebuilt from erfan 136 segs 0-0 (802->863 chars); erfan_id 135->136
+  - amal_135 «دعای شب سی‌ام رمضان» [title, recall 0.58]: rebuilt from erfan 144 segs 0-0 (29->882 chars)
+  - amal_030 «دعای شب مبعث» [title_dupfix, recall 0.23]: rebuilt from erfan 96 segs 0-19 (5286->3845 chars); erfan_id 97->96
+  - mulhaq_b531 «دعای طول عمر» [title, recall 0.8]: rebuilt from erfan 360 segs 0-2 (239->983 chars)
+  - amal_184 «دعای مباهله» [title, recall 0.4]: rebuilt from erfan 897 segs 0-16 (1259->6811 chars); erfan_id 165->897
+  - amal_050 «ذکر برآورده شدن حاجات و بخشش گناهان در شب نیمه شعبان» [title_dupfix, recall 0.06]: rebuilt from erfan 820 segs 0-0 (398->198 chars); erfan_id 818->820
+  - amal_162 «ذکر لا اله الا الله دهه اول ذی‌الحجه» [span, recall 0.97]: rebuilt from erfan 83 segs 48-87 (316->4162 chars); erfan_id 798->83
+  - amal_037 «ذکر ماه شعبان» [span, recall 0.94]: rebuilt from erfan 811 segs 1-7 (738->1073 chars)
+  - mulhaq_c662 «رقعة الجیب» [span, recall 0.89]: rebuilt from erfan 503 segs 0-3 (728->1432 chars)
+  - amal_204 «روز بیست و هشتم صفر» [title, recall 0.55]: rebuilt from erfan 175 segs 0-16 (237->1662 chars)
+  - amal_152 «روز یازدهم ذی‌القعده» [title_dupfix, recall 0.01]: rebuilt from erfan 649 segs 0-0 (1141->74 chars); erfan_id 648->649
+  - amal_171 «زیارت امام حسین(ع) در روز عرفه» [title, recall 0.43]: rebuilt from erfan 271 segs 0-24 (1828->9294 chars); erfan_id 159->271
+  - amal_049 «زیارت امام زمان در شب نیمه شعبان» [title_dupfix, recall 0.19]: rebuilt from erfan 819 segs 0-2 (398->1403 chars); erfan_id 818->819
+  - amal_122 «سوره عنکبوت و روم در شب بیست و سوم» [span, recall 0.89]: rebuilt from erfan 135 segs 2-26 (802->2776 chars)
+  - mulhaq_three_sleep «سه مطلب پرفایده برای وقت خواب» [span, recall 0.87]: rebuilt from erfan 482 segs 2-11 (656->1313 chars)
+  - amal_212 «شب هفدهم ربیع‌الاول» [title_dupfix, recall 0.05]: rebuilt from erfan 177 segs 0-0 (867->119 chars); erfan_id 178->177
+  - amal_124 «صد رکعت نماز شب بیست و سوم» [span, recall 0.89]: rebuilt from erfan 135 segs 2-26 (802->2776 chars)
+  - amal_170 «صلوات روز عرفه» [span, recall 0.99]: rebuilt from erfan 159 segs 6-61 (1828->6565 chars)
+  - mulhaq_c618 «عوذات عقرب و مار» [span, recall 0.87]: rebuilt from erfan 480 segs 1-6 (479->622 chars)
+  - dua_sahm «عوذه درد و سختی» [span, recall 0.81]: rebuilt from erfan 490 segs 1-8 (342->584 chars)
+  - mulhaq_awdha_yekshanbe «عوذه روز یکشنبه» [span_mapped, recall 0.7]: rebuilt from erfan 12 segs 0-0 (215->691 chars)
+  - mulhaq_b557 «عوذه عقرب» [span, recall 0.89]: rebuilt from erfan 480 segs 0-6 (582->773 chars)
+  - awdha_general «عوذه‌های عمومی» [span_mapped, recall 0.8]: rebuilt from erfan 500 segs 0-0 (108->556 chars)
+  - amal_097 «غسل روز اول رمضان» [span_mapped, recall 0.78]: rebuilt from erfan 147 segs 0-2 (244->454 chars)
+  - mulhaq_c620 «فصل اول:ادعیه صبح و شام» [span, recall 0.85]: rebuilt from erfan 42 segs 2-29 (284->6346 chars); erfan_id 389->42
+  - mulhaq_b503 «فصل اول: اعمال مابین الطلوعین» [span, recall 0.95]: rebuilt from erfan 340 segs 0-8 (855->1607 chars)
+  - mulhaq_c628 «فصل پنجم: دعاهای وارده برای رزق و روزی» [span, recall 0.84]: rebuilt from erfan 485 segs 2-13 (717->1521 chars)
+  - mulhaq_c622 «فصل دوم :بعضی از دعاهای وقت خوابیدن و بیدار شدن» [span_mapped, recall 0.78]: rebuilt from erfan 482 segs 3-17 (441->1819 chars)
+  - mulhaq_c624 «فصل سوم :دعاهای وقت بیرون آمدن از منزل» [span, recall 0.93]: rebuilt from erfan 483 segs 2-12 (420->818 chars)
+  - mulhaq_c630 «فصل ششم: ذکر دو دعا برای ادای رزق» [span_mapped, recall 0.7]: rebuilt from erfan 485 segs 3-16 (108->2426 chars)
+  - mulhaq_c638 «فصل هشتم : دعاهای وارده برای رفع دردها وبیماری ها» [span, recall 0.81]: rebuilt from erfan 490 segs 1-8 (342->584 chars)
+  - mulhaq_b509 «فضیلت تعقیب» [span, recall 0.85]: rebuilt from erfan 349 segs 17-38 (454->3415 chars)
+  - amal_153 «فضیلت شب نیمه ذی‌القعده» [title_dupfix, recall 0.07]: rebuilt from erfan 650 segs 0-1 (1141->434 chars); erfan_id 648->650
+  - amal_169 «فضیلت و اعمال روز عرفه» [title, recall 1.0]: rebuilt from erfan 159 segs 0-68 (1828->8370 chars)
+  - amal_178 «فضیلت و اعمال روز عید غدیر» [title, recall 0.98]: rebuilt from erfan 162 segs 0-58 (879->13668 chars)
+  - amal_183 «فضیلت و اعمال روز مباهله» [title, recall 0.98]: rebuilt from erfan 165 segs 0-29 (1259->8232 chars)
+  - amal_046 «فضیلت و اعمال شب نیمه شعبان» [title, recall 0.98]: rebuilt from erfan 105 segs 0-65 (398->12918 chars); erfan_id 818->105
+  - amal_187 «محرم؛ ماه حزن اهل بیت(ع)» [title_dupfix, recall 0.27]: rebuilt from erfan 898 segs 0-1 (228->311 chars); erfan_id 899->898
+  - amal_079 «مختصرترین دعای سحر» [title, recall 0.79]: rebuilt from erfan 118 segs 0-1 (618->811 chars)
+  - mulhaq_d626 «مناجات شکر خدا» [title, recall 0.56]: rebuilt from erfan 523 segs 0-0 (241->910 chars)
+  - mulhaq_namaz_istiqa «نماز استخاره ذات الرقاع» [title, recall 0.92]: rebuilt from erfan 419 segs 0-8 (734->881 chars)
+  - mulhaq_c550 «نماز استغاثه» [title, recall 0.96]: rebuilt from erfan 438 segs 0-15 (813->2603 chars)
+  - amal_namaz_kazim «نماز امام کاظم (ع)» [span, recall 0.9]: rebuilt from erfan 322 segs 9-27 (562->5457 chars); erfan_id 671->322
+  - mulhaq_namaz_hajat «نماز حاجت (ملحقات)» [span, recall 0.93]: rebuilt from erfan 436 segs 0-3 (646->1453 chars)
+  - amal_143 «نماز حاجت و آمرزش گناهان شب عید فطر» [span, recall 0.95]: rebuilt from erfan 148 segs 2-16 (986->1293 chars)
+  - amal_ch_292 «نماز روایت شده از امام موسی کاظم(ع)» [span, recall 0.9]: rebuilt from erfan 322 segs 9-27 (562->5457 chars); erfan_id 671->322
+  - amal_099 «نماز روز اول رمضان» [span_mapped, recall 0.78]: rebuilt from erfan 147 segs 0-2 (244->454 chars)
+  - amal_180 «نماز روز عید غدیر» [title, recall 0.7]: rebuilt from erfan 163 segs 0-10 (360->5422 chars); erfan_id 162->163
+  - amal_022 «نماز سلمان در روز اول ماه رجب» [span, recall 0.92]: rebuilt from erfan 90 segs 0-10 (908->1284 chars)
+  - namaz_salman_rajab «نماز سلمان در ماه رجب» [span, recall 0.92]: rebuilt from erfan 90 segs 0-10 (908->1284 chars)
+  - amal_144 «نماز شب عید فطر» [span, recall 0.95]: rebuilt from erfan 148 segs 2-16 (986->1293 chars)
+  - mulhaq_namaz_hadye «نماز هدیه معصومین (ع)» [title, recall 0.91]: rebuilt from erfan 412 segs 0-3 (481->1226 chars)
+  - mulhaq_b591 «نماز هدیه معصومین (عَلَيهِمَا السَّلَامُ)» [title, recall 0.92]: rebuilt from erfan 412 segs 0-3 (569->1226 chars)
+  - amal_052 «نمازهای شب نیمه شعبان» [title_dupfix, recall 0.08]: rebuilt from erfan 823 segs 0-2 (398->955 chars); erfan_id 818->823
+  - amal_138 «نمازهای شب‌های رمضان» [span_mapped, recall 0.76]: rebuilt from erfan 146 segs 15-47 (1180->1685 chars)
+  - amal_nawafil_salat_layl «نوافل و صلاة اللیل (نماز شب)» [span, recall 0.93]: rebuilt from erfan 386 segs 0-9 (1215->2717 chars)
+- erfan_id corrected without rebuild:
+  - ruqya_hajat «رقعه برای حاجت»: already full for its span; erfan_id 692->337
+  - mulhaq_b529 «فضیلت سوره تَوحید بعد از هر نماز»: already full for its span; erfan_id 536->358
+  - amal_134 «نماز شب آخر رمضان»: already full for its span; erfan_id 386->146
+  - amal_ch_334 «نماز شب اول جمادی‌الثانی»: already full for its span; erfan_id 386->912
+  - amal_105 «نماز شب نیمه رمضان»: already full for its span; erfan_id 386->146
+- title_dupfix = the item carried a copy of another item's content (same text under different titles); it was replaced by the erfan page whose title is the item's title (the copied text remains in the sibling item).
+- Not rebuilt:
+  - adab_taam «آداب غذا خوردن»: no erfan span found (best recall 0.38)
+  - adab_libas «آداب لباس پوشیدن»: no erfan span found (best recall 0.48)
+  - dua_saa_at_yawm «ادعیه ساعات روز»: no erfan span found (best recall 0.62)
+  - mulhaq_adhkar_sobh_sham «اذکار و دعاهای هر صبح و شام»: rebuild would drop app Arabic (best recall 0.86)
+  - mulhaq_d668 «اسناد حدیث کساء»: no erfan span found (best recall 0.62)
+  - amal_awwal_shahr «اعمال اول هر ماه»: no erfan span found (best recall 0.39)
+  - amal_fatimiyya «اعمال ایام فاطمیه»: no erfan span found (best recall 0.39)
+  - amal_qabl_al_nawm_sahifa «اعمال پیش از خواب (صحیفه)»: no erfan span found (best recall 0.35)
+  - amal_044 «اعمال روز سوم ماه شعبان»: app Arabic not on erfan page (best recall 0.9)
+  - amal_029 «اعمال شب مبعث»: no erfan span found (best recall 0.65)
+  - amal_149 «اعمال ماه ذی‌القعده»: rebuild would drop app Arabic (best recall 0.96)
+  - amal_muharram «اعمال ماه محرم»: no erfan span found (best recall 0.6)
+  - amal_109 «اعمال مشترک شب‌های قدر»: rebuild would drop app Arabic (best recall 0.92)
+  - amal_laylat_nisf_month «اعمال نیمه هر ماه»: no erfan span found (best recall 0.69)
+  - amal_058 «اعمال هر شب و روز ماه رمضان»: no erfan span found (best recall 0.53)
+  - mulhaq_d640 «ایضاً خواص سور و آیات»: no erfan span found (best recall 0.71)
+  - mulhaq_safe_thief «ایمنی از دزد»: no erfan span found (best recall 0.62)
+  - mulhaq_safe_morning «ایمنی از سوختن و هر بدی در صبح و شام»: no erfan span found (best recall 0.64)
+  - mulhaq_dream_prophet «برای خواب دیدن پیامبر یا امامان»: no erfan span found (best recall 0.58)
+  - mulhaq_dream_matlab «برای خواب دیدن مطلب خود»: no erfan span found (best recall 0.54)
+  - mulhaq_c608 «برای خون دماغ»: no erfan span found (best recall 0.6)
+  - mulhaq_d638 «برای رام شدن اسب سرکش»: no erfan span found (best recall 0.5)
+  - mulhaq_c590 «برای سهولت زایمان»: no erfan span found (best recall 0.57)
+  - mulhaq_namaz_layl «برخاستن از خواب و نماز شب (ملحقات)»: no erfan span found (best recall 0.64)
+  - mulhaq_b513 «تسبیح حضرت زهرا (عَلَيهَا السَّلَامُ)»: rebuild would drop app Arabic (best recall 0.96)
+  - mulhaq_b533 «تعقیبات مختصه نماز صبح»: rebuild would drop app Arabic (best recall 0.88)
+  - mulhaq_d670 «حدیث کساء و آثار شگفت»: no erfan span found (best recall 0.62)
+  - mulhaq_hirz_sajjad «حرز امام زین العابدین (ع)»: app Arabic not on erfan page (best recall 0.77)
+  - mulhaq_d644 «دستورالعمل حضرت عیسی (عَلَيهِ السَّلَامُ) برای رفع زردی صورت و ورم آن»: no erfan span found (best recall 0.55)
+  - mulhaq_saat_day «دعاهای ساعات روز»: no erfan span found (best recall 0.74)
+  - amal_139 «دعاهای مختصر روزهای ماه رمضان»: no erfan span found (best recall 0.68)
+  - mulhaq_c634 «دعای امان از شر جن وانس»: no erfan span found (best recall 0.74)
+  - mulhaq_b539 «دعای جامع دنیا و آخرت»: rebuild would drop app Arabic (best recall 0.45)
+  - mulhaq_d650 «دعای رویت جهود و ترسا و گبر»: no erfan span found (best recall 0.48)
+  - dua_hayat_qalb «دعای زنده شدن دل»: no erfan span found (best recall 0.78)
+  - amal_078 «دعای سحر دیگر»: no erfan span found (best recall 0.77)
+  - mulhaq_c650 «دعای سریع الاجابه»: no erfan span found (best recall 0.66)
+  - mulhaq_b599 «دو نماز دیگر»: no erfan span found (best recall 0.61)
+  - amal_154 «زیارت امام رضا(ع) در بیست و سوم ذی‌القعده»: rebuild would drop app Arabic (best recall 1.0)
+  - mulhaq_b597 «ساعات استخاره»: rebuild would drop app Arabic (best recall 0.91)
+  - amal_salat_kusuf «صلاة الکسوف (نماز آیات)»: no erfan span found (best recall 0.41)
+  - mulhaq_b553 «فصل سوم: اعمال مابین غروب آفتاب تا وقت خواب»: rebuild would drop app Arabic (best recall 0.87)
+  - amal_159 «فضیلت و اعمال دهه اول ذی‌الحجه»: app Arabic not on erfan page (best recall 0.43)
+  - mulhaq_d666 «متن و ترجمه»: no erfan span found (best recall 0.5)
+  - mulhaq_b497 «مطلب چهارم: دعایی که بعد از زیارت هر امام خوانده می شود (دعای عالیه المضامین)»: no erfan span found (best recall 0.7)
+  - mulhaq_b495 «مطلب سوم :زیارت جامعه ائمه (عَلَيهِمَا السَّلَامُ)»: no erfan span found (best recall 0.5)
+  - mulhaq_b593 «معنی استخاره و کیفیت آن»: rebuild would drop app Arabic (best recall 0.76)
+  - mulhaq_d624 «مناجات کشف ظلم»: no erfan span found (best recall 0.59)
+  - amal_namaz_hussein «نماز امام حسین (ع)»: no erfan span found (best recall 0.62)
+  - namaz_ayat «نماز آیات (زلزله، کسوف و خسوف)»: no erfan span found (best recall 0.29)
+  - mulhaq_namaz_gorosne «نماز گرسنه»: app Arabic not on erfan page (best recall 1.0)
+  - namaz_mayyit_full «نماز میت (کامل)»: app Arabic not on erfan page (best recall 0.98)
+  - nawafil_mulhaq «نوافل در باقیات الصالحات»: no erfan span found (best recall 0.6)
+
+### Pass 2 verification
+- duas: 105 items changed, 0 non-erfan items changed, no Arabic lost; untranslated Arabic letters in erfan items 283,041 → 38,400 (of 496,508).
+- ziyarat: 54 items changed, 0 non-erfan items changed, no Arabic lost; untranslated Arabic letters 79,395 → 11,228 (of 163,928).
+- amals: 189 items changed, 0 non-erfan items changed; Arabic replaced only in the 14 title_dupfix items (copied wrong content swapped for the item's own erfan page); untranslated Arabic letters 15,040 → 6,405 (of 196,596).
+- JSON validated; Persian alphabetical sort re-applied (psort).
