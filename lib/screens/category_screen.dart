@@ -65,7 +65,9 @@ class _CategoryScreenState extends State<CategoryScreen> {
       return _buildDuasScreen();
     }
 
-    if (widget.category.id == 'amal') {
+    // دسته «احادیث و توصیه‌ها» از همان ساختار اعمال استفاده می‌کند
+    // (زیردسته‌ها از روی داده ساخته می‌شوند).
+    if (widget.category.id == 'amal' || widget.category.id == 'maaref') {
       return _buildAmalScreen();
     }
 
