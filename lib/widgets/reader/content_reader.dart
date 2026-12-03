@@ -341,7 +341,7 @@ class _ContentReaderState extends State<ContentReader> {
             return Container(
               height: bottomHeight,
               alignment: Alignment.centerRight,
-              color: palette.gold.withValues(alpha: 0.18),
+              color: palette.headerGold.withValues(alpha: 0.18),
               child: FractionallySizedBox(
                 widthFactor: value,
                 heightFactor: 1,
@@ -349,8 +349,8 @@ class _ContentReaderState extends State<ContentReader> {
                   decoration: BoxDecoration(
                     gradient: LinearGradient(
                       colors: [
-                        palette.gold.withValues(alpha: 0.75),
-                        palette.gold,
+                        palette.headerGold.withValues(alpha: 0.75),
+                        palette.headerGold,
                       ],
                     ),
                   ),
@@ -403,7 +403,10 @@ class _ContentReaderState extends State<ContentReader> {
             fontFamily: uiFont,
             fontSize: _fontSize * 0.64,
           )
-        : _buildDuaSection(section, index, palette, uiFont, arabicFont);
+        : _wrapPage(
+            _buildDuaSection(section, index, palette, uiFont, arabicFont),
+            palette,
+          );
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -415,6 +418,37 @@ class _ContentReaderState extends State<ContentReader> {
           child: body,
         ),
       ],
+    );
+  }
+
+  /// در حالت‌های روشن و کرم، هر بخش روی یک «برگه» با حاشیهٔ طلایی نازک
+  /// قرار می‌گیرد. در حالت شب (card == null) بدون تغییر برمی‌گردد.
+  Widget _wrapPage(Widget child, ReaderPalette palette) {
+    final card = palette.card;
+    if (card == null) return child;
+    return Container(
+      padding: const EdgeInsets.fromLTRB(18, 18, 18, 20),
+      decoration: BoxDecoration(
+        color: card,
+        borderRadius: BorderRadius.circular(22),
+        border: Border.all(
+          color: palette.cardBorder ?? palette.gold.withValues(alpha: 0.2),
+        ),
+        boxShadow: [
+          BoxShadow(
+            color: palette.cardShadow ?? const Color(0x14000000),
+            blurRadius: 22,
+            offset: const Offset(0, 8),
+          ),
+          BoxShadow(
+            color: (palette.cardShadow ?? const Color(0x14000000))
+                .withValues(alpha: 0.05),
+            blurRadius: 3,
+            offset: const Offset(0, 1),
+          ),
+        ],
+      ),
+      child: child,
     );
   }
 
@@ -701,7 +735,7 @@ class _HeaderBackground extends StatelessWidget {
               child: CustomPaint(
                 painter: HeaderOrnamentPainter(
                   lineColor: Colors.white.withValues(alpha: 0.06),
-                  goldColor: palette.gold.withValues(
+                  goldColor: palette.headerGold.withValues(
                     alpha: 0.22 * expandedOpacity,
                   ),
                   medallionTop: topPadding + kToolbarHeight - 14,
@@ -732,7 +766,7 @@ class _HeaderBackground extends StatelessWidget {
                       Row(
                         mainAxisSize: MainAxisSize.min,
                         children: [
-                          EightPointStar(size: 8, color: palette.gold),
+                          EightPointStar(size: 8, color: palette.headerGold),
                           const SizedBox(width: 8),
                           Text(
                             kindLabel,
@@ -742,11 +776,11 @@ class _HeaderBackground extends StatelessWidget {
                               fontSize: 12.5,
                               letterSpacing: 1.5,
                               fontWeight: FontWeight.w600,
-                              color: palette.gold,
+                              color: palette.headerGold,
                             ),
                           ),
                           const SizedBox(width: 8),
-                          EightPointStar(size: 8, color: palette.gold),
+                          EightPointStar(size: 8, color: palette.headerGold),
                         ],
                       ),
                       const SizedBox(height: 10),
@@ -788,7 +822,7 @@ class _HeaderBackground extends StatelessWidget {
                         ),
                       ],
                       const SizedBox(height: 14),
-                      GoldHairline(color: palette.gold, width: 110),
+                      GoldHairline(color: palette.headerGold, width: 110),
                     ],
                   ),
                 ),

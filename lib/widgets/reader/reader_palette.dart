@@ -20,6 +20,11 @@ class ReaderPalette {
   final List<Color> headerGradient;
   final Color sheet;
 
+  /// کارت «برگهٔ کتاب» دور هر بخش؛ در حالت شب null است (متن روی زمینه).
+  final Color? card;
+  final Color? cardBorder;
+  final Color? cardShadow;
+
   const ReaderPalette({
     required this.isDark,
     required this.background,
@@ -34,40 +39,52 @@ class ReaderPalette {
     required this.noteIcon,
     required this.headerGradient,
     required this.sheet,
+    this.card,
+    this.cardBorder,
+    this.cardShadow,
   });
+
+  /// طلایی روی هدر سبز تیره؛ در حالت‌های روشن کمی روشن‌تر تا بدرخشد.
+  Color get headerGold => isDark ? gold : const Color(0xffdcbc6a);
 
   static const Color brandTeal = Color(0xff00695c);
 
   static const ReaderPalette light = ReaderPalette(
     isDark: false,
-    background: Color(0xfffdfcf8),
-    ink: Color(0xff1b2321),
-    translation: Color(0xff5a6663),
-    muted: Color(0xff8a9592),
-    gold: Color(0xffc9a227),
-    primary: brandTeal,
-    noteBackground: Color(0xffeef5f3),
-    noteBorder: Color(0x2600695c),
-    noteText: Color(0xff2f4a45),
-    noteIcon: brandTeal,
-    headerGradient: [Color(0xff00796b), Color(0xff004d43)],
+    background: Color(0xfff5f3ee),
+    ink: Color(0xff15211e),
+    translation: Color(0xff4d5b57),
+    muted: Color(0xff88928e),
+    gold: Color(0xffa8842f),
+    primary: Color(0xff0b6457),
+    noteBackground: Color(0xffecf3f0),
+    noteBorder: Color(0x2e0b6457),
+    noteText: Color(0xff2a4540),
+    noteIcon: Color(0xff0b6457),
+    headerGradient: [Color(0xff0f7364), Color(0xff073f38)],
     sheet: Color(0xffffffff),
+    card: Color(0xffffffff),
+    cardBorder: Color(0x33a8842f),
+    cardShadow: Color(0x140b3a33),
   );
 
   static const ReaderPalette sepia = ReaderPalette(
     isDark: false,
-    background: Color(0xfffaf6ef),
-    ink: Color(0xff2a2118),
-    translation: Color(0xff6b5b48),
-    muted: Color(0xff9a8a74),
-    gold: Color(0xffb8902a),
-    primary: brandTeal,
-    noteBackground: Color(0xfff2e8d4),
-    noteBorder: Color(0x33b8902a),
-    noteText: Color(0xff4f4130),
-    noteIcon: Color(0xff9a7420),
-    headerGradient: [Color(0xff00695c), Color(0xff003f38)],
-    sheet: Color(0xfffffbf4),
+    background: Color(0xfff3ecdf),
+    ink: Color(0xff2a1f15),
+    translation: Color(0xff665441),
+    muted: Color(0xff978670),
+    gold: Color(0xffa27b27),
+    primary: Color(0xff0b6457),
+    noteBackground: Color(0xffefe4cd),
+    noteBorder: Color(0x40a27b27),
+    noteText: Color(0xff4a3c2b),
+    noteIcon: Color(0xff8f6a1c),
+    headerGradient: [Color(0xff0d6559), Color(0xff06352f)],
+    sheet: Color(0xfffffaf1),
+    card: Color(0xfffffbf3),
+    cardBorder: Color(0x4da27b27),
+    cardShadow: Color(0x1a5a4120),
   );
 
   static const ReaderPalette night = ReaderPalette(
