@@ -49,3 +49,9 @@ app.*.map.json
 
 # Old Flutter project
 /mafatih/
+
+# Android release signing (never commit)
+key.properties
+**/key.properties
+*.jks
+*.keystore
