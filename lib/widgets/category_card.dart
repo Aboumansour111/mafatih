@@ -3,6 +3,9 @@ import 'package:flutter/material.dart';
 import '../models/category.dart';
 import '../screens/category_screen.dart';
 import '../screens/quran_screen.dart';
+import '../theme/app_tokens.dart';
+import 'islamic_pattern.dart';
+import 'motion.dart';
 
 class CategoryCard extends StatefulWidget {
   final Category category;
@@ -13,28 +16,7 @@ class CategoryCard extends StatefulWidget {
   State<CategoryCard> createState() => _CategoryCardState();
 }
 
-class _CategoryCardState extends State<CategoryCard>
-    with SingleTickerProviderStateMixin {
-  late final AnimationController _controller;
-
-  @override
-  void initState() {
-    super.initState();
-
-    _controller = AnimationController(
-      vsync: this,
-      duration: const Duration(milliseconds: 120),
-      lowerBound: 0.0,
-      upperBound: 0.04,
-    );
-  }
-
-  @override
-  void dispose() {
-    _controller.dispose();
-    super.dispose();
-  }
-
+class _CategoryCardState extends State<CategoryCard> {
   IconData _getIcon(String icon) {
     switch (icon) {
       case 'dua':
@@ -106,46 +88,12 @@ class _CategoryCardState extends State<CategoryCard>
 
     final primary = colorScheme.primary;
 
-    return AnimatedBuilder(
-      animation: _controller,
-
-      builder: (context, child) {
-        final scale = 1.0 - _controller.value;
-
-        return Transform.scale(scale: scale, child: child);
-      },
-
+    return PressableScale(
       child: Container(
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(28),
-
-          gradient: LinearGradient(
-            begin: Alignment.topRight,
-            end: Alignment.bottomLeft,
-
-            colors: isDark
-                ? [
-                    colorScheme.surfaceContainerHigh,
-                    colorScheme.surfaceContainer,
-                  ]
-                : [Colors.white, const Color(0xfff4faf8)],
-          ),
-
-          border: Border.all(
-            color: primary.withValues(alpha: isDark ? 0.18 : 0.08),
-          ),
-
-          boxShadow: [
-            BoxShadow(
-              color: primary.withValues(alpha: isDark ? 0.10 : 0.07),
-              blurRadius: 18,
-              offset: const Offset(0, 8),
-            ),
-          ],
-        ),
+        decoration: softCardDecoration(context, radius: AppRadii.xl - 2),
 
         child: ClipRRect(
-          borderRadius: BorderRadius.circular(28),
+          borderRadius: BorderRadius.circular(AppRadii.xl - 2),
 
           child: Material(
             color: Colors.transparent,
@@ -153,59 +101,40 @@ class _CategoryCardState extends State<CategoryCard>
             child: InkWell(
               onTap: _openCategory,
 
-              onTapDown: (_) {
-                _controller.forward();
-              },
-
-              onTapCancel: () {
-                _controller.reverse();
-              },
-
-              onTapUp: (_) {
-                _controller.reverse();
-              },
-
               splashColor: primary.withValues(alpha: 0.10),
               highlightColor: primary.withValues(alpha: 0.04),
 
               child: Stack(
                 children: [
                   // =================================================
-                  // دایره‌های تزئینی
+                  // نقش هندسی ملایم در گوشه کارت
                   // =================================================
-
                   Positioned(
-                    left: -28,
-                    bottom: -28,
-
-                    child: Container(
-                      width: 105,
-                      height: 105,
-
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-
-                        border: Border.all(
-                          color: primary.withValues(alpha: 0.06),
-                          width: 2,
+                    left: -34,
+                    bottom: -34,
+                    child: Stack(
+                      alignment: Alignment.center,
+                      children: [
+                        OctagramMark(
+                          size: 124,
+                          color: primary.withValues(
+                            alpha: isDark ? 0.05 : 0.035,
+                          ),
                         ),
-                      ),
-                    ),
-                  ),
-
-                  Positioned(
-                    right: -32,
-                    top: -32,
-
-                    child: Container(
-                      width: 90,
-                      height: 90,
-
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-
-                        color: primary.withValues(alpha: 0.025),
-                      ),
+                        OctagramMark(
+                          size: 124,
+                          filled: false,
+                          color: primary.withValues(
+                            alpha: isDark ? 0.16 : 0.11,
+                          ),
+                        ),
+                        OctagramMark(
+                          size: 70,
+                          filled: false,
+                          color: AppColors.accent(context)
+                              .withValues(alpha: isDark ? 0.16 : 0.14),
+                        ),
+                      ],
                     ),
                   ),
 
@@ -219,10 +148,7 @@ class _CategoryCardState extends State<CategoryCard>
                       crossAxisAlignment: CrossAxisAlignment.stretch,
 
                       children: [
-                        // =================================================
                         // آیکون
-                        // =================================================
-
                         Align(
                           alignment: Alignment.centerRight,
 
@@ -236,31 +162,26 @@ class _CategoryCardState extends State<CategoryCard>
                               gradient: LinearGradient(
                                 begin: Alignment.topRight,
                                 end: Alignment.bottomLeft,
-
-                                colors: [
-                                  primary.withValues(alpha: 0.18),
-                                  primary.withValues(alpha: 0.07),
-                                ],
+                                colors: AppColors.heroGradient(primary, isDark),
                               ),
 
-                              border: Border.all(
-                                color: primary.withValues(alpha: 0.10),
+                              boxShadow: AppShadows.glow(
+                                primary,
+                                alpha: isDark ? 0.18 : 0.22,
                               ),
                             ),
 
                             child: Icon(
                               _getIcon(widget.category.icon),
-                              size: 30,
-                              color: primary,
+                              size: 29,
+                              color: Colors.white,
                             ),
                           ),
                         ),
 
                         const Spacer(),
 
-                        // =================================================
                         // عنوان
-                        // =================================================
                         Text(
                           widget.category.title,
                           textDirection: TextDirection.rtl,
@@ -279,9 +200,7 @@ class _CategoryCardState extends State<CategoryCard>
 
                         const SizedBox(height: 4),
 
-                        // =================================================
                         // توضیح
-                        // =================================================
                         Text(
                           _getSubtitle(widget.category.icon),
                           textDirection: TextDirection.rtl,
@@ -299,27 +218,39 @@ class _CategoryCardState extends State<CategoryCard>
 
                         const SizedBox(height: 10),
 
-                        // =================================================
                         // خط و فلش
-                        // =================================================
                         Row(
                           children: [
                             Container(
-                              width: 30,
-                              height: 3,
-
+                              width: 26,
+                              height: 26,
                               decoration: BoxDecoration(
-                                color: primary.withValues(alpha: 0.35),
-                                borderRadius: BorderRadius.circular(10),
+                                shape: BoxShape.circle,
+                                color: primary.withValues(alpha: 0.10),
+                              ),
+                              child: Icon(
+                                Icons.arrow_back_rounded,
+                                size: 16,
+                                color: primary,
                               ),
                             ),
 
                             const Spacer(),
 
-                            Icon(
-                              Icons.arrow_back_rounded,
-                              size: 19,
-                              color: primary.withValues(alpha: 0.75),
+                            Container(
+                              width: 30,
+                              height: 3,
+
+                              decoration: BoxDecoration(
+                                gradient: LinearGradient(
+                                  colors: [
+                                    AppColors.accent(context)
+                                        .withValues(alpha: 0.7),
+                                    primary.withValues(alpha: 0.45),
+                                  ],
+                                ),
+                                borderRadius: BorderRadius.circular(10),
+                              ),
                             ),
                           ],
                         ),

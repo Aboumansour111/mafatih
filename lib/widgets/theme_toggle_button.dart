@@ -18,11 +18,18 @@ class ThemeToggleButton extends StatelessWidget {
         await themeService.toggleTheme();
       },
       icon: AnimatedSwitcher(
-        duration: const Duration(milliseconds: 250),
+        duration: const Duration(milliseconds: 420),
         transitionBuilder: (child, animation) {
+          final curved = CurvedAnimation(
+            parent: animation,
+            curve: Curves.easeOutBack,
+          );
           return RotationTransition(
-            turns: Tween<double>(begin: 0.75, end: 1.0).animate(animation),
-            child: FadeTransition(opacity: animation, child: child),
+            turns: Tween<double>(begin: 0.6, end: 1.0).animate(curved),
+            child: ScaleTransition(
+              scale: Tween<double>(begin: 0.5, end: 1.0).animate(curved),
+              child: FadeTransition(opacity: animation, child: child),
+            ),
           );
         },
         child: Icon(

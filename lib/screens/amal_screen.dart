@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../theme/arabic_text.dart';
+import '../widgets/motion.dart';
+import '../widgets/islamic_pattern.dart';
 import '../models/amal.dart';
 import '../services/favorite_service.dart';
 import '../services/font_size_service.dart';
@@ -165,73 +168,92 @@ class _AmalScreenState extends State<AmalScreen> {
                   _buildHeroHeader(colorScheme, isDark),
                   const SizedBox(height: 22),
                   // کنترل نمایش ترجمه
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
-              child: Container(
-                padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-                decoration: BoxDecoration(
-                  color: Theme.of(context).colorScheme.surfaceContainerHighest,
-                  borderRadius: BorderRadius.circular(20),
-                  border: Border.all(
-                    color: Theme.of(context).colorScheme.primary.withValues(alpha: 0.08),
-                  ),
-                ),
-                child: Row(
-                  textDirection: TextDirection.rtl,
-                  children: [
-                    Icon(
-                      showTranslation ? Icons.translate : Icons.translate_outlined,
-                      color: Theme.of(context).colorScheme.primary,
-                      size: 22,
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 16,
+                        vertical: 6,
+                      ),
+                      decoration: BoxDecoration(
+                        color: Theme.of(context)
+                            .colorScheme
+                            .surfaceContainerHighest,
+                        borderRadius: BorderRadius.circular(20),
+                        border: Border.all(
+                          color: Theme.of(context).colorScheme.primary
+                              .withValues(alpha: 0.08),
+                        ),
+                      ),
+                      child: Row(
                         textDirection: TextDirection.rtl,
                         children: [
-                          Text(
-                            'ترجمه',
-                            textDirection: TextDirection.rtl,
-                            style: TextStyle(
-                              color: Theme.of(context).colorScheme.onSurface,
-                              fontSize: 14,
-                              fontWeight: FontWeight.w600,
+                          Icon(
+                            showTranslation
+                                ? Icons.translate
+                                : Icons.translate_outlined,
+                            color: Theme.of(context).colorScheme.primary,
+                            size: 22,
+                          ),
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              textDirection: TextDirection.rtl,
+                              children: [
+                                Text(
+                                  'ترجمه',
+                                  textDirection: TextDirection.rtl,
+                                  style: TextStyle(
+                                    color: Theme.of(context)
+                                        .colorScheme
+                                        .onSurface,
+                                    fontSize: 14,
+                                    fontWeight: FontWeight.w600,
+                                  ),
+                                ),
+                                Text(
+                                  showTranslation
+                                      ? 'ترجمه نمایش داده می‌شود'
+                                      : 'ترجمه مخفی است',
+                                  textDirection: TextDirection.rtl,
+                                  style: TextStyle(
+                                    color: Theme.of(context)
+                                        .colorScheme
+                                        .onSurfaceVariant,
+                                    fontSize: 11,
+                                  ),
+                                ),
+                              ],
                             ),
                           ),
-                          Text(
-                            showTranslation
-                                ? 'ترجمه نمایش داده می‌شود'
-                                : 'ترجمه مخفی است',
-                            textDirection: TextDirection.rtl,
-                            style: TextStyle(
-                              color: Theme.of(context).colorScheme.onSurfaceVariant,
-                              fontSize: 11,
-                            ),
+                          Switch(
+                            value: showTranslation,
+                            onChanged: (value) {
+                              setState(() {
+                                showTranslation = value;
+                              });
+                            },
+                            activeThumbColor: Theme.of(context)
+                                .colorScheme
+                                .primary,
                           ),
                         ],
                       ),
                     ),
-                    Switch(
-                      value: showTranslation,
-                      onChanged: (value) {
-                        setState(() {
-                          showTranslation = value;
-                        });
-                      },
-                      activeThumbColor: Theme.of(context).colorScheme.primary,
-                    ),
-                  ],
-                ),
-              ),
-            ),
+                  ),
 
-            ...List.generate(widget.amal.sections.length, (index) {
-                    return _buildSection(
-                      widget.amal.sections[index],
-                      index,
-                      colorScheme,
-                      isDark,
+                  ...List.generate(widget.amal.sections.length, (index) {
+                    return StaggeredEntrance(
+                      index: index + 1,
+                      animate: index < 8,
+                      beginOffset: const Offset(0, 0.05),
+                      child: _buildSection(
+                        widget.amal.sections[index],
+                        index,
+                        colorScheme,
+                        isDark,
+                      ),
                     );
                   }),
                 ],
@@ -244,74 +266,79 @@ class _AmalScreenState extends State<AmalScreen> {
   }
 
   Widget _buildHeroHeader(ColorScheme colorScheme, bool isDark) {
-    return Container(
-      width: double.infinity,
-      padding: const EdgeInsets.fromLTRB(22, 28, 22, 28),
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(30),
-        gradient: LinearGradient(
-          begin: Alignment.topRight,
-          end: Alignment.bottomLeft,
-          colors: [
-            colorScheme.primary,
-            Color.lerp(
+    return PatternOverlay(
+      radius: 30,
+      child: Container(
+        width: double.infinity,
+        padding: const EdgeInsets.fromLTRB(22, 28, 22, 28),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(30),
+          gradient: LinearGradient(
+            begin: Alignment.topRight,
+            end: Alignment.bottomLeft,
+            colors: [
+              colorScheme.primary,
+              Color.lerp(
+                    colorScheme.primary,
+                    colorScheme.surface,
+                    isDark ? 0.35 : 0.15,
+                  ) ??
                   colorScheme.primary,
-                  colorScheme.surface,
-                  isDark ? 0.35 : 0.15,
-                ) ??
-                colorScheme.primary,
+            ],
+          ),
+          boxShadow: [
+            BoxShadow(
+              color: colorScheme.primary.withValues(
+                alpha: isDark ? 0.18 : 0.22,
+              ),
+              blurRadius: 25,
+              offset: const Offset(0, 10),
+            ),
           ],
         ),
-        boxShadow: [
-          BoxShadow(
-            color: colorScheme.primary.withValues(alpha: isDark ? 0.18 : 0.22),
-            blurRadius: 25,
-            offset: const Offset(0, 10),
-          ),
-        ],
-      ),
-      child: Column(
-        children: [
-          Container(
-            width: 64,
-            height: 64,
-            decoration: BoxDecoration(
-              color: Colors.white.withValues(alpha: 0.13),
-              borderRadius: BorderRadius.circular(22),
-              border: Border.all(color: Colors.white.withValues(alpha: 0.12)),
-            ),
-            child: const Icon(
-              Icons.calendar_month_rounded,
-              color: Colors.white,
-              size: 32,
-            ),
-          ),
-          const SizedBox(height: 17),
-          Text(
-            widget.amal.title,
-            textDirection: TextDirection.rtl,
-            textAlign: TextAlign.center,
-            style: const TextStyle(
-              color: Colors.white,
-              fontSize: 24,
-              fontWeight: FontWeight.w800,
-              height: 1.6,
-            ),
-          ),
-          if (widget.amal.source.trim().isNotEmpty) ...[
-            const SizedBox(height: 8),
-            Text(
-              widget.amal.source.trim(),
-              textDirection: TextDirection.rtl,
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                color: Colors.white.withValues(alpha: 0.75),
-                fontSize: 13,
-                fontWeight: FontWeight.w500,
+        child: Column(
+          children: [
+            Container(
+              width: 64,
+              height: 64,
+              decoration: BoxDecoration(
+                color: Colors.white.withValues(alpha: 0.13),
+                borderRadius: BorderRadius.circular(22),
+                border: Border.all(color: Colors.white.withValues(alpha: 0.12)),
+              ),
+              child: const Icon(
+                Icons.calendar_month_rounded,
+                color: Colors.white,
+                size: 32,
               ),
             ),
+            const SizedBox(height: 17),
+            Text(
+              widget.amal.title,
+              textDirection: TextDirection.rtl,
+              textAlign: TextAlign.center,
+              style: const TextStyle(
+                color: Colors.white,
+                fontSize: 24,
+                fontWeight: FontWeight.w800,
+                height: 1.6,
+              ),
+            ),
+            if (widget.amal.source.trim().isNotEmpty) ...[
+              const SizedBox(height: 8),
+              Text(
+                widget.amal.source.trim(),
+                textDirection: TextDirection.rtl,
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  color: Colors.white.withValues(alpha: 0.75),
+                  fontSize: 13,
+                  fontWeight: FontWeight.w500,
+                ),
+              ),
+            ],
           ],
-        ],
+        ),
       ),
     );
   }
@@ -361,8 +388,12 @@ class _AmalScreenState extends State<AmalScreen> {
                     begin: Alignment.topCenter,
                     end: Alignment.bottomCenter,
                     colors: [
-                      colorScheme.primary.withValues(alpha: isDark ? 0.85 : 0.75),
-                      colorScheme.tertiary.withValues(alpha: isDark ? 0.55 : 0.45),
+                      colorScheme.primary.withValues(
+                        alpha: isDark ? 0.85 : 0.75,
+                      ),
+                      colorScheme.tertiary.withValues(
+                        alpha: isDark ? 0.55 : 0.45,
+                      ),
                     ],
                   ),
                 ),
@@ -396,11 +427,15 @@ class _AmalScreenState extends State<AmalScreen> {
                                 ),
                                 borderRadius: BorderRadius.circular(20),
                                 border: Border.all(
-                                  color: colorScheme.primary.withValues(alpha: 0.35),
+                                  color: colorScheme.primary.withValues(
+                                    alpha: 0.35,
+                                  ),
                                 ),
                                 boxShadow: [
                                   BoxShadow(
-                                    color: colorScheme.primary.withValues(alpha: 0.12),
+                                    color: colorScheme.primary.withValues(
+                                      alpha: 0.12,
+                                    ),
                                     blurRadius: 10,
                                     offset: const Offset(0, 3),
                                   ),
@@ -448,6 +483,7 @@ class _AmalScreenState extends State<AmalScreen> {
                             textDirection: TextDirection.rtl,
                             textAlign: TextAlign.justify,
                             style: TextStyle(
+                              fontFamily: arabicFontOf(context),
                               color: colorScheme.onSurface,
                               fontSize: fontSize,
                               height: 2.35,
@@ -469,12 +505,16 @@ class _AmalScreenState extends State<AmalScreen> {
                                 ),
                               ),
                               Padding(
-                                padding: const EdgeInsets.symmetric(horizontal: 10),
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 10,
+                                ),
                                 child: Container(
                                   width: 6,
                                   height: 6,
                                   decoration: BoxDecoration(
-                                    color: colorScheme.primary.withValues(alpha: 0.5),
+                                    color: colorScheme.primary.withValues(
+                                      alpha: 0.5,
+                                    ),
                                     shape: BoxShape.circle,
                                   ),
                                 ),

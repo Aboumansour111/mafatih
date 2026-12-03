@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 
+import '../widgets/empty_state.dart';
+import '../widgets/motion.dart';
+import '../widgets/islamic_pattern.dart';
 import '../models/quran.dart';
 import '../services/content_service.dart';
 import '../widgets/favorite_button.dart';
@@ -19,280 +22,213 @@ class QuranScreen extends StatelessWidget {
 
     return Scaffold(
       body: SafeArea(
-        child: CustomScrollView(
-          physics: const BouncingScrollPhysics(),
+        child: EntranceScope(
+          child: CustomScrollView(
+            physics: const BouncingScrollPhysics(),
 
-          slivers: [
-            // =====================================================
-            // هدر قرآن
-            // =====================================================
+            slivers: [
+              // =====================================================
+              // هدر قرآن
+              // =====================================================
 
-            SliverToBoxAdapter(
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(16, 14, 16, 0),
+              SliverToBoxAdapter(
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 14, 16, 0),
 
-                child: Container(
-                  padding: const EdgeInsets.fromLTRB(20, 18, 14, 22),
+                  child: PatternOverlay(
+                    radius: 30,
+                    child: Container(
+                      padding: const EdgeInsets.fromLTRB(20, 18, 14, 22),
 
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(30),
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(30),
 
-                    gradient: LinearGradient(
-                      begin: Alignment.topRight,
-                      end: Alignment.bottomLeft,
+                        gradient: LinearGradient(
+                          begin: Alignment.topRight,
+                          end: Alignment.bottomLeft,
 
-                      colors: [
-                        primary,
-                        Color.lerp(
-                              primary,
-                              isDark
-                                  ? const Color(0xff061814)
-                                  : const Color(0xff003f38),
-                              0.55,
-                            ) ??
+                          colors: [
                             primary,
-                      ],
-                    ),
-
-                    boxShadow: [
-                      BoxShadow(
-                        color: primary.withValues(alpha: 0.25),
-                        blurRadius: 24,
-                        offset: const Offset(0, 10),
-                      ),
-                    ],
-                  ),
-
-                  child: Stack(
-                    children: [
-                      // دایره تزئینی
-                      Positioned(
-                        left: -35,
-                        top: -40,
-
-                        child: Container(
-                          width: 125,
-                          height: 125,
-
-                          decoration: BoxDecoration(
-                            shape: BoxShape.circle,
-                            border: Border.all(
-                              color: Colors.white.withValues(alpha: 0.08),
-                              width: 2,
-                            ),
-                          ),
+                            Color.lerp(
+                                  primary,
+                                  isDark
+                                      ? const Color(0xff061814)
+                                      : const Color(0xff003f38),
+                                  0.55,
+                                ) ??
+                                primary,
+                          ],
                         ),
-                      ),
 
-                      Positioned(
-                        left: 35,
-                        bottom: -60,
-
-                        child: Container(
-                          width: 110,
-                          height: 110,
-
-                          decoration: BoxDecoration(
-                            shape: BoxShape.circle,
-                            border: Border.all(
-                              color: Colors.white.withValues(alpha: 0.06),
-                              width: 2,
-                            ),
+                        boxShadow: [
+                          BoxShadow(
+                            color: primary.withValues(alpha: 0.25),
+                            blurRadius: 24,
+                            offset: const Offset(0, 10),
                           ),
-                        ),
+                        ],
                       ),
 
-                      Column(
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-
+                      child: Stack(
                         children: [
-                          Row(
-                            children: [
-                              Container(
-                                width: 50,
-                                height: 50,
+                          // دایره تزئینی
+                          Positioned(
+                            left: -35,
+                            top: -40,
 
-                                decoration: BoxDecoration(
-                                  color: Colors.white.withValues(alpha: 0.14),
-                                  borderRadius: BorderRadius.circular(17),
-                                  border: Border.all(
-                                    color: Colors.white.withValues(alpha: 0.12),
-                                  ),
+                            child: Container(
+                              width: 125,
+                              height: 125,
+
+                              decoration: BoxDecoration(
+                                shape: BoxShape.circle,
+                                border: Border.all(
+                                  color: Colors.white.withValues(alpha: 0.08),
+                                  width: 2,
                                 ),
+                              ),
+                            ),
+                          ),
 
-                                child: const Icon(
-                                  Icons.menu_book_rounded,
+                          Positioned(
+                            left: 35,
+                            bottom: -60,
+
+                            child: Container(
+                              width: 110,
+                              height: 110,
+
+                              decoration: BoxDecoration(
+                                shape: BoxShape.circle,
+                                border: Border.all(
+                                  color: Colors.white.withValues(alpha: 0.06),
+                                  width: 2,
+                                ),
+                              ),
+                            ),
+                          ),
+
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+
+                            children: [
+                              Row(
+                                children: [
+                                  Container(
+                                    width: 50,
+                                    height: 50,
+
+                                    decoration: BoxDecoration(
+                                      color: Colors.white.withValues(
+                                        alpha: 0.14,
+                                      ),
+                                      borderRadius: BorderRadius.circular(17),
+                                      border: Border.all(
+                                        color: Colors.white.withValues(
+                                          alpha: 0.12,
+                                        ),
+                                      ),
+                                    ),
+
+                                    child: const Icon(
+                                      Icons.menu_book_rounded,
+                                      color: Colors.white,
+                                      size: 27,
+                                    ),
+                                  ),
+
+                                  const Spacer(),
+
+                                  const ThemeToggleButton(),
+                                ],
+                              ),
+
+                              const SizedBox(height: 18),
+
+                              const Text(
+                                'قرآن کریم',
+                                textDirection: TextDirection.rtl,
+                                textAlign: TextAlign.right,
+
+                                style: TextStyle(
                                   color: Colors.white,
-                                  size: 27,
+                                  fontSize: 29,
+                                  fontWeight: FontWeight.w800,
+                                  height: 1.5,
                                 ),
                               ),
 
-                              const Spacer(),
+                              const SizedBox(height: 4),
 
-                              const ThemeToggleButton(),
+                              Text(
+                                'آرامش دل، نور جان و راهنمای زندگی',
+                                textDirection: TextDirection.rtl,
+                                textAlign: TextAlign.right,
+
+                                style: TextStyle(
+                                  color: Colors.white.withValues(alpha: 0.78),
+                                  fontSize: 14,
+                                  height: 1.8,
+                                ),
+                              ),
                             ],
-                          ),
-
-                          const SizedBox(height: 18),
-
-                          const Text(
-                            'قرآن کریم',
-                            textDirection: TextDirection.rtl,
-                            textAlign: TextAlign.right,
-
-                            style: TextStyle(
-                              color: Colors.white,
-                              fontSize: 29,
-                              fontWeight: FontWeight.w800,
-                              height: 1.5,
-                            ),
-                          ),
-
-                          const SizedBox(height: 4),
-
-                          Text(
-                            'آرامش دل، نور جان و راهنمای زندگی',
-                            textDirection: TextDirection.rtl,
-                            textAlign: TextAlign.right,
-
-                            style: TextStyle(
-                              color: Colors.white.withValues(alpha: 0.78),
-                              fontSize: 14,
-                              height: 1.8,
-                            ),
                           ),
                         ],
                       ),
-                    ],
+                    ),
                   ),
                 ),
               ),
-            ),
 
-            // =====================================================
-            // فاصله
-            // =====================================================
-            const SliverToBoxAdapter(child: SizedBox(height: 25)),
+              // =====================================================
+              // فاصله
+              // =====================================================
+              const SliverToBoxAdapter(child: SizedBox(height: 25)),
 
-            // =====================================================
-            // عنوان
-            // =====================================================
-            SliverToBoxAdapter(
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 20),
+              // =====================================================
+              // عنوان
+              // =====================================================
+              SliverToBoxAdapter(
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 20),
 
-                child: Row(
-                  textDirection: TextDirection.rtl,
+                  child: Row(
+                    textDirection: TextDirection.rtl,
 
-                  children: [
-                    Container(
-                      width: 5,
-                      height: 28,
-
-                      decoration: BoxDecoration(
-                        color: primary,
-                        borderRadius: BorderRadius.circular(10),
-                      ),
-                    ),
-
-                    const SizedBox(width: 10),
-
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.end,
-
-                        children: [
-                          Text(
-                            'سوره‌های قرآن',
-                            textDirection: TextDirection.rtl,
-
-                            style: TextStyle(
-                              color: colorScheme.onSurface,
-                              fontSize: 21,
-                              fontWeight: FontWeight.w800,
-                            ),
-                          ),
-
-                          const SizedBox(height: 2),
-
-                          Text(
-                            'سوره مورد نظر خود را برای مطالعه انتخاب کنید',
-                            textDirection: TextDirection.rtl,
-
-                            style: TextStyle(
-                              color: colorScheme.onSurfaceVariant,
-                              fontSize: 12,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-
-            const SliverToBoxAdapter(child: SizedBox(height: 16)),
-
-            // =====================================================
-            // لیست سوره‌ها
-            // =====================================================
-            SliverPadding(
-              padding: const EdgeInsets.fromLTRB(16, 0, 16, 30),
-
-              sliver: FutureBuilder<List<QuranSurah>>(
-                future: ContentService().loadQuran(),
-
-                builder: (context, snapshot) {
-                  if (snapshot.connectionState == ConnectionState.waiting) {
-                    return const SliverToBoxAdapter(
-                      child: Padding(
-                        padding: EdgeInsets.symmetric(vertical: 80),
-
-                        child: Center(child: CircularProgressIndicator()),
-                      ),
-                    );
-                  }
-
-                  if (snapshot.hasError) {
-                    return SliverToBoxAdapter(
-                      child: Container(
-                        padding: const EdgeInsets.all(22),
+                    children: [
+                      Container(
+                        width: 5,
+                        height: 28,
 
                         decoration: BoxDecoration(
-                          color: colorScheme.surfaceContainerHighest,
-                          borderRadius: BorderRadius.circular(22),
-
-                          border: Border.all(color: colorScheme.outlineVariant),
+                          color: primary,
+                          borderRadius: BorderRadius.circular(10),
                         ),
+                      ),
 
+                      const SizedBox(width: 10),
+
+                      Expanded(
                         child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.end,
+
                           children: [
-                            Icon(
-                              Icons.error_outline_rounded,
-                              size: 42,
-                              color: colorScheme.error,
-                            ),
-
-                            const SizedBox(height: 12),
-
                             Text(
-                              'خطا در بارگذاری قرآن',
+                              'سوره‌های قرآن',
                               textDirection: TextDirection.rtl,
 
                               style: TextStyle(
                                 color: colorScheme.onSurface,
-                                fontSize: 17,
-                                fontWeight: FontWeight.bold,
+                                fontSize: 21,
+                                fontWeight: FontWeight.w800,
                               ),
                             ),
 
-                            const SizedBox(height: 8),
+                            const SizedBox(height: 2),
 
                             Text(
-                              '${snapshot.error}',
+                              'سوره مورد نظر خود را برای مطالعه انتخاب کنید',
                               textDirection: TextDirection.rtl,
-                              textAlign: TextAlign.center,
 
                               style: TextStyle(
                                 color: colorScheme.onSurfaceVariant,
@@ -302,87 +238,175 @@ class QuranScreen extends StatelessWidget {
                           ],
                         ),
                       ),
-                    );
-                  }
-
-                  final surahs = snapshot.data ?? [];
-
-                  if (surahs.isEmpty) {
-                    return SliverToBoxAdapter(
-                      child: Padding(
-                        padding: const EdgeInsets.symmetric(vertical: 70),
-
-                        child: Column(
-                          children: [
-                            Icon(
-                              Icons.menu_book_outlined,
-                              size: 58,
-                              color: primary.withValues(alpha: 0.45),
-                            ),
-
-                            const SizedBox(height: 15),
-
-                            Text(
-                              'هنوز سوره‌ای اضافه نشده است.',
-                              textDirection: TextDirection.rtl,
-
-                              style: TextStyle(
-                                color: colorScheme.onSurfaceVariant,
-                                fontSize: 15,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                    );
-                  }
-
-                  return SliverList(
-                    delegate: SliverChildBuilderDelegate((context, index) {
-                      final surah = surahs[index];
-
-                      return _SurahCard(
-                        surah: surah,
-                        primary: primary,
-                        colorScheme: colorScheme,
-                        isDark: isDark,
-                        onTap: () {
-                          Navigator.push(
-                            context,
-                            MaterialPageRoute(
-                              builder: (_) => QuranReaderScreen(surah: surah),
-                            ),
-                          );
-                        },
-                      );
-                    }, childCount: surahs.length),
-                  );
-                },
-              ),
-            ),
-
-            // =====================================================
-            // پایین صفحه
-            // =====================================================
-            SliverToBoxAdapter(
-              child: Padding(
-                padding: const EdgeInsets.only(left: 20, right: 20, bottom: 30),
-
-                child: Text(
-                  'وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا',
-
-                  textDirection: TextDirection.rtl,
-                  textAlign: TextAlign.center,
-
-                  style: TextStyle(
-                    color: colorScheme.onSurfaceVariant.withValues(alpha: 0.55),
-                    fontSize: 12,
-                    fontStyle: FontStyle.italic,
+                    ],
                   ),
                 ),
               ),
-            ),
-          ],
+
+              const SliverToBoxAdapter(child: SizedBox(height: 16)),
+
+              // =====================================================
+              // لیست سوره‌ها
+              // =====================================================
+              SliverPadding(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 30),
+
+                sliver: FutureBuilder<List<QuranSurah>>(
+                  future: ContentService().loadQuran(),
+
+                  builder: (context, snapshot) {
+                    if (snapshot.connectionState == ConnectionState.waiting) {
+                      return const SliverToBoxAdapter(
+                        child: Padding(
+                          padding: EdgeInsets.symmetric(vertical: 80),
+
+                          child: SoftLoader(),
+                        ),
+                      );
+                    }
+
+                    if (snapshot.hasError) {
+                      return SliverToBoxAdapter(
+                        child: Container(
+                          padding: const EdgeInsets.all(22),
+
+                          decoration: BoxDecoration(
+                            color: colorScheme.surfaceContainerHighest,
+                            borderRadius: BorderRadius.circular(22),
+
+                            border: Border.all(
+                              color: colorScheme.outlineVariant,
+                            ),
+                          ),
+
+                          child: Column(
+                            children: [
+                              Icon(
+                                Icons.error_outline_rounded,
+                                size: 42,
+                                color: colorScheme.error,
+                              ),
+
+                              const SizedBox(height: 12),
+
+                              Text(
+                                'خطا در بارگذاری قرآن',
+                                textDirection: TextDirection.rtl,
+
+                                style: TextStyle(
+                                  color: colorScheme.onSurface,
+                                  fontSize: 17,
+                                  fontWeight: FontWeight.bold,
+                                ),
+                              ),
+
+                              const SizedBox(height: 8),
+
+                              Text(
+                                '${snapshot.error}',
+                                textDirection: TextDirection.rtl,
+                                textAlign: TextAlign.center,
+
+                                style: TextStyle(
+                                  color: colorScheme.onSurfaceVariant,
+                                  fontSize: 12,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      );
+                    }
+
+                    final surahs = snapshot.data ?? [];
+
+                    if (surahs.isEmpty) {
+                      return SliverToBoxAdapter(
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(vertical: 70),
+
+                          child: Column(
+                            children: [
+                              Icon(
+                                Icons.menu_book_outlined,
+                                size: 58,
+                                color: primary.withValues(alpha: 0.45),
+                              ),
+
+                              const SizedBox(height: 15),
+
+                              Text(
+                                'هنوز سوره‌ای اضافه نشده است.',
+                                textDirection: TextDirection.rtl,
+
+                                style: TextStyle(
+                                  color: colorScheme.onSurfaceVariant,
+                                  fontSize: 15,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      );
+                    }
+
+                    return SliverList(
+                      delegate: SliverChildBuilderDelegate((context, index) {
+                        final surah = surahs[index];
+
+                        return StaggeredEntrance(
+                          index: index,
+                          child: _SurahCard(
+                            surah: surah,
+                            primary: primary,
+                            colorScheme: colorScheme,
+                            isDark: isDark,
+                            onTap: () {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(
+                                  builder: (_) =>
+                                      QuranReaderScreen(surah: surah),
+                                ),
+                              );
+                            },
+                          ),
+                        );
+                      }, childCount: surahs.length),
+                    );
+                  },
+                ),
+              ),
+
+              // =====================================================
+              // پایین صفحه
+              // =====================================================
+              SliverToBoxAdapter(
+                child: Padding(
+                  padding: const EdgeInsets.only(
+                    left: 20,
+                    right: 20,
+                    bottom: 30,
+                  ),
+
+                  child: Text(
+                    'وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا',
+
+                    textDirection: TextDirection.rtl,
+                    textAlign: TextAlign.center,
+
+                    style: TextStyle(
+                      color: colorScheme.onSurfaceVariant.withValues(
+                        alpha: 0.55,
+                      ),
+                      fontSize: 12,
+                      fontStyle: FontStyle.italic,
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
         ),
       ),
     );

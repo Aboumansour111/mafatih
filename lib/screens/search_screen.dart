@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../widgets/empty_state.dart';
+import '../widgets/motion.dart';
 import '../models/amal.dart';
 import '../models/dua.dart';
 import '../models/quran.dart';
@@ -354,45 +356,18 @@ class _SearchScreenState extends State<SearchScreen> {
   }
 
   Widget _buildEmptyState(BuildContext context, {required bool noResults}) {
-    final colorScheme = Theme.of(context).colorScheme;
-
-    return Center(
-      child: Padding(
-        padding: const EdgeInsets.all(30),
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Icon(
-              noResults ? Icons.search_off_rounded : Icons.search_rounded,
-              size: 64,
-              color: colorScheme.onSurfaceVariant.withValues(alpha: 0.35),
-            ),
-            const SizedBox(height: 16),
-            Text(
-              noResults
-                  ? 'نتیجه‌ای پیدا نشد'
-                  : 'عبارت مورد نظر خود را وارد کنید',
-              textDirection: TextDirection.rtl,
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                color: colorScheme.onSurfaceVariant,
-                fontSize: 15,
-                fontWeight: noResults ? FontWeight.bold : FontWeight.normal,
-              ),
-            ),
-            if (noResults) ...[
-              const SizedBox(height: 8),
-              Text(
-                'عبارت دیگری را امتحان کنید',
-                textDirection: TextDirection.rtl,
-                style: TextStyle(
-                  color: colorScheme.onSurfaceVariant.withValues(alpha: 0.7),
-                  fontSize: 13,
-                ),
-              ),
-            ],
-          ],
-        ),
+    return SmoothSwitcher(
+      child: EmptyState(
+        key: ValueKey<bool>(noResults),
+        icon: noResults
+            ? Icons.search_off_rounded
+            : Icons.manage_search_rounded,
+        title: noResults
+            ? 'نتیجه‌ای پیدا نشد'
+            : 'عبارت مورد نظر خود را وارد کنید',
+        message: noResults
+            ? 'عبارت دیگری را امتحان کنید'
+            : 'در عنوان و متن دعاها، زیارات، اعمال و قرآن جستجو کنید',
       ),
     );
   }
@@ -468,7 +443,7 @@ class _SearchScreenState extends State<SearchScreen> {
     return Scaffold(
       appBar: AppBar(title: const Text('جستجو'), centerTitle: true),
       body: _loading
-          ? const Center(child: CircularProgressIndicator())
+          ? const SoftLoader()
           : Column(
               children: [
                 Padding(

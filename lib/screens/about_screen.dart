@@ -2,6 +2,8 @@ import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../widgets/islamic_pattern.dart';
+
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
 
@@ -39,64 +41,67 @@ class AboutScreen extends StatelessWidget {
         child: Column(
           children: [
             // هدر
-            Container(
-              width: double.infinity,
-              padding: const EdgeInsets.fromLTRB(20, 28, 20, 26),
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(28),
-                gradient: LinearGradient(
-                  begin: Alignment.topRight,
-                  end: Alignment.bottomLeft,
-                  colors: [
-                    primary,
-                    Color.lerp(
+            PatternOverlay(
+              radius: 28,
+              child: Container(
+                width: double.infinity,
+                padding: const EdgeInsets.fromLTRB(20, 28, 20, 26),
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(28),
+                  gradient: LinearGradient(
+                    begin: Alignment.topRight,
+                    end: Alignment.bottomLeft,
+                    colors: [
+                      primary,
+                      Color.lerp(
+                            primary,
+                            isDark
+                                ? const Color(0xff061814)
+                                : const Color(0xff003f38),
+                            0.5,
+                          ) ??
                           primary,
-                          isDark
-                              ? const Color(0xff061814)
-                              : const Color(0xff003f38),
-                          0.5,
-                        ) ??
-                        primary,
+                    ],
+                  ),
+                  boxShadow: [
+                    BoxShadow(
+                      color: primary.withValues(alpha: 0.28),
+                      blurRadius: 22,
+                      offset: const Offset(0, 10),
+                    ),
                   ],
                 ),
-                boxShadow: [
-                  BoxShadow(
-                    color: primary.withValues(alpha: 0.28),
-                    blurRadius: 22,
-                    offset: const Offset(0, 10),
-                  ),
-                ],
-              ),
-              child: Column(
-                children: [
-                  Container(
-                    width: 88,
-                    height: 88,
-                    decoration: BoxDecoration(
-                      shape: BoxShape.circle,
-                      color: Colors.white.withValues(alpha: 0.14),
-                      border: Border.all(
-                        color: Colors.white.withValues(alpha: 0.22),
-                        width: 1.5,
+                child: Column(
+                  children: [
+                    Container(
+                      width: 88,
+                      height: 88,
+                      decoration: BoxDecoration(
+                        shape: BoxShape.circle,
+                        color: Colors.white.withValues(alpha: 0.14),
+                        border: Border.all(
+                          color: Colors.white.withValues(alpha: 0.22),
+                          width: 1.5,
+                        ),
+                      ),
+                      child: const Icon(
+                        Icons.menu_book_rounded,
+                        color: Colors.white,
+                        size: 40,
                       ),
                     ),
-                    child: const Icon(
-                      Icons.menu_book_rounded,
-                      color: Colors.white,
-                      size: 40,
+                    const SizedBox(height: 14),
+                    Text(
+                      'همراهی برای لحظه‌های دعا و نیایش',
+                      textDirection: TextDirection.rtl,
+                      style: TextStyle(
+                        color: Colors.white.withValues(alpha: 0.88),
+                        fontSize: 14,
+                        height: 1.6,
+                      ),
                     ),
-                  ),
-                  const SizedBox(height: 14),
-                  Text(
-                    'همراهی برای لحظه‌های دعا و نیایش',
-                    textDirection: TextDirection.rtl,
-                    style: TextStyle(
-                      color: Colors.white.withValues(alpha: 0.88),
-                      fontSize: 14,
-                      height: 1.6,
-                    ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
 
@@ -117,8 +122,7 @@ class AboutScreen extends StatelessWidget {
                   ),
                   children: [
                     const TextSpan(
-                      text:
-                          'این اپلیکیشن توسط جمعی از مومنین به سید احمد الحسن توسعه داده شده و منابع اصلی برنامه کانال‌های ',
+                      text: 'این اپلیکیشن توسط جمعی از مومنین به سید احمد الحسن توسعه داده شده و منابع اصلی برنامه کانال‌های ',
                     ),
                     TextSpan(
                       text: '«مفاتیح یمانی»',
@@ -144,8 +148,7 @@ class AboutScreen extends StatelessWidget {
                         ..onTap = () => _openUrl(_urlAmalArabi),
                     ),
                     const TextSpan(
-                      text:
-                          ' و کتاب «مفاتیح الجنان» شیخ عباس قمی می‌باشد.',
+                      text: ' و کتاب «مفاتیح الجنان» شیخ عباس قمی می‌باشد.',
                     ),
                   ],
                 ),
@@ -313,9 +316,12 @@ class _SourceItem extends StatelessWidget {
                   style: TextStyle(
                     fontSize: 14,
                     fontWeight: FontWeight.w700,
-                    color: hasLink ? colorScheme.primary : colorScheme.onSurface,
-                    decoration:
-                        hasLink ? TextDecoration.underline : TextDecoration.none,
+                    color: hasLink
+                        ? colorScheme.primary
+                        : colorScheme.onSurface,
+                    decoration: hasLink
+                        ? TextDecoration.underline
+                        : TextDecoration.none,
                     decorationColor: colorScheme.primary,
                   ),
                 ),

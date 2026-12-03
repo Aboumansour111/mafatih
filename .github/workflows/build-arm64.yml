@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - main
+      - redesign-modern
     paths:
       - '**'
       - '.github/workflows/build-arm64.yml'

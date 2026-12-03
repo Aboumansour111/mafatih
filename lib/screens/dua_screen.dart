@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../theme/arabic_text.dart';
+import '../widgets/motion.dart';
+import '../widgets/islamic_pattern.dart';
 import '../models/dua.dart';
 import '../services/favorite_service.dart';
 import '../services/font_size_service.dart';
@@ -238,11 +241,16 @@ class _DuaScreenState extends State<DuaScreen> {
                   ),
 
                   ...List.generate(widget.dua.sections.length, (index) {
-                    return _buildSection(
-                      widget.dua.sections[index],
-                      index,
-                      colorScheme,
-                      isDark,
+                    return StaggeredEntrance(
+                      index: index + 1,
+                      animate: index < 8,
+                      beginOffset: const Offset(0, 0.05),
+                      child: _buildSection(
+                        widget.dua.sections[index],
+                        index,
+                        colorScheme,
+                        isDark,
+                      ),
                     );
                   }),
                 ],
@@ -255,61 +263,66 @@ class _DuaScreenState extends State<DuaScreen> {
   }
 
   Widget _buildHeroHeader(ColorScheme colorScheme, bool isDark) {
-    return Container(
-      width: double.infinity,
-      padding: const EdgeInsets.fromLTRB(22, 28, 22, 28),
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(30),
-        gradient: LinearGradient(
-          begin: Alignment.topRight,
-          end: Alignment.bottomLeft,
-          colors: [
-            colorScheme.primary,
-            Color.lerp(
+    return PatternOverlay(
+      radius: 30,
+      child: Container(
+        width: double.infinity,
+        padding: const EdgeInsets.fromLTRB(22, 28, 22, 28),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(30),
+          gradient: LinearGradient(
+            begin: Alignment.topRight,
+            end: Alignment.bottomLeft,
+            colors: [
+              colorScheme.primary,
+              Color.lerp(
+                    colorScheme.primary,
+                    colorScheme.surface,
+                    isDark ? 0.35 : 0.15,
+                  ) ??
                   colorScheme.primary,
-                  colorScheme.surface,
-                  isDark ? 0.35 : 0.15,
-                ) ??
-                colorScheme.primary,
+            ],
+          ),
+          boxShadow: [
+            BoxShadow(
+              color: colorScheme.primary.withValues(
+                alpha: isDark ? 0.18 : 0.22,
+              ),
+              blurRadius: 25,
+              offset: const Offset(0, 10),
+            ),
           ],
         ),
-        boxShadow: [
-          BoxShadow(
-            color: colorScheme.primary.withValues(alpha: isDark ? 0.18 : 0.22),
-            blurRadius: 25,
-            offset: const Offset(0, 10),
-          ),
-        ],
-      ),
-      child: Column(
-        children: [
-          Container(
-            width: 64,
-            height: 64,
-            decoration: BoxDecoration(
-              color: Colors.white.withValues(alpha: 0.13),
-              borderRadius: BorderRadius.circular(22),
-              border: Border.all(color: Colors.white.withValues(alpha: 0.12)),
+        child: Column(
+          children: [
+            Container(
+              width: 64,
+              height: 64,
+              decoration: BoxDecoration(
+                color: Colors.white.withValues(alpha: 0.13),
+                borderRadius: BorderRadius.circular(22),
+                border: Border.all(color: Colors.white.withValues(alpha: 0.12)),
+              ),
+              child: const Icon(
+                Icons.auto_stories_rounded,
+                color: Colors.white,
+                size: 32,
+              ),
             ),
-            child: const Icon(
-              Icons.auto_stories_rounded,
-              color: Colors.white,
-              size: 32,
+            const SizedBox(height: 17),
+            Text(
+              widget.dua.title,
+              textDirection: TextDirection.rtl,
+              textAlign: TextAlign.center,
+              style: const TextStyle(
+                color: Colors.white,
+                fontSize: 24,
+                fontWeight: FontWeight.w800,
+                height: 1.6,
+              ),
             ),
-          ),
-          const SizedBox(height: 17),
-          Text(
-            widget.dua.title,
-            textDirection: TextDirection.rtl,
-            textAlign: TextAlign.center,
-            style: const TextStyle(
-              color: Colors.white,
-              fontSize: 24,
-              fontWeight: FontWeight.w800,
-              height: 1.6,
-            ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
@@ -359,8 +372,12 @@ class _DuaScreenState extends State<DuaScreen> {
                     begin: Alignment.topCenter,
                     end: Alignment.bottomCenter,
                     colors: [
-                      colorScheme.primary.withValues(alpha: isDark ? 0.85 : 0.75),
-                      colorScheme.tertiary.withValues(alpha: isDark ? 0.55 : 0.45),
+                      colorScheme.primary.withValues(
+                        alpha: isDark ? 0.85 : 0.75,
+                      ),
+                      colorScheme.tertiary.withValues(
+                        alpha: isDark ? 0.55 : 0.45,
+                      ),
                     ],
                   ),
                 ),
@@ -394,11 +411,15 @@ class _DuaScreenState extends State<DuaScreen> {
                                 ),
                                 borderRadius: BorderRadius.circular(20),
                                 border: Border.all(
-                                  color: colorScheme.primary.withValues(alpha: 0.35),
+                                  color: colorScheme.primary.withValues(
+                                    alpha: 0.35,
+                                  ),
                                 ),
                                 boxShadow: [
                                   BoxShadow(
-                                    color: colorScheme.primary.withValues(alpha: 0.12),
+                                    color: colorScheme.primary.withValues(
+                                      alpha: 0.12,
+                                    ),
                                     blurRadius: 10,
                                     offset: const Offset(0, 3),
                                   ),
@@ -446,6 +467,7 @@ class _DuaScreenState extends State<DuaScreen> {
                             textDirection: TextDirection.rtl,
                             textAlign: TextAlign.justify,
                             style: TextStyle(
+                              fontFamily: arabicFontOf(context),
                               color: colorScheme.onSurface,
                               fontSize: fontSize,
                               height: 2.35,
@@ -467,12 +489,16 @@ class _DuaScreenState extends State<DuaScreen> {
                                 ),
                               ),
                               Padding(
-                                padding: const EdgeInsets.symmetric(horizontal: 10),
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 10,
+                                ),
                                 child: Container(
                                   width: 6,
                                   height: 6,
                                   decoration: BoxDecoration(
-                                    color: colorScheme.primary.withValues(alpha: 0.5),
+                                    color: colorScheme.primary.withValues(
+                                      alpha: 0.5,
+                                    ),
                                     shape: BoxShape.circle,
                                   ),
                                 ),

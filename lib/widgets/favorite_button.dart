@@ -74,10 +74,23 @@ class _FavoriteButtonState extends State<FavoriteButton> {
     return IconButton(
       tooltip: _isFavorite ? 'حذف از علاقه‌مندی‌ها' : 'افزودن به علاقه‌مندی‌ها',
       onPressed: _toggleFavorite,
-      icon: Icon(
-        _isFavorite ? Icons.favorite_rounded : Icons.favorite_border_rounded,
-        color: _isFavorite ? Colors.redAccent : inactiveColor,
-        size: widget.size,
+      // تغییر نرم قلب با کمی جهش
+      icon: AnimatedSwitcher(
+        duration: const Duration(milliseconds: 320),
+        switchInCurve: Curves.easeOutBack,
+        switchOutCurve: Curves.easeIn,
+        transitionBuilder: (child, animation) {
+          return ScaleTransition(
+            scale: Tween<double>(begin: 0.4, end: 1).animate(animation),
+            child: FadeTransition(opacity: animation, child: child),
+          );
+        },
+        child: Icon(
+          _isFavorite ? Icons.favorite_rounded : Icons.favorite_border_rounded,
+          key: ValueKey<bool>(_isFavorite),
+          color: _isFavorite ? Colors.redAccent : inactiveColor,
+          size: widget.size,
+        ),
       ),
     );
   }

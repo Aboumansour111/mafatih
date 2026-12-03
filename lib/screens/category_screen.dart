@@ -8,7 +8,10 @@ import '../models/ziyarat.dart';
 import '../services/content_service.dart';
 import '../services/favorite_service.dart';
 import '../utils/app_routes.dart';
+import '../theme/app_tokens.dart';
+import '../widgets/empty_state.dart';
 import '../widgets/favorite_button.dart';
+import '../widgets/motion.dart';
 import '../widgets/theme_toggle_button.dart';
 import 'amal_screen.dart';
 import 'dua_screen.dart';
@@ -32,8 +35,10 @@ class _CategoryScreenState extends State<CategoryScreen> {
   // کش futureها تا با بازگشت از صفحه محتوا لیست از نو ساخته نشود و اسکرول نپرد
   late final Future<List<Dua>> _duasFuture = _contentService.loadDuas();
   late final Future<List<Amal>> _amalsFuture = _contentService.loadAmals();
-  late final Future<List<Ziyarat>> _ziyaratFuture = _contentService.loadZiyarat();
-  late final Future<List<QuranSurah>> _quranFuture = _contentService.loadQuran();
+  late final Future<List<Ziyarat>> _ziyaratFuture = _contentService
+      .loadZiyarat();
+  late final Future<List<QuranSurah>> _quranFuture = _contentService
+      .loadQuran();
   late final Future<List<dynamic>> _otherFuture = Future.wait([
     _contentService.loadDuas(),
     _contentService.loadAmals(),
@@ -52,7 +57,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
           });
         }
       },
-      child: _buildBody(),
+      child: EntranceScope(resetKey: _selectedSubcategory, child: _buildBody()),
     );
   }
 
@@ -87,11 +92,9 @@ class _CategoryScreenState extends State<CategoryScreen> {
         centerTitle: true,
         actions: const [ThemeToggleButton(), SizedBox(width: 8)],
       ),
-      body: const Center(
-        child: Text(
-          'محتوای این بخش به‌زودی اضافه می‌شود.',
-          style: TextStyle(fontSize: 16),
-        ),
+      body: const EmptyState(
+        icon: Icons.auto_stories_outlined,
+        title: 'محتوای این بخش به‌زودی اضافه می‌شود.',
       ),
     );
   }
@@ -110,18 +113,15 @@ class _CategoryScreenState extends State<CategoryScreen> {
         future: _otherFuture,
         builder: (context, snapshot) {
           if (snapshot.connectionState == ConnectionState.waiting) {
-            return const Center(child: CircularProgressIndicator());
+            return const SoftLoader();
           }
 
           if (snapshot.hasError) {
-            return Center(
-              child: Padding(
-                padding: const EdgeInsets.all(20),
-                child: Text(
-                  'خطا در بارگذاری ملحقات\n\n${snapshot.error}',
-                  textAlign: TextAlign.center,
-                ),
-              ),
+            return EmptyState(
+              icon: Icons.error_outline_rounded,
+              isError: true,
+              title: 'خطا در بارگذاری ملحقات',
+              message: '${snapshot.error}',
             );
           }
 
@@ -134,11 +134,9 @@ class _CategoryScreenState extends State<CategoryScreen> {
           final items = <dynamic>[...otherDuas, ...otherAmals];
 
           if (items.isEmpty) {
-            return const Center(
-              child: Text(
-                'هنوز موردی در ملحقات اضافه نشده است.',
-                style: TextStyle(fontSize: 16),
-              ),
+            return const EmptyState(
+              icon: Icons.auto_stories_outlined,
+              title: 'هنوز موردی در ملحقات اضافه نشده است.',
             );
           }
 
@@ -151,6 +149,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
 
               if (item is Dua) {
                 return _buildContentCard(
+                  index: index,
                   id: FavoriteService().duaId(item.id),
                   title: item.title,
                   icon: Icons.auto_stories_rounded,
@@ -166,6 +165,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
 
               if (item is Amal) {
                 return _buildContentCard(
+                  index: index,
                   id: FavoriteService().amalId(item.id),
                   title: item.title,
                   icon: Icons.menu_book_rounded,
@@ -201,29 +201,24 @@ class _CategoryScreenState extends State<CategoryScreen> {
         future: _quranFuture,
         builder: (context, snapshot) {
           if (snapshot.connectionState == ConnectionState.waiting) {
-            return const Center(child: CircularProgressIndicator());
+            return const SoftLoader();
           }
 
           if (snapshot.hasError) {
-            return Center(
-              child: Padding(
-                padding: const EdgeInsets.all(20),
-                child: Text(
-                  'خطا در بارگذاری قرآن\n\n${snapshot.error}',
-                  textAlign: TextAlign.center,
-                ),
-              ),
+            return EmptyState(
+              icon: Icons.error_outline_rounded,
+              isError: true,
+              title: 'خطا در بارگذاری قرآن',
+              message: '${snapshot.error}',
             );
           }
 
           final surahs = snapshot.data ?? [];
 
           if (surahs.isEmpty) {
-            return const Center(
-              child: Text(
-                'هنوز سوره‌ای اضافه نشده است.',
-                style: TextStyle(fontSize: 16),
-              ),
+            return const EmptyState(
+              icon: Icons.auto_stories_outlined,
+              title: 'هنوز سوره‌ای اضافه نشده است.',
             );
           }
 
@@ -234,6 +229,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
             itemBuilder: (context, index) {
               final surah = surahs[index];
               return _buildContentCard(
+                index: index,
                 id: surah.id,
                 title: surah.name,
                 icon: Icons.menu_book_rounded,
@@ -267,19 +263,15 @@ class _CategoryScreenState extends State<CategoryScreen> {
         future: _favoritesFuture,
         builder: (context, snapshot) {
           if (snapshot.connectionState == ConnectionState.waiting) {
-            return const Center(child: CircularProgressIndicator());
+            return const SoftLoader();
           }
 
           if (snapshot.hasError) {
-            return Center(
-              child: Padding(
-                padding: const EdgeInsets.all(20),
-                child: Text(
-                  'خطا در بارگذاری علاقه‌مندی‌ها\n\n'
-                  '${snapshot.error}',
-                  textAlign: TextAlign.center,
-                ),
-              ),
+            return EmptyState(
+              icon: Icons.error_outline_rounded,
+              isError: true,
+              title: 'خطا در بارگذاری علاقه‌مندی‌ها',
+              message: '${snapshot.error}',
             );
           }
 
@@ -289,19 +281,15 @@ class _CategoryScreenState extends State<CategoryScreen> {
             future: _getFavoriteIds(),
             builder: (context, favoriteSnapshot) {
               if (favoriteSnapshot.connectionState == ConnectionState.waiting) {
-                return const Center(child: CircularProgressIndicator());
+                return const SoftLoader();
               }
 
               if (favoriteSnapshot.hasError) {
-                return Center(
-                  child: Padding(
-                    padding: const EdgeInsets.all(20),
-                    child: Text(
-                      'خطا در بارگذاری علاقه‌مندی‌ها\n\n'
-                      '${favoriteSnapshot.error}',
-                      textAlign: TextAlign.center,
-                    ),
-                  ),
+                return EmptyState(
+                  icon: Icons.error_outline_rounded,
+                  isError: true,
+                  title: 'خطا در بارگذاری علاقه‌مندی‌ها',
+                  message: '${favoriteSnapshot.error}',
                 );
               }
 
@@ -312,16 +300,15 @@ class _CategoryScreenState extends State<CategoryScreen> {
               }).toList();
 
               if (favoriteContent.isEmpty) {
-                return const Center(
-                  child: Text(
-                    'هنوز محتوایی به علاقه‌مندی‌ها اضافه نشده است.',
-                    style: TextStyle(fontSize: 16),
-                  ),
+                return const EmptyState(
+                  icon: Icons.favorite_border_rounded,
+                  title: 'هنوز محتوایی به علاقه‌مندی‌ها اضافه نشده است.',
+                  message: 'با لمس آیکون قلب، محتوا را اینجا ذخیره کنید.',
                 );
               }
 
               return ListView.builder(
-            key: PageStorageKey('favorites_list'),
+                key: PageStorageKey('favorites_list'),
                 padding: const EdgeInsets.all(16),
                 itemCount: favoriteContent.length,
                 itemBuilder: (context, index) {
@@ -329,6 +316,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
 
                   if (item is Dua) {
                     return _buildContentCard(
+                      index: index,
                       id: FavoriteService().duaId(item.id),
                       title: item.title,
                       icon: Icons.auto_stories_rounded,
@@ -347,6 +335,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
 
                   if (item is Amal) {
                     return _buildContentCard(
+                      index: index,
                       id: FavoriteService().amalId(item.id),
                       title: item.title,
                       icon: Icons.calendar_month_rounded,
@@ -365,6 +354,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
 
                   if (item is Ziyarat) {
                     return _buildContentCard(
+                      index: index,
                       id: FavoriteService().ziyaratId(item.id),
                       title: item.title,
                       icon: Icons.mosque_rounded,
@@ -383,6 +373,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
 
                   if (item is QuranSurah) {
                     return _buildContentCard(
+                      index: index,
                       id: item.id,
                       title: item.name,
                       icon: Icons.menu_book_rounded,
@@ -477,19 +468,15 @@ class _CategoryScreenState extends State<CategoryScreen> {
         future: _duasFuture,
         builder: (context, snapshot) {
           if (snapshot.connectionState == ConnectionState.waiting) {
-            return const Center(child: CircularProgressIndicator());
+            return const SoftLoader();
           }
 
           if (snapshot.hasError) {
-            return Center(
-              child: Padding(
-                padding: const EdgeInsets.all(20),
-                child: Text(
-                  'خطا در بارگذاری دعاها\n\n'
-                  '${snapshot.error}',
-                  textAlign: TextAlign.center,
-                ),
-              ),
+            return EmptyState(
+              icon: Icons.error_outline_rounded,
+              isError: true,
+              title: 'خطا در بارگذاری دعاها',
+              message: '${snapshot.error}',
             );
           }
 
@@ -500,7 +487,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
               .toList();
 
           if (_selectedSubcategory == null) {
-            return _buildDuaSubcategorySelection(categoryDuas);
+            return _switch(_buildDuaSubcategorySelection(categoryDuas));
           }
 
           final selectedDuas = _selectedSubcategory == ''
@@ -509,7 +496,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
                     .where((dua) => dua.subcategory == _selectedSubcategory)
                     .toList();
 
-          return _buildDuaList(selectedDuas);
+          return _switch(_buildDuaList(selectedDuas));
         },
       ),
     );
@@ -526,6 +513,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
       children: [
         ...subcategories.map(
           (subcategory) => _buildSubcategoryCard(
+            index: subcategories.indexOf(subcategory),
             item: _SubcategoryItem(
               id: subcategory.id,
               title: subcategory.title,
@@ -540,6 +528,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
         ),
         if (hasUncategorized)
           _buildSubcategoryCard(
+            index: subcategories.length,
             item: const _SubcategoryItem(
               id: '',
               title: 'سایر دعاها',
@@ -557,22 +546,23 @@ class _CategoryScreenState extends State<CategoryScreen> {
 
   Widget _buildDuaList(List<Dua> duas) {
     if (duas.isEmpty) {
-      return const Center(
-        child: Text(
-          'هنوز دعایی در این زیرمجموعه اضافه نشده است.',
-          style: TextStyle(fontSize: 16),
-        ),
+      return const EmptyState(
+        icon: Icons.auto_stories_outlined,
+        title: 'هنوز دعایی در این زیرمجموعه اضافه نشده است.',
       );
     }
 
     return ListView.builder(
-            key: PageStorageKey('duas_items_${widget.category.id}_${_selectedSubcategory ?? "all"}'),
+      key: PageStorageKey(
+        'duas_items_${widget.category.id}_${_selectedSubcategory ?? "all"}',
+      ),
       padding: const EdgeInsets.all(16),
       itemCount: duas.length,
       itemBuilder: (context, index) {
         final dua = duas[index];
 
         return _buildContentCard(
+          index: index,
           id: FavoriteService().duaId(dua.id),
           title: dua.title,
           icon: Icons.auto_stories_rounded,
@@ -633,19 +623,15 @@ class _CategoryScreenState extends State<CategoryScreen> {
         future: _amalsFuture,
         builder: (context, snapshot) {
           if (snapshot.connectionState == ConnectionState.waiting) {
-            return const Center(child: CircularProgressIndicator());
+            return const SoftLoader();
           }
 
           if (snapshot.hasError) {
-            return Center(
-              child: Padding(
-                padding: const EdgeInsets.all(20),
-                child: Text(
-                  'خطا در بارگذاری اعمال\n\n'
-                  '${snapshot.error}',
-                  textAlign: TextAlign.center,
-                ),
-              ),
+            return EmptyState(
+              icon: Icons.error_outline_rounded,
+              isError: true,
+              title: 'خطا در بارگذاری اعمال',
+              message: '${snapshot.error}',
             );
           }
 
@@ -656,7 +642,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
               .toList();
 
           if (_selectedSubcategory == null) {
-            return _buildAmalSubcategorySelection(categoryAmals);
+            return _switch(_buildAmalSubcategorySelection(categoryAmals));
           }
 
           final selectedAmals = _selectedSubcategory == ''
@@ -665,7 +651,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
                     .where((amal) => amal.subcategory == _selectedSubcategory)
                     .toList();
 
-          return _buildAmalList(selectedAmals);
+          return _switch(_buildAmalList(selectedAmals));
         },
       ),
     );
@@ -688,6 +674,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
       children: [
         ...subcategories.map(
           (subcategory) => _buildSubcategoryCard(
+            index: subcategories.indexOf(subcategory),
             item: _SubcategoryItem(
               id: subcategory,
               title: subcategory,
@@ -702,6 +689,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
         ),
         if (hasUncategorized)
           _buildSubcategoryCard(
+            index: subcategories.length,
             item: const _SubcategoryItem(
               id: '',
               title: 'سایر اعمال',
@@ -719,22 +707,23 @@ class _CategoryScreenState extends State<CategoryScreen> {
 
   Widget _buildAmalList(List<Amal> amals) {
     if (amals.isEmpty) {
-      return const Center(
-        child: Text(
-          'هنوز عملی در این زیرمجموعه اضافه نشده است.',
-          style: TextStyle(fontSize: 16),
-        ),
+      return const EmptyState(
+        icon: Icons.auto_stories_outlined,
+        title: 'هنوز عملی در این زیرمجموعه اضافه نشده است.',
       );
     }
 
     return ListView.builder(
-            key: PageStorageKey('amal_items_${widget.category.id}_${_selectedSubcategory ?? "all"}'),
+      key: PageStorageKey(
+        'amal_items_${widget.category.id}_${_selectedSubcategory ?? "all"}',
+      ),
       padding: const EdgeInsets.all(16),
       itemCount: amals.length,
       itemBuilder: (context, index) {
         final amal = amals[index];
 
         return _buildContentCard(
+          index: index,
           id: FavoriteService().amalId(amal.id),
           title: amal.title,
           icon: Icons.calendar_month_rounded,
@@ -847,19 +836,15 @@ class _CategoryScreenState extends State<CategoryScreen> {
         future: _ziyaratFuture,
         builder: (context, snapshot) {
           if (snapshot.connectionState == ConnectionState.waiting) {
-            return const Center(child: CircularProgressIndicator());
+            return const SoftLoader();
           }
 
           if (snapshot.hasError) {
-            return Center(
-              child: Padding(
-                padding: const EdgeInsets.all(20),
-                child: Text(
-                  'خطا در بارگذاری زیارات\n\n'
-                  '${snapshot.error}',
-                  textAlign: TextAlign.center,
-                ),
-              ),
+            return EmptyState(
+              icon: Icons.error_outline_rounded,
+              isError: true,
+              title: 'خطا در بارگذاری زیارات',
+              message: '${snapshot.error}',
             );
           }
 
@@ -870,7 +855,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
               .toList();
 
           if (_selectedSubcategory == null) {
-            return _buildZiyaratSubcategorySelection(categoryZiyarat);
+            return _switch(_buildZiyaratSubcategorySelection(categoryZiyarat));
           }
 
           final selectedZiyarat = _selectedSubcategory == ''
@@ -881,7 +866,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
                     .where((item) => item.subcategory == _selectedSubcategory)
                     .toList();
 
-          return _buildZiyaratList(selectedZiyarat);
+          return _switch(_buildZiyaratList(selectedZiyarat));
         },
       ),
     );
@@ -898,6 +883,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
       children: [
         ...subcategories.map(
           (subcategory) => _buildSubcategoryCard(
+            index: subcategories.indexOf(subcategory),
             item: _SubcategoryItem(
               id: subcategory.id,
               title: subcategory.title,
@@ -912,6 +898,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
         ),
         if (hasUncategorized)
           _buildSubcategoryCard(
+            index: subcategories.length,
             item: const _SubcategoryItem(
               id: '',
               title: 'سایر زیارات',
@@ -929,22 +916,23 @@ class _CategoryScreenState extends State<CategoryScreen> {
 
   Widget _buildZiyaratList(List<Ziyarat> ziyarat) {
     if (ziyarat.isEmpty) {
-      return const Center(
-        child: Text(
-          'هنوز زیارتی در این زیرمجموعه اضافه نشده است.',
-          style: TextStyle(fontSize: 16),
-        ),
+      return const EmptyState(
+        icon: Icons.auto_stories_outlined,
+        title: 'هنوز زیارتی در این زیرمجموعه اضافه نشده است.',
       );
     }
 
     return ListView.builder(
-            key: PageStorageKey('ziyarat_items_${widget.category.id}_${_selectedSubcategory ?? "all"}'),
+      key: PageStorageKey(
+        'ziyarat_items_${widget.category.id}_${_selectedSubcategory ?? "all"}',
+      ),
       padding: const EdgeInsets.all(16),
       itemCount: ziyarat.length,
       itemBuilder: (context, index) {
         final item = ziyarat[index];
 
         return _buildContentCard(
+          index: index,
           id: FavoriteService().ziyaratId(item.id),
           title: item.title,
           icon: Icons.mosque_rounded,
@@ -1018,69 +1006,83 @@ class _CategoryScreenState extends State<CategoryScreen> {
   }
 
   // ==========================================================
+  // جابه‌جایی نرم بین فهرست زیرمجموعه‌ها و فهرست محتوا
+  // ==========================================================
+  Widget _switch(Widget child) {
+    return SmoothSwitcher(
+      offset: const Offset(0, 0.02),
+      child: KeyedSubtree(
+        key: ValueKey<String>(_selectedSubcategory ?? '__root__'),
+        child: child,
+      ),
+    );
+  }
+
+  // ==========================================================
   // کارت زیرمجموعه
   // ==========================================================
   Widget _buildSubcategoryCard({
     required _SubcategoryItem item,
     required VoidCallback onTap,
+    int index = 0,
   }) {
-    final theme = Theme.of(context);
-    final isDark = theme.brightness == Brightness.dark;
+    final cs = Theme.of(context).colorScheme;
+    final primary = cs.primary;
 
-    final cardColor = isDark ? const Color(0xff0b2925) : Colors.white;
-
-    final iconColor = isDark
-        ? const Color(0xff39b9a4)
-        : const Color(0xff00695c);
-
-    final iconBackground = isDark
-        ? const Color(0xff008f7a).withValues(alpha: 0.18)
-        : const Color(0xff00695c).withValues(alpha: 0.12);
-
-    return Container(
-      margin: const EdgeInsets.only(bottom: 15),
-      decoration: BoxDecoration(
-        color: cardColor,
-        borderRadius: BorderRadius.circular(22),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withValues(alpha: isDark ? 0.25 : 0.08),
-            blurRadius: 12,
-            offset: const Offset(0, 5),
-          ),
-        ],
-      ),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(22),
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.all(18),
-          child: Row(
-            textDirection: TextDirection.rtl,
-            children: [
-              Container(
-                padding: const EdgeInsets.all(12),
-                decoration: BoxDecoration(
-                  color: iconBackground,
-                  shape: BoxShape.circle,
-                ),
-                child: Icon(item.icon, color: iconColor, size: 28),
-              ),
-              const SizedBox(width: 15),
-              Expanded(
-                child: Text(
-                  item.title,
-                  textDirection: TextDirection.rtl,
-                  textAlign: TextAlign.right,
-                  style: const TextStyle(
-                    fontSize: 18,
-                    fontWeight: FontWeight.bold,
+    return StaggeredEntrance(
+      index: index,
+      child: Padding(
+        padding: const EdgeInsets.only(bottom: 14),
+        child: PressableScale(
+          child: Container(
+            decoration: softCardDecoration(context),
+            child: Material(
+              color: Colors.transparent,
+              child: InkWell(
+                borderRadius: BorderRadius.circular(AppRadii.lg),
+                onTap: onTap,
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 16,
+                    vertical: 16,
+                  ),
+                  child: Row(
+                    textDirection: TextDirection.rtl,
+                    children: [
+                      _IconBadge(icon: item.icon, filled: true),
+                      const SizedBox(width: 15),
+                      Expanded(
+                        child: Text(
+                          item.title,
+                          textDirection: TextDirection.rtl,
+                          textAlign: TextAlign.right,
+                          style: TextStyle(
+                            fontSize: 17.5,
+                            fontWeight: FontWeight.bold,
+                            color: cs.onSurface,
+                            height: 1.6,
+                          ),
+                        ),
+                      ),
+                      const SizedBox(width: 8),
+                      Container(
+                        width: 30,
+                        height: 30,
+                        decoration: BoxDecoration(
+                          shape: BoxShape.circle,
+                          color: primary.withValues(alpha: 0.08),
+                        ),
+                        child: Icon(
+                          Icons.arrow_back_ios_new_rounded,
+                          size: 14,
+                          color: primary,
+                        ),
+                      ),
+                    ],
                   ),
                 ),
               ),
-              const SizedBox(width: 8),
-              Icon(Icons.arrow_back_ios_rounded, size: 18, color: iconColor),
-            ],
+            ),
           ),
         ),
       ),
@@ -1096,81 +1098,117 @@ class _CategoryScreenState extends State<CategoryScreen> {
     required IconData icon,
     required VoidCallback onTap,
     String subtitle = 'برای مطالعه لمس کنید',
+    int index = 0,
   }) {
-    final theme = Theme.of(context);
-    final isDark = theme.brightness == Brightness.dark;
+    final cs = Theme.of(context).colorScheme;
+    final primary = cs.primary;
 
-    final cardColor = isDark ? const Color(0xff0b2925) : Colors.white;
-
-    final iconColor = isDark
-        ? const Color(0xff39b9a4)
-        : const Color(0xff00695c);
-
-    final iconBackground = isDark
-        ? const Color(0xff008f7a).withValues(alpha: 0.18)
-        : const Color(0xff00695c).withValues(alpha: 0.12);
-
-    final subtitleColor = isDark ? const Color(0xffa9bbb6) : Colors.grey;
-
-    return Container(
-      margin: const EdgeInsets.only(bottom: 15),
-      decoration: BoxDecoration(
-        color: cardColor,
-        borderRadius: BorderRadius.circular(22),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withValues(alpha: isDark ? 0.25 : 0.08),
-            blurRadius: 12,
-            offset: const Offset(0, 5),
-          ),
-        ],
-      ),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(22),
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.all(18),
-          child: Row(
-            textDirection: TextDirection.rtl,
-            children: [
-              Container(
-                padding: const EdgeInsets.all(12),
-                decoration: BoxDecoration(
-                  color: iconBackground,
-                  shape: BoxShape.circle,
-                ),
-                child: Icon(icon, color: iconColor, size: 28),
-              ),
-              const SizedBox(width: 15),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.end,
-                  children: [
-                    Text(
-                      title,
-                      textDirection: TextDirection.rtl,
-                      style: const TextStyle(
-                        fontSize: 18,
-                        fontWeight: FontWeight.bold,
+    return StaggeredEntrance(
+      index: index,
+      child: Padding(
+        padding: const EdgeInsets.only(bottom: 12),
+        child: PressableScale(
+          pressedScale: 0.975,
+          child: Container(
+            decoration: softCardDecoration(context),
+            child: Material(
+              color: Colors.transparent,
+              child: InkWell(
+                borderRadius: BorderRadius.circular(AppRadii.lg),
+                onTap: onTap,
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(8, 14, 16, 14),
+                  child: Row(
+                    textDirection: TextDirection.rtl,
+                    children: [
+                      _IconBadge(icon: icon),
+                      const SizedBox(width: 14),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.end,
+                          children: [
+                            Text(
+                              title,
+                              textDirection: TextDirection.rtl,
+                              textAlign: TextAlign.right,
+                              style: TextStyle(
+                                fontSize: 17,
+                                fontWeight: FontWeight.bold,
+                                color: cs.onSurface,
+                                height: 1.6,
+                              ),
+                            ),
+                            const SizedBox(height: 4),
+                            Text(
+                              subtitle,
+                              textDirection: TextDirection.rtl,
+                              style: TextStyle(
+                                fontSize: 12.5,
+                                color: cs.onSurfaceVariant.withValues(
+                                  alpha: 0.85,
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
                       ),
-                    ),
-                    const SizedBox(height: 6),
-                    Text(
-                      subtitle,
-                      textDirection: TextDirection.rtl,
-                      style: TextStyle(fontSize: 13, color: subtitleColor),
-                    ),
-                  ],
+                      const SizedBox(width: 6),
+                      FavoriteButton(id: id, size: 25),
+                      Icon(
+                        Icons.arrow_back_ios_new_rounded,
+                        size: 15,
+                        color: primary.withValues(alpha: 0.8),
+                      ),
+                    ],
+                  ),
                 ),
               ),
-              const SizedBox(width: 8),
-              FavoriteButton(id: id, size: 27),
-              const SizedBox(width: 4),
-              Icon(Icons.arrow_back_ios_rounded, size: 18, color: iconColor),
-            ],
+            ),
           ),
         ),
       ),
+    );
+  }
+}
+
+/// نشان آیکون کارت‌ها: گرادیان ملایم با حلقه طلایی بسیار کم‌رنگ
+class _IconBadge extends StatelessWidget {
+  final IconData icon;
+  final bool filled;
+
+  const _IconBadge({required this.icon, this.filled = false});
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final isDark = theme.brightness == Brightness.dark;
+    final primary = theme.colorScheme.primary;
+
+    return Container(
+      width: 50,
+      height: 50,
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(16),
+        gradient: filled
+            ? LinearGradient(
+                begin: Alignment.topRight,
+                end: Alignment.bottomLeft,
+                colors: AppColors.heroGradient(primary, isDark),
+              )
+            : LinearGradient(
+                begin: Alignment.topRight,
+                end: Alignment.bottomLeft,
+                colors: [
+                  primary.withValues(alpha: isDark ? 0.22 : 0.14),
+                  primary.withValues(alpha: isDark ? 0.10 : 0.05),
+                ],
+              ),
+        border: Border.all(
+          color: AppColors.accent(context)
+              .withValues(alpha: filled ? 0.35 : 0.18),
+        ),
+      ),
+      child: Icon(icon, color: filled ? Colors.white : primary, size: 25),
     );
   }
 }
