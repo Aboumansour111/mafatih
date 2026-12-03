@@ -2,7 +2,8 @@ import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-import '../widgets/islamic_pattern.dart';
+import '../theme/app_fonts.dart';
+import '../widgets/ui_kit.dart';
 
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
@@ -20,176 +21,202 @@ class AboutScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    final colorScheme = theme.colorScheme;
-    final isDark = theme.brightness == Brightness.dark;
-    final primary = colorScheme.primary;
+    final accent = Brand.accent(context);
+
+    final linkStyle = TextStyle(
+      color: accent,
+      fontWeight: FontWeight.w800,
+      decoration: TextDecoration.underline,
+      decorationColor: accent.withValues(alpha: 0.5),
+    );
 
     return Scaffold(
-      appBar: AppBar(
-        leading: IconButton(
-          icon: const Icon(Icons.arrow_forward_ios_rounded),
-          tooltip: 'بازگشت',
-          onPressed: () => Navigator.of(context).maybePop(),
-        ),
-        title: const Text('درباره ما', textDirection: TextDirection.rtl),
-        centerTitle: true,
-      ),
-      body: SingleChildScrollView(
-        physics: const BouncingScrollPhysics(),
-        padding: const EdgeInsets.fromLTRB(20, 20, 20, 40),
-        child: Column(
-          children: [
-            // هدر
-            PatternOverlay(
-              radius: 28,
-              child: Container(
-                width: double.infinity,
-                padding: const EdgeInsets.fromLTRB(20, 28, 20, 26),
-                decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(28),
-                  gradient: LinearGradient(
-                    begin: Alignment.topRight,
-                    end: Alignment.bottomLeft,
-                    colors: [
-                      primary,
-                      Color.lerp(
-                            primary,
-                            isDark
-                                ? const Color(0xff061814)
-                                : const Color(0xff003f38),
-                            0.5,
-                          ) ??
-                          primary,
-                    ],
-                  ),
-                  boxShadow: [
-                    BoxShadow(
-                      color: primary.withValues(alpha: 0.28),
-                      blurRadius: 22,
-                      offset: const Offset(0, 10),
-                    ),
-                  ],
+      backgroundColor: Brand.background(context),
+      body: Backdrop(
+        child: SingleChildScrollView(
+          physics: const BouncingScrollPhysics(),
+          padding: EdgeInsets.only(
+            bottom: 40 + MediaQuery.paddingOf(context).bottom,
+          ),
+          child: Column(
+            children: [
+              // هدر
+              HeroPanel(
+                borderRadius: const BorderRadius.vertical(
+                  bottom: Radius.circular(36),
                 ),
+                ornamentSize: 300,
+                ornamentAlignment: Alignment.center,
+                child: SafeArea(
+                  bottom: false,
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(18, 10, 18, 28),
+                    child: Column(
+                      children: [
+                        Row(
+                          textDirection: TextDirection.rtl,
+                          children: [
+                            GlassButton(
+                              icon: Icons.arrow_forward_rounded,
+                              tooltip: 'بازگشت',
+                              onTap: () => Navigator.of(context).maybePop(),
+                            ),
+                            const Spacer(),
+                            Text(
+                              'درباره ما',
+                              textDirection: TextDirection.rtl,
+                              style: TextStyle(
+                                color: Colors.white.withValues(alpha: 0.9),
+                                fontSize: 16,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                            const Spacer(),
+                            const SizedBox(width: 44),
+                          ],
+                        ),
+                        const SizedBox(height: 14),
+                        Container(
+                          width: 118,
+                          height: 118,
+                          padding: const EdgeInsets.all(3),
+                          decoration: BoxDecoration(
+                            borderRadius: BorderRadius.circular(34),
+                            gradient: const LinearGradient(
+                              begin: Alignment.topRight,
+                              end: Alignment.bottomLeft,
+                              colors: [Brand.goldLight, Brand.goldDeep],
+                            ),
+                            boxShadow: Brand.sh([
+                              BoxShadow(
+                                color: Colors.black.withValues(alpha: 0.3),
+                                blurRadius: 24,
+                                offset: const Offset(0, 12),
+                              ),
+                            ]),
+                          ),
+                          child: ClipRRect(
+                            borderRadius: BorderRadius.circular(31),
+                            child: Image.asset(
+                              'assets/images/logo.png',
+                              fit: BoxFit.cover,
+                              filterQuality: FilterQuality.medium,
+                            ),
+                          ),
+                        ),
+                        const SizedBox(height: 14),
+                        const Text(
+                          'مفاتیح یمانی',
+                          textDirection: TextDirection.rtl,
+                          style: TextStyle(
+                            fontFamily: AppFonts.display,
+                            color: Colors.white,
+                            fontSize: 34,
+                            height: 1.4,
+                          ),
+                        ),
+                        Text(
+                          'همراهی برای لحظه‌های دعا و نیایش',
+                          textDirection: TextDirection.rtl,
+                          style: TextStyle(
+                            color: Colors.white.withValues(alpha: 0.82),
+                            fontSize: 14,
+                            height: 1.6,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+
+              const SizedBox(height: 24),
+
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 16),
                 child: Column(
                   children: [
-                    Container(
-                      width: 88,
-                      height: 88,
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        color: Colors.white.withValues(alpha: 0.14),
-                        border: Border.all(
-                          color: Colors.white.withValues(alpha: 0.22),
-                          width: 1.5,
+                    // معرفی — با لینک‌های قابل‌کلیک روی نام کانال‌ها
+                    _SectionCard(
+                      icon: Icons.favorite_rounded,
+                      title: 'معرفی',
+                      child: Text.rich(
+                        TextSpan(
+                          style: TextStyle(
+                            fontSize: 15,
+                            height: 2.0,
+                            color: Brand.text(context),
+                          ),
+                          children: [
+                            const TextSpan(
+                              text: 'این اپلیکیشن توسط جمعی از مومنین به سید احمد الحسن توسعه داده شده و منابع اصلی برنامه کانال‌های ',
+                            ),
+                            TextSpan(
+                              text: '«مفاتیح یمانی»',
+                              style: linkStyle,
+                              recognizer: TapGestureRecognizer()
+                                ..onTap = () => _openUrl(_urlMafatihYamani),
+                            ),
+                            const TextSpan(text: ' و '),
+                            TextSpan(
+                              text: '«الأعمال العبادية لمجموعة الدعوة المهدوية»',
+                              style: linkStyle,
+                              recognizer: TapGestureRecognizer()
+                                ..onTap = () => _openUrl(_urlAmalArabi),
+                            ),
+                            const TextSpan(
+                              text: ' و کتاب «مفاتیح الجنان» شیخ عباس قمی می‌باشد.',
+                            ),
+                          ],
                         ),
-                      ),
-                      child: const Icon(
-                        Icons.menu_book_rounded,
-                        color: Colors.white,
-                        size: 40,
+                        textDirection: TextDirection.rtl,
+                        textAlign: TextAlign.justify,
                       ),
                     ),
-                    const SizedBox(height: 14),
-                    Text(
-                      'همراهی برای لحظه‌های دعا و نیایش',
-                      textDirection: TextDirection.rtl,
-                      style: TextStyle(
-                        color: Colors.white.withValues(alpha: 0.88),
-                        fontSize: 14,
-                        height: 1.6,
+
+                    const SizedBox(height: 16),
+
+                    // منابع — کارت‌های قابل‌کلیک
+                    const _SectionCard(
+                      icon: Icons.library_books_rounded,
+                      title: 'منابع اصلی',
+                      child: Column(
+                        children: [
+                          _SourceItem(
+                            title: 'کانال مفاتیح یمانی',
+                            subtitle:
+                                'منبع اصلی ادعیه و اعمال — برای ورود لمس کنید',
+                            icon: Icons.telegram,
+                            url: _urlMafatihYamani,
+                          ),
+                          SizedBox(height: 10),
+                          _SourceItem(
+                            title: 'الأعمال العبادية لمجموعة الدعوة المهدوية',
+                            subtitle:
+                                'کانال عربی اعمال عبادی — برای ورود لمس کنید',
+                            icon: Icons.telegram,
+                            url: _urlAmalArabi,
+                          ),
+                          SizedBox(height: 10),
+                          _SourceItem(
+                            title: 'مفاتیح الجنان',
+                            subtitle: 'اثر شیخ عباس قمی',
+                            icon: Icons.menu_book_rounded,
+                          ),
+                        ],
                       ),
+                    ),
+
+                    const SizedBox(height: 26),
+                    OrnamentDivider(
+                      color: Brand.goldOf(context).withValues(alpha: 0.6),
+                      width: 130,
                     ),
                   ],
                 ),
               ),
-            ),
-
-            const SizedBox(height: 22),
-
-            // معرفی — با لینک‌های قابل‌کلیک روی نام کانال‌ها
-            _SectionCard(
-              isDark: isDark,
-              colorScheme: colorScheme,
-              icon: Icons.favorite_rounded,
-              title: 'معرفی',
-              child: Text.rich(
-                TextSpan(
-                  style: TextStyle(
-                    fontSize: 15,
-                    height: 2.0,
-                    color: colorScheme.onSurface,
-                  ),
-                  children: [
-                    const TextSpan(
-                      text: 'این اپلیکیشن توسط جمعی از مومنین به سید احمد الحسن توسعه داده شده و منابع اصلی برنامه کانال‌های ',
-                    ),
-                    TextSpan(
-                      text: '«مفاتیح یمانی»',
-                      style: TextStyle(
-                        color: primary,
-                        fontWeight: FontWeight.w800,
-                        decoration: TextDecoration.underline,
-                        decorationColor: primary,
-                      ),
-                      recognizer: TapGestureRecognizer()
-                        ..onTap = () => _openUrl(_urlMafatihYamani),
-                    ),
-                    const TextSpan(text: ' و '),
-                    TextSpan(
-                      text: '«الأعمال العبادية لمجموعة الدعوة المهدوية»',
-                      style: TextStyle(
-                        color: primary,
-                        fontWeight: FontWeight.w800,
-                        decoration: TextDecoration.underline,
-                        decorationColor: primary,
-                      ),
-                      recognizer: TapGestureRecognizer()
-                        ..onTap = () => _openUrl(_urlAmalArabi),
-                    ),
-                    const TextSpan(
-                      text: ' و کتاب «مفاتیح الجنان» شیخ عباس قمی می‌باشد.',
-                    ),
-                  ],
-                ),
-                textDirection: TextDirection.rtl,
-                textAlign: TextAlign.justify,
-              ),
-            ),
-
-            const SizedBox(height: 14),
-
-            // منابع — کارت‌های قابل‌کلیک
-            _SectionCard(
-              isDark: isDark,
-              colorScheme: colorScheme,
-              icon: Icons.library_books_rounded,
-              title: 'منابع اصلی',
-              child: Column(
-                children: [
-                  _SourceItem(
-                    title: 'کانال مفاتیح یمانی',
-                    subtitle: 'منبع اصلی ادعیه و اعمال — برای ورود لمس کنید',
-                    icon: Icons.telegram,
-                    url: _urlMafatihYamani,
-                  ),
-                  const SizedBox(height: 10),
-                  _SourceItem(
-                    title: 'الأعمال العبادية لمجموعة الدعوة المهدوية',
-                    subtitle: 'کانال عربی اعمال عبادی — برای ورود لمس کنید',
-                    icon: Icons.telegram,
-                    url: _urlAmalArabi,
-                  ),
-                  const SizedBox(height: 10),
-                  const _SourceItem(
-                    title: 'مفاتیح الجنان',
-                    subtitle: 'اثر شیخ عباس قمی',
-                    icon: Icons.menu_book_rounded,
-                  ),
-                ],
-              ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );
@@ -197,15 +224,11 @@ class AboutScreen extends StatelessWidget {
 }
 
 class _SectionCard extends StatelessWidget {
-  final bool isDark;
-  final ColorScheme colorScheme;
   final IconData icon;
   final String title;
   final Widget child;
 
   const _SectionCard({
-    required this.isDark,
-    required this.colorScheme,
     required this.icon,
     required this.title,
     required this.child,
@@ -213,53 +236,32 @@ class _SectionCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      width: double.infinity,
+    return SurfaceCard(
       padding: const EdgeInsets.fromLTRB(16, 16, 16, 18),
-      decoration: BoxDecoration(
-        color: isDark
-            ? colorScheme.surfaceContainerHighest
-            : colorScheme.surface,
-        borderRadius: BorderRadius.circular(22),
-        border: Border.all(color: colorScheme.outline.withValues(alpha: 0.12)),
-        boxShadow: [
-          if (!isDark)
-            BoxShadow(
-              color: Colors.black.withValues(alpha: 0.04),
-              blurRadius: 14,
-              offset: const Offset(0, 5),
-            ),
-        ],
-      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
+            textDirection: TextDirection.rtl,
             children: [
-              Container(
-                width: 36,
-                height: 36,
-                decoration: BoxDecoration(
-                  color: colorScheme.primary.withValues(alpha: 0.12),
-                  borderRadius: BorderRadius.circular(12),
-                ),
-                child: Icon(icon, color: colorScheme.primary, size: 20),
-              ),
-              const SizedBox(width: 10),
+              IconMedallion(icon: icon, size: 40),
+              const SizedBox(width: 12),
               Expanded(
                 child: Text(
                   title,
                   textDirection: TextDirection.rtl,
                   style: TextStyle(
-                    fontSize: 16,
+                    fontSize: 17,
                     fontWeight: FontWeight.w800,
-                    color: colorScheme.onSurface,
+                    color: Brand.text(context),
                   ),
                 ),
               ),
             ],
           ),
-          const SizedBox(height: 14),
+          const SizedBox(height: 12),
+          Divider(height: 1, color: Brand.hairline(context)),
+          const SizedBox(height: 12),
           child,
         ],
       ),
@@ -290,21 +292,33 @@ class _SourceItem extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colorScheme = Theme.of(context).colorScheme;
+    final accent = Brand.accent(context);
     final hasLink = url != null && url!.isNotEmpty;
+    final dark = Brand.isDark(context);
 
     final content = Container(
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
       decoration: BoxDecoration(
-        color: colorScheme.primary.withValues(alpha: 0.06),
-        borderRadius: BorderRadius.circular(14),
-        border: hasLink
-            ? Border.all(color: colorScheme.primary.withValues(alpha: 0.22))
-            : null,
+        color: accent.withValues(alpha: dark ? 0.08 : 0.05),
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(
+          color: hasLink
+              ? accent.withValues(alpha: 0.22)
+              : Brand.hairline(context),
+        ),
       ),
       child: Row(
+        textDirection: TextDirection.rtl,
         children: [
-          Icon(icon, color: colorScheme.primary, size: 22),
+          Container(
+            width: 38,
+            height: 38,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: accent.withValues(alpha: 0.12),
+            ),
+            child: Icon(icon, color: accent, size: 21),
+          ),
           const SizedBox(width: 12),
           Expanded(
             child: Column(
@@ -313,25 +327,22 @@ class _SourceItem extends StatelessWidget {
                 Text(
                   title,
                   textDirection: TextDirection.rtl,
+                  textAlign: TextAlign.right,
                   style: TextStyle(
                     fontSize: 14,
-                    fontWeight: FontWeight.w700,
-                    color: hasLink
-                        ? colorScheme.primary
-                        : colorScheme.onSurface,
-                    decoration: hasLink
-                        ? TextDecoration.underline
-                        : TextDecoration.none,
-                    decorationColor: colorScheme.primary,
+                    fontWeight: FontWeight.w800,
+                    color: hasLink ? accent : Brand.text(context),
+                    height: 1.6,
                   ),
                 ),
-                const SizedBox(height: 3),
                 Text(
                   subtitle,
                   textDirection: TextDirection.rtl,
+                  textAlign: TextAlign.right,
                   style: TextStyle(
                     fontSize: 12,
-                    color: colorScheme.onSurfaceVariant,
+                    color: Brand.textSoft(context),
+                    height: 1.5,
                   ),
                 ),
               ],
@@ -341,8 +352,8 @@ class _SourceItem extends StatelessWidget {
             const SizedBox(width: 8),
             Icon(
               Icons.open_in_new_rounded,
-              size: 16,
-              color: colorScheme.primary.withValues(alpha: 0.8),
+              size: 17,
+              color: Brand.goldOf(context),
             ),
           ],
         ],
@@ -354,7 +365,7 @@ class _SourceItem extends StatelessWidget {
     return Material(
       color: Colors.transparent,
       child: InkWell(
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(16),
         onTap: _open,
         child: content,
       ),

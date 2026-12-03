@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../widgets/empty_state.dart';
 import '../widgets/motion.dart';
+import '../widgets/ui_kit.dart';
 import '../models/amal.dart';
 import '../models/dua.dart';
 import '../models/quran.dart';
@@ -293,65 +294,22 @@ class _SearchScreenState extends State<SearchScreen> {
     }
   }
 
-  Widget _buildSearchModeSelector(
-    BuildContext context,
-    Color primary,
-    ColorScheme colorScheme,
-  ) {
-    return RadioGroup<SearchMode>(
-      groupValue: _mode,
-      onChanged: (value) {
-        if (value != null) {
-          _changeSearchMode(value);
-        }
-      },
-      child: Container(
-        decoration: BoxDecoration(
-          color: colorScheme.surface,
-          borderRadius: BorderRadius.circular(18),
-          boxShadow: [
-            BoxShadow(
-              color: Colors.black.withValues(
-                alpha: Theme.of(context).brightness == Brightness.dark
-                    ? 0.15
-                    : 0.05,
-              ),
-              blurRadius: 10,
-              offset: const Offset(0, 4),
-            ),
-          ],
+  Widget _buildSearchModeSelector(BuildContext context) {
+    return PillSelector<SearchMode>(
+      value: _mode,
+      onChanged: _changeSearchMode,
+      segments: const [
+        PillSegment(
+          value: SearchMode.titleOnly,
+          label: 'فقط در عنوان‌ها',
+          icon: Icons.title_rounded,
         ),
-        child: Column(
-          children: [
-            RadioListTile<SearchMode>(
-              value: SearchMode.titleOnly,
-              activeColor: primary,
-              title: const Text(
-                'جستجو فقط در عنوان‌ها',
-                textDirection: TextDirection.rtl,
-                textAlign: TextAlign.right,
-              ),
-              secondary: Icon(Icons.title_rounded, color: primary),
-            ),
-            Divider(
-              height: 1,
-              indent: 16,
-              endIndent: 16,
-              color: colorScheme.outline.withValues(alpha: 0.15),
-            ),
-            RadioListTile<SearchMode>(
-              value: SearchMode.titleAndContent,
-              activeColor: primary,
-              title: const Text(
-                'جستجو در عنوان و محتوا',
-                textDirection: TextDirection.rtl,
-                textAlign: TextAlign.right,
-              ),
-              secondary: Icon(Icons.manage_search_rounded, color: primary),
-            ),
-          ],
+        PillSegment(
+          value: SearchMode.titleAndContent,
+          label: 'عنوان و محتوا',
+          icon: Icons.manage_search_rounded,
         ),
-      ),
+      ],
     );
   }
 
@@ -372,63 +330,47 @@ class _SearchScreenState extends State<SearchScreen> {
     );
   }
 
-  Widget _buildResultItem(BuildContext context, SearchResult result) {
-    final colorScheme = Theme.of(context).colorScheme;
-    final primary = colorScheme.primary;
-
-    return Material(
-      color: colorScheme.surface,
-      borderRadius: BorderRadius.circular(18),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(18),
+  Widget _buildResultItem(BuildContext context, SearchResult result, int index) {
+    return StaggeredEntrance(
+      index: index,
+      child: SurfaceCard(
+        radius: 20,
         onTap: () => _openResult(result),
-        child: Padding(
-          padding: const EdgeInsets.all(16),
-          child: Row(
-            textDirection: TextDirection.rtl,
-            children: [
-              Container(
-                width: 52,
-                height: 52,
-                decoration: BoxDecoration(
-                  color: primary.withValues(alpha: 0.12),
-                  borderRadius: BorderRadius.circular(16),
-                ),
-                child: Icon(_getIcon(result.type), color: primary, size: 27),
-              ),
-              const SizedBox(width: 14),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.end,
-                  children: [
-                    Text(
-                      result.title,
-                      textDirection: TextDirection.rtl,
-                      textAlign: TextAlign.right,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.bold,
-                      ),
+        padding: const EdgeInsets.fromLTRB(12, 12, 14, 12),
+        child: Row(
+          textDirection: TextDirection.rtl,
+          children: [
+            IconMedallion(
+              icon: _getIcon(result.type),
+              size: 46,
+              filled: false,
+            ),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.end,
+                children: [
+                  Text(
+                    result.title,
+                    textDirection: TextDirection.rtl,
+                    textAlign: TextAlign.right,
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      fontSize: 15.5,
+                      fontWeight: FontWeight.w800,
+                      color: Brand.text(context),
+                      height: 1.6,
                     ),
-                    const SizedBox(height: 5),
-                    Text(
-                      result.subtitle,
-                      textDirection: TextDirection.rtl,
-                      textAlign: TextAlign.right,
-                      style: TextStyle(
-                        color: colorScheme.onSurfaceVariant,
-                        fontSize: 12,
-                      ),
-                    ),
-                  ],
-                ),
+                  ),
+                  const SizedBox(height: 4),
+                  TagPill(label: faDigits(result.subtitle)),
+                ],
               ),
-              const SizedBox(width: 8),
-              Icon(Icons.arrow_back_ios_rounded, size: 17, color: primary),
-            ],
-          ),
+            ),
+            const SizedBox(width: 8),
+            const ChevronBubble(size: 30),
+          ],
         ),
       ),
     );
@@ -436,67 +378,128 @@ class _SearchScreenState extends State<SearchScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    final colorScheme = theme.colorScheme;
-    final primary = colorScheme.primary;
+    final dark = Brand.isDark(context);
+    final hasQuery = _controller.text.trim().isNotEmpty;
+
+    final field = Container(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(18),
+        boxShadow: Brand.sh([
+          BoxShadow(
+            color: Colors.black.withValues(alpha: 0.18),
+            blurRadius: 18,
+            offset: const Offset(0, 8),
+          ),
+        ]),
+      ),
+      child: TextField(
+        controller: _controller,
+        textDirection: TextDirection.rtl,
+        textAlign: TextAlign.right,
+        onChanged: _search,
+        cursorColor: Brand.accent(context),
+        style: TextStyle(color: Brand.text(context), fontSize: 15),
+        decoration: InputDecoration(
+          hintText: 'عبارت مورد نظر را جستجو کنید...',
+          hintTextDirection: TextDirection.rtl,
+          hintStyle: TextStyle(color: Brand.textMuted(context), fontSize: 14),
+          prefixIcon: hasQuery
+              ? IconButton(
+                  tooltip: 'پاک کردن',
+                  icon: Icon(
+                    Icons.close_rounded,
+                    color: Brand.textSoft(context),
+                  ),
+                  onPressed: _clearSearch,
+                )
+              : null,
+          suffixIcon: Icon(
+            Icons.search_rounded,
+            color: dark ? Brand.goldLight : Brand.teal,
+          ),
+          filled: true,
+          fillColor: dark ? Brand.darkCardHigh : Colors.white,
+          contentPadding: const EdgeInsets.symmetric(
+            horizontal: 16,
+            vertical: 16,
+          ),
+          border: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(18),
+            borderSide: BorderSide.none,
+          ),
+          enabledBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(18),
+            borderSide: BorderSide(
+              color: dark
+                  ? Brand.goldLight.withValues(alpha: 0.18)
+                  : Colors.white,
+            ),
+          ),
+          focusedBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(18),
+            borderSide: const BorderSide(color: Brand.gold, width: 1.4),
+          ),
+        ),
+      ),
+    );
 
     return Scaffold(
-      appBar: AppBar(title: const Text('جستجو'), centerTitle: true),
+      backgroundColor: Brand.background(context),
+      appBar: PremiumAppBar(
+        title: 'جستجو',
+        subtitle: 'در ادعیه، زیارات، اعمال و قرآن',
+        icon: Icons.search_rounded,
+        bottomHeight: 78,
+        bottom: Padding(
+          padding: const EdgeInsets.only(bottom: 20),
+          child: field,
+        ),
+      ),
       body: _loading
           ? const SoftLoader()
           : Column(
               children: [
                 Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
-                  child: TextField(
-                    controller: _controller,
-                    textDirection: TextDirection.rtl,
-                    textAlign: TextAlign.right,
-                    onChanged: _search,
-                    decoration: InputDecoration(
-                      hintText: 'عبارت مورد نظر را جستجو کنید...',
-                      prefixIcon: const Icon(Icons.search_rounded),
-                      suffixIcon: _controller.text.isEmpty
-                          ? null
-                          : IconButton(
-                              tooltip: 'پاک کردن',
-                              icon: const Icon(Icons.clear_rounded),
-                              onPressed: _clearSearch,
-                            ),
-                      filled: true,
-                      border: OutlineInputBorder(
-                        borderRadius: BorderRadius.circular(18),
-                        borderSide: BorderSide.none,
+                  padding: const EdgeInsets.fromLTRB(16, 18, 16, 6),
+                  child: _buildSearchModeSelector(context),
+                ),
+                if (hasQuery && _results.isNotEmpty)
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(0, 12, 0, 2),
+                    child: SectionLabel(
+                      title: 'نتایج',
+                      trailing: TagPill(
+                        label: '${faDigits(_results.length)} مورد',
                       ),
                     ),
                   ),
-                ),
-                Padding(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 16,
-                    vertical: 8,
-                  ),
-                  child: _buildSearchModeSelector(
-                    context,
-                    primary,
-                    colorScheme,
-                  ),
-                ),
                 Expanded(
-                  child: _controller.text.trim().isEmpty
+                  child: !hasQuery
                       ? _buildEmptyState(context, noResults: false)
                       : _results.isEmpty
                       ? _buildEmptyState(context, noResults: true)
-                      : ListView.separated(
-                          physics: const BouncingScrollPhysics(),
-                          padding: const EdgeInsets.fromLTRB(16, 8, 16, 30),
-                          itemCount: _results.length,
-                          separatorBuilder: (BuildContext context, int index) {
-                            return const SizedBox(height: 10);
-                          },
-                          itemBuilder: (context, index) {
-                            return _buildResultItem(context, _results[index]);
-                          },
+                      : EntranceScope(
+                          resetKey: _results.length,
+                          child: ListView.separated(
+                            physics: const BouncingScrollPhysics(),
+                            padding: EdgeInsets.fromLTRB(
+                              16,
+                              12,
+                              16,
+                              30 + MediaQuery.paddingOf(context).bottom,
+                            ),
+                            itemCount: _results.length,
+                            separatorBuilder: (BuildContext context, int index) {
+                              return const SizedBox(height: 10);
+                            },
+                            itemBuilder: (context, index) {
+                              return _buildResultItem(
+                                context,
+                                _results[index],
+                                index,
+                              );
+                            },
+                          ),
                         ),
                 ),
               ],
