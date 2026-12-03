@@ -89,6 +89,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
             if (d.category == _id) _Entry(d, d.subcategory.trim()),
         ];
       case 'amal':
+      case 'maaref':
         return [
           for (final a in lib.amals)
             if (a.category == _id) _Entry(a, a.subcategory.trim()),
@@ -125,6 +126,8 @@ class _CategoryScreenState extends State<CategoryScreen> {
         return 'سایر اعمال';
       case 'ziyarat':
         return 'سایر زیارات';
+      case 'maaref':
+        return 'سایر احادیث و توصیه‌ها';
     }
     return 'سایر';
   }
@@ -190,6 +193,14 @@ class _CategoryScreenState extends State<CategoryScreen> {
           glyph: 'زيارة',
           unit: 'زیارت',
           featured: 'مشهور',
+        );
+      case 'maaref':
+        return (
+          eyebrow: 'احادیث، سخنان و توصیه‌ها',
+          icon: Icons.lightbulb_rounded,
+          glyph: 'حديث',
+          unit: 'مورد',
+          featured: null,
         );
     }
     return (

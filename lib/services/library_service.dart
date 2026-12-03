@@ -102,7 +102,10 @@ class Item {
 
   static String kind(Object item) {
     if (item is Dua) return item.category == 'other' ? 'ملحقات' : 'دعا';
-    if (item is Amal) return item.category == 'other' ? 'ملحقات' : 'اعمال';
+    if (item is Amal) {
+      if (item.category == 'maaref') return 'حدیث و توصیه';
+      return item.category == 'other' ? 'ملحقات' : 'اعمال';
+    }
     if (item is Ziyarat) return 'زیارت';
     if (item is QuranSurah) return 'قرآن';
     return '';
@@ -110,7 +113,11 @@ class Item {
 
   static IconData icon(Object item) {
     if (item is Dua) return Icons.auto_stories_rounded;
-    if (item is Amal) return Icons.calendar_month_rounded;
+    if (item is Amal) {
+      return item.category == 'maaref'
+          ? Icons.lightbulb_rounded
+          : Icons.calendar_month_rounded;
+    }
     if (item is Ziyarat) return Icons.mosque_rounded;
     if (item is QuranSurah) return Icons.menu_book_rounded;
     return Icons.star_rounded;

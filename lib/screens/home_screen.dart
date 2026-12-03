@@ -757,11 +757,13 @@ class _Bento extends StatelessWidget {
     final ziy = _c('ziyarat');
     final quran = _c('quran');
     final other = _c('other');
+    final maaref = _c('maaref');
     final fav = _c('favorite');
 
     final nDuas = lib.duas.where((d) => d.category == 'duas').length;
     final nAmal = lib.amals.where((a) => a.category == 'amal').length;
     final nZiy = lib.ziyarat.where((z) => z.category == 'ziyarat').length;
+    final nMaaref = lib.amals.where((a) => a.category == 'maaref').length;
     final nOther =
         lib.duas.where((d) => d.category == 'other').length +
         lib.amals.where((a) => a.category == 'other').length;
@@ -843,6 +845,17 @@ class _Bento extends StatelessWidget {
             style: _TileStyle.gold,
             glyph: 'القرآن الكريم',
           ),
+          if (maaref != null) ...[
+            const SizedBox(height: 12),
+            tile(
+              maaref,
+              height: 108,
+              icon: Icons.lightbulb_rounded,
+              count: '${faDigits(nMaaref)} مورد',
+              style: _TileStyle.ink,
+              blurb: 'احادیث، سخنان و توصیه‌های اهل‌بیت',
+            ),
+          ],
           const SizedBox(height: 12),
           Row(
             children: [

@@ -91,6 +91,11 @@
     ]
   },
   {
+    "id": "maaref",
+    "title": "احادیث و توصیه‌ها",
+    "icon": "maaref"
+  },
+  {
     "id": "quran",
     "title": "سوره‌های قرآن",
     "icon": "quran"
