@@ -1,4 +1,5 @@
 import 'dart:math' as math;
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -6,9 +7,11 @@ import 'package:flutter/services.dart';
 import '../../main.dart';
 import '../../services/font_size_service.dart';
 import '../../services/reader_settings_service.dart';
+import '../../theme/app_fonts.dart';
 import '../../theme/arabic_text.dart';
 import '../favorite_button.dart';
 import '../motion.dart';
+import '../ui_kit.dart';
 import 'reader_palette.dart';
 
 /// یک بخش از متن: عربی + ترجمه. اگر عربی خالی باشد، بخش «توضیح/دستور» است
@@ -83,10 +86,6 @@ class _ContentReaderState extends State<ContentReader> {
   ReaderThemeMode _themeMode = ReaderThemeMode.auto;
 
   late final bool _showBismillah = _computeShowBismillah();
-  late final double _expandedHeight =
-      214 +
-      (widget.title.length > 22 ? 40 : 0) +
-      (widget.source.trim().isNotEmpty ? 34 : 0);
   late final List<int?> _numbers = _computeNumbers();
 
   @override
@@ -300,88 +299,78 @@ class _ContentReaderState extends State<ContentReader> {
   }
 
   Widget _buildAppBar(ReaderPalette palette, String uiFont) {
-    final topPadding = MediaQuery.paddingOf(context).top;
-    const bottomHeight = 3.0;
-    return SliverAppBar(
+    final media = MediaQuery.of(context);
+    final topPadding = media.padding.top;
+    final width = media.size.width;
+    final titleStyle = _ReaderHero.titleStyle(widget.title);
+    final contentWidth = math.max(120.0, width - 44);
+    final titlePainter = TextPainter(
+      text: TextSpan(text: widget.title, style: titleStyle),
+      textDirection: TextDirection.rtl,
+      maxLines: 2,
+      textScaler: media.textScaler,
+    )..layout(maxWidth: contentWidth);
+    final source = widget.source.trim();
+    var sourceHeight = 0.0;
+    if (source.isNotEmpty) {
+      final sp = TextPainter(
+        text: TextSpan(
+          text: source,
+          style: TextStyle(fontFamily: uiFont, fontSize: 13.5, height: 1.6),
+        ),
+        textDirection: TextDirection.rtl,
+        maxLines: 2,
+        textScaler: media.textScaler,
+      )..layout(maxWidth: contentWidth);
+      sourceHeight = sp.height + 4;
+    }
+    final contentHeight =
+        _ReaderHero.eyebrowHeight +
+        10 +
+        titlePainter.height +
+        sourceHeight +
+        16 +
+        _ReaderHero.chipHeight;
+    final expanded =
+        _ReaderHero.barTop + 44 + 20 + contentHeight + _ReaderHero.bottomGap;
+
+    return SliverPersistentHeader(
       pinned: true,
-      stretch: true,
-      expandedHeight: _expandedHeight,
-      backgroundColor: palette.headerGradient.last,
-      foregroundColor: Colors.white,
-      surfaceTintColor: Colors.transparent,
-      elevation: 0,
-      scrolledUnderElevation: 0,
-      systemOverlayStyle: SystemUiOverlayStyle.light,
-      leading: IconButton(
-        icon: const Icon(Icons.arrow_forward_ios_rounded, size: 20),
-        tooltip: 'بازگشت',
-        onPressed: () => Navigator.of(context).maybePop(),
-      ),
-      actions: [
-        FavoriteButton(
-          id: widget.favoriteId,
-          size: 23,
-          iconColor: Colors.white,
-        ),
-        IconButton(
-          tooltip: 'کپی کل متن',
-          icon: const Icon(Icons.copy_all_rounded, size: 22),
-          onPressed: () => _copy(_buildCopyText(), 'متن با موفقیت کپی شد.'),
-        ),
-        IconButton(
-          tooltip: 'تنظیمات مطالعه',
-          icon: const Icon(Icons.tune_rounded, size: 22),
-          onPressed: () => _openSettings(palette, uiFont),
-        ),
-        const SizedBox(width: 4),
-      ],
-      bottom: PreferredSize(
-        preferredSize: const Size.fromHeight(bottomHeight),
-        child: ValueListenableBuilder<double>(
-          valueListenable: _progress,
-          builder: (context, value, _) {
-            return Container(
-              height: bottomHeight,
-              alignment: Alignment.centerRight,
-              color: palette.headerGold.withValues(alpha: 0.18),
-              child: FractionallySizedBox(
-                widthFactor: value,
-                heightFactor: 1,
-                child: Container(
-                  decoration: BoxDecoration(
-                    gradient: LinearGradient(
-                      colors: [
-                        palette.headerGold.withValues(alpha: 0.75),
-                        palette.headerGold,
-                      ],
-                    ),
-                  ),
-                ),
-              ),
-            );
-          },
-        ),
-      ),
-      flexibleSpace: LayoutBuilder(
-        builder: (context, constraints) {
-          final minH = kToolbarHeight + topPadding + bottomHeight;
-          final maxH = _expandedHeight + topPadding;
-          final t = ((constraints.maxHeight - minH) / (maxH - minH)).clamp(
-            0.0,
-            1.0,
-          );
-          return _HeaderBackground(
-            palette: palette,
-            expandedT: t,
-            topPadding: topPadding,
-            title: widget.title,
-            source: widget.source,
-            kindLabel: widget.kind.label,
-            uiFont: uiFont,
-          );
-        },
+      delegate: _ReaderHero(
+        palette: palette,
+        uiFont: uiFont,
+        topPadding: topPadding,
+        expandedHeight: expanded,
+        title: widget.title,
+        source: source,
+        kind: widget.kind,
+        meta: _metaChips(),
+        progress: _progress,
+        favoriteId: widget.favoriteId,
+        onBack: () => Navigator.of(context).maybePop(),
+        onCopy: () => _copy(_buildCopyText(), 'متن با موفقیت کپی شد.'),
+        onSettings: () => _openSettings(palette, uiFont),
       ),
     );
+  }
+
+  List<(IconData, String)> _metaChips() {
+    final count = widget.sections.where((s) => !s.isInstruction).length;
+    var words = 0;
+    for (final s in widget.sections) {
+      words += s.arabic.trim().isEmpty
+          ? 0
+          : s.arabic.trim().split(RegExp(r'\s+')).length;
+    }
+    final minutes = math.max(1, (words / 110).round());
+    return [
+      if (count > 0)
+        widget.kind == ReaderKind.quran
+            ? (Icons.auto_stories_rounded, '${toPersianDigits(count)} آیه')
+            : (Icons.layers_rounded, '${toPersianDigits(count)} بخش'),
+      if (words > 0)
+        (Icons.schedule_rounded, 'حدود ${toPersianDigits(minutes)} دقیقه'),
+    ];
   }
 
   Widget _buildSectionWithSpacing(
@@ -563,6 +552,18 @@ class _ContentReaderState extends State<ContentReader> {
   }
 
   Widget _buildEnding(ReaderPalette palette, String uiFont) {
+    Widget line(bool towardStart) => Container(
+      width: 56,
+      height: 1,
+      decoration: BoxDecoration(
+        gradient: LinearGradient(
+          colors: [
+            palette.gold.withValues(alpha: towardStart ? 0 : 0.55),
+            palette.gold.withValues(alpha: towardStart ? 0.55 : 0),
+          ],
+        ),
+      ),
+    );
     return Padding(
       padding: const EdgeInsets.only(bottom: 40),
       child: Column(
@@ -570,6 +571,8 @@ class _ContentReaderState extends State<ContentReader> {
           Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
+              line(true),
+              const SizedBox(width: 10),
               EightPointStar(
                 size: 9,
                 color: palette.gold.withValues(alpha: 0.6),
@@ -581,18 +584,29 @@ class _ContentReaderState extends State<ContentReader> {
                 size: 9,
                 color: palette.gold.withValues(alpha: 0.6),
               ),
+              const SizedBox(width: 10),
+              line(false),
             ],
           ),
-          const SizedBox(height: 10),
-          Text(
-            widget.kind == ReaderKind.quran
-                ? 'صَدَقَ اللّٰهُ الْعَلِيُّ الْعَظِيمُ'
-                : 'التماس دعا',
-            textDirection: TextDirection.rtl,
-            style: TextStyle(
-              fontFamily: uiFont,
-              fontSize: 12,
-              color: palette.muted,
+          const SizedBox(height: 12),
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+            decoration: BoxDecoration(
+              color: palette.gold.withValues(alpha: palette.isDark ? 0.10 : 0.08),
+              borderRadius: BorderRadius.circular(20),
+              border: Border.all(color: palette.gold.withValues(alpha: 0.35)),
+            ),
+            child: Text(
+              widget.kind == ReaderKind.quran
+                  ? 'صَدَقَ اللّٰهُ الْعَلِيُّ الْعَظِيمُ'
+                  : 'التماس دعا',
+              textDirection: TextDirection.rtl,
+              style: TextStyle(
+                fontFamily: uiFont,
+                fontSize: 12.5,
+                fontWeight: FontWeight.w600,
+                color: palette.isDark ? palette.gold : palette.muted,
+              ),
             ),
           ),
         ],
@@ -611,18 +625,17 @@ class _ContentReaderState extends State<ContentReader> {
     showModalBottomSheet<void>(
       context: context,
       backgroundColor: palette.sheet,
-      showDragHandle: true,
+      showDragHandle: false,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(30)),
       ),
       builder: (ctx) {
         Widget tile(IconData icon, String label, VoidCallback onTap) {
-          return ListTile(
-            leading: Icon(icon, color: palette.gold),
-            title: Text(
-              label,
-              style: TextStyle(fontFamily: uiFont, color: palette.ink),
-            ),
+          return _SheetTile(
+            icon: icon,
+            label: label,
+            palette: palette,
+            uiFont: uiFont,
             onTap: () {
               Navigator.pop(ctx);
               onTap();
@@ -634,28 +647,51 @@ class _ContentReaderState extends State<ContentReader> {
           textDirection: TextDirection.rtl,
           child: SafeArea(
             child: Padding(
-              padding: const EdgeInsets.only(bottom: 8),
+              padding: const EdgeInsets.fromLTRB(18, 0, 18, 14),
               child: Column(
                 mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  tile(
-                    Icons.content_copy_rounded,
-                    section.isInstruction ? 'کپی متن' : 'کپی این بخش',
-                    () => _copy(_sectionCopyText(section), 'بخش کپی شد.'),
+                  _SheetHandle(palette: palette),
+                  _SheetHeader(
+                    palette: palette,
+                    uiFont: uiFont,
+                    eyebrow: section.isInstruction ? 'توضیح' : 'این بخش',
+                    title: 'گزینه‌های کپی',
+                    icon: Icons.content_copy_rounded,
                   ),
-                  if (!section.isInstruction && _translationVisible(section))
-                    tile(
-                      Icons.format_quote_rounded,
-                      'کپی فقط متن عربی',
-                      () => _copy(
-                        _sectionCopyText(section, arabicOnly: true),
-                        'متن عربی کپی شد.',
-                      ),
+                  const SizedBox(height: 14),
+                  _SheetCard(
+                    palette: palette,
+                    padding: const EdgeInsets.symmetric(vertical: 4),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        tile(
+                          Icons.content_copy_rounded,
+                          section.isInstruction ? 'کپی متن' : 'کپی این بخش',
+                          () => _copy(_sectionCopyText(section), 'بخش کپی شد.'),
+                        ),
+                        if (!section.isInstruction &&
+                            _translationVisible(section))
+                          tile(
+                            Icons.format_quote_rounded,
+                            'کپی فقط متن عربی',
+                            () => _copy(
+                              _sectionCopyText(section, arabicOnly: true),
+                              'متن عربی کپی شد.',
+                            ),
+                          ),
+                        tile(
+                          Icons.copy_all_rounded,
+                          'کپی کل متن',
+                          () => _copy(
+                            _buildCopyText(),
+                            'متن با موفقیت کپی شد.',
+                          ),
+                        ),
+                      ],
                     ),
-                  tile(
-                    Icons.copy_all_rounded,
-                    'کپی کل متن',
-                    () => _copy(_buildCopyText(), 'متن با موفقیت کپی شد.'),
                   ),
                 ],
               ),
@@ -671,10 +707,10 @@ class _ContentReaderState extends State<ContentReader> {
     showModalBottomSheet<void>(
       context: context,
       isScrollControlled: true,
-      showDragHandle: true,
+      showDragHandle: false,
       backgroundColor: initialPalette.sheet,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(26)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(30)),
       ),
       builder: (ctx) {
         return StatefulBuilder(
@@ -686,17 +722,26 @@ class _ContentReaderState extends State<ContentReader> {
               setSheet(() {});
             }
 
-            return _ReaderSettingsSheet(
-              palette: palette,
-              uiFont: uiFont,
-              fontSize: _fontSize,
-              showTranslation: _showTranslation,
-              lineHeight: _lineHeight,
-              themeMode: _themeMode,
-              onFontSize: (v) => update(() => _setFontSize(v)),
-              onTranslation: (v) => update(() => _setShowTranslation(v)),
-              onLineHeight: (v) => update(() => _setLineHeight(v)),
-              onTheme: (m) => update(() => _setTheme(m)),
+            return AnimatedContainer(
+              duration: const Duration(milliseconds: 220),
+              decoration: BoxDecoration(
+                color: palette.sheet,
+                borderRadius: const BorderRadius.vertical(
+                  top: Radius.circular(30),
+                ),
+              ),
+              child: _ReaderSettingsSheet(
+                palette: palette,
+                uiFont: uiFont,
+                fontSize: _fontSize,
+                showTranslation: _showTranslation,
+                lineHeight: _lineHeight,
+                themeMode: _themeMode,
+                onFontSize: (v) => update(() => _setFontSize(v)),
+                onTranslation: (v) => update(() => _setShowTranslation(v)),
+                onLineHeight: (v) => update(() => _setLineHeight(v)),
+                onTheme: (m) => update(() => _setTheme(m)),
+              ),
             );
           },
         );
@@ -707,178 +752,463 @@ class _ContentReaderState extends State<ContentReader> {
 
 // ───────────────────────── اجزای صفحه ─────────────────────────
 
-class _HeaderBackground extends StatelessWidget {
+/// هدر بزرگ جمع‌شوندهٔ صفحهٔ مطالعه — هم‌خانواده با هدرهای طراحی جدید
+class _ReaderHero extends SliverPersistentHeaderDelegate {
   final ReaderPalette palette;
-  final double expandedT;
+  final String uiFont;
   final double topPadding;
+  final double expandedHeight;
   final String title;
   final String source;
-  final String kindLabel;
-  final String uiFont;
+  final ReaderKind kind;
+  final List<(IconData, String)> meta;
+  final ValueNotifier<double> progress;
+  final String favoriteId;
+  final VoidCallback onBack;
+  final VoidCallback onCopy;
+  final VoidCallback onSettings;
 
-  const _HeaderBackground({
+  _ReaderHero({
     required this.palette,
-    required this.expandedT,
+    required this.uiFont,
     required this.topPadding,
+    required this.expandedHeight,
     required this.title,
     required this.source,
-    required this.kindLabel,
+    required this.kind,
+    required this.meta,
+    required this.progress,
+    required this.favoriteId,
+    required this.onBack,
+    required this.onCopy,
+    required this.onSettings,
+  });
+
+  static const double barTop = 9;
+  static const double bar = 66;
+  static const double eyebrowHeight = 30;
+  static const double chipHeight = 32;
+  static const double bottomGap = 30;
+
+  static TextStyle titleStyle(String title) => TextStyle(
+    fontFamily: AppFonts.display,
+    color: Colors.white,
+    fontSize: title.length > 22 ? 30 : 36,
+    height: 1.4,
+    shadows: const [
+      Shadow(color: Color(0x33000000), blurRadius: 10, offset: Offset(0, 3)),
+    ],
+  );
+
+  @override
+  double get minExtent => topPadding + bar;
+
+  @override
+  double get maxExtent => math.max(minExtent + 1, topPadding + expandedHeight);
+
+  List<Color> get _gradient => palette.isDark
+      ? const [Color(0xff0c3830), Color(0xff082520), Color(0xff041210)]
+      : const [Color(0xff128070), Color(0xff0b6457), Color(0xff06433a)];
+
+  Color get _gold => palette.isDark ? palette.gold : Brand.goldLight;
+
+  @override
+  Widget build(BuildContext context, double shrinkOffset, bool overlaps) {
+    final range = maxExtent - minExtent;
+    final t = (shrinkOffset / range).clamp(0.0, 1.0);
+    final fade = (1 - t * 2.2).clamp(0.0, 1.0);
+    final collapsedFade = ((t - 0.55) / 0.45).clamp(0.0, 1.0);
+    final radius = ui.lerpDouble(34, 24, t)!;
+    final borderRadius = BorderRadius.vertical(bottom: Radius.circular(radius));
+    final dark = palette.isDark;
+    final glyph = switch (kind) {
+      ReaderKind.dua => 'دعاء',
+      ReaderKind.ziyarat => 'زيارة',
+      ReaderKind.amal => 'أعمال',
+      ReaderKind.quran => 'القرآن',
+    };
+
+    final hero = DecoratedBox(
+      decoration: BoxDecoration(
+        borderRadius: borderRadius,
+        boxShadow: Brand.sh([
+          BoxShadow(
+            color: (dark ? Colors.black : Brand.tealDeep).withValues(
+              alpha: dark ? 0.5 : 0.16 * (1 - t * 0.4),
+            ),
+            blurRadius: 30,
+            offset: const Offset(0, 12),
+          ),
+        ]),
+      ),
+      child: ClipRRect(
+        borderRadius: borderRadius,
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topRight,
+              end: Alignment.bottomLeft,
+              colors: _gradient,
+              stops: const [0, 0.5, 1],
+            ),
+          ),
+          child: Stack(
+            fit: StackFit.expand,
+            children: [
+              Positioned.fill(
+                child: ShaderMask(
+                  blendMode: BlendMode.dstIn,
+                  shaderCallback: (rect) => const LinearGradient(
+                    begin: Alignment.topRight,
+                    end: Alignment.bottomLeft,
+                    colors: [
+                      Colors.white,
+                      Color(0x55ffffff),
+                      Colors.transparent,
+                    ],
+                    stops: [0, 0.5, 1],
+                  ).createShader(rect),
+                  child: IslamicPattern(
+                    opacity: dark ? 0.05 : 0.075,
+                    tileSize: 46,
+                  ),
+                ),
+              ),
+              Positioned(
+                right: -80,
+                top: -110,
+                child: IgnorePointer(
+                  child: Container(
+                    width: 280,
+                    height: 280,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      gradient: RadialGradient(
+                        colors: [
+                          Colors.white.withValues(alpha: dark ? 0.06 : 0.14),
+                          Colors.white.withValues(alpha: 0),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+              Positioned.fill(
+                child: IgnorePointer(
+                  child: Align(
+                    alignment: const Alignment(-1.3, 0.1),
+                    child: SizedBox.square(
+                      dimension: 260,
+                      child: CustomPaint(
+                        painter: RosettePainter(
+                          color: _gold.withValues(alpha: dark ? 0.10 : 0.12),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+              // واژهٔ بزرگ محو (واترمارک)
+              Positioned(
+                left: 16,
+                bottom: 16,
+                child: IgnorePointer(
+                  child: Opacity(
+                    opacity: fade * (dark ? 0.13 : 0.16),
+                    child: Text(
+                      glyph,
+                      textDirection: TextDirection.rtl,
+                      style: TextStyle(
+                        fontFamily: 'Amiri',
+                        fontSize: 104,
+                        height: 1.1,
+                        color: _gold,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+              // لبهٔ طلایی پایین
+              Positioned(
+                left: 0,
+                right: 0,
+                bottom: 0,
+                child: Container(
+                  height: 2,
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      colors: [
+                        Brand.gold.withValues(alpha: 0),
+                        Brand.gold.withValues(alpha: dark ? 0.85 : 0.75),
+                        Brand.gold.withValues(alpha: 0),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+              // محتوای باز
+              Positioned(
+                right: 22,
+                left: 22,
+                top: topPadding + barTop + 48,
+                bottom: bottomGap,
+                child: ClipRect(
+                  child: OverflowBox(
+                    alignment: Alignment.bottomCenter,
+                    minHeight: 0,
+                    maxHeight: double.infinity,
+                    child: IgnorePointer(
+                      ignoring: fade < 0.3,
+                      child: Opacity(
+                        opacity: fade,
+                        child: Transform.translate(
+                          offset: Offset(0, t * 18),
+                          child: _expandedContent(),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+              // عنوان جمع‌شده
+              Positioned(
+                right: 20 + 44 + 12,
+                left: 3 * 52.0 + 8,
+                top: topPadding + barTop,
+                height: 44,
+                child: IgnorePointer(
+                  child: Opacity(
+                    opacity: collapsedFade,
+                    child: Align(
+                      alignment: Alignment.centerRight,
+                      child: Text(
+                        title,
+                        textDirection: TextDirection.rtl,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: titleStyle(title).copyWith(
+                          fontSize: 20,
+                          height: 1.3,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+              // دکمه‌های شیشه‌ای
+              Positioned(
+                top: topPadding + barTop,
+                left: 16,
+                right: 16,
+                height: 44,
+                child: Row(
+                  textDirection: TextDirection.rtl,
+                  children: [
+                    GlassButton(
+                      tooltip: 'بازگشت',
+                      icon: Icons.arrow_back_rounded,
+                      onTap: onBack,
+                      size: 44,
+                    ),
+                    const Spacer(),
+                    GlassButton(
+                      tooltip: 'تنظیمات مطالعه',
+                      icon: Icons.tune_rounded,
+                      onTap: onSettings,
+                      size: 44,
+                    ),
+                    const SizedBox(width: 8),
+                    GlassButton(
+                      tooltip: 'کپی کل متن',
+                      icon: Icons.copy_all_rounded,
+                      onTap: onCopy,
+                      size: 44,
+                    ),
+                    const SizedBox(width: 8),
+                    GlassButton(
+                      size: 44,
+                      child: SizedBox.expand(
+                        child: FavoriteButton(
+                          id: favoriteId,
+                          size: 22,
+                          iconColor: Colors.white,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              // نوار پیشرفت مطالعه
+              Positioned(
+                left: 0,
+                right: 0,
+                bottom: 0,
+                height: 3,
+                child: ValueListenableBuilder<double>(
+                  valueListenable: progress,
+                  builder: (context, value, _) => Align(
+                    alignment: Alignment.centerRight,
+                    child: FractionallySizedBox(
+                      widthFactor: value,
+                      heightFactor: 1,
+                      child: Container(
+                        decoration: BoxDecoration(
+                          gradient: LinearGradient(
+                            colors: [
+                              _gold.withValues(alpha: 0.75),
+                              _gold,
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: SystemUiOverlayStyle.light,
+      child: Directionality(textDirection: TextDirection.rtl, child: hero),
+    );
+  }
+
+  Widget _expandedContent() {
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        // برچسب نوع
+        Container(
+          height: eyebrowHeight,
+          padding: const EdgeInsets.symmetric(horizontal: 12),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(15),
+            color: _gold.withValues(alpha: 0.14),
+            border: Border.all(color: _gold.withValues(alpha: 0.45)),
+          ),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              EightPointStar(size: 10, color: _gold),
+              const SizedBox(width: 7),
+              Text(
+                kind.label,
+                textDirection: TextDirection.rtl,
+                style: TextStyle(
+                  fontFamily: uiFont,
+                  color: _gold,
+                  fontSize: 12.5,
+                  height: 1.2,
+                  fontWeight: FontWeight.w700,
+                ),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 10),
+        Text(
+          title,
+          textDirection: TextDirection.rtl,
+          textAlign: TextAlign.right,
+          maxLines: 2,
+          overflow: TextOverflow.ellipsis,
+          style: titleStyle(title),
+        ),
+        if (source.isNotEmpty) ...[
+          const SizedBox(height: 4),
+          Text(
+            source,
+            textDirection: TextDirection.rtl,
+            textAlign: TextAlign.right,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: TextStyle(
+              fontFamily: uiFont,
+              fontSize: 13.5,
+              height: 1.6,
+              color: Colors.white.withValues(alpha: 0.78),
+            ),
+          ),
+        ],
+        const SizedBox(height: 16),
+        SizedBox(
+          height: chipHeight,
+          child: Row(
+            children: [
+              for (var i = 0; i < meta.length; i++) ...[
+                if (i > 0) const SizedBox(width: 8),
+                _HeroChip(
+                  icon: meta[i].$1,
+                  label: meta[i].$2,
+                  gold: _gold,
+                  uiFont: uiFont,
+                ),
+              ],
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+
+  @override
+  bool shouldRebuild(covariant _ReaderHero old) =>
+      old.palette != palette ||
+      old.title != title ||
+      old.source != source ||
+      old.topPadding != topPadding ||
+      old.expandedHeight != expandedHeight ||
+      old.uiFont != uiFont ||
+      old.meta.length != meta.length;
+}
+
+class _HeroChip extends StatelessWidget {
+  final IconData icon;
+  final String label;
+  final Color gold;
+  final String uiFont;
+
+  const _HeroChip({
+    required this.icon,
+    required this.label,
+    required this.gold,
     required this.uiFont,
   });
 
   @override
   Widget build(BuildContext context) {
-    final t = expandedT;
-    final collapsedOpacity = ((0.35 - t) / 0.35).clamp(0.0, 1.0);
-    final expandedOpacity = ((t - 0.25) / 0.75).clamp(0.0, 1.0);
-
-    return Stack(
-      fit: StackFit.expand,
-      children: [
-        DecoratedBox(
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              begin: Alignment.topCenter,
-              end: Alignment.bottomCenter,
-              colors: palette.headerGradient,
+    return Container(
+      height: _ReaderHero.chipHeight,
+      padding: const EdgeInsets.symmetric(horizontal: 12),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(16),
+        color: Colors.white.withValues(alpha: 0.12),
+        border: Border.all(color: Colors.white.withValues(alpha: 0.18)),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        textDirection: TextDirection.rtl,
+        children: [
+          Icon(icon, size: 15, color: gold),
+          const SizedBox(width: 6),
+          Text(
+            label,
+            textDirection: TextDirection.rtl,
+            style: TextStyle(
+              fontFamily: uiFont,
+              color: Colors.white,
+              fontSize: 12.5,
+              height: 1.2,
+              fontWeight: FontWeight.w700,
             ),
           ),
-        ),
-        IgnorePointer(
-          child: ClipRect(
-            child: ShaderMask(
-              blendMode: BlendMode.dstIn,
-              shaderCallback: (rect) => const RadialGradient(
-                center: Alignment(0, 0.15),
-                radius: 1.1,
-                colors: [Colors.white, Color(0x55ffffff), Colors.transparent],
-                stops: [0, 0.6, 1],
-              ).createShader(rect),
-              child: CustomPaint(
-                painter: HeaderOrnamentPainter(
-                  lineColor: Colors.white.withValues(alpha: 0.06),
-                  goldColor: palette.headerGold.withValues(
-                    alpha: 0.22 * expandedOpacity,
-                  ),
-                  medallionTop: topPadding + kToolbarHeight - 14,
-                  medallionBottomInset: 16,
-                ),
-              ),
-            ),
-          ),
-        ),
-        // عنوان باز
-        Positioned(
-          left: 24,
-          right: 24,
-          top: topPadding + kToolbarHeight - 14,
-          bottom: 16,
-          child: ClipRect(
-            child: OverflowBox(
-              minHeight: 0,
-              maxHeight: double.infinity,
-              child: Opacity(
-                opacity: expandedOpacity,
-                child: Transform.translate(
-                  offset: Offset(0, (1 - t) * 18),
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          EightPointStar(size: 8, color: palette.headerGold),
-                          const SizedBox(width: 8),
-                          Text(
-                            kindLabel,
-                            textDirection: TextDirection.rtl,
-                            style: TextStyle(
-                              fontFamily: uiFont,
-                              fontSize: 12.5,
-                              letterSpacing: 1.5,
-                              fontWeight: FontWeight.w600,
-                              color: palette.headerGold,
-                            ),
-                          ),
-                          const SizedBox(width: 8),
-                          EightPointStar(size: 8, color: palette.headerGold),
-                        ],
-                      ),
-                      const SizedBox(height: 10),
-                      Text(
-                        title,
-                        textDirection: TextDirection.rtl,
-                        textAlign: TextAlign.center,
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(
-                          fontFamily: 'Estedad',
-                          fontSize: 27,
-                          height: 1.45,
-                          fontWeight: FontWeight.w700,
-                          color: Colors.white,
-                          shadows: [
-                            Shadow(
-                              color: Color(0x40000000),
-                              blurRadius: 12,
-                              offset: Offset(0, 2),
-                            ),
-                          ],
-                        ),
-                      ),
-                      if (source.trim().isNotEmpty) ...[
-                        const SizedBox(height: 6),
-                        Text(
-                          source.trim(),
-                          textDirection: TextDirection.rtl,
-                          textAlign: TextAlign.center,
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
-                          style: TextStyle(
-                            fontFamily: uiFont,
-                            fontSize: 12,
-                            height: 1.6,
-                            color: Colors.white.withValues(alpha: 0.68),
-                          ),
-                        ),
-                      ],
-                      const SizedBox(height: 14),
-                      GoldHairline(color: palette.headerGold, width: 110),
-                    ],
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ),
-        // عنوان جمع‌شده در نوار بالا
-        Positioned(
-          left: 56,
-          right: 150,
-          top: topPadding,
-          height: kToolbarHeight,
-          child: IgnorePointer(
-            child: Opacity(
-              opacity: collapsedOpacity,
-              child: Center(
-                child: Text(
-                  title,
-                  textDirection: TextDirection.rtl,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(
-                    fontFamily: 'Estedad',
-                    fontSize: 17,
-                    fontWeight: FontWeight.w700,
-                    color: Colors.white,
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ),
-      ],
+        ],
+      ),
     );
   }
 }
@@ -1066,6 +1396,7 @@ class _RepeatPill extends StatelessWidget {
   }
 }
 
+/// دکمهٔ شناور شیشه‌ای تنظیم متن — هم‌خانواده با نوار ناوبری شناور
 class _ReaderFab extends StatelessWidget {
   final ReaderPalette palette;
   final VoidCallback onTap;
@@ -1074,44 +1405,285 @@ class _ReaderFab extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return DecoratedBox(
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(30),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withValues(alpha: palette.isDark ? 0.35 : 0.10),
-            blurRadius: 14,
-            offset: const Offset(0, 4),
+    final dark = palette.isDark;
+    final accent = dark ? palette.gold : palette.primary;
+    return Semantics(
+      button: true,
+      label: 'تنظیم متن',
+      child: PressableScale(
+        pressedScale: 0.94,
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(28),
+            boxShadow: Brand.sh([
+              BoxShadow(
+                color: (dark ? Colors.black : Brand.tealDeep).withValues(
+                  alpha: dark ? 0.5 : 0.16,
+                ),
+                blurRadius: 24,
+                offset: const Offset(0, 10),
+              ),
+            ]),
           ),
-        ],
-      ),
-      child: Material(
-        color: palette.sheet,
-        shape: StadiumBorder(
-          side: BorderSide(color: palette.gold.withValues(alpha: 0.5)),
-        ),
-        child: InkWell(
-          customBorder: const StadiumBorder(),
-          onTap: onTap,
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 11),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Icon(Icons.text_fields_rounded, size: 20, color: palette.gold),
-                const SizedBox(width: 6),
-                Text(
-                  'تنظیم متن',
-                  textDirection: TextDirection.rtl,
-                  style: TextStyle(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w600,
-                    color: palette.ink,
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(28),
+            child: BackdropFilter(
+              filter: ui.ImageFilter.blur(sigmaX: 12, sigmaY: 12),
+              child: Material(
+                color: dark
+                    ? const Color(0xff0c1d19).withValues(alpha: 0.86)
+                    : Colors.white.withValues(alpha: 0.86),
+                shape: StadiumBorder(
+                  side: BorderSide(
+                    color: dark
+                        ? palette.gold.withValues(alpha: 0.28)
+                        : Brand.teal.withValues(alpha: 0.10),
                   ),
                 ),
-              ],
+                child: InkWell(
+                  customBorder: const StadiumBorder(),
+                  onTap: onTap,
+                  child: SizedBox(
+                    height: 54,
+                    child: Padding(
+                      padding: const EdgeInsets.fromLTRB(7, 7, 18, 7),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Container(
+                            width: 40,
+                            height: 40,
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              gradient: LinearGradient(
+                                begin: Alignment.topRight,
+                                end: Alignment.bottomLeft,
+                                colors: dark
+                                    ? const [
+                                        Color(0xff1a8a77),
+                                        Color(0xff0d5247),
+                                      ]
+                                    : const [Brand.tealBright, Brand.tealDeep],
+                              ),
+                            ),
+                            child: const Icon(
+                              Icons.tune_rounded,
+                              size: 20,
+                              color: Colors.white,
+                            ),
+                          ),
+                          const SizedBox(width: 10),
+                          Text(
+                            'Aa',
+                            textDirection: TextDirection.ltr,
+                            style: TextStyle(
+                              fontSize: 18,
+                              height: 1.1,
+                              fontWeight: FontWeight.w800,
+                              color: accent,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              ),
             ),
           ),
+        ),
+      ),
+    );
+  }
+}
+
+// ───────────────────────── اجزای برگه‌ها ─────────────────────────
+
+class _SheetHandle extends StatelessWidget {
+  final ReaderPalette palette;
+  const _SheetHandle({required this.palette});
+
+  @override
+  Widget build(BuildContext context) {
+    return Center(
+      child: Container(
+        width: 42,
+        height: 4.5,
+        margin: const EdgeInsets.only(top: 12, bottom: 16),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(3),
+          color: palette.muted.withValues(alpha: 0.35),
+        ),
+      ),
+    );
+  }
+}
+
+class _SheetHeader extends StatelessWidget {
+  final ReaderPalette palette;
+  final String uiFont;
+  final String eyebrow;
+  final String title;
+  final IconData icon;
+
+  const _SheetHeader({
+    required this.palette,
+    required this.uiFont,
+    required this.eyebrow,
+    required this.title,
+    required this.icon,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final dark = palette.isDark;
+    return Row(
+      textDirection: TextDirection.rtl,
+      children: [
+        Container(
+          width: 46,
+          height: 46,
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(16),
+            gradient: LinearGradient(
+              begin: Alignment.topRight,
+              end: Alignment.bottomLeft,
+              colors: dark
+                  ? const [Color(0xff16705f), Color(0xff0a3d35)]
+                  : const [Brand.tealBright, Brand.tealDeep],
+            ),
+            border: Border.all(color: Brand.gold.withValues(alpha: 0.45)),
+          ),
+          child: Icon(icon, size: 21, color: Brand.goldLight),
+        ),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  EightPointStar(size: 8, color: palette.gold),
+                  const SizedBox(width: 6),
+                  Text(
+                    eyebrow,
+                    style: TextStyle(
+                      fontFamily: uiFont,
+                      fontSize: 11.5,
+                      fontWeight: FontWeight.w700,
+                      color: palette.gold,
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 2),
+              Text(
+                title,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(
+                  fontFamily: AppFonts.display,
+                  fontSize: 21,
+                  height: 1.35,
+                  color: palette.ink,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+class _SheetCard extends StatelessWidget {
+  final ReaderPalette palette;
+  final Widget child;
+  final EdgeInsetsGeometry padding;
+
+  const _SheetCard({
+    required this.palette,
+    required this.child,
+    this.padding = const EdgeInsets.fromLTRB(14, 12, 14, 14),
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final dark = palette.isDark;
+    return AnimatedContainer(
+      duration: const Duration(milliseconds: 220),
+      padding: padding,
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(20),
+        color: dark
+            ? Colors.white.withValues(alpha: 0.04)
+            : palette.ink.withValues(alpha: 0.03),
+        border: Border.all(
+          color: dark
+              ? palette.gold.withValues(alpha: 0.14)
+              : palette.ink.withValues(alpha: 0.07),
+        ),
+      ),
+      child: child,
+    );
+  }
+}
+
+class _SheetTile extends StatelessWidget {
+  final IconData icon;
+  final String label;
+  final ReaderPalette palette;
+  final String uiFont;
+  final VoidCallback onTap;
+
+  const _SheetTile({
+    required this.icon,
+    required this.label,
+    required this.palette,
+    required this.uiFont,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return InkWell(
+      borderRadius: BorderRadius.circular(16),
+      onTap: onTap,
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
+        child: Row(
+          textDirection: TextDirection.rtl,
+          children: [
+            Container(
+              width: 38,
+              height: 38,
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(13),
+                color: palette.gold.withValues(alpha: 0.12),
+                border: Border.all(color: palette.gold.withValues(alpha: 0.3)),
+              ),
+              child: Icon(icon, size: 19, color: palette.gold),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Text(
+                label,
+                style: TextStyle(
+                  fontFamily: uiFont,
+                  fontSize: 14,
+                  fontWeight: FontWeight.w600,
+                  color: palette.ink,
+                ),
+              ),
+            ),
+            Icon(
+              Icons.chevron_left_rounded,
+              size: 20,
+              color: palette.muted.withValues(alpha: 0.7),
+            ),
+          ],
         ),
       ),
     );
@@ -1146,9 +1718,24 @@ class _ReaderSettingsSheet extends StatelessWidget {
   TextStyle get _label => TextStyle(
     fontFamily: uiFont,
     fontSize: 13.5,
-    fontWeight: FontWeight.w600,
+    fontWeight: FontWeight.w700,
     color: palette.ink,
   );
+
+  Widget _sectionTitle(IconData icon, String text, {Widget? trailing}) {
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Row(
+        children: [
+          Icon(icon, size: 17, color: palette.gold),
+          const SizedBox(width: 7),
+          Text(text, style: _label),
+          const Spacer(),
+          ?trailing,
+        ],
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -1157,136 +1744,186 @@ class _ReaderSettingsSheet extends StatelessWidget {
       textDirection: TextDirection.rtl,
       child: SafeArea(
         child: SingleChildScrollView(
-          padding: const EdgeInsets.fromLTRB(22, 0, 22, 18),
+          padding: const EdgeInsets.fromLTRB(18, 0, 18, 18),
           child: Column(
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text(
-                'تنظیمات مطالعه',
-                textAlign: TextAlign.center,
-                style: _label.copyWith(
-                  fontSize: 16,
-                  fontWeight: FontWeight.w700,
-                ),
+              _SheetHandle(palette: palette),
+              _SheetHeader(
+                palette: palette,
+                uiFont: uiFont,
+                eyebrow: 'متن و نمایش',
+                title: 'تنظیمات مطالعه',
+                icon: Icons.tune_rounded,
               ),
-              const SizedBox(height: 18),
+              const SizedBox(height: 16),
               // اندازهٔ متن
-              Row(
-                children: [
-                  Text('اندازهٔ متن', style: _label),
-                  const Spacer(),
-                  Text(
-                    toPersianDigits(fontSize.round()),
-                    style: _label.copyWith(color: palette.muted),
-                  ),
-                ],
-              ),
-              Row(
-                children: [
-                  _RoundIcon(
-                    label: 'A-',
-                    big: false,
-                    palette: palette,
-                    onTap: fontSize > FontSizeService.minFontSize
-                        ? () => onFontSize(fontSize - 1)
-                        : null,
-                  ),
-                  Expanded(
-                    child: SliderTheme(
-                      data: SliderTheme.of(context).copyWith(
-                        activeTrackColor: accent,
-                        thumbColor: accent,
-                        inactiveTrackColor: accent.withValues(alpha: 0.18),
-                        overlayColor: accent.withValues(alpha: 0.12),
-                        trackHeight: 3,
-                      ),
-                      child: Slider(
-                        value: fontSize,
-                        min: FontSizeService.minFontSize,
-                        max: FontSizeService.maxFontSize,
-                        divisions:
-                            (FontSizeService.maxFontSize -
-                                    FontSizeService.minFontSize)
-                                .round(),
-                        onChanged: onFontSize,
-                      ),
-                    ),
-                  ),
-                  _RoundIcon(
-                    label: 'A+',
-                    big: true,
-                    palette: palette,
-                    onTap: fontSize < FontSizeService.maxFontSize
-                        ? () => onFontSize(fontSize + 1)
-                        : null,
-                  ),
-                ],
-              ),
-              const SizedBox(height: 14),
-              // فاصلهٔ سطرها
-              Text('فاصلهٔ سطرها', style: _label),
-              const SizedBox(height: 10),
-              Row(
-                children: [
-                  for (final entry in const [
-                    (1.9, 'فشرده'),
-                    (2.2, 'متعادل'),
-                    (2.5, 'باز'),
-                  ])
-                    Expanded(
-                      child: Padding(
-                        padding: const EdgeInsets.symmetric(horizontal: 4),
-                        child: _ChoiceChip(
-                          label: entry.$2,
-                          selected: lineHeight == entry.$1,
-                          palette: palette,
-                          uiFont: uiFont,
-                          onTap: () => onLineHeight(entry.$1),
+              _SheetCard(
+                palette: palette,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    _sectionTitle(
+                      Icons.format_size_rounded,
+                      'اندازهٔ متن',
+                      trailing: Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 10,
+                          vertical: 2,
+                        ),
+                        decoration: BoxDecoration(
+                          borderRadius: BorderRadius.circular(12),
+                          color: accent.withValues(alpha: 0.12),
+                        ),
+                        child: Text(
+                          toPersianDigits(fontSize.round()),
+                          style: _label.copyWith(color: accent),
                         ),
                       ),
                     ),
-                ],
+                    Row(
+                      children: [
+                        _StepButton(
+                          label: 'A-',
+                          big: false,
+                          palette: palette,
+                          onTap: fontSize > FontSizeService.minFontSize
+                              ? () => onFontSize(fontSize - 1)
+                              : null,
+                        ),
+                        Expanded(
+                          child: SliderTheme(
+                            data: SliderTheme.of(context).copyWith(
+                              activeTrackColor: accent,
+                              thumbColor: accent,
+                              inactiveTrackColor: accent.withValues(
+                                alpha: 0.18,
+                              ),
+                              overlayColor: accent.withValues(alpha: 0.12),
+                              trackHeight: 4,
+                            ),
+                            child: Slider(
+                              value: fontSize,
+                              min: FontSizeService.minFontSize,
+                              max: FontSizeService.maxFontSize,
+                              divisions:
+                                  (FontSizeService.maxFontSize -
+                                          FontSizeService.minFontSize)
+                                      .round(),
+                              onChanged: onFontSize,
+                            ),
+                          ),
+                        ),
+                        _StepButton(
+                          label: 'A+',
+                          big: true,
+                          palette: palette,
+                          onTap: fontSize < FontSizeService.maxFontSize
+                              ? () => onFontSize(fontSize + 1)
+                              : null,
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
               ),
-              const SizedBox(height: 18),
+              const SizedBox(height: 12),
+              // فاصلهٔ سطرها
+              _SheetCard(
+                palette: palette,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    _sectionTitle(
+                      Icons.format_line_spacing_rounded,
+                      'فاصلهٔ سطرها',
+                    ),
+                    _Segmented<double>(
+                      palette: palette,
+                      uiFont: uiFont,
+                      value: lineHeight,
+                      onChanged: onLineHeight,
+                      segments: const [
+                        (1.9, 'فشرده'),
+                        (2.2, 'متعادل'),
+                        (2.5, 'باز'),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 12),
               // حالت نمایش
-              Text('حالت نمایش', style: _label),
-              const SizedBox(height: 10),
-              Row(
-                children: [
-                  for (final entry in const [
-                    (ReaderThemeMode.auto, 'خودکار', null),
-                    (ReaderThemeMode.light, 'روشن', ReaderPalette.light),
-                    (ReaderThemeMode.sepia, 'کرم', ReaderPalette.sepia),
-                    (ReaderThemeMode.night, 'شب', ReaderPalette.night),
-                  ])
+              _SheetCard(
+                palette: palette,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    _sectionTitle(Icons.palette_outlined, 'حالت نمایش'),
+                    Row(
+                      children: [
+                        for (final entry in const [
+                          (ReaderThemeMode.auto, 'خودکار', null),
+                          (ReaderThemeMode.light, 'روشن', ReaderPalette.light),
+                          (ReaderThemeMode.sepia, 'کرم', ReaderPalette.sepia),
+                          (ReaderThemeMode.night, 'شب', ReaderPalette.night),
+                        ])
+                          Expanded(
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 3,
+                              ),
+                              child: _ThemeOption(
+                                label: entry.$2,
+                                preview: entry.$3,
+                                selected: themeMode == entry.$1,
+                                palette: palette,
+                                uiFont: uiFont,
+                                onTap: () => onTheme(entry.$1),
+                              ),
+                            ),
+                          ),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 12),
+              // ترجمه
+              _SheetCard(
+                palette: palette,
+                padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
+                child: Row(
+                  children: [
+                    Icon(Icons.translate_rounded, size: 17, color: palette.gold),
+                    const SizedBox(width: 7),
                     Expanded(
-                      child: _ThemeSwatch(
-                        label: entry.$2,
-                        preview: entry.$3,
-                        selected: themeMode == entry.$1,
-                        palette: palette,
-                        uiFont: uiFont,
-                        onTap: () => onTheme(entry.$1),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Text('نمایش ترجمه', style: _label),
+                          const SizedBox(height: 2),
+                          Text(
+                            'توضیحات و دستورها همیشه نمایش داده می‌شوند',
+                            style: TextStyle(
+                              fontFamily: uiFont,
+                              fontSize: 11.5,
+                              height: 1.5,
+                              color: palette.muted,
+                            ),
+                          ),
+                        ],
                       ),
                     ),
-                ],
-              ),
-              const SizedBox(height: 10),
-              // ترجمه
-              SwitchListTile.adaptive(
-                contentPadding: EdgeInsets.zero,
-                value: showTranslation,
-                onChanged: onTranslation,
-                activeThumbColor: accent,
-                title: Text('نمایش ترجمه', style: _label),
-                subtitle: Text(
-                  'توضیحات و دستورها همیشه نمایش داده می‌شوند',
-                  style: TextStyle(
-                    fontFamily: uiFont,
-                    fontSize: 11.5,
-                    color: palette.muted,
-                  ),
+                    Switch.adaptive(
+                      value: showTranslation,
+                      onChanged: onTranslation,
+                      activeThumbColor: Colors.white,
+                      activeTrackColor: accent,
+                    ),
+                  ],
                 ),
               ),
             ],
@@ -1297,13 +1934,13 @@ class _ReaderSettingsSheet extends StatelessWidget {
   }
 }
 
-class _RoundIcon extends StatelessWidget {
+class _StepButton extends StatelessWidget {
   final String label;
   final bool big;
   final ReaderPalette palette;
   final VoidCallback? onTap;
 
-  const _RoundIcon({
+  const _StepButton({
     required this.label,
     required this.big,
     required this.palette,
@@ -1313,24 +1950,30 @@ class _RoundIcon extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final enabled = onTap != null;
-    return InkResponse(
-      onTap: onTap,
-      radius: 24,
-      child: Container(
-        width: 40,
-        height: 40,
-        alignment: Alignment.center,
-        decoration: BoxDecoration(
-          shape: BoxShape.circle,
-          border: Border.all(color: palette.gold.withValues(alpha: 0.45)),
-        ),
-        child: Text(
-          label,
-          textDirection: TextDirection.ltr,
-          style: TextStyle(
-            fontSize: big ? 17 : 13,
-            fontWeight: FontWeight.w700,
-            color: enabled ? palette.ink : palette.muted.withValues(alpha: 0.5),
+    return PressableScale(
+      pressedScale: 0.9,
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(14),
+        child: Container(
+          width: 44,
+          height: 44,
+          alignment: Alignment.center,
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(14),
+            color: palette.sheet,
+            border: Border.all(color: palette.gold.withValues(alpha: 0.4)),
+          ),
+          child: Text(
+            label,
+            textDirection: TextDirection.ltr,
+            style: TextStyle(
+              fontSize: big ? 17 : 13,
+              fontWeight: FontWeight.w800,
+              color: enabled
+                  ? palette.ink
+                  : palette.muted.withValues(alpha: 0.5),
+            ),
           ),
         ),
       ),
@@ -1338,53 +1981,111 @@ class _RoundIcon extends StatelessWidget {
   }
 }
 
-class _ChoiceChip extends StatelessWidget {
-  final String label;
-  final bool selected;
+/// انتخابگر کپسولی هم‌خانواده با طراحی جدید (با رنگ‌های صفحهٔ مطالعه)
+class _Segmented<T> extends StatelessWidget {
   final ReaderPalette palette;
   final String uiFont;
-  final VoidCallback onTap;
+  final T value;
+  final ValueChanged<T> onChanged;
+  final List<(T, String)> segments;
 
-  const _ChoiceChip({
-    required this.label,
-    required this.selected,
+  const _Segmented({
     required this.palette,
     required this.uiFont,
-    required this.onTap,
+    required this.value,
+    required this.onChanged,
+    required this.segments,
   });
 
   @override
   Widget build(BuildContext context) {
-    final accent = palette.isDark ? palette.gold : palette.primary;
-    return InkWell(
-      borderRadius: BorderRadius.circular(12),
-      onTap: onTap,
-      child: AnimatedContainer(
-        duration: const Duration(milliseconds: 200),
-        padding: const EdgeInsets.symmetric(vertical: 10),
-        alignment: Alignment.center,
-        decoration: BoxDecoration(
-          color: selected ? accent.withValues(alpha: 0.12) : Colors.transparent,
-          borderRadius: BorderRadius.circular(12),
-          border: Border.all(
-            color: selected ? accent : palette.muted.withValues(alpha: 0.3),
-          ),
+    const height = 46.0;
+    final dark = palette.isDark;
+    final index = segments.indexWhere((s) => s.$1 == value);
+    return Container(
+      height: height,
+      padding: const EdgeInsets.all(4),
+      decoration: BoxDecoration(
+        color: dark
+            ? Colors.white.withValues(alpha: 0.05)
+            : Brand.teal.withValues(alpha: 0.06),
+        borderRadius: BorderRadius.circular(height / 2),
+        border: Border.all(
+          color: dark
+              ? palette.gold.withValues(alpha: 0.14)
+              : palette.ink.withValues(alpha: 0.07),
         ),
-        child: Text(
-          label,
-          style: TextStyle(
-            fontFamily: uiFont,
-            fontSize: 13,
-            fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
-            color: selected ? accent : palette.ink,
-          ),
-        ),
+      ),
+      child: LayoutBuilder(
+        builder: (context, c) {
+          final w = c.maxWidth / segments.length;
+          return Stack(
+            children: [
+              if (index >= 0)
+                AnimatedPositioned(
+                  duration: const Duration(milliseconds: 320),
+                  curve: Curves.easeOutCubic,
+                  right: w * index,
+                  top: 0,
+                  bottom: 0,
+                  width: w,
+                  child: Container(
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(height / 2),
+                      gradient: LinearGradient(
+                        begin: Alignment.topRight,
+                        end: Alignment.bottomLeft,
+                        colors: dark
+                            ? const [Color(0xff16705f), Color(0xff0c4a40)]
+                            : const [Brand.tealBright, Brand.teal],
+                      ),
+                      border: Border.all(
+                        color: Brand.gold.withValues(alpha: 0.45),
+                      ),
+                    ),
+                  ),
+                ),
+              Row(
+                textDirection: TextDirection.rtl,
+                children: [
+                  for (final s in segments)
+                    Expanded(
+                      child: GestureDetector(
+                        behavior: HitTestBehavior.opaque,
+                        onTap: () {
+                          HapticFeedback.selectionClick();
+                          onChanged(s.$1);
+                        },
+                        child: Center(
+                          child: Text(
+                            s.$2,
+                            maxLines: 1,
+                            textDirection: TextDirection.rtl,
+                            style: TextStyle(
+                              fontFamily: uiFont,
+                              fontSize: 13,
+                              fontWeight: s.$1 == value
+                                  ? FontWeight.w800
+                                  : FontWeight.w600,
+                              color: s.$1 == value
+                                  ? Colors.white
+                                  : palette.translation,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                ],
+              ),
+            ],
+          );
+        },
       ),
     );
   }
 }
 
-class _ThemeSwatch extends StatelessWidget {
+class _ThemeOption extends StatelessWidget {
   final String label;
   final ReaderPalette? preview;
   final bool selected;
@@ -1392,7 +2093,7 @@ class _ThemeSwatch extends StatelessWidget {
   final String uiFont;
   final VoidCallback onTap;
 
-  const _ThemeSwatch({
+  const _ThemeOption({
     required this.label,
     required this.preview,
     required this.selected,
@@ -1405,68 +2106,108 @@ class _ThemeSwatch extends StatelessWidget {
   Widget build(BuildContext context) {
     final accent = palette.isDark ? palette.gold : palette.primary;
     final p = preview;
-    return InkWell(
-      borderRadius: BorderRadius.circular(14),
-      onTap: onTap,
-      child: Padding(
-        padding: const EdgeInsets.symmetric(vertical: 4),
-        child: Column(
-          children: [
-            AnimatedContainer(
-              duration: const Duration(milliseconds: 200),
-              width: 46,
-              height: 46,
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                gradient: p == null
-                    ? const LinearGradient(
-                        begin: Alignment.topRight,
-                        end: Alignment.bottomLeft,
-                        colors: [
-                          Color(0xfffaf6ef),
-                          Color(0xfffaf6ef),
-                          Color(0xff0b1513),
-                          Color(0xff0b1513),
-                        ],
-                        stops: [0, 0.5, 0.5, 1],
-                      )
-                    : null,
-                color: p?.background,
-                border: Border.all(
-                  color: selected
-                      ? accent
-                      : palette.muted.withValues(alpha: 0.35),
-                  width: selected ? 2.2 : 1,
-                ),
-              ),
-              alignment: Alignment.center,
-              child: p == null
-                  ? Icon(
-                      Icons.brightness_auto_rounded,
-                      size: 18,
-                      color: palette.gold,
-                    )
-                  : Text(
-                      'ع',
-                      style: TextStyle(
-                        fontFamily: 'Amiri',
-                        fontSize: 18,
-                        height: 1.2,
-                        color: p.ink,
+    return PressableScale(
+      pressedScale: 0.94,
+      child: GestureDetector(
+        onTap: () {
+          HapticFeedback.selectionClick();
+          onTap();
+        },
+        child: AnimatedContainer(
+          duration: const Duration(milliseconds: 220),
+          padding: const EdgeInsets.fromLTRB(4, 10, 4, 8),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(18),
+            color: selected
+                ? accent.withValues(alpha: 0.10)
+                : Colors.transparent,
+            border: Border.all(
+              color: selected
+                  ? accent.withValues(alpha: 0.8)
+                  : palette.muted.withValues(alpha: 0.22),
+              width: selected ? 1.6 : 1,
+            ),
+          ),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Stack(
+                clipBehavior: Clip.none,
+                children: [
+                  Container(
+                    width: 40,
+                    height: 40,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      gradient: p == null
+                          ? const LinearGradient(
+                              begin: Alignment.topRight,
+                              end: Alignment.bottomLeft,
+                              colors: [
+                                Color(0xfffaf6ef),
+                                Color(0xfffaf6ef),
+                                Color(0xff0b1513),
+                                Color(0xff0b1513),
+                              ],
+                              stops: [0, 0.5, 0.5, 1],
+                            )
+                          : null,
+                      color: p?.background,
+                      border: Border.all(
+                        color: palette.muted.withValues(alpha: 0.35),
                       ),
                     ),
-            ),
-            const SizedBox(height: 6),
-            Text(
-              label,
-              style: TextStyle(
-                fontFamily: uiFont,
-                fontSize: 12,
-                fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
-                color: selected ? accent : palette.ink,
+                    alignment: Alignment.center,
+                    child: p == null
+                        ? Icon(
+                            Icons.brightness_auto_rounded,
+                            size: 17,
+                            color: palette.gold,
+                          )
+                        : Text(
+                            'ع',
+                            style: TextStyle(
+                              fontFamily: 'Amiri',
+                              fontSize: 17,
+                              height: 1.2,
+                              color: p.ink,
+                            ),
+                          ),
+                  ),
+                  if (selected)
+                    Positioned(
+                      right: -4,
+                      bottom: -3,
+                      child: Container(
+                        width: 18,
+                        height: 18,
+                        decoration: BoxDecoration(
+                          shape: BoxShape.circle,
+                          color: accent,
+                          border: Border.all(color: palette.sheet, width: 2),
+                        ),
+                        child: Icon(
+                          Icons.check_rounded,
+                          size: 11,
+                          color: palette.isDark ? palette.sheet : Colors.white,
+                        ),
+                      ),
+                    ),
+                ],
               ),
-            ),
-          ],
+              const SizedBox(height: 7),
+              Text(
+                label,
+                maxLines: 1,
+                style: TextStyle(
+                  fontFamily: uiFont,
+                  fontSize: 12,
+                  fontWeight: selected ? FontWeight.w800 : FontWeight.w600,
+                  color: selected ? accent : palette.ink,
+                ),
+              ),
+            ],
+          ),
         ),
       ),
     );
