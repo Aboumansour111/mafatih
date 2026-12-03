@@ -59,7 +59,7 @@ class Glass extends StatelessWidget {
     super.key,
     required this.child,
     this.radius = const BorderRadius.all(Radius.circular(24)),
-    this.blur = 22,
+    this.blur = 12,
     this.tint,
     this.border,
     this.padding,

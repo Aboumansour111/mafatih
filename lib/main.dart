@@ -1,10 +1,14 @@
 import 'package:flutter/material.dart';
 
 import 'screens/app_shell.dart';
+import 'services/library_service.dart';
 import 'services/theme_service.dart';
 import 'theme/app_theme.dart';
 
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  // بارگذاری محتوا از همان لحظه شروع برنامه، در پس‌زمینه
+  Library.load();
   runApp(const MafatihApp());
 }
 

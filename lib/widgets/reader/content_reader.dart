@@ -1428,7 +1428,7 @@ class _ReaderFab extends StatelessWidget {
           child: ClipRRect(
             borderRadius: BorderRadius.circular(28),
             child: BackdropFilter(
-              filter: ui.ImageFilter.blur(sigmaX: 20, sigmaY: 20),
+              filter: ui.ImageFilter.blur(sigmaX: 12, sigmaY: 12),
               child: Material(
                 color: dark
                     ? const Color(0xff0c1d19).withValues(alpha: 0.86)
