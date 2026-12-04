@@ -20,10 +20,16 @@ def infound(line, app):
     if len(t) > 1 and t[-1] == "و": t = t[:-1]  # line broken after a lone «و»
     q = " ".join(t)
     if (" " + q + " ") in app or (" و" + q + " ") in app: return True
+    if len(q) >= 12 and q.replace(" ", "") in _nospace(app): return True  # spacing variants (بنورالله / بنور الله)
     if len(t) >= 8:  # long line: same text with small wording/numbering differences
         sh = shingles(t, 4); A = _app_sh(app)
         return len(sh & A) / len(sh) >= 0.8
     return False
+
+_NS = {}
+def _nospace(app):
+    if app not in _NS: _NS.clear(); _NS[app] = app.replace(" ", "")
+    return _NS[app]
 
 _SH = {}
 def _app_sh(app):

@@ -70,7 +70,7 @@ def covered(seg, app_sh, app_norm):
 
 N4 = 4
 LEAD_JUNK = re.compile(r"^(?:\s*(?:پخش صوت|◁|▶|►)\s*)+")
-MIXED_FA = re.compile(r"[پچژگ]|\b(?:است|را|که|می)\b")
+MIXED_FA = re.compile(r"[پچژگ]|(?<!\S)(?:است|را|که|می|خدایا|مرتبه|بار|سپس|بگو|بخوان|بخواند|میرزا|حسین کاظم|پخش)(?![^\s!:،.])")
 
 def sec_of(seg, secs):
     t = T(seg); sh = shingles(t, N4) if len(t) >= N4 else {" ".join(t)}
