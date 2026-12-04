@@ -324,34 +324,6 @@ fun faDigits(v: Any): String = v.toString().map { if (it in '0'..'9') FA_DIGITS[
 /** Dart weekday: 1 = Monday … 7 = Sunday */
 fun dartWeekday(c: Calendar): Int = c.get(Calendar.DAY_OF_WEEK).let { if (it == Calendar.SUNDAY) 7 else it - 1 }
 
-class HijriDate(val year: Int, val month: Int, val day: Int) {
-    val monthName: String get() = MONTHS[month - 1]
-
-    companion object {
-        val MONTHS = listOf(
-            "محرم", "صفر", "ربیع‌الاول", "ربیع‌الثانی", "جمادی‌الاول", "جمادی‌الثانی",
-            "رجب", "شعبان", "رمضان", "شوال", "ذی‌القعده", "ذی‌الحجه",
-        )
-
-        fun from(c: Calendar): HijriDate {
-            val gy = c.get(Calendar.YEAR); val gm = c.get(Calendar.MONTH) + 1; val gd = c.get(Calendar.DAY_OF_MONTH)
-            val a = (14 - gm) / 12
-            val y = gy + 4800 - a
-            val m = gm + 12 * a - 3
-            val jd = gd + (153 * m + 2) / 5 + 365 * y + y / 4 - y / 100 + y / 400 - 32045 - 1
-            var l = jd - 1948440 + 10632
-            val n = (l - 1) / 10631
-            l = l - 10631 * n + 354
-            val j = ((10985 - l) / 5316) * ((50 * l) / 17719) + (l / 5670) * ((43 * l) / 15238)
-            l = l - ((30 - j) / 15) * ((17719 * j) / 50) - (j / 16) * ((15238 * j) / 43) + 29
-            val hm = (24 * l) / 709
-            val hd = l - (709 * hm) / 24
-            val hy = 30 * n + j - 30
-            return HijriDate(hy, hm, hd)
-        }
-    }
-}
-
 fun persianDateLabel(c: Calendar): String {
     val gdm = intArrayOf(0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334)
     val gy = c.get(Calendar.YEAR); val gm = c.get(Calendar.MONTH) + 1; val gd = c.get(Calendar.DAY_OF_MONTH)
@@ -394,14 +366,5 @@ object TodayPick {
         3 -> "ziyarat:ziyarat_kazem_reza_jawad_hadi"
         4 -> "ziyarat:ziyarat_askari_panjshanbe"
         else -> "ziyarat:ziyarat_mahdi_jome"
-    }
-
-    fun monthAmal(h: HijriDate): String {
-        val ids = listOf(
-            "amal_muharram", "amal_safar", "amal_rabi1", "amal_215", "amal_jamadi1", "amal_jamadi2",
-            "amal_rajab_mushtarak", "amal_shaban_mushtarak", "amal_ramadan_mushtarak", "amal_shawal",
-            "amal_dhu_qada", "amal_dhu_hijja_mushtarak",
-        )
-        return "amal:${ids[(h.month - 1).coerceIn(0, 11)]}"
     }
 }

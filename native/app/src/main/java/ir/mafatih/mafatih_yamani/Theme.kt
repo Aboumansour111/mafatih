@@ -1,5 +1,7 @@
 package ir.mafatih.mafatih_yamani
 
+import androidx.compose.material3.LocalTextStyle
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
@@ -12,6 +14,11 @@ import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.PlatformTextStyle
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.style.LineHeightStyle
+import androidx.compose.ui.unit.em
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
 
@@ -40,24 +47,52 @@ object AppColors {
         lerp(primary, if (dark) Color(0xff061814) else tealDarkest, if (dark) 0.78f else 0.58f),
     )
 
-    val goldGradient = listOf(Color(0xffcfa955), Color(0xff9c7631))
-    val roseGradient = listOf(Color(0xffc56b7c), Color(0xff8e3b52))
 }
 
-/** Brand: theme-aware colour helpers (mirror of Flutter Brand/ui_kit). */
+/** Flutter `Brand` palette (ui_kit.dart) — exact values. */
+object BrandC {
+    val teal = Color(0xff0b6457)
+    val tealBright = Color(0xff13806f)
+    val tealDeep = Color(0xff074a40)
+    val tealInk = Color(0xff042d27)
+    val mint = Color(0xff63c7b6)
+    val gold = Color(0xffc9a45c)
+    val goldLight = Color(0xffe9d29e)
+    val goldDeep = Color(0xff9e7b36)
+    val ivory = Color(0xfff7f3ea)
+    val ivoryDeep = Color(0xffefe8da)
+    val ink = Color(0xff061210)
+    val inkSoft = Color(0xff0a1a17)
+    val darkCard = Color(0xff0f211d)
+    val darkCardHigh = Color(0xff152b26)
+}
+
+/** Theme-aware colour helpers — mirror of Flutter `Brand.*(context)`. */
 class Brand(val dark: Boolean) {
-    val background = if (dark) AppColors.darkBackground else AppColors.cream
-    val card = if (dark) AppColors.darkSurface else Color.White
-    val cardHigh = if (dark) AppColors.darkSurfaceHigh else Color(0xfff7f4ee)
-    val text = if (dark) AppColors.darkTextPrimary else Color(0xff1b2a27)
-    val textSecondary = if (dark) AppColors.darkTextSecondary else Color(0xff5b6b67)
-    val textMuted = if (dark) AppColors.darkTextMuted else Color(0xff8a9894)
-    val primary = if (dark) AppColors.tealLight else AppColors.teal
-    val accent = if (dark) AppColors.goldSoft else AppColors.goldDark
-    val gold = if (dark) AppColors.goldSoft else AppColors.gold
-    val hairline = if (dark) Color.White.copy(alpha = 0.06f) else AppColors.teal.copy(alpha = 0.08f)
-    val tint = if (dark) AppColors.tealLight.copy(alpha = 0.12f) else AppColors.teal.copy(alpha = 0.08f)
-    val hero = AppColors.heroGradient(AppColors.teal, dark)
+    /** Brand.background */
+    val background = if (dark) BrandC.ink else BrandC.ivory
+    /** Brand.card */
+    val card = if (dark) BrandC.darkCard else Color.White
+    val cardHigh = if (dark) BrandC.darkCardHigh else Color(0xfffdfcf9)
+    /** Brand.text */
+    val text = if (dark) Color(0xfff2f6f3) else Color(0xff15241f)
+    /** Brand.textSoft */
+    val textSecondary = if (dark) Color(0xffa9bfb8) else Color(0xff5d6d68)
+    /** Brand.textMuted */
+    val textMuted = if (dark) Color(0xff718a83) else Color(0xff8d9a96)
+    /** Brand.accent (mint / teal) */
+    val primary = if (dark) BrandC.mint else BrandC.teal
+    /** Brand.goldOf */
+    val accent = if (dark) BrandC.goldLight else BrandC.goldDeep
+    val gold = accent
+    /** Brand.hairline */
+    val hairline = if (dark) BrandC.goldLight.copy(alpha = 0.09f) else Color(0xff0b6457).copy(alpha = 0.08f)
+    val tint = primary.copy(alpha = if (dark) 0.14f else 0.09f)
+    /** Brand.hero */
+    val hero = if (dark) listOf(Color(0xff0e4c42), Color(0xff08332d), Color(0xff051f1b))
+    else listOf(Color(0xff128070), Color(0xff0b6457), Color(0xff06433a))
+    /** Gradient used by selected pills / nav buttons. */
+    val selectedGradient = if (dark) listOf(Color(0xff1a8a77), Color(0xff0d5247)) else listOf(BrandC.tealBright, BrandC.tealDeep)
 }
 
 val LocalBrand = staticCompositionLocalOf { Brand(false) }
@@ -195,6 +230,15 @@ class ReaderPalette(
     }
 }
 
+private val FlutterLineHeight = LineHeightStyle(LineHeightStyle.Alignment.Proportional, LineHeightStyle.Trim.None)
+
+/** Flutter Material-2021 default text style (DefaultTextStyle = bodyMedium). */
+fun flutterBodyStyle(f: FontFamily) = TextStyle(
+    fontFamily = f, fontSize = 14.sp, lineHeight = 1.43.em, letterSpacing = 0.25.sp,
+    fontWeight = FontWeight.Normal, lineHeightStyle = FlutterLineHeight,
+    platformStyle = PlatformTextStyle(includeFontPadding = false),
+)
+
 private fun Typography.withFont(f: FontFamily) = Typography(
     displayLarge = displayLarge.copy(fontFamily = f), displayMedium = displayMedium.copy(fontFamily = f),
     displaySmall = displaySmall.copy(fontFamily = f), headlineLarge = headlineLarge.copy(fontFamily = f),
@@ -233,6 +277,8 @@ fun MafatihTheme(content: @Composable () -> Unit) {
     )
     MaterialTheme(colorScheme = scheme, typography = Typography().withFont(ui)) {
         CompositionLocalProvider(
+            LocalTextStyle provides flutterBodyStyle(ui),
+            LocalContentColor provides brand.text,
             LocalBrand provides brand,
             LocalUiFont provides ui,
             LocalArabicFont provides arabic,

@@ -23,11 +23,14 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.outlined.MenuBook
-import androidx.compose.material.icons.automirrored.rounded.ManageSearch
-import androidx.compose.material.icons.automirrored.rounded.MenuBook
-import androidx.compose.material.icons.outlined.FavoriteBorder
+import androidx.compose.material.icons.outlined.MenuBook
 import androidx.compose.material.icons.outlined.Home
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.em
 import androidx.compose.material.icons.rounded.*
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
@@ -124,16 +127,18 @@ fun Root() {
                 }
             }
         }
+        SnackHost(Modifier.align(Alignment.BottomCenter))
     }
 }
 
 class NavItem(val icon: ImageVector, val active: ImageVector, val label: String)
 
+@Suppress("DEPRECATION")
 private val navItems = listOf(
     NavItem(Icons.Outlined.Home, Icons.Rounded.Home, "خانه"),
-    NavItem(Icons.AutoMirrored.Outlined.MenuBook, Icons.AutoMirrored.Rounded.MenuBook, "قرآن"),
-    NavItem(Icons.Rounded.Search, Icons.AutoMirrored.Rounded.ManageSearch, "جستجو"),
-    NavItem(Icons.Outlined.FavoriteBorder, Icons.Rounded.Favorite, "علاقه‌مندی‌ها"),
+    NavItem(Icons.Outlined.MenuBook, Icons.Rounded.MenuBook, "قرآن"),
+    NavItem(Icons.Rounded.Search, Icons.Rounded.ManageSearch, "جستجو"),
+    NavItem(Icons.Rounded.FavoriteBorder, Icons.Rounded.Favorite, "علاقه‌مندی‌ها"),
     NavItem(Icons.Rounded.Fingerprint, Icons.Rounded.Fingerprint, "ذکرشمار"),
 )
 
@@ -142,7 +147,7 @@ fun Shell(lib: LibraryData?, err: String?) {
     val holder = rememberSaveableStateHolder()
     val tab = Nav.tab
     Box(Modifier.fillMaxSize()) {
-        AnimatedContent(targetState = tab, transitionSpec = { fadeIn(tween(240)) togetherWith fadeOut(tween(160)) }, label = "tab") { t ->
+        AnimatedContent(targetState = tab, transitionSpec = { fadeIn(tween(240)) togetherWith fadeOut(tween(240)) }, label = "tab") { t ->
             holder.SaveableStateProvider("tab$t") {
                 when (t) {
                     1 -> QuranScreen(lib)
@@ -157,38 +162,62 @@ fun Shell(lib: LibraryData?, err: String?) {
     }
 }
 
+/** shell_kit FloatingNavBar */
 @Composable
 fun FloatingNavBar(modifier: Modifier) {
     val b = LocalBrand.current
-    val shape = RoundedCornerShape(28.dp)
-    Row(
-        modifier
-            .navigationBarsPadding()
-            .padding(horizontal = 14.dp, vertical = 10.dp)
-            .fillMaxWidth()
-            .shadow(18.dp, shape, ambientColor = Color.Black.copy(alpha = 0.25f), spotColor = Color.Black.copy(alpha = 0.25f))
-            .clip(shape)
-            .background(if (b.dark) Color(0xf2152723) else Color(0xf7ffffff))
-            .border(1.dp, b.hairline, shape)
-            .padding(horizontal = 6.dp, vertical = 6.dp),
-        verticalAlignment = Alignment.CenterVertically,
+    val dark = b.dark
+    val shape = RoundedCornerShape(34.dp)
+    BoxWithConstraints(
+        modifier.fillMaxWidth().navigationBarsPadding().padding(start = 14.dp, end = 14.dp, bottom = 14.dp)
     ) {
-        navItems.forEachIndexed { i, item ->
-            val sel = Nav.tab == i
-            val bg by animateColorAsState(if (sel) b.primary.copy(alpha = if (b.dark) 0.18f else 0.11f) else Color.Transparent, label = "navbg")
-            Column(
-                Modifier.weight(1f).clip(RoundedCornerShape(22.dp)).background(bg)
-                    .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { Nav.goTab(i) }
-                    .padding(vertical = 7.dp),
-                horizontalAlignment = Alignment.CenterHorizontally,
-            ) {
-                Icon(if (sel) item.active else item.icon, item.label, tint = if (sel) b.primary else b.textMuted, modifier = Modifier.size(23.dp))
-                Spacer(Modifier.height(2.dp))
-                Text(
-                    item.label, fontSize = 10.5.sp, maxLines = 1,
-                    fontWeight = if (sel) FontWeight.ExtraBold else FontWeight.Medium,
-                    color = if (sel) b.primary else b.textMuted,
-                )
+        val selFlex = 2.7f
+        val unit = (maxWidth - 12.dp) / (navItems.size - 1 + selFlex)
+        Row(
+            Modifier.fillMaxWidth().height(66.dp)
+                .boxShadow(shape, (if (dark) Color.Black else BrandC.tealDeep).copy(alpha = if (dark) 0.55f else 0.18f), 30.dp, 12.dp)
+                .clip(shape)
+                .background(if (dark) Color(0xff0c1d19).copy(alpha = 0.86f) else Color.White.copy(alpha = 0.86f))
+                .border(1.dp, if (dark) BrandC.goldLight.copy(alpha = 0.16f) else BrandC.teal.copy(alpha = 0.08f), shape)
+                .padding(horizontal = 6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            navItems.forEachIndexed { i, item ->
+                val sel = Nav.tab == i
+                val w by animateDpAsState(if (sel) unit * selFlex else unit, tween(380, easing = FastOutSlowInEasing), label = "navw")
+                val idle = if (dark) Color(0xff8fa9a1) else Color(0xff6f807b)
+                Box(
+                    Modifier.width(w).fillMaxHeight()
+                        .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { Nav.goTab(i) },
+                    contentAlignment = Alignment.Center,
+                ) {
+                    val pill = RoundedCornerShape(24.dp)
+                    Box(
+                        Modifier.padding(horizontal = 2.dp).height(48.dp)
+                            .then(
+                                if (sel) Modifier.fillMaxWidth()
+                                    .boxShadow(pill, BrandC.teal.copy(alpha = if (dark) 0.5f else 0.35f), 14.dp, 6.dp)
+                                    .clip(pill).background(trbl(b.selectedGradient))
+                                else Modifier
+                            )
+                            .padding(horizontal = 10.dp),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Icon(if (sel) item.active else item.icon, item.label, tint = if (sel) Color.White else idle, modifier = Modifier.size(23.dp))
+                            if (sel) {
+                                Spacer(Modifier.width(6.dp))
+                                val a = remember { Animatable(0f) }
+                                LaunchedEffect(Unit) { a.animateTo(1f, tween(420, easing = FastOutSlowInEasing)) }
+                                Text(
+                                    item.label, color = Color.White, fontSize = 12.5.sp, fontWeight = FontWeight.ExtraBold,
+                                    lineHeight = 1.2.em, maxLines = 1, softWrap = false, overflow = TextOverflow.Clip,
+                                    modifier = Modifier.graphicsLayer { alpha = a.value },
+                                )
+                            }
+                        }
+                    }
+                }
             }
         }
     }
