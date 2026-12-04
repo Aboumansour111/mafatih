@@ -1,7 +1,7 @@
 """Push local commits (on top of the remote branch head) via the GitHub git-data API.
 Usage: python3 api_push.py <repo_dir> <owner/repo> <branch>
 Replays each local commit not on the remote: blobs for changed files, tree on base, commit, then moves the ref."""
-import sys, subprocess, json, base64, urllib.request
+import sys, subprocess, json, base64, urllib.request, urllib.error
 
 repo_dir, slug, branch = sys.argv[1:4]
 API = "https://api.github.com/repos/" + slug
@@ -10,8 +10,11 @@ H = {"Accept": "application/vnd.github+json", "User-Agent": "hark"}
 def call(method, path, body=None):
     req = urllib.request.Request(API + path, method=method, headers=H,
                                  data=json.dumps(body).encode() if body is not None else None)
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return json.loads(r.read())
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        sys.exit("%s %s -> %s %s" % (method, path, e.code, e.read()[:300]))
 
 def git(*a):
     return subprocess.run(["git", "-C", repo_dir] + list(a), capture_output=True, check=True).stdout
