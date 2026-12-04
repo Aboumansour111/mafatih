@@ -1,5 +1,5 @@
 """Complete `incomplete`/`review` items by splicing the missing source text into the app item (code, not AI).
-Usage: python3 tools/audit/splice.py <file> <status> [--limit N] [--ids a,b] [--dry]
+Usage: python3 tools/audit/splice.py <file> <status> [--limit N] [--ids a,b] [--dry | --manifest-only]
 For each manifest row (file, status) whose source is ERF/Y13/TG1/TG2 (SAH is never copied: PDF text layer is unreliable):
   1. align the item with its source stream (same method as match.py) and take the passage docs (whole page/posts);
   2. split the passage into segments (lines; ERF pages also at sentence punctuation and «»);
@@ -58,6 +58,7 @@ def segments(text, code):
         if code == "ERF":
             parts = [p.strip() for p in re.split(r"(?<=[.:؛!؟»])\s+|\s+(?=«)", line) if p.strip()]
         for p in parts:
+            p = LEAD_JUNK.sub("", p).strip()
             if T(p): segs.append(p)
     return segs
 
@@ -68,6 +69,8 @@ def covered(seg, app_sh, app_norm):
     return len(sh & app_sh) / len(sh) >= 0.5
 
 N4 = 4
+LEAD_JUNK = re.compile(r"^(?:\s*(?:پخش صوت|◁|▶|►)\s*)+")
+MIXED_FA = re.compile(r"[پچژگ]|\b(?:است|را|که|می)\b")
 
 def sec_of(seg, secs):
     t = T(seg); sh = shingles(t, N4) if len(t) >= N4 else {" ".join(t)}
@@ -99,6 +102,7 @@ def main():
     limit = int(a[a.index("--limit") + 1]) if "--limit" in a else 10 ** 9
     ids = set(a[a.index("--ids") + 1].split(",")) if "--ids" in a else None
     dry = "--dry" in a
+    manifest_only = "--manifest-only" in a  # write manifest statuses/notes, never touch the JSON
     rows = list(csv.DictReader(open(MANIFEST, encoding="utf-8")))
     todo = [r for r in rows if r["file"] == fname and r["status"] == status and (ids is None or r["id"] in ids)][:limit]
     S = {s.code: s for s in match.streams()}; RAW = raw_docs()
@@ -155,18 +159,15 @@ def main():
         r["match_percent"] = "%d" % round(100 * cv)
         if inserted and words > max(1, len(ta) + len(tf)):
             done("review", "would add %d words to a %d-word item; check passage" % (words, len(ta) + len(tf))); continue
-        if not dry: it["sections"] = new
         msg = "+%d segs (%d words) from %s" % (inserted, words, st.urls[d0])
         if any(is_arabic(s) for rn in groups.values() for s in rn) and (r["translation"] in ("present", "AI")):
             msg += ", spliced arabic lacks translation"
-        bad = [x for rn in groups.values() for x in rn if is_arabic(x) and (len(HARAKA.findall(x)) < 0.6 * len(x.split()) or x.rstrip().endswith(":") or re.search(r"[0-9۰-۹١-٩]", x))]
+        bad = [x for rn in groups.values() for x in rn if is_arabic(x) and (len(HARAKA.findall(x)) < 0.6 * len(x.split()) or x.rstrip().endswith(":") or re.search(r"[0-9۰-۹١-٩]", x) or x.lstrip().startswith("«") or MIXED_FA.search(x))]
         if bad:
             done("review", msg + "; inserted lines look like headers/undiacritized text, not applied")
-            if not dry: it["sections"] = secs
             continue
         if any(not x["arabic"] for k in groups for x in build_sections(groups[k])):
             done("review", msg + "; Persian-only lines would be inserted (possible headers), not applied"); 
-            if not dry: it["sections"] = secs
             continue
         if tail > 5: msg += "; %d words after the last matching line not added (tail: may be the next text on the page)" % tail
         if tail > 5 and cv < 0.95: done("review", msg); continue
@@ -177,10 +178,12 @@ def main():
         elif cv >= 0.95: done("fixed", msg)
         elif cv >= 0.90 and inserted: done("fixed", msg + "; residual %d%% = wording variants inside existing lines" % round(100 * (1 - cv)))
         else: done("review", msg + "; coverage still %d%%" % round(100 * cv))
-    if not dry:
+        if r["status"] == "fixed" and not dry and not manifest_only: it["sections"] = new
+    if not dry and not manifest_only:
         s = json.dumps(items, ensure_ascii=False, indent=2) + "\n"
         open(path, "w", encoding="utf-8").write(s)
         shutil.copy(path, os.path.join(DATA_ROOT, "lib/data", fname + ".json"))
+    if not dry:
         with open(MANIFEST, "w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=COLUMNS); w.writeheader(); w.writerows(rows)
     for x in log: print(*x, sep=" | ")
