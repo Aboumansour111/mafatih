@@ -2,13 +2,13 @@ file,id,title,category,source_code,source_url,match_percent,status,translation,o
 duas,azkar_baad_namaz,اذکار بعد از نماز,duas,ERF,https://erfan.ir/mafatih350/,7,review,present,,"auto: passage spans  .. ; auto: containment 58%, not the linked source"
 duas,dua_azkar_baad_fajr,اذکار بعد از نماز صبح (توصیه سید احمد الحسن ع),duas,SAH,docs/audit/sources/sahifa-mahdawiya-2026-03.pdf#page=95,45,review,AI,,"auto: passage spans sahifa-mahdawiya-2026-03.pdf#page=95 .. sahifa-mahdawiya-2026-03.pdf#page=96; auto: containment 68%, not the linked source"
 duas,azkar_hifz_yamani,اذکار توصیه شده سید یمانی (ع) برای حفظ,duas,TG1,https://t.me/MahdiMedia5/19620,44,review,present,,"auto: containment 35%, not the linked source"
-duas,azkar_nawm,اذکار خواب,duas,ERF,https://erfan.ir/mafatih547/,64,incomplete,present,,auto: containment 75%
+duas,azkar_nawm,اذکار خواب,duas,ERF,https://erfan.ir/mafatih547/,92,review,present,Hark,"auto: containment 75%; splice: +4 segs (37 words) from https://erfan.ir/mafatih547/; Persian-only lines would be inserted (possible headers), not applied"
 duas,dua_azkar_rajab_sahifa,اذکار روزانه ماه رجب (توصیه صحیفه),duas,,,,no_source,AI,,auto: best ERF containment 26%
 duas,azkar_subh,اذکار صبح,duas,,,,no_source,present,,auto: best ERF containment 10%
 duas,azkar_masa,اذکار عصر و مغرب,duas,,,,no_source,present,,auto: best ERF containment 18%
-duas,dua_qabl_nawm,اذکار قبل از خواب,duas,ERF,https://erfan.ir/mafatih547/,90,incomplete,present,,auto: containment 83%
+duas,dua_qabl_nawm,اذکار قبل از خواب,duas,ERF,https://erfan.ir/mafatih547/,92,review,present,Hark,auto: containment 83%; splice: +0 segs (0 words) from https://erfan.ir/mafatih547/; coverage still 92%
 duas,dua_azkar_qabl_ghurub,اذکار قبل از غروب آفتاب,duas,ERF,https://erfan.ir/mafatih10/,49,review,present,,"auto: containment 39%, not the linked source"
-duas,dua_azkar_ruzane,اذکار و اعمال عبادی روزانه (توصیه سید احمد الحسن ع),duas,TG2,https://t.me/MAFATIH10313/103,90,incomplete,AI,,auto: passage spans 103 .. 104; auto: also in SAH page=95 (51%); auto: containment 91%
+duas,dua_azkar_ruzane,اذکار و اعمال عبادی روزانه (توصیه سید احمد الحسن ع),duas,TG2,https://t.me/MAFATIH10313/103,97,review,AI,Hark,"auto: passage spans 103 .. 104; auto: also in SAH page=95 (51%); auto: containment 91%; splice: +2 segs (19 words) from https://t.me/MAFATIH10313/103, spliced arabic lacks translation; inserted lines look like headers/undiacritized text, not applied"
 duas,istighfar_subh,استغفار بعد از نماز صبح,duas,,,,no_source,present,,auto: best TG2 containment 16%
 duas,dua_parishani,اعمال درمان پریشانی و ترس مداوم,duas,,,,no_source,present,,auto: best ERF containment 24%
 duas,dua_raf_shayatin,اعمال رفع شیاطین و گشایش زندگی زناشویی,duas,Y13,https://yamani13.com/rajab/,100,ok,present,,"auto: containment 100%, not the linked source"
@@ -17,7 +17,7 @@ duas,amal_shab_jome,اعمال شب جمعه,duas,,,,no_source,AI,,auto: best TG
 duas,dua_goshayesh_zanashuyi,اعمال گشایش روابط زناشویی و دفع بسته شدن زوجین,duas,ERF,https://erfan.ir/mafatih467/,64,review,AI,,"auto: passage spans  .. ; auto: containment 40%, not the linked source"
 duas,dua_afzal_zikr,افضل ذکر (توصیه امام مهدی ع),duas,ERF,https://erfan.ir/mafatih105/,65,review,present,,"auto: passage spans  .. ; auto: containment 32%, not the linked source"
 duas,dua_allahumma_adkhil_ala_ahl_alqubur,الهم ادخل علی اهل القبور,duas,TG2,https://t.me/MAFATIH10313/1333,97,ok,present,,"auto: containment 97%, not the linked source"
-duas,dua_ayat_baad_fariza,آیات بعد از هر فریضه (صحیفه مهدویه),duas,TG2,https://t.me/MAFATIH10313/34,70,incomplete,AI,,"auto: passage spans 34 .. 35; auto: containment 63%, not the linked source"
+duas,dua_ayat_baad_fariza,آیات بعد از هر فریضه (صحیفه مهدویه),duas,TG2,https://t.me/MAFATIH10313/34,90,review,AI,Hark,"auto: passage spans 34 .. 35; auto: containment 63%, not the linked source; splice: +1 segs (37 words) from https://t.me/MAFATIH10313/34, spliced arabic lacks translation; inserted lines look like headers/undiacritized text, not applied"
 duas,dua_ayat_rizq,آیات طلب روزی (طلاق ۲–۳),duas,,,,no_source,present,,auto: best Y13 containment 2%
 duas,dua_ayat_mulk,آیه ملک (آل عمران ۲۶),duas,,,,no_source,present,,auto: best Y13 containment 1%
 duas,ph_بهترین_ذکر,بهترین ذکر,,Y13,https://yamani13.com/salavat/,100,ok,AI,,"auto: also in SAH page=73 (65%); auto: containment 94%, not the linked source"
@@ -33,15 +33,15 @@ duas,taqibat_subh,تعقیب نماز صبح,duas,,,,no_source,present,,auto: be
 duas,dua_taqib_sobh_ahmad,تعقیب نماز صبح (روایت سید احمد الحسن ع),duas,TG2,https://t.me/MAFATIH10313/1019,49,review,AI,,"auto: containment 47%, not the linked source"
 duas,taqibat_zuhr,تعقیب نماز ظهر,duas,TG2,https://t.me/MAFATIH10313/1019,8,review,AI,,"auto: passage spans 1019 .. 1022; auto: containment 40%, not the linked source"
 duas,taqibat_isha,تعقیب نماز عشاء,duas,TG2,https://t.me/MAFATIH10313/1025,49,review,present,,"auto: containment 42%, not the linked source"
-duas,taqibat_asr,تعقیب نماز عصر,duas,ERF,https://erfan.ir/mafatih4/,91,incomplete,present,,"auto: containment 90%, not the linked source"
+duas,taqibat_asr,تعقیب نماز عصر,duas,ERF,https://erfan.ir/mafatih4/,95,review,present,Hark,"auto: containment 90%, not the linked source; splice: +0 segs (0 words) from https://erfan.ir/mafatih4/; coverage still 95%"
 duas,taqibat_maghrib,تعقیب نماز مغرب,duas,ERF,https://erfan.ir/mafatih746/,38,review,present,,"auto: passage spans  .. ; auto: containment 40%, not the linked source"
 duas,taqibat_mushtarak,تعقیبات مشترکه نمازها,duas,,,,no_source,present,,auto: best ERF containment 25%
 duas,dua_arafeh,تکمله دعای امام حسین (ع) در روز عرفه,duas,ERF,https://erfan.ir/mafatih158/,77,review,present,,"auto: containment 40%, not the linked source"
 duas,dua_jawshan_saghir,جوشن صغیر,duas,,,,no_source,present,,auto: best TG2 containment 9%
 duas,dua_jawshan_kabir,جوشن کبیر,duas,,,,no_source,present,,auto: best SAH containment 12%
 duas,dua_hijab_koffar,حجاب در برابر کفار و غیرمؤمنین,duas,ERF,https://erfan.ir/mafatih563/,30,review,present,,"auto: containment 100%, whole page, not the linked source"
-duas,hadith_kisa,حدیث شریف کساء,duas,TG2,https://t.me/MAFATIH10313/57,92,incomplete,present,,"auto: passage spans 57 .. 58; auto: containment 91%, not the linked source"
-duas,dua_hadith_kisa_yamani,حدیث کساء,duas,TG2,https://t.me/MAFATIH10313/57,93,incomplete,present,,"auto: passage spans 57 .. 58; auto: containment 91%, not the linked source"
+duas,hadith_kisa,حدیث شریف کساء,duas,TG2,https://t.me/MAFATIH10313/57,96,ok,present,Hark,"auto: passage spans 57 .. 58; auto: containment 91%, not the linked source; splice: nothing missing after the source header (4 words)"
+duas,dua_hadith_kisa_yamani,حدیث کساء,duas,TG2,https://t.me/MAFATIH10313/57,97,ok,present,Hark,"auto: passage spans 57 .. 58; auto: containment 91%, not the linked source; splice: nothing missing after the source header (4 words)"
 duas,dua_ch_007,حرز امام رضا (ع),duas,TG1,https://t.me/MahdiMedia5/1180,100,ok,present,,"auto: containment 94%, not the linked source"
 duas,dua_hirz_amir,حرز امیرالمؤمنین (ع) — وسعت رزق و دفع شر,duas,,,,no_source,present,,auto: best ERF containment 10%
 duas,dua_ch_019,حرز پیامبر اکرم صل الله علیه و آله الائمه و المهدیین و سلم تسلیما,duas,TG2,https://t.me/MAFATIH10313/130,100,ok,present,,"auto: containment 99%, not the linked source"
@@ -55,12 +55,12 @@ duas,khawas_kursi,خواص آیة‌الکرسی,other,,,,no_source,present,,aut
 duas,khawas_ayat,خواص بعضی آیات,other,,,,no_source,present,,auto: best ERF containment 28%
 duas,khawas_surahs,خواص بعضی سوره‌ها,other,,,,no_source,present,,auto: best ERF containment 22%
 duas,khawas_hamd_tawhid,خواص حمد و توحید,other,,,,no_source,fa_only,,auto: best ERF containment 15%
-duas,dua_meraj_khawas,خواص دعای معراج,duas,TG2,https://t.me/MAFATIH10313/128,68,incomplete,present,,"auto: passage spans 128 .. 129; auto: containment 74%, not the linked source"
+duas,dua_meraj_khawas,خواص دعای معراج,duas,TG2,https://t.me/MAFATIH10313/128,67,review,present,Hark,"auto: passage spans 128 .. 129; auto: containment 74%, not the linked source; splice: +0 segs (0 words) from https://t.me/MAFATIH10313/128; coverage still 67%"
 duas,khawas_qadr,خواص سوره قدر,other,ERF,https://erfan.ir/mafatih535/,100,ok,fa_only,,auto: containment 100%
 duas,khawas_yasin,خواص سوره یس,other,ERF,https://erfan.ir/mafatih185/,61,review,present,,"auto: containment 39%, not the linked source"
 duas,dua_hasadat,درمان حسادت و دفع سحر و طلسم,duas,ERF,https://erfan.ir/mafatih418/,25,review,present,,"auto: containment 73%, not the linked source"
-duas,dua_darman_faramoshi,درمان فراموشی,duas,ERF,https://erfan.ir/mafatih574/,92,incomplete,present,,auto: containment 88%
-duas,dua_faramoshi_hafizeh,درمان فراموشی و تقویت حافظه,duas,TG2,https://t.me/MAFATIH10313/80,92,incomplete,present,,"auto: containment 83%, not the linked source"
+duas,dua_darman_faramoshi,درمان فراموشی,duas,ERF,https://erfan.ir/mafatih574/,100,ok,present,Hark,auto: containment 88%; splice: nothing missing after the source header (0 words)
+duas,dua_faramoshi_hafizeh,درمان فراموشی و تقویت حافظه,duas,TG2,https://t.me/MAFATIH10313/80,97,ok,present,Hark,"auto: containment 83%, not the linked source; splice: nothing missing after the source header (0 words)"
 duas,dua_darman_kuri,درمان کوری و ضعف بینایی,duas,TG2,https://t.me/MAFATIH10313/112,34,review,present,,"auto: passage spans 112 .. 113; auto: containment 95%, not the linked source"
 duas,dua_ch_022,دعا برای بخشش حق الناس,duas,TG2,https://t.me/MAFATIH10313/342,100,ok,present,,"auto: also in SAH page=143 (83%); auto: containment 100%, not the linked source"
 duas,dua_baraat_al_dhimma,دعا برای برائت ذمه و ادای دین و مظالم,duas,,,,no_source,AI,,auto: best ERF containment 23%
@@ -70,8 +70,8 @@ duas,dua_ru_yat_al_mahdi,دعا برای رؤیت امام مهدی (ع),duas,ER
 duas,dua_qadha_hajat_40,دعا برای قضای حاجت (۴۰ روز),duas,,,,no_source,present,,auto: best ERF containment 20%
 duas,dua_fakk_al_sihr,دعا برای گشودن سحر و حسد,duas,,,,no_source,AI,,auto: best ERF containment 6%
 duas,dua_marifat_al_haqq,دعا برای معرفت حق و اطمینان قلبی,duas,,,,no_source,AI,,auto: best Y13 containment 0%
-duas,dua_hijab_shayatin,دعا حجاب و محفوظ ماندن از شیاطین جنی,duas,TG2,https://t.me/MAFATIH10313/114,92,incomplete,present,,"auto: also in SAH page=319 (71%); auto: containment 77%, not the linked source"
-duas,dua_al_khawf,دعا در حال خوف,duas,TG2,https://t.me/MAFATIH10313/77,72,incomplete,present,,"auto: passage spans 77 .. 78; auto: containment 93%, not the linked source"
+duas,dua_hijab_shayatin,دعا حجاب و محفوظ ماندن از شیاطین جنی,duas,TG2,https://t.me/MAFATIH10313/114,100,ok,present,Hark,"auto: also in SAH page=319 (71%); auto: containment 77%, not the linked source; splice: nothing missing after the source header (0 words)"
+duas,dua_al_khawf,دعا در حال خوف,duas,TG2,https://t.me/MAFATIH10313/77,93,review,present,Hark,"auto: passage spans 77 .. 78; auto: containment 93%, not the linked source; splice: +4 segs (60 words) from https://t.me/MAFATIH10313/77, spliced arabic lacks translation; inserted lines look like headers/undiacritized text, not applied"
 duas,dua_majlis_hussein,دعا در مجالس امام حسین (ع),duas,,,,no_source,present,,auto: best ERF containment 1%
 duas,dua_maqatel,دعا مقاتل,duas,,,,no_source,present,,auto: best TG1 containment 13%
 duas,dua_hajar_aswad,دعا هنگام استلام حجرالاسود,duas,,,,review,fa_only,,auto: empty/too short app text
@@ -80,17 +80,17 @@ duas,dua_baad_fariza_ramadan,دعاهای بعد از هر فریضه در ما�
 duas,dua_ch_013,دعاهای شب پانزدهم ماه رمضان,duas,TG1,https://t.me/MahdiMedia5/24064,96,ok,present,,"auto: containment 99%, not the linked source"
 duas,dua_qunut,دعاهای قنوت,duas,,,,no_source,AI,,auto: best ERF containment 25%
 duas,dua_tulu_ghurub,دعاهای وقت طلوع و غروب آفتاب,duas,ERF,https://erfan.ir/mafatih10/,49,review,present,,"auto: containment 39%, not the linked source"
-duas,dua_daily_ramadan_yamani,دعاهای هر روز ماه رمضان,duas,Y13,https://yamani13.com/ramadan/,90,incomplete,present,,auto: containment 88%
+duas,dua_daily_ramadan_yamani,دعاهای هر روز ماه رمضان,duas,Y13,https://yamani13.com/ramadan/,95,ok,present,Hark,auto: containment 88%; splice: nothing missing after the source header (0 words)
 duas,dua_sahifa_39,دعای ۳۹ صحیفه سجادیه — طلب عفو و رحمت,duas,TG1,https://t.me/MahdiMedia5/1482,42,review,present,,"auto: containment 91%, not the linked source"
 duas,dua_abu_hamza,دعای ابوحمزه ثمالی,duas,ERF,https://erfan.ir/mafatih116/,96,ok,present,,auto: passage spans  .. ; auto: containment 95%
 duas,dua_istikhara_sahifa33,دعای استخاره (صحیفه سجادیه ۳۳),duas,,,,no_source,present,,auto: best ERF containment 20%
 duas,dua_ism_azam_amir,دعای اسم اعظم امیرالمؤمنین (ع) — هر روز,duas,,,,no_source,AI,,auto: best Y13 containment 17%
 duas,dua_asef,دعای آصف بن برخیا,duas,TG2,https://t.me/MAFATIH10313/151,100,ok,present,,"auto: containment 100%, not the linked source"
 duas,dua_ch_031,دعاى آصف بن برخيا عليه السلام‏,duas,TG2,https://t.me/MAFATIH10313/151,100,ok,present,,"auto: containment 100%, not the linked source"
-duas,dua_afzayesh_rizq,دعای افزایش رزق مادی و معنوی,duas,TG2,https://t.me/MAFATIH10313/116,94,incomplete,present,,"auto: also in SAH page=142 (96%); auto: containment 98%, not the linked source"
-duas,dua_iftar_yamani,دعای افطار,duas,Y13,https://yamani13.com/eftar/,93,incomplete,present,,auto: containment 86%
+duas,dua_afzayesh_rizq,دعای افزایش رزق مادی و معنوی,duas,TG2,https://t.me/MAFATIH10313/116,100,ok,present,Hark,"auto: also in SAH page=142 (96%); auto: containment 98%, not the linked source; splice: nothing missing after the source header (8 words)"
+duas,dua_iftar_yamani,دعای افطار,duas,Y13,https://yamani13.com/eftar/,100,ok,present,Hark,auto: containment 86%; splice: nothing missing after the source header (7 words)
 duas,dua_ch_008,دعای الصحیفه,duas,TG2,https://t.me/MAFATIH10313/146,34,review,fa_only,,"auto: passage spans 146 .. 149; auto: containment 100%, not the linked source"
-duas,dua_ch_003,دعای اللهم من تعبأ وتهیأ,duas,TG2,https://t.me/MAFATIH10313/1960,55,incomplete,present,,"auto: passage spans 1960 .. 1966; auto: containment 95%, not the linked source"
+duas,dua_ch_003,دعای اللهم من تعبأ وتهیأ,duas,TG2,https://t.me/MAFATIH10313/1960,55,review,present,Hark,"auto: passage spans 1960 .. 1966; auto: containment 95%, not the linked source; splice: passage spans 4 docs"
 duas,dua_ch_005,دعای امام احمدالحسن(ع),duas,TG2,https://t.me/MAFATIH10313/2631,100,ok,present,,"auto: also in SAH page=390 (77%); auto: containment 100%, not the linked source"
 duas,dua_ch_047,دعای امام جواد (ع) برای رفع ظلم,duas,TG2,https://t.me/MAFATIH10313/154,100,ok,present,,"auto: containment 100%, not the linked source"
 duas,dua_reza_li_mahdi,دعای امام رضا (ع) برای امام مهدی (ع),duas,,,,no_source,present,,auto: best ERF containment 18%
@@ -103,19 +103,19 @@ duas,ch_دعای_امام_علی_ع_در_روز_یکشنبه,دعای امام �
 duas,dua_ch_017,دعای امام‌علی(ع) در صبح و عصر,duas,TG2,https://t.me/MAFATIH10313/1016,100,ok,present,,"auto: containment 100%, not the linked source"
 duas,dua_ch_020,دعای امام محمد جواد علیه السلام جهت برطرف شدن ظلم و ستم‏,duas,TG2,https://t.me/MAFATIH10313/154,100,ok,present,,"auto: containment 100%, not the linked source"
 duas,ph_دعای_امام_مهدی_ع,دعای امام مهدی ع,,Y13,https://yamani13.com/doaimammahdi/,100,ok,present,,auto: containment 100%
-duas,dua_amn_uqad_makarih,دعای امن (یا من تحل به عقد المکاره),duas,Y13,https://yamani13.com/tohel/,67,incomplete,present,,"auto: containment 98%, not the linked source"
+duas,dua_amn_uqad_makarih,دعای امن (یا من تحل به عقد المکاره),duas,Y13,https://yamani13.com/tohel/,91,review,present,Hark,"auto: containment 98%, not the linked source; splice: +0 segs (0 words) from https://yamani13.com/tohel/; coverage still 91%"
 duas,dua_hifz_2,دعای امیرالمؤمنین (ع) برای حفظ,duas,TG1,https://t.me/MahdiMedia5/19620,44,review,present,,"auto: containment 35%, not the linked source"
 duas,dua_hifz_1,دعای امیرالمومنین (ع) برای حفظ,duas,TG1,https://t.me/MahdiMedia5/19620,44,review,present,,"auto: containment 35%, not the linked source"
-duas,dua_laylat_mabit,دعای امیرالمؤمنین (ع) شب مَبیت — هر صبح و شام,duas,ERF,https://erfan.ir/mafatih568/,84,incomplete,present,,"auto: containment 93%, whole page, not the linked source"
+duas,dua_laylat_mabit,دعای امیرالمؤمنین (ع) شب مَبیت — هر صبح و شام,duas,ERF,https://erfan.ir/mafatih568/,98,ok,present,Hark,"auto: containment 93%, whole page, not the linked source; splice: nothing missing after the source header (0 words)"
 duas,dua_yasin,دعای بحق یاسین,duas,TG2,https://t.me/MAFATIH10313/69,100,ok,AI,,"auto: containment 100%, not the linked source"
 duas,dua_hajat_sadiq,دعای برای همه حاجات (از امام صادق ع),duas,,,,no_source,AI,,auto: best ERF containment 19%
-duas,dua_husn_al_khatima,دعای پیامبر برای در امان ماندن امام حسن(ع) و امام حسین(ع),duas,ERF,https://erfan.ir/mafatih718/,93,incomplete,present,,"auto: containment 100%, whole page"
+duas,dua_husn_al_khatima,دعای پیامبر برای در امان ماندن امام حسن(ع) و امام حسین(ع),duas,ERF,https://erfan.ir/mafatih718/,100,ok,present,Hark,"auto: containment 100%, whole page; splice: nothing missing after the source header (0 words)"
 duas,dua_ch_036,دعاى پيغمبر اكرم صلى الله عليه و آله و سلم براى امان از شرّ جن و انس,duas,,,,no_source,present,,auto: best SAH containment 9%
 duas,ph_دعای_تحصنت,دعای تحصنت,,Y13,https://yamani13.com/tahasant/,100,ok,present,,auto: containment 96%
-duas,dua_tahsin,دعای تحصین,duas,TG2,https://t.me/MAFATIH10313/12,54,incomplete,present,,auto: passage spans 12 .. 17; auto: containment 100%
+duas,dua_tahsin,دعای تحصین,duas,TG2,https://t.me/MAFATIH10313/12,54,review,present,Hark,auto: passage spans 12 .. 17; auto: containment 100%; splice: passage spans 6 docs
 duas,dua_tahsin_ahmad,دعای تحصین با خط منسوب به سید احمد الحسن (ع),duas,Y13,https://yamani13.com/tahasant/,100,ok,present,,"auto: containment 100%, not the linked source"
-duas,dua_tazayeghat_yamani,دعای تضایقت,duas,Y13,https://yamani13.com/tazayeghat/,84,incomplete,present,,auto: containment 86%
-duas,dua_tawassul,دعای توسل,duas,Y13,https://yamani13.com/tavasol/,95,incomplete,present,,"auto: containment 95%, whole page"
+duas,dua_tazayeghat_yamani,دعای تضایقت,duas,Y13,https://yamani13.com/tazayeghat/,74,review,present,Hark,auto: containment 86%; splice: +0 segs (0 words) from https://yamani13.com/salam/; 11 words after the last matching line not added (tail: may be the next text on the page)
+duas,dua_tawassul,دعای توسل,duas,Y13,https://yamani13.com/tavasol/,100,ok,present,Hark,"auto: containment 95%, whole page; splice: nothing missing after the source header (0 words)"
 duas,dua_joshan_saghir,دعای جوشن صغیر,duas,,,,no_source,present,,auto: best TG2 containment 9%
 duas,dua_joshane_kabir,دعای جوشن کبیر,duas,,,,no_source,present,,auto: best SAH containment 12%
 duas,dua_hijab_ali,دعای حجاب امیرالمومنین (ع),duas,,,,no_source,present,,auto: best ERF containment 22%
@@ -131,8 +131,8 @@ duas,dua_ch_029,دعای حضرت یوسف (ع) برای آزادی و رهای�
 duas,dua_ch_042,دعای حضرت یونس علیه السلام,duas,ERF,https://erfan.ir/mafatih158/,98,ok,present,,"auto: containment 98%, not the linked source"
 duas,dua_ch_048,دعای خلاصی از زندان (از حضرت زهرا س),duas,TG2,https://t.me/MAFATIH10313/2586,98,ok,present,,"auto: containment 98%, not the linked source"
 duas,dua_dafe_tab,دعای دفع تب,duas,,,,no_source,present,,auto: best ERF containment 23%
-duas,dua_ch_044,دعای دکتر علاء سالم,duas,TG2,https://t.me/MAFATIH10313/1490,84,incomplete,present,,"auto: containment 88%, not the linked source"
-duas,dua_ashr_awakhir,دعای دهه آخر ماه رمضان,duas,TG2,https://t.me/MAFATIH10313/476,62,incomplete,present,,"auto: passage spans 476 .. 479; auto: containment 94%, not the linked source"
+duas,dua_ch_044,دعای دکتر علاء سالم,duas,TG2,https://t.me/MAFATIH10313/1490,97,review,present,Hark,"auto: containment 88%, not the linked source; splice: +2 segs (6 words) from https://t.me/MAFATIH10313/1490, spliced arabic lacks translation; inserted lines look like headers/undiacritized text, not applied"
+duas,dua_ashr_awakhir,دعای دهه آخر ماه رمضان,duas,TG2,https://t.me/MAFATIH10313/476,62,review,present,Hark,"auto: passage spans 476 .. 479; auto: containment 94%, not the linked source; splice: passage spans 4 docs"
 duas,dua_zakhireh,دعای ذخیره,duas,,,,no_source,present,,auto: best ERF containment 14%
 duas,dua_rizq,دعای رزق,duas,,,,no_source,present,,auto: best ERF containment 22%
 duas,dua_ch_027,دعای رسول الله(ص) در روز عرفه,duas,,,,no_source,AI,,auto: best TG2 containment 19%
@@ -143,7 +143,7 @@ duas,dua_ramadan_11,دعای روز 11 رمضان,duas,Y13,https://yamani13.com/
 duas,dua_ramadan_12,دعای روز 12 رمضان,duas,Y13,https://yamani13.com/ramadan/,100,ok,present,,"auto: containment 92%, not the linked source"
 duas,dua_ramadan_13,دعای روز 13 رمضان,duas,Y13,https://yamani13.com/ramadan/,100,ok,present,,"auto: containment 91%, not the linked source"
 duas,dua_ramadan_14,دعای روز 14 رمضان,duas,Y13,https://yamani13.com/ramadan/,100,ok,present,,"auto: containment 90%, not the linked source"
-duas,dua_ramadan_15,دعای روز 15 رمضان,duas,Y13,https://yamani13.com/ramadan/,92,incomplete,present,,"auto: containment 85%, not the linked source"
+duas,dua_ramadan_15,دعای روز 15 رمضان,duas,Y13,https://yamani13.com/ramadan/,94,review,present,Hark,"auto: containment 85%, not the linked source; splice: would add 1413 words to a 41-word item; check passage"
 duas,dua_ramadan_16,دعای روز 16 رمضان,duas,Y13,https://yamani13.com/ramadan/,100,ok,present,,"auto: containment 90%, not the linked source"
 duas,dua_ramadan_17,دعای روز 17 رمضان,duas,Y13,https://yamani13.com/ramadan/,100,ok,present,,"auto: containment 93%, not the linked source"
 duas,dua_ramadan_18,دعای روز 18 رمضان,duas,Y13,https://yamani13.com/ramadan/,100,ok,present,,"auto: containment 91%, not the linked source"
@@ -154,7 +154,7 @@ duas,dua_ramadan_21,دعای روز 21 رمضان,duas,Y13,https://yamani13.com/
 duas,dua_ramadan_22,دعای روز 22 رمضان,duas,Y13,https://yamani13.com/ramadan/,18,review,present,,"auto: containment 100%, not the linked source"
 duas,dua_ramadan_23,دعای روز 23 رمضان,duas,Y13,https://yamani13.com/ramadan/,100,ok,present,,"auto: containment 89%, not the linked source"
 duas,dua_ramadan_24,دعای روز 24 رمضان,duas,Y13,https://yamani13.com/ramadan/,100,ok,present,,"auto: containment 90%, not the linked source"
-duas,dua_ramadan_25,دعای روز 25 رمضان,duas,Y13,https://yamani13.com/ramadan/,92,incomplete,present,,"auto: containment 86%, not the linked source"
+duas,dua_ramadan_25,دعای روز 25 رمضان,duas,Y13,https://yamani13.com/ramadan/,94,review,present,Hark,"auto: containment 86%, not the linked source; splice: would add 1413 words to a 41-word item; check passage"
 duas,dua_ramadan_26,دعای روز 26 رمضان,duas,Y13,https://yamani13.com/ramadan/,8,review,present,,"auto: containment 100%, not the linked source"
 duas,dua_ramadan_27,دعای روز 27 رمضان,duas,Y13,https://yamani13.com/ramadan/,100,ok,present,,"auto: containment 92%, not the linked source"
 duas,dua_ramadan_28,دعای روز 28 رمضان,duas,Y13,https://yamani13.com/ramadan/,100,ok,present,,"auto: containment 92%, not the linked source"
@@ -191,13 +191,13 @@ duas,dua_samat,دعای سمات,duas,,,,no_source,present,,auto: best TG1 conta
 duas,dua_ch_038,دعای سید احمد الحسن(ع),duas,TG2,https://t.me/MAFATIH10313/637,100,ok,AI,,auto: also in SAH page=66 (100%); auto: containment 100%
 duas,dua_sayfi_saghir,دعای سیفی صغیر,duas,,,,no_source,AI,,auto: best TG2 containment 27%
 duas,dua_sham,دعای شامگاه,duas,TG2,https://t.me/MAFATIH10313/24,100,ok,AI,,auto: also in SAH page=99 (86%); auto: containment 100%
-duas,dua_ch_011,دعای شب آخر شعبان,duas,TG2,https://t.me/MAFATIH10313/284,85,incomplete,present,,"auto: passage spans 284 .. 287; auto: containment 100%, not the linked source"
+duas,dua_ch_011,دعای شب آخر شعبان,duas,TG2,https://t.me/MAFATIH10313/284,85,review,present,Hark,"auto: passage spans 284 .. 287; auto: containment 100%, not the linked source; splice: passage spans 4 docs"
 duas,dua_ch_021,دعای شب بیست‌وهفتم ماه رمضان,duas,Y13,https://yamani13.com/21ramadan/,71,review,present,,"auto: containment 38%, not the linked source"
 duas,ch_دعای_شب_پنجشنبه,دعای شب پنجشنبه,,,,,no_source,AI,,auto: best Y13 containment 1%
 duas,ch_دعای_شب_جمعه,دعای شب جمعه,,,,,no_source,present,,auto: best Y13 containment 1%
 duas,dua_laylat_arbia,دعای شب چهارشنبه,duas,TG2,https://t.me/MAFATIH10313/165,100,ok,present,,"auto: containment 100%, not the linked source"
 duas,ch_دعای_شب_دوشنبه,دعای شب دوشنبه,,,,,no_source,AI,,auto: best Y13 containment 1%
-duas,dua_ch_023,دعای شب سی‌ام ماه رمضان,duas,TG1,https://t.me/MahdiMedia5/36362,58,incomplete,AI,,"auto: passage spans 36362 .. 36364; auto: containment 92%, not the linked source"
+duas,dua_ch_023,دعای شب سی‌ام ماه رمضان,duas,TG1,https://t.me/MahdiMedia5/36362,82,review,AI,Hark,"auto: passage spans 36362 .. 36364; auto: containment 92%, not the linked source; splice: +4 segs (35 words) from https://t.me/MahdiMedia5/36362, spliced arabic lacks translation; inserted lines look like headers/undiacritized text, not applied"
 duas,ch_دعای_شب_شنبه,دعای شب شنبه,,,,,no_source,present,,auto: best Y13 containment 1%
 duas,dua_laylat_al_qadr,دعای شب قدر,duas,,,,no_source,AI,,auto: best ERF containment 1%
 duas,ch_دعای_شب_متن_کانال_بدون_عنوان_مشخص,دعای شب (متن کانال — احتمالاً سه‌شنبه/چهارشنبه),,,,,no_source,AI,,auto: best Y13 containment 0%
@@ -209,18 +209,18 @@ duas,dua_ch_035,دعای شیخ ناظم عقیلی حفظه الله,duas,TG2,h
 duas,dua_sabah_ali,دعای صباح,duas,,,,no_source,present,,auto: best Y13 containment 2%
 duas,dua_sabah,دعای صبحگاه,duas,,,,no_source,present,,auto: best TG2 containment 25%
 duas,dua_sanami_quraish,دعای صنمی قریش,duas,TG2,https://t.me/MAFATIH10313/79,100,ok,AI,,"auto: containment 99%, not the linked source"
-duas,dua_royaye_sadeqeh,دعای طلب رویای صادقه,duas,TG1,https://t.me/MahdiMedia5/1452,90,incomplete,present,,"auto: containment 94%, not the linked source"
+duas,dua_royaye_sadeqeh,دعای طلب رویای صادقه,duas,TG1,https://t.me/MahdiMedia5/1452,91,review,present,Hark,"auto: containment 94%, not the linked source; splice: +0 segs (0 words) from https://t.me/MahdiMedia5/1452; 10 words after the last matching line not added (tail: may be the next text on the page)"
 duas,dua_aliya_mazamin,دعای عالیه المضامین (بعد از زیارت),duas,,,,no_source,present,,auto: best Y13 containment 1%
 duas,dua_adilah,دعای عدیله,duas,,,,no_source,present,,auto: best TG2 containment 29%
 duas,dua_arafeh_hussain,دعای عرفه امام حسین (ع),duas,ERF,https://erfan.ir/mafatih158/,77,review,present,,"auto: containment 40%, not the linked source"
 duas,dua_arafa_hussein,دعای عرفه امام حسین (ع),duas,ERF,https://erfan.ir/mafatih158/,77,review,present,,"auto: containment 40%, not the linked source"
-duas,dua_asharat,دعای عشرات,duas,TG2,https://t.me/MAFATIH10313/72,65,incomplete,present,,"auto: passage spans 72 .. 75; auto: containment 66%, not the linked source"
+duas,dua_asharat,دعای عشرات,duas,TG2,https://t.me/MAFATIH10313/72,96,review,present,Hark,"auto: passage spans 72 .. 75; auto: containment 66%, not the linked source; splice: +6 segs (30 words) from https://t.me/MAFATIH10313/72, spliced arabic lacks translation; source intro of 260 words before the app text not added"
 duas,dua_ch_030,دعای عظیم الشان توصیه شده از امام رضا علیه السلام,duas,TG2,https://t.me/MAFATIH10313/545,32,review,present,,"auto: passage spans 545 .. 550; auto: containment 31%, not the linked source"
-duas,dua_ahd,دعای عهد,duas,TG2,https://t.me/MAFATIH10313/2376,84,incomplete,present,,"auto: passage spans 2376 .. 2377; auto: containment 89%, not the linked source"
-duas,dua_eid_fitr,دعای عید فطر,duas,ERF,https://erfan.ir/mafatih148/,85,incomplete,present,,"auto: containment 81%, not the linked source"
+duas,dua_ahd,دعای عهد,duas,TG2,https://t.me/MAFATIH10313/2376,95,ok,present,Hark,"auto: passage spans 2376 .. 2377; auto: containment 89%, not the linked source; splice: nothing missing after the source header (0 words)"
+duas,dua_eid_fitr,دعای عید فطر,duas,ERF,https://erfan.ir/mafatih148/,97,review,present,Hark,"auto: containment 81%, not the linked source; splice: +17 segs (249 words) from https://erfan.ir/mafatih148/, spliced arabic lacks translation; source intro of 34 words before the app text not added"
 duas,dua_faraj,دعای فرج برای امام مهدی و فرزندانش,duas,Y13,https://yamani13.com/faraj/,100,ok,present,,auto: containment 97%
-duas,dua_qamus,دعای قاموس,duas,Y13,https://yamani13.com/noor/,69,incomplete,present,,"auto: passage spans  .. ; auto: containment 94%, not the linked source"
-duas,dua_qamus_sayfi,دعای قاموس یا سیفی صغیر,duas,Y13,https://yamani13.com/noor/,69,incomplete,present,,"auto: passage spans  .. ; auto: containment 94%, not the linked source"
+duas,dua_qamus,دعای قاموس,duas,Y13,https://yamani13.com/noor/,96,review,present,Hark,"auto: passage spans  .. ; auto: containment 94%, not the linked source; splice: +0 segs (0 words) from https://yamani13.com/noor/; source intro of 221 words before the app text not added"
+duas,dua_qamus_sayfi,دعای قاموس یا سیفی صغیر,duas,Y13,https://yamani13.com/noor/,96,review,present,Hark,"auto: passage spans  .. ; auto: containment 94%, not the linked source; splice: +0 segs (0 words) from https://yamani13.com/noor/; source intro of 221 words before the app text not added"
 duas,dua_ch_025,دعای قنوت امام محمد جواد علیه السلام,duas,ERF,https://erfan.ir/mafatih509/,74,review,present,,"auto: passage spans  .. ; auto: containment 31%, not the linked source"
 duas,dua_ch_006,دعای قنوت امام مهدی (ع),duas,TG2,https://t.me/MAFATIH10313/139,100,ok,present,,"auto: containment 99%, not the linked source"
 duas,dua_kumayl,دعای کمیل,duas,Y13,https://yamani13.com/komeil/,96,fixed,present,,"manual: text already replaced with the yamani13.com/komeil version (source field says so); verified by match.py: coverage 96%, containment 95% vs Y13; auto: containment 95%"
@@ -228,18 +228,18 @@ duas,dua_mubin,دعای مبین,duas,,,,no_source,present,,auto: best Y13 conta
 duas,dua_mujir,دعای مجیر,duas,,,,no_source,present,,auto: best Y13 containment 0%
 duas,dua_mashlul,دعای مشلول,duas,,,,no_source,present,,auto: best Y13 containment 1%
 duas,dua_ch_033,دعای مظلوم علیه ظالم,duas,TG2,https://t.me/MAFATIH10313/966,88,review,present,,"auto: containment 34%, not the linked source"
-duas,dua_meraj,دعای معراج,duas,TG2,https://t.me/MAFATIH10313/127,78,incomplete,present,,"auto: containment 80%, not the linked source"
+duas,dua_meraj,دعای معراج,duas,TG2,https://t.me/MAFATIH10313/127,61,review,present,Hark,"auto: containment 80%, not the linked source; splice: +0 segs (0 words) from https://t.me/MAFATIH10313/127; coverage still 61%"
 duas,dua_makarim,دعای مکارم الاخلاق (صحیفه سجادیه، دعای ۲۰),duas,TG1,https://t.me/MahdiMedia5/1003,100,review,AI,,"auto: containment 32%, not the linked source"
 duas,dua_ch_015,دعای مولا امیر المومنین علیه السلام که فرمود,duas,TG2,https://t.me/MAFATIH10313/198,100,ok,present,,"auto: containment 99%, not the linked source"
-duas,dua_nudba,دعای ندبه,duas,Y13,https://yamani13.com/nodbeh/,94,incomplete,present,,auto: passage spans  .. ; auto: containment 96%
+duas,dua_nudba,دعای ندبه,duas,Y13,https://yamani13.com/nodbeh/,94,review,present,Hark,auto: passage spans  .. ; auto: containment 96%; splice: Y13 page also holds دعای نور between matching lines; automatic splice would insert it — complete by hand
 duas,ph_دعای_نور,دعای نور,,Y13,https://yamani13.com/noor/,96,ok,present,,"auto: containment 100%, whole page"
-duas,dua_ch_004,دعای هر روز ماه رجب,duas,TG2,https://t.me/MAFATIH10313/2613,94,incomplete,present,,"auto: containment 93%, not the linked source"
+duas,dua_ch_004,دعای هر روز ماه رجب,duas,TG2,https://t.me/MAFATIH10313/2613,100,ok,present,Hark,"auto: containment 93%, not the linked source; splice: nothing missing after the source header (0 words)"
 duas,dua_sahifeh_7,دعای هفتم صحیفه سجادیه,duas,,,,no_source,present,,auto: best TG2 containment 11%
-duas,dua_iftar,دعای هنگام افطار,duas,Y13,https://yamani13.com/eftar/,93,incomplete,present,,"auto: containment 86%, not the linked source"
+duas,dua_iftar,دعای هنگام افطار,duas,Y13,https://yamani13.com/eftar/,100,ok,present,Hark,"auto: containment 86%, not the linked source; splice: nothing missing after the source header (2 words)"
 duas,ph_دعای_یا_علی_و_یا_عظیم,دعای یا علی و یا عظیم,,TG2,https://t.me/MAFATIH10313/1333,98,ok,present,,"auto: containment 99%, not the linked source"
-duas,dua_ya_man_iza,دعای یا من اذا تضایقت,duas,Y13,https://yamani13.com/tazayeghat/,84,incomplete,present,,"auto: containment 86%, not the linked source"
+duas,dua_ya_man_iza,دعای یا من اذا تضایقت,duas,Y13,https://yamani13.com/tazayeghat/,74,review,present,Hark,"auto: containment 86%, not the linked source; splice: +0 segs (0 words) from https://yamani13.com/salam/; 11 words after the last matching line not added (tail: may be the next text on the page)"
 duas,dua_ch_018,دعای یا من ارجوه,duas,ERF,https://erfan.ir/mafatih493/,45,review,present,,"auto: containment 75%, not the linked source"
-duas,dua_ya_man_tuhallu,دعای یا من تحل,duas,Y13,https://yamani13.com/tohel/,67,incomplete,present,,auto: containment 98%
+duas,dua_ya_man_tuhallu,دعای یا من تحل,duas,Y13,https://yamani13.com/tohel/,91,review,present,Hark,auto: containment 98%; splice: +0 segs (0 words) from https://yamani13.com/tohel/; coverage still 91%
 duas,dua_yastashir,دعای یستشیر,duas,,,,no_source,present,,auto: best Y13 containment 1%
 duas,dua_dafe_mas,دفع مس جن,duas,TG2,https://t.me/MAFATIH10313/118,23,review,fa_only,,"auto: passage spans 118 .. 122; auto: containment 68%, not the linked source"
 duas,dua_zikr_akhir_panjshanbe,ذکر آخر روز پنج‌شنبه,duas,ERF,https://erfan.ir/mafatih11/,76,review,present,,"auto: passage spans  .. ; auto: containment 33%, not the linked source"
@@ -247,25 +247,25 @@ duas,zekr_afzayesh_rizq_1,ذکر افزایش رزق و روزی,duas,ERF,https:
 duas,dua_shenakht_raah,ذکر برای شناخت راهی که انسان را به مقصدش می‌رساند,duas,TG2,https://t.me/MAFATIH10313/112,32,review,present,,"auto: passage spans 112 .. 115; auto: containment 91%, not the linked source"
 duas,dua_zikr_wahid_qahhar,ذکر توفیق فرایض و حصار از شیطان,duas,,,,no_source,AI,,auto: best Y13 containment 15%
 duas,zekr_afzayesh_rizq_2,ذکر جهت افزایش رزق و روزی,duas,,,,no_source,present,,auto: best Y13 containment 2%
-duas,zekr_dafe_vasvas,ذکر دفع وسوسه شیطان و خیالات نفسانی,duas,ERF,https://erfan.ir/mafatih418/,74,incomplete,present,,auto: containment 87%
+duas,zekr_dafe_vasvas,ذکر دفع وسوسه شیطان و خیالات نفسانی,duas,ERF,https://erfan.ir/mafatih418/,98,fixed,present,Hark,"auto: containment 87%; splice: +5 segs (91 words) from https://erfan.ir/mafatih418/, spliced arabic lacks translation"
 duas,dua_zikr_safar,ذکر روزانه ماه صفر,duas,ERF,https://erfan.ir/mafatih180/,71,review,present,,"auto: passage spans  .. ; auto: containment 49%, not the linked source"
 duas,dua_la_hawla,ذکر لا حول ولا قوة,duas,ERF,https://erfan.ir/mafatih361/,54,review,present,,"auto: containment 39%, not the linked source"
-duas,dua_daim_fadl,ذکر یا دائم الفضل (شب جمعه و عید),duas,TG2,https://t.me/MAFATIH10313/800,92,incomplete,AI,,"auto: containment 58%, not the linked source"
+duas,dua_daim_fadl,ذکر یا دائم الفضل (شب جمعه و عید),duas,TG2,https://t.me/MAFATIH10313/800,64,review,AI,Hark,"auto: containment 58%, not the linked source; splice: +21 segs (170 words) from https://t.me/MAFATIH10313/458, spliced arabic lacks translation; 57 words after the last matching line not added (tail: may be the next text on the page)"
 duas,sajda_shukr,ذکرهای سجده شکر,duas,ERF,https://erfan.ir/mafatih370/,45,review,present,,"auto: containment 46%, whole page, not the linked source"
 duas,dua_meraj_shan,شان نزول و خواص دعای معراج,duas,,,,no_source,fa_only,,auto: best ERF containment 1%
-duas,dua_salat_ghaniya,صلاة الغنیة,amal,TG1,https://t.me/MahdiMedia5/1846,75,incomplete,AI,,"auto: containment 79%, not the linked source"
+duas,dua_salat_ghaniya,صلاة الغنیة,amal,TG1,https://t.me/MahdiMedia5/1846,86,review,AI,Hark,"auto: containment 79%, not the linked source; splice: +1 segs (13 words) from https://t.me/MahdiMedia5/1846, spliced arabic lacks translation; inserted lines look like headers/undiacritized text, not applied"
 duas,dua_salat_nashiya,صلاة ناشئة اللیل,amal,,,,no_source,present,,auto: best Y13 containment 5%
 duas,salawat_zarrab,صلوات ابوالحسن ضراب اصفهانی,duas,TG2,https://t.me/MAFATIH10313/75,91,review,present,,"auto: passage spans 75 .. 76; auto: containment 45%, not the linked source"
-duas,dua_salawat_sajjad_seshanbe,صلوات بر امام سجاد (ع) در روز سه‌شنبه,duas,TG2,https://t.me/MAFATIH10313/75,91,incomplete,present,,"auto: passage spans 75 .. 76; auto: containment 90%, not the linked source"
+duas,dua_salawat_sajjad_seshanbe,صلوات بر امام سجاد (ع) در روز سه‌شنبه,duas,TG2,https://t.me/MAFATIH10313/75,95,ok,present,Hark,"auto: passage spans 75 .. 76; auto: containment 90%, not the linked source; splice: nothing missing after the source header (0 words)"
 duas,dua_salawat_hasan_hussein_doshanbe,صلوات بر حسن و حسین (ع) در روز دوشنبه,duas,TG1,https://t.me/MahdiMedia5/351,100,ok,present,,"auto: containment 98%, not the linked source"
 duas,dua_salawat_wali_amr,صلوات بر ولی امر منتظر (ع),duas,,,,no_source,present,,auto: best Y13 containment 9%
 duas,dua_salawat_muhammad,صلوات برای سرور محمد (ص) و آل محمد,duas,,,,no_source,present,,auto: best TG2 containment 13%
-duas,dua_salawat_askari,صلوات خاص امام حسن عسکری (ع),duas,TG2,https://t.me/MAFATIH10313/75,91,incomplete,present,,"auto: passage spans 75 .. 76; auto: containment 90%, not the linked source"
+duas,dua_salawat_askari,صلوات خاص امام حسن عسکری (ع),duas,TG2,https://t.me/MAFATIH10313/75,95,ok,present,Hark,"auto: passage spans 75 .. 76; auto: containment 90%, not the linked source; splice: nothing missing after the source header (0 words)"
 duas,dua_salawat_shabaniya,صلوات شعبانیه,duas,Y13,https://yamani13.com/shabaniye/,96,ok,present,,auto: containment 95%
 duas,dua_ch_001,صلوات ضراب اصفهانی,duas,Y13,https://yamani13.com/zarab/,97,ok,present,,auto: containment 97%
-duas,dua_salawat_fulk,صلوات کشتی نجات,duas,TG2,https://t.me/MAFATIH10313/75,91,incomplete,present,,"auto: passage spans 75 .. 76; auto: containment 90%, not the linked source"
-duas,salawat_jome,صلوات‌های مخصوص روز جمعه,duas,TG2,https://t.me/MAFATIH10313/156,90,incomplete,present,,"auto: containment 86%, not the linked source"
-duas,ph_عظم_البلا,عظم البلا,,Y13,https://yamani13.com/azomalbala/,63,incomplete,present,,"auto: containment 59%, whole page"
+duas,dua_salawat_fulk,صلوات کشتی نجات,duas,TG2,https://t.me/MAFATIH10313/75,95,ok,present,Hark,"auto: passage spans 75 .. 76; auto: containment 90%, not the linked source; splice: nothing missing after the source header (0 words)"
+duas,salawat_jome,صلوات‌های مخصوص روز جمعه,duas,TG2,https://t.me/MAFATIH10313/156,98,review,present,Hark,"auto: containment 86%, not the linked source; splice: +0 segs (0 words) from https://t.me/MAFATIH10313/156; source intro of 135 words before the app text not added"
+duas,ph_عظم_البلا,عظم البلا,,Y13,https://yamani13.com/azomalbala/,80,review,present,Hark,"auto: containment 59%, whole page; splice: +0 segs (0 words) from https://yamani13.com/azomalbala/; coverage still 80%"
 duas,dua_awza_panjshanbe,عوذه روز پنجشنبه,duas,ERF,https://erfan.ir/mafatih16/,69,review,present,,"auto: containment 31%, not the linked source"
 duas,dua_awza_jome,عوذه روز جمعه,duas,,,,no_source,AI,,auto: best ERF containment 20%
 duas,dua_awza_chaharshanbe,عوذه روز چهارشنبه,duas,,,,no_source,present,,auto: best Y13 containment 3%
@@ -276,18 +276,18 @@ duas,dua_ayat_kursi,قرائت آیت‌الکرسی (فواید و توصیه),
 duas,dua_falq_kursi_hasad,قرائت سوره فلق و آیه الکرسی برای دفع حسد,duas,,,,no_source,present,,auto: best Y13 containment 0%
 duas,dua_munajat_taibin,مناجات التائبین,duas,,,,no_source,present,,auto: best ERF containment 19%
 duas,dua_munajat_raghibin,مناجات الراغبین,duas,ERF,https://erfan.ir/mafatih514/,80,review,present,,"auto: containment 41%, not the linked source"
-duas,dua_munajat_zahideen,مناجات الزاهدین (از صحیفه سجادیه - توصیه شده در صحیفه مهدویه),duas,Y13,https://yamani13.com/khansashar/,55,incomplete,present,,"auto: containment 74%, not the linked source"
+duas,dua_munajat_zahideen,مناجات الزاهدین (از صحیفه سجادیه - توصیه شده در صحیفه مهدویه),duas,Y13,https://yamani13.com/khansashar/,98,review,present,Hark,"auto: containment 74%, not the linked source; splice: +3 segs (30 words) from https://yamani13.com/khansashar/, spliced arabic lacks translation; inserted lines look like headers/undiacritized text, not applied"
 duas,dua_munajat_shakin,مناجات الشاکین,duas,ERF,https://erfan.ir/mafatih514/,80,review,present,,"auto: containment 41%, not the linked source"
 duas,dua_munajat_muridin,مناجات المریدین,duas,,,,review,present,,auto: empty/too short app text
 duas,dua_munajat_mutasim,مناجات المعتصمین,duas,ERF,https://erfan.ir/mafatih514/,80,review,present,,"auto: containment 41%, not the linked source"
 duas,dua_munajat_muftaqirin,مناجات المفتقرین,duas,ERF,https://erfan.ir/mafatih514/,80,review,present,,"auto: containment 41%, not the linked source"
 duas,dua_ch_014,مناجات امام احمدالحسن(ع),duas,TG2,https://t.me/MAFATIH10313/2393,100,ok,present,,"auto: also in SAH page=387 (73%); auto: containment 98%, not the linked source"
 duas,munajat_taibin,مناجات تائبین,duas,,,,no_source,present,,auto: best ERF containment 19%
-duas,munajat_taebin,مناجات تائبین (توبه‌کنندگان),duas,Y13,https://yamani13.com/khansashar/,55,incomplete,present,,"auto: containment 74%, not the linked source"
+duas,munajat_taebin,مناجات تائبین (توبه‌کنندگان),duas,Y13,https://yamani13.com/khansashar/,98,review,present,Hark,"auto: containment 74%, not the linked source; splice: +3 segs (30 words) from https://yamani13.com/khansashar/, spliced arabic lacks translation; inserted lines look like headers/undiacritized text, not applied"
 duas,munajat_khaifin,مناجات خائفین,duas,,,,no_source,present,,auto: best ERF containment 25%
-duas,munajat_khaefin,مناجات خائفین (ترسیدگان),duas,TG1,https://t.me/MahdiMedia5/330,62,incomplete,present,,"auto: containment 54%, not the linked source"
-duas,ph_مناجات_خمس_عشر,مناجات خمس عشر,,Y13,https://yamani13.com/khansashar/,83,incomplete,present,,auto: containment 79%
-duas,munajat_zakerin,مناجات ذاکرین,duas,TG1,https://t.me/MahdiMedia5/719,72,incomplete,present,,"auto: containment 64%, not the linked source"
+duas,munajat_khaefin,مناجات خائفین (ترسیدگان),duas,TG1,https://t.me/MahdiMedia5/330,91,review,present,Hark,"auto: containment 54%, not the linked source; splice: +0 segs (0 words) from https://t.me/MahdiMedia5/330; coverage still 91%"
+duas,ph_مناجات_خمس_عشر,مناجات خمس عشر,,Y13,https://yamani13.com/khansashar/,100,ok,present,Hark,auto: containment 79%; splice: nothing missing after the source header (3 words)
+duas,munajat_zakerin,مناجات ذاکرین,duas,TG1,https://t.me/MahdiMedia5/719,93,review,present,Hark,"auto: containment 64%, not the linked source; splice: +0 segs (0 words) from https://t.me/MahdiMedia5/719; 6 words after the last matching line not added (tail: may be the next text on the page)"
 duas,munajat_rajin,مناجات راجین (امیدواران),duas,,,,no_source,present,,auto: best Y13 containment 0%
 duas,munajat_raghibin,مناجات راغبین,duas,,,,no_source,present,,auto: best ERF containment 25%
 duas,munajat_raghebin,مناجات راغبین (دلدادگان),duas,,,,no_source,present,,auto: best Y13 containment 0%
@@ -295,10 +295,10 @@ duas,munajat_zahidin,مناجات زاهدین,duas,,,,no_source,present,,auto: 
 duas,munajat_zahedin,مناجات زاهدین (پارسایان),duas,TG1,https://t.me/MahdiMedia5/797,49,review,present,,"auto: containment 40%, not the linked source"
 duas,munajat_shakirin,مناجات شاکرین,duas,ERF,https://erfan.ir/mafatih514/,100,ok,present,,"auto: containment 100%, not the linked source"
 duas,munajat_shakerin,مناجات شاکرین (سپاس‌گزاران),duas,ERF,https://erfan.ir/mafatih514/,100,ok,present,,"auto: containment 100%, not the linked source"
-duas,munajat_shakin,مناجات شاکین (شکایت‌کنندگان),duas,Y13,https://yamani13.com/khansashar/,55,incomplete,present,,"auto: containment 74%, not the linked source"
-duas,munajat_shabaniyeh,مناجات شعبانیه,duas,ERF,https://erfan.ir/mafatih101/,84,incomplete,present,,"auto: containment 56%, not the linked source"
-duas,dua_munajat_shabaniya,مناجات شعبانیه,duas,ERF,https://erfan.ir/mafatih101/,84,incomplete,present,,"auto: containment 56%, not the linked source"
-duas,munajat_shabaniyya,مناجات شعبانیه,duas,ERF,https://erfan.ir/mafatih101/,84,incomplete,present,,"auto: containment 56%, not the linked source"
+duas,munajat_shakin,مناجات شاکین (شکایت‌کنندگان),duas,Y13,https://yamani13.com/khansashar/,98,review,present,Hark,"auto: containment 74%, not the linked source; splice: +3 segs (30 words) from https://yamani13.com/khansashar/, spliced arabic lacks translation; inserted lines look like headers/undiacritized text, not applied"
+duas,munajat_shabaniyeh,مناجات شعبانیه,duas,ERF,https://erfan.ir/mafatih101/,97,ok,present,Hark,"auto: containment 56%, not the linked source; splice: nothing missing after the source header (0 words)"
+duas,dua_munajat_shabaniya,مناجات شعبانیه,duas,ERF,https://erfan.ir/mafatih101/,97,ok,present,Hark,"auto: containment 56%, not the linked source; splice: nothing missing after the source header (0 words)"
+duas,munajat_shabaniyya,مناجات شعبانیه,duas,ERF,https://erfan.ir/mafatih101/,97,ok,present,Hark,"auto: containment 56%, not the linked source; splice: nothing missing after the source header (0 words)"
 duas,munajat_arefin,مناجات عارفین,duas,,,,no_source,present,,auto: best ERF containment 25%
 duas,munajat_mutawassilin,مناجات متوسلین,duas,ERF,https://erfan.ir/mafatih514/,80,review,present,,"auto: containment 41%, not the linked source"
 duas,munajat_motavasselin,مناجات متوسلین (توسل‌جویان),duas,,,,no_source,present,,auto: best Y13 containment 1%
@@ -322,33 +322,33 @@ duas,namaz_sajjad,نماز امام سجاد (ع),duas,ERF,https://erfan.ir/mafa
 duas,namaz_sadiq,نماز امام صادق (ع),duas,ERF,https://erfan.ir/mafatih607/,100,ok,present,,auto: containment 96%
 duas,namaz_askari,نماز امام عسکری (ع),duas,,,,no_source,present,,auto: best TG1 containment 17%
 duas,namaz_kazem,نماز امام کاظم (ع),duas,,,,no_source,AI,,auto: best ERF containment 1%
-duas,namaz_hadi,نماز امام هادی (ع),duas,ERF,https://erfan.ir/mafatih611/,79,incomplete,present,,"auto: containment 61%, whole page, not the linked source"
+duas,namaz_hadi,نماز امام هادی (ع),duas,ERF,https://erfan.ir/mafatih611/,95,review,present,Hark,"auto: containment 61%, whole page, not the linked source; splice: +0 segs (0 words) from https://erfan.ir/mafatih611/; coverage still 95%"
 duas,namaz_amir,نماز امیرالمؤمنین (ع),duas,ERF,https://erfan.ir/mafatih23/,31,review,present,,"auto: containment 70%, whole page"
-duas,namaz_jafar_tayyar,نماز جعفر طیار,duas,TG2,https://t.me/MAFATIH10313/1490,84,incomplete,present,,"auto: containment 88%, not the linked source"
+duas,namaz_jafar_tayyar,نماز جعفر طیار,duas,TG2,https://t.me/MAFATIH10313/1490,97,review,present,Hark,"auto: containment 88%, not the linked source; splice: +2 segs (6 words) from https://t.me/MAFATIH10313/1490, spliced arabic lacks translation; inserted lines look like headers/undiacritized text, not applied"
 duas,namaz_hajat,نماز حاجت,duas,ERF,https://erfan.ir/mafatih424/,35,review,fa_only,,"auto: passage spans  .. ; auto: containment 96%, not the linked source"
 duas,namaz_rasul,نماز حضرت رسول (ص),duas,,,,no_source,present,,auto: best ERF containment 26%
 duas,namaz_fatima,نماز حضرت فاطمه (س),duas,ERF,https://erfan.ir/mafatih24/,97,ok,present,,auto: containment 95%
 duas,namaz_shab,نماز شب (تهجد),duas,TG1,https://t.me/MahdiMedia5/203,34,review,AI,,"auto: passage spans 203 .. 209; auto: containment 38%, not the linked source"
-duas,namaz_ghufayla,نماز غفیله,duas,TG2,https://t.me/MAFATIH10313/2622,93,incomplete,present,,"auto: containment 93%, not the linked source"
+duas,namaz_ghufayla,نماز غفیله,duas,TG2,https://t.me/MAFATIH10313/2622,99,ok,present,Hark,"auto: containment 93%, not the linked source; splice: nothing missing after the source header (0 words)"
 duas,namaz_wahshat,نماز وحشت,duas,,,,no_source,present,,auto: best ERF containment 27%
 duas,nawafil_yawmiyya,نوافل یومیه,duas,,,,no_source,AI,,auto: best ERF containment 25%
 duas,ph_وصیت_شب_وفات_پیامبر_ص,وصیت شب وفات پیامبر ص,,Y13,https://yamani13.com/vasiyat/,99,ok,present,,auto: containment 98%
 duas,tg_MAFATIH10313_24,دعای شامگاه,duas,TG2,https://t.me/MAFATIH10313/24,100,ok,present,,auto: also in SAH page=99 (86%); auto: containment 100%
 duas,tg_MAFATIH10313_25,دعای صبحگاه,duas,TG2,https://t.me/MAFATIH10313/25,100,ok,present,,auto: also in SAH page=98 (80%); auto: containment 100%
-duas,tg_MAFATIH10313_36,اذکار توصیه شده توسط سید یمانی ع برای حفظ,duas,TG2,https://t.me/MAFATIH10313/38,76,incomplete,present,,"auto: passage spans 38 .. 44; auto: also in SAH page=95 (73%); auto: containment 69%, not the linked source"
+duas,tg_MAFATIH10313_36,اذکار توصیه شده توسط سید یمانی ع برای حفظ,duas,TG2,https://t.me/MAFATIH10313/38,76,review,present,Hark,"auto: passage spans 38 .. 44; auto: also in SAH page=95 (73%); auto: containment 69%, not the linked source; splice: passage spans 7 docs"
 duas,tg_MahdiMedia5_45,دعای اول صحیفهٔ سجادیه: حمد و ستایش خدا,duas,TG1,https://t.me/MahdiMedia5/45,100,ok,present,,auto: passage spans 45 .. 46; auto: containment 97%
 duas,tg_MAFATIH10313_62,ذکر جهت دفع وسوسه‌های شیطانی و خیالات نفسانی,duas,TG2,https://t.me/MAFATIH10313/62,100,ok,present,,auto: containment 83%
 duas,tg_MAFATIH10313_66,دعای ذخیره,duas,TG2,https://t.me/MAFATIH10313/66,100,ok,present,,auto: containment 99%
 duas,tg_MAFATIH10313_70,دعای رزق,duas,TG2,https://t.me/MAFATIH10313/70,97,ok,present,,auto: containment 99%
 duas,tg_MahdiMedia5_75,دعای دوم صحیفهٔ سجادیه: صلوات بر رسول خدا,duas,TG1,https://t.me/MahdiMedia5/75,100,ok,present,,auto: containment 95%
 duas,tg_MahdiMedia5_84,دعای شب چهارشنبه,duas,TG1,https://t.me/MahdiMedia5/84,100,ok,present,,auto: containment 99%
-duas,tg_MAFATIH10313_87,دعای «یا من تحل به عقد المکاره» برای گشایش در گرفتاری‌ها,duas,TG2,https://t.me/MAFATIH10313/77,74,incomplete,present,,"auto: passage spans 77 .. 78; auto: containment 95%, not the linked source"
-duas,tg_MAFATIH10313_88,تکمله دعای امام حسین علیه السلام در روز عرفه,duas,TG2,https://t.me/MAFATIH10313/88,64,incomplete,present,,auto: passage spans 88 .. 89; auto: containment 100%
+duas,tg_MAFATIH10313_87,دعای «یا من تحل به عقد المکاره» برای گشایش در گرفتاری‌ها,duas,TG2,https://t.me/MAFATIH10313/77,94,review,present,Hark,"auto: passage spans 77 .. 78; auto: containment 95%, not the linked source; splice: +4 segs (60 words) from https://t.me/MAFATIH10313/77, spliced arabic lacks translation; inserted lines look like headers/undiacritized text, not applied"
+duas,tg_MAFATIH10313_88,تکمله دعای امام حسین علیه السلام در روز عرفه,duas,TG2,https://t.me/MAFATIH10313/88,56,review,present,Hark,auto: passage spans 88 .. 89; auto: containment 100%; splice: +0 segs (0 words) from https://t.me/MAFATIH10313/100; coverage still 56%
 duas,tg_MAFATIH10313_101,دعای «یا من احتجب فی سرادقات عرشه»,duas,TG2,https://t.me/MAFATIH10313/101,100,ok,present,,auto: also in SAH page=104 (79%); auto: containment 100%
 duas,tg_MahdiMedia5_104,دعای روز چهارشنبه,duas,TG1,https://t.me/MahdiMedia5/104,100,ok,present,,auto: containment 100%
-duas,tg_MAFATIH10313_114,دعای حجاب و محفوظ ماندن از شیاطین جنی,duas,TG2,https://t.me/MAFATIH10313/114,92,incomplete,present,,auto: also in SAH page=319 (75%); auto: containment 81%
+duas,tg_MAFATIH10313_114,دعای حجاب و محفوظ ماندن از شیاطین جنی,duas,TG2,https://t.me/MAFATIH10313/114,100,ok,present,Hark,auto: also in SAH page=319 (75%); auto: containment 81%; splice: nothing missing after the source header (5 words)
 duas,tg_MahdiMedia5_116,صلوات بر امام کاظم، رضا، جواد و هادی (ع) در روز چهارشنبه,duas,TG1,https://t.me/MahdiMedia5/116,100,ok,present,,auto: containment 99%
-duas,tg_MAFATIH10313_118,ذکر جهت افزایش رزق و روزی,duas,TG2,https://t.me/MAFATIH10313/118,79,incomplete,present,,auto: containment 83%
+duas,tg_MAFATIH10313_118,ذکر جهت افزایش رزق و روزی,duas,TG2,https://t.me/MAFATIH10313/118,79,review,present,Hark,auto: containment 83%; splice: +0 segs (0 words) from https://t.me/MAFATIH10313/118; coverage still 79%
 duas,tg_MAFATIH10313_119,دعای شفا,duas,SAH,docs/audit/sources/sahifa-mahdawiya-2026-03.pdf#page=326,10,review,present,,"auto: passage spans sahifa-mahdawiya-2026-03.pdf#page=326 .. sahifa-mahdawiya-2026-03.pdf#page=327; auto: containment 61%, not the linked source"
 duas,tg_MAFATIH10313_124,دعای قاموس (سیفی صغیر),duas,Y13,https://yamani13.com/noor/,30,review,present,,"auto: passage spans  .. ; auto: containment 91%, not the linked source"
 duas,tg_MahdiMedia5_125,دعای سوم صحیفهٔ سجادیه: صلوات بر حاملان عرش و فرشتگان مقرب,duas,TG1,https://t.me/MahdiMedia5/125,100,ok,present,,auto: containment 96%
@@ -359,13 +359,13 @@ duas,tg_MAFATIH10313_145,دعای قنوت امام محمد جواد علیه �
 duas,tg_MAFATIH10313_147,دعای ایام‌البیض به تعلیم جبرئیل (ثواب و متن کامل دعا),duas,TG2,https://t.me/MAFATIH10313/149,100,ok,AI,,"auto: passage spans 149 .. 150; auto: containment 100%, not the linked source"
 duas,tg_MAFATIH10313_153,دعای عهدنامه,duas,TG2,https://t.me/MAFATIH10313/153,100,ok,present,,auto: containment 100%
 duas,tg_MAFATIH10313_158,دعا برای خلاصی از زندان (منقول از حضرت زهرا سلام الله علیها),duas,TG2,https://t.me/MAFATIH10313/158,100,ok,present,,auto: containment 100%
-duas,tg_MAFATIH10313_159,دعای حضرت یوسف علیه السلام برای رهایی از زندان,duas,TG2,https://t.me/MAFATIH10313/159,94,incomplete,present,,auto: containment 96%
+duas,tg_MAFATIH10313_159,دعای حضرت یوسف علیه السلام برای رهایی از زندان,duas,TG2,https://t.me/MAFATIH10313/159,100,ok,present,Hark,auto: containment 96%; splice: nothing missing after the source header (8 words)
 duas,tg_MahdiMedia5_159,تسبیح روز پنجشنبه,duas,,,,no_source,present,,auto: best Y13 containment 1%
-duas,tg_MAFATIH10313_164,ذکر «یا صبور یا حلیم» برای خلاصی از زندان,duas,TG2,https://t.me/MAFATIH10313/164,71,incomplete,present,,auto: containment 50%
-duas,tg_MahdiMedia5_164,صلوات ویژهٔ امام حسن عسکری (ع),duas,ERF,https://erfan.ir/mafatih322/,94,incomplete,present,,"auto: containment 84%, not the linked source"
+duas,tg_MAFATIH10313_164,ذکر «یا صبور یا حلیم» برای خلاصی از زندان,duas,TG2,https://t.me/MAFATIH10313/164,90,review,present,Hark,auto: containment 50%; splice: +0 segs (0 words) from https://t.me/MAFATIH10313/164; coverage still 90%
+duas,tg_MahdiMedia5_164,صلوات ویژهٔ امام حسن عسکری (ع),duas,ERF,https://erfan.ir/mafatih322/,94,review,present,Hark,"auto: containment 84%, not the linked source; splice: no covered segment"
 duas,tg_MahdiMedia5_171,دعای چهارم صحیفهٔ سجادیه: صلوات بر پیروان و تصدیق‌کنندگان رسولان,duas,TG1,https://t.me/MahdiMedia5/171,100,ok,present,,auto: containment 96%
 duas,tg_MAFATIH10313_173,ذکر قنوت امام علی بن موسی الرضا علیه السلام,duas,TG2,https://t.me/MAFATIH10313/173,100,ok,present,,auto: containment 100%
-duas,tg_MAFATIH10313_174,دعای امام رضا علیه السلام برای رفع سختی‌ها و برآمدن آرزوها و حوائج,duas,TG2,https://t.me/MAFATIH10313/172,55,incomplete,present,,"auto: passage spans 172 .. 177; auto: containment 99%, not the linked source"
+duas,tg_MAFATIH10313_174,دعای امام رضا علیه السلام برای رفع سختی‌ها و برآمدن آرزوها و حوائج,duas,TG2,https://t.me/MAFATIH10313/172,55,review,present,Hark,"auto: passage spans 172 .. 177; auto: containment 99%, not the linked source; splice: passage spans 4 docs"
 duas,tg_MAFATIH10313_176,دعای مظلوم علیه ظالم (از امام رضا علیه السلام),duas,TG2,https://t.me/MAFATIH10313/176,100,ok,present,,auto: containment 99%
 duas,tg_MAFATIH10313_178,دعای عظیم‌الشأن توصیه شده از امام رضا علیه السلام,duas,TG2,https://t.me/MAFATIH10313/178,100,ok,present,,auto: containment 100%
 duas,tg_MahdiMedia5_189,تسبیح روز جمعه,duas,,,,no_source,present,,auto: best ERF containment 7%
@@ -393,7 +393,7 @@ duas,tg_MAFATIH10313_637,دعای سید احمد الحسن (ع): الجواد 
 duas,tg_MahdiMedia5_655,دعای حضرت فاطمه زهرا (ع) در روز سه‌شنبه,duas,,,,no_source,present,,auto: best TG1 containment 10%
 duas,tg_MAFATIH10313_658,صلوات خاصهٔ امام رضا (ع),duas,TG2,https://t.me/MAFATIH10313/1878,9,review,present,,"auto: passage spans 1878 .. 1881; auto: containment 100%, not the linked source"
 duas,tg_MAFATIH10313_665,دعای دکتر علاء سالم,duas,TG2,https://t.me/MAFATIH10313/665,100,review,present,,auto: containment 31%
-duas,tg_MahdiMedia5_668,ذکر «سبحانه هو الله الواحد القهار»,duas,SAH,docs/audit/sources/sahifa-mahdawiya-2026-03.pdf#page=338,77,incomplete,present,,"auto: containment 71%, not the linked source"
+duas,tg_MahdiMedia5_668,ذکر «سبحانه هو الله الواحد القهار»,duas,SAH,docs/audit/sources/sahifa-mahdawiya-2026-03.pdf#page=338,77,review,present,Hark,"auto: containment 71%, not the linked source; splice: source SAH not copyable automatically"
 duas,tg_MahdiMedia5_675,صحیفه سجادیه – دعای ۱۵: دعا هنگام بیماری یا گرفتاری,duas,TG1,https://t.me/MahdiMedia5/675,100,ok,present,,auto: containment 93%
 duas,tg_MahdiMedia5_682,مناجات دوازدهم: مناجات العارفین,duas,,,,no_source,present,,auto: best TG1 containment 2%
 duas,tg_MahdiMedia5_707,صحیفه سجادیه – دعای ۱۶: دعای طلب عفو از گناهان,duas,TG1,https://t.me/MahdiMedia5/707,100,ok,present,,auto: passage spans 707 .. 708; auto: containment 96%
@@ -418,7 +418,7 @@ duas,tg_MahdiMedia5_957,دعای حضرت فاطمه زهرا (ع) در روز �
 duas,tg_MahdiMedia5_969,دعای شب پنجشنبه,duas,TG1,https://t.me/MahdiMedia5/135,100,ok,present,,"auto: containment 97%, not the linked source"
 duas,tg_MAFATIH10313_984,دعای حزین,duas,TG2,https://t.me/MAFATIH10313/984,100,ok,present,,auto: containment 100%
 duas,tg_MahdiMedia5_987,خواندن آیات «و من یتق الله» هزار مرتبه,duas,TG1,https://t.me/MahdiMedia5/987,100,ok,present,,auto: containment 88%
-duas,tg_MahdiMedia5_992,دعای امیرالمؤمنین (ع) در روز پنجشنبه,duas,TG1,https://t.me/MahdiMedia5/985,64,incomplete,present,,"auto: passage spans 985 .. 993; auto: containment 100%, not the linked source"
+duas,tg_MahdiMedia5_992,دعای امیرالمؤمنین (ع) در روز پنجشنبه,duas,TG1,https://t.me/MahdiMedia5/985,99,review,present,Hark,"auto: passage spans 985 .. 993; auto: containment 100%, not the linked source; splice: +1 segs (2 words) from https://t.me/MahdiMedia5/992, spliced arabic lacks translation; inserted lines look like headers/undiacritized text, not applied"
 duas,tg_MahdiMedia5_1052,تسبیح روز شنبه,duas,,,,no_source,present,,auto: best ERF containment 3%
 duas,tg_MahdiMedia5_1069,صحیفه سجادیه – دعای ۲۱: دعا هنگام اندوه و نگرانی از گناهان,duas,TG1,https://t.me/MahdiMedia5/1069,100,ok,present,,auto: containment 98%
 duas,tg_MahdiMedia5_1073,دعای شب یکشنبه,duas,TG1,https://t.me/MahdiMedia5/1073,99,ok,present,,auto: passage spans 1073 .. 1075; auto: containment 99%
@@ -446,7 +446,7 @@ duas,tg_MahdiMedia5_1287,دعای ۲۸ صحیفه سجادیه: پناه برد�
 duas,tg_MahdiMedia5_1305,دعای ۲۹ صحیفه سجادیه: هنگام تنگی روزی,duas,TG1,https://t.me/MahdiMedia5/1305,100,ok,present,,auto: containment 90%
 duas,tg_MahdiMedia5_1321,دعای ۳۰ صحیفه سجادیه: یاری خواستن برای ادای دین,duas,TG1,https://t.me/MahdiMedia5/1321,100,ok,present,,auto: containment 94%
 duas,tg_MahdiMedia5_1338,دعای ۳۱ صحیفه سجادیه: دعای توبه,duas,TG1,https://t.me/MahdiMedia5/7444,100,ok,present,,"auto: passage spans 7444 .. 7446; auto: containment 98%, not the linked source"
-duas,tg_MAFATIH10313_1340,دعای پیش از افطار,duas,TG2,https://t.me/MAFATIH10313/1340,68,incomplete,present,,auto: passage spans 1340 .. 1343; auto: containment 100%
+duas,tg_MAFATIH10313_1340,دعای پیش از افطار,duas,TG2,https://t.me/MAFATIH10313/1340,91,review,present,Hark,"auto: passage spans 1340 .. 1343; auto: containment 100%; splice: +9 segs (57 words) from https://t.me/MAFATIH10313/1340, spliced arabic lacks translation; 44 words after the last matching line not added (tail: may be the next text on the page)"
 duas,tg_MahdiMedia5_1385,دعای ۳۲ صحیفه سجادیه: پس از نماز شب در اعتراف به گناه,duas,TG1,https://t.me/MahdiMedia5/1385,100,ok,present,,auto: passage spans 1385 .. 1386; auto: containment 99%
 duas,tg_MahdiMedia5_1405,دعای ۳۴ صحیفه سجادیه: هنگام گرفتاری یا دیدن رسوایی گنهکار,duas,TG1,https://t.me/MahdiMedia5/1405,100,ok,present,,auto: containment 97%
 duas,tg_MahdiMedia5_1417,مناجات شاکین (مناجات دوم از مناجات‌های خمس عشر),duas,,,,no_source,present,,auto: best Y13 containment 1%
@@ -460,7 +460,7 @@ duas,tg_MahdiMedia5_1533,دعای ۳۶ صحیفه سجادیه: هنگام دی�
 duas,tg_MahdiMedia5_1541,مناجات شاکرین (مناجات ششم از مناجات‌های خمس عشر),duas,,,,no_source,present,,auto: best ERF containment 1%
 duas,tg_MAFATIH10313_1547,دعای روز جمعه,duas,ERF,https://erfan.ir/mafatih17/,47,review,present,,"auto: containment 94%, not the linked source"
 duas,tg_MahdiMedia5_1548,دعای ۵۳ صحیفه سجادیه: در فروتنی در برابر خداوند,duas,TG1,https://t.me/MahdiMedia5/1548,100,ok,present,,auto: containment 91%
-duas,tg_MAFATIH10313_1551,دعای روز پنجشنبه,duas,ERF,https://erfan.ir/mafatih16/,50,incomplete,present,,"auto: containment 96%, not the linked source"
+duas,tg_MAFATIH10313_1551,دعای روز پنجشنبه,duas,ERF,https://erfan.ir/mafatih16/,100,ok,present,Hark,"auto: containment 96%, not the linked source; splice: nothing missing after the source header (0 words)"
 duas,tg_MahdiMedia5_1560,دعای یمانی سید احمد الحسن (ع),duas,TG1,https://t.me/MahdiMedia5/1560,100,ok,present,,auto: containment 100%
 duas,tg_MahdiMedia5_1594,دعای ۵۴ صحیفه سجادیه: برای برطرف شدن اندوه‌ها,duas,TG1,https://t.me/MahdiMedia5/1594,100,ok,present,,auto: containment 95%
 duas,tg_MahdiMedia5_1628,دعای هنگام شب (شامگاه),duas,TG2,https://t.me/MAFATIH10313/24,47,review,present,,"auto: containment 38%, not the linked source"
@@ -485,7 +485,7 @@ duas,tg_MahdiMedia5_2488,صحیفه سجادیه – دعای دوازدهم: ا
 duas,tg_MahdiMedia5_2518,مناجات العارفین,duas,,,,no_source,present,,auto: best ERF containment 1%
 duas,tg_MahdiMedia5_2528,صحیفه سجادیه – دعای سیزدهم: در طلب حاجات,duas,TG1,https://t.me/MahdiMedia5/2528,100,ok,present,,auto: containment 97%
 duas,tg_MahdiMedia5_2548,دعای یمانی سید احمد الحسن (ع) (از خطبه حج),duas,TG1,https://t.me/MahdiMedia5/2548,100,ok,present,,auto: containment 100%
-duas,tg_MAFATIH10313_2558,دعای «اللهم أصبح ظلمي مستجيراً بعفوك»,duas,TG2,https://t.me/MAFATIH10313/25,82,incomplete,present,,"auto: also in SAH page=98 (82%); auto: containment 82%, not the linked source"
+duas,tg_MAFATIH10313_2558,دعای «اللهم أصبح ظلمي مستجيراً بعفوك»,duas,TG2,https://t.me/MAFATIH10313/25,82,review,present,Hark,"auto: also in SAH page=98 (82%); auto: containment 82%, not the linked source; splice: no covered segment"
 duas,tg_MahdiMedia5_2569,صحیفه سجادیه – دعای چهاردهم: هنگام ستم دیدن,duas,TG1,https://t.me/MahdiMedia5/635,100,ok,present,,"auto: containment 95%, not the linked source"
 duas,tg_MahdiMedia5_2587,دعای امیرالمؤمنین (ع) در روز سیزدهم هر ماه,duas,TG1,https://t.me/MahdiMedia5/2587,100,ok,present,,auto: containment 100%
 duas,tg_MahdiMedia5_2597,مناجات المعتصمین,duas,,,,no_source,present,,auto: best Y13 containment 1%
@@ -517,7 +517,7 @@ duas,tg_MahdiMedia5_9154,مناجات شاکین,duas,,,,no_source,present,,auto
 duas,tg_MahdiMedia5_9317,تسبیح روز جمعه,duas,,,,no_source,present,,auto: best ERF containment 7%
 duas,tg_MahdiMedia5_9411,دعای یمانی (سید احمدالحسن),duas,TG1,https://t.me/MahdiMedia5/9411,100,ok,present,,auto: containment 100%
 duas,tg_MahdiMedia5_9462,مناجات عارفین,duas,,,,no_source,present,,auto: best ERF containment 1%
-duas,tg_MahdiMedia5_10206,صلوات مخصوص امام حسن عسکری (ع),duas,ERF,https://erfan.ir/mafatih322/,94,incomplete,present,,"auto: containment 96%, not the linked source"
+duas,tg_MahdiMedia5_10206,صلوات مخصوص امام حسن عسکری (ع),duas,ERF,https://erfan.ir/mafatih322/,94,review,present,Hark,"auto: containment 96%, not the linked source; splice: no covered segment"
 duas,tg_MahdiMedia5_11051,ذکر صلوات (هزار بار در روز),duas,,,,no_source,present,,auto: best SAH containment 22%
 duas,tg_MahdiMedia5_11488,ذکر تفویض و توکل,duas,TG1,https://t.me/MahdiMedia5/11488,100,review,present,,auto: containment 31%
 duas,tg_MahdiMedia5_13189,دعای روز مبعث (۲۷ رجب),duas,TG1,https://t.me/MahdiMedia5/13189,100,ok,present,,auto: containment 100%
