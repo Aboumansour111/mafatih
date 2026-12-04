@@ -1827,26 +1827,26 @@ amals,tg_MahdiMedia5_44243,دعای حزین (دعای امام سجاد (ع) پ
 amals,tg_MahdiMedia5_44244,سفارش امام صادق (ع) به نماز شب,maaref,TG1,https://t.me/MahdiMedia5/793,100,ok,present,,"auto: containment 74%, not the linked source"
 ziyarat,ziyarat_adab,آداب زیارت,ziyarat,,,,no_source,present,,auto: best Y13 containment 2%
 ziyarat,ziyarat_adab_hussein,آداب زیارت امام حسین (ع),ziyarat,,,,no_source,present,,auto: best ERF containment 15%
-ziyarat,ziyarat_niyabat,آداب زیارت به نیابت,ziyarat,ERF,https://erfan.ir/mafatih339/,63,review,present,,"auto: containment 34%, not the linked source"
-ziyarat,ziyarat_adab_sardab,آداب سرداب مطهر,ziyarat,ERF,https://erfan.ir/mafatih310/,29,review,AI,,"auto: containment 31%, whole page, not the linked source"
+ziyarat,ziyarat_niyabat,آداب زیارت به نیابت,ziyarat,ERF,https://erfan.ir/mafatih339/,94,review,present,Hark,"auto: containment 34%, not the linked source; splice: +0 segs (0 words) from https://erfan.ir/mafatih339/; source intro of 56 words before the app text not added"
+ziyarat,ziyarat_adab_sardab,آداب سرداب مطهر,ziyarat,ERF,https://erfan.ir/mafatih310/,96,review,AI,Hark,"auto: containment 31%, whole page, not the linked source; splice: would add 2768 words to a 2647-word item; check passage"
 ziyarat,ziyarat_adab_safar,آداب سفر,ziyarat,,,,no_source,present,,auto: best ERF containment 25%
 ziyarat,ziyarat_idhn_dukhul,اذن دخول حرم‌های شریفه,ziyarat,,,,no_source,present,,auto: best Y13 containment 1%
 ziyarat,ziyarat_rawda,اعمال روضه منوره,ziyarat,,,,no_source,present,,auto: best TG1 containment 30%
 ziyarat,ziyarat_masjid_sahla,اعمال مسجد سهله,ziyarat,,,,no_source,present,,auto: best Y13 containment 1%
 ziyarat,ziyarat_masjid_saasa,اعمال مسجد صعصعه,ziyarat,,,,no_source,present,,auto: best ERF containment 17%
 ziyarat,ziyarat_masjid_kufa,اعمال مسجد کوفه,ziyarat,,,,no_source,present,,auto: best Y13 containment 1%
-ziyarat,ziyarat_ch_009,زیارت امام علی (ع) و حضرت زهرا (س) در روز یکشنبه,ziyarat,ERF,https://erfan.ir/mafatih32/,40,review,present,,auto: passage spans  .. ; auto: containment 97%
+ziyarat,ziyarat_ch_009,زیارت امام علی (ع) و حضرت زهرا (س) در روز یکشنبه,ziyarat,ERF,https://erfan.ir/mafatih32/,40,review,present,Hark,auto: passage spans  .. ; auto: containment 97%; splice: no covered segment
 ziyarat,ziyarat_dua_baad_aemma,دعاهای بعد از زیارت ائمه,ziyarat,,,,no_source,present,,auto: best Y13 containment 1%
 ziyarat,ziyarat_dua_baad_amir,دعای بعد از زیارت امیرالمؤمنین (ع),ziyarat,,,,no_source,present,,auto: best ERF containment 5%
 ziyarat,ziyarat_ch_012,دعای علقمه (صفوان),ziyarat,,,,no_source,present,,auto: best Y13 containment 1%
-ziyarat,dua_ahd_ziy,دعای عهد,ziyarat,Y13,https://yamani13.com/ahd/,86,review,present,Hark,"auto: containment 93%, whole page; splice: +0 segs (0 words) from https://yamani13.com/ahd/; coverage still 86%"
+ziyarat,dua_ahd_ziy,دعای عهد,ziyarat,Y13,https://yamani13.com/ahd/,86,review,present,Hark,"auto: containment 93%, whole page; coverage still 86%; splice: +0 segs (0 words) from https://yamani13.com/ahd/; coverage still 86%"
 ziyarat,dua_nadba_ziy,دعای ندبه,ziyarat,Y13,https://yamani13.com/nodbeh/,94,review,present,Hark,auto: passage spans  .. ; auto: containment 96%; splice: Y13 page also holds دعای نور between matching lines; automatic splice would insert it — complete by hand
 ziyarat,ziyarat_jamie_other,زیارات جامعه دیگر,ziyarat,,,,no_source,present,,auto: best Y13 containment 4%
-ziyarat,ziyarat_sahib_zaman,زیارات حضرت صاحب‌الامر (عج),ziyarat,TG1,https://t.me/MahdiMedia5/194,54,review,present,,"auto: containment 43%, not the linked source"
+ziyarat,ziyarat_sahib_zaman,زیارات حضرت صاحب‌الامر (عج),ziyarat,TG1,https://t.me/MahdiMedia5/194,100,ok,present,Hark,"auto: containment 43%, not the linked source; splice: nothing missing after the source header (8 words)"
 ziyarat,ziyarat_hussein_mutlaqa,زیارات مطلقه امام حسین (ع),ziyarat,,,,no_source,AI,,auto: best Y13 containment 1%
 ziyarat,ziyarat_amir_mutlaqa,زیارات مطلقه امیرالمؤمنین (ع),ziyarat,,,,no_source,AI,,auto: best Y13 containment 1%
 ziyarat,ziyarat_arbaeen,زیارت اربعین,ziyarat,,,,no_source,present,,auto: best TG2 containment 29%
-ziyarat,ziyarat_ale_yasin,زیارت آل یاسین,ziyarat,Y13,https://yamani13.com/alyasin/,86,review,present,Hark,auto: containment 95%; splice: +0 segs (0 words) from https://yamani13.com/alyasin/; coverage still 86%
+ziyarat,ziyarat_ale_yasin,زیارت آل یاسین,ziyarat,Y13,https://yamani13.com/alyasin/,86,review,present,Hark,auto: containment 95%; coverage still 86%; splice: +0 segs (0 words) from https://yamani13.com/alyasin/; coverage still 86%
 ziyarat,ziyarat_hasan_doshanbe,زیارت امام حسن (ع) — دوشنبه,ziyarat,,,,no_source,present,,auto: best TG1 containment 9%
 ziyarat,ziyarat_askari,زیارت امام حسن عسکری (ع),ziyarat,TG2,https://t.me/MAFATIH10313/1069,92,review,AI,Hark,"auto: passage spans 1069 .. 1072; auto: containment 72%, not the linked source; splice: passage spans 4 docs"
 ziyarat,ziyarat_askari_panjshanbe,زیارت امام حسن عسکری (ع) — پنجشنبه,ziyarat,,,,no_source,present,,auto: best ERF containment 5%
@@ -1865,16 +1865,16 @@ ziyarat,ch_ziyarat_mahdi_friday,زیارت امام مهدی (ع) در روز ج
 ziyarat,ziyarat_amir,زیارت امیرالمؤمنین (ع),ziyarat,,,,no_source,present,,auto: best Y13 containment 2%
 ziyarat,ziyarat_amir_yekshanbe,زیارت امیرالمؤمنین (ع) — یکشنبه,ziyarat,,,,no_source,present,,auto: best ERF containment 11%
 ziyarat,ziyarat_aminullah,زیارت امین‌الله,ziyarat,ERF,https://erfan.ir/mafatih218/,95,ok,present,,auto: containment 93%
-ziyarat,ziyarat_anbia,زیارت انبیا و امامزادگان,ziyarat,TG2,https://t.me/MAFATIH10313/550,96,review,present,,"auto: containment 50%, not the linked source"
+ziyarat,ziyarat_anbia,زیارت انبیا و امامزادگان,ziyarat,TG2,https://t.me/MAFATIH10313/550,95,review,present,Hark,"auto: containment 50%, not the linked source; splice: +0 segs (0 words) from https://t.me/MAFATIH10313/550; coverage still 95%"
 ziyarat,ziyarat_baqi,زیارت ائمه بقیع (ع),ziyarat,,,,no_source,present,,auto: best Y13 containment 1%
 ziyarat,ziyarat_ch_013,زیارت پیامبر (ص),ziyarat,,,,no_source,present,,auto: best Y13 containment 3%
 ziyarat,ziyarat_jamie_saghira,زیارت جامعه صغیره,ziyarat,,,,no_source,present,,auto: best Y13 containment 1%
 ziyarat,ziyarat_jamie_kabira,زیارت جامعه کبیره,ziyarat,ERF,https://erfan.ir/mafatih318/,96,ok,present,,auto: containment 94%
 ziyarat,ziyarat_ch_006,زیارت حضرت ام‌البنین (س),ziyarat,TG1,https://t.me/MahdiMedia5/1552,100,ok,present,,"auto: containment 99%, not the linked source"
-ziyarat,ziyarat_hamza,زیارت حضرت حمزه,ziyarat,TG2,https://t.me/MAFATIH10313/547,50,review,present,Hark,"auto: passage spans 547 .. 550; auto: containment 87%, not the linked source; splice: +0 segs (0 words) from https://t.me/MAFATIH10313/547; 359 words after the last matching line not added (tail: may be the next text on the page)"
+ziyarat,ziyarat_hamza,زیارت حضرت حمزه,ziyarat,TG2,https://t.me/MAFATIH10313/547,50,review,present,Hark,"auto: passage spans 547 .. 550; auto: containment 87%, not the linked source; 359 words after the last matching line not added (tail: may be the next text on the page); splice: +0 segs (0 words) from https://t.me/MAFATIH10313/547; 359 words after the last matching line not added (tail: may be the next text on the page)"
 ziyarat,ziyarat_ch_007,زیارت حضرت خدیجه (س),ziyarat,TG2,https://t.me/MAFATIH10313/2369,98,ok,present,,"auto: containment 54%, not the linked source"
 ziyarat,ziyarat_fatima_yekshanbe,زیارت حضرت زهرا (س) — یکشنبه,ziyarat,ERF,https://erfan.ir/mafatih33/,96,ok,present,,auto: containment 97%
-ziyarat,ziyarat_mahdi_jome,زیارت حضرت صاحب‌الزمان (عج) — جمعه,ziyarat,TG1,https://t.me/MahdiMedia5/194,54,review,present,,"auto: containment 43%, not the linked source"
+ziyarat,ziyarat_mahdi_jome,زیارت حضرت صاحب‌الزمان (عج) — جمعه,ziyarat,TG1,https://t.me/MahdiMedia5/194,100,ok,present,Hark,"auto: containment 43%, not the linked source; splice: nothing missing after the source header (8 words)"
 ziyarat,ziyarat_abbas,زیارت حضرت عباس (ع),ziyarat,,,,no_source,present,,auto: best ERF containment 11%
 ziyarat,ziyarat_abdulazim,زیارت حضرت عبدالعظیم حسنی,ziyarat,TG2,https://t.me/MAFATIH10313/550,95,ok,present,,"auto: containment 90%, not the linked source"
 ziyarat,ziyarat_fatima,زیارت حضرت فاطمه زهرا (س),ziyarat,ERF,https://erfan.ir/mafatih33/,96,ok,present,,auto: containment 97%
@@ -1885,15 +1885,15 @@ ziyarat,ziyarat_rasul_shanbe,زیارت رسول خدا (ص) — شنبه,ziyara
 ziyarat,ziyarat_sar_hussein_najaf,زیارت سر امام حسین (ع) نزد قبر امیرالمؤمنین,ziyarat,,,,no_source,present,,auto: best TG2 containment 16%
 ziyarat,ziyarat_salman,زیارت سلمان فارسی,ziyarat,TG2,https://t.me/MAFATIH10313/966,98,ok,present,,"auto: containment 96%, not the linked source"
 ziyarat,ziyarat_ch_003,زیارت سلمان محمدی (ره),ziyarat,TG2,https://t.me/MAFATIH10313/966,98,ok,present,,"auto: containment 96%, not the linked source"
-ziyarat,ziyarat_ch_011,زیارت سید حسن حمامی (ره),ziyarat,Y13,https://yamani13.com/faraj/,100,review,AI,,"auto: containment 31%, not the linked source"
+ziyarat,ziyarat_ch_011,زیارت سید حسن حمامی (ره),ziyarat,Y13,https://yamani13.com/faraj/,96,ok,AI,Hark,"auto: containment 31%, not the linked source; splice: nothing missing after the source header (12 words)"
 ziyarat,ziyarat_sayyid_muhammad,زیارت سید محمد فرزند امام هادی (ع),ziyarat,,,,no_source,present,,auto: best Y13 containment 22%
-ziyarat,ziyarat_shuhada_uhud,زیارت شهدای احد,ziyarat,TG2,https://t.me/MAFATIH10313/545,95,review,present,Hark,"auto: containment 89%, not the linked source; splice: +0 segs (0 words) from https://t.me/MAFATIH10313/545; coverage still 95%"
+ziyarat,ziyarat_shuhada_uhud,زیارت شهدای احد,ziyarat,TG2,https://t.me/MAFATIH10313/545,95,review,present,Hark,"auto: containment 89%, not the linked source; coverage still 95%; splice: +0 segs (0 words) from https://t.me/MAFATIH10313/545; coverage still 95%"
 ziyarat,ziyarat_shuhada_karbala,زیارت شهدای کربلا,ziyarat,,,,no_source,present,,auto: best TG2 containment 25%
 ziyarat,ziyarat_ch_008,زیارت شیخ ابراهیم مغربی (ره),ziyarat,TG2,https://t.me/MAFATIH10313/1836,100,ok,present,,"auto: containment 99%, not the linked source"
 ziyarat,ziyarat_ashura,زیارت عاشورا,ziyarat,Y13,https://yamani13.com/ahoora/,95,ok,present,,auto: containment 94%
-ziyarat,ziyarat_askariyain,زیارت عسکریین و سرداب سامرا,ziyarat,TG1,https://t.me/MahdiMedia5/2161,91,review,AI,,"auto: containment 34%, not the linked source"
+ziyarat,ziyarat_askariyain,زیارت عسکریین و سرداب سامرا,ziyarat,TG1,https://t.me/MahdiMedia5/2161,61,review,AI,Hark,"auto: containment 34%, not the linked source; splice: +3 segs (21 words) from https://t.me/MahdiMedia5/2161, spliced arabic lacks translation; 102 words after the last matching line not added (tail: may be the next text on the page)"
 ziyarat,ziyarat_ch_001,زیارت غدیریه,ziyarat,,,,no_source,present,,auto: best TG2 containment 19%
-ziyarat,ziyarat_fatima_bint_asad,زیارت فاطمه بنت اسد,ziyarat,TG2,https://t.me/MAFATIH10313/67,26,review,present,,"auto: containment 34%, not the linked source"
+ziyarat,ziyarat_fatima_bint_asad,زیارت فاطمه بنت اسد,ziyarat,TG2,https://t.me/MAFATIH10313/67,26,review,present,Hark,"auto: containment 34%, not the linked source; splice: no covered segment"
 ziyarat,ziyarat_qobur_momenin,زیارت قبور مؤمنان,ziyarat,ERF,https://erfan.ir/mafatih329/,76,review,present,Hark,"auto: containment 58%, not the linked source; splice: ERF page mixes narrative with quoted Arabic phrases (e.g. «و لا تزرهم احیانا باللیل»); 14 candidate lines (97 words) not applied — check by hand"
 ziyarat,ziyarat_kazemain,زیارت کاظمین (ع),ziyarat,,,,no_source,present,,auto: best TG2 containment 18%
 ziyarat,ziyarat_ch_004,زیارت مادر امام مهدی (ع) (نرجس خاتون),ziyarat,TG2,https://t.me/MAFATIH10313/67,100,ok,present,,"auto: containment 99%, not the linked source"
@@ -1910,35 +1910,35 @@ ziyarat,ziyarat_salawat_hujaj,صلوات بر حجج طاهره,ziyarat,,,,no_so
 ziyarat,ziyarat_fazilat_reza,فضیلت زیارت امام رضا (ع),ziyarat,ERF,https://erfan.ir/mafatih293/,96,ok,present,,"auto: containment 96%, whole page"
 ziyarat,ziyarat_fazilat_amir,فضیلت زیارت امیرالمؤمنین (ع),ziyarat,,,,no_source,AI,,auto: best Y13 containment 2%
 ziyarat,ziyarat_fazilat_madina,فضیلت زیارت پیامبر و فاطمه و ائمه بقیع,ziyarat,,,,no_source,present,,auto: best TG2 containment 15%
-ziyarat,ziyarat_munajat_kufa,مناجات امیرالمؤمنین در مسجد کوفه,ziyarat,ERF,https://erfan.ir/mafatih101/,71,review,present,Hark,"auto: containment 59%, not the linked source; splice: +0 segs (0 words) from https://erfan.ir/mafatih101/; 620 words after the last matching line not added (tail: may be the next text on the page)"
+ziyarat,ziyarat_munajat_kufa,مناجات امیرالمؤمنین در مسجد کوفه,ziyarat,ERF,https://erfan.ir/mafatih101/,71,review,present,Hark,"auto: containment 59%, not the linked source; 620 words after the last matching line not added (tail: may be the next text on the page); splice: +0 segs (0 words) from https://erfan.ir/mafatih101/; 620 words after the last matching line not added (tail: may be the next text on the page)"
 ziyarat,tg_MahdiMedia5_277,سلام امام احمد الحسن (ع) بر امام حسین (ع),ziyarat,TG2,https://t.me/MAFATIH10313/899,100,ok,present,,"auto: also in SAH page=286 (80%); auto: containment 93%, not the linked source"
 ziyarat,tg_MahdiMedia5_305,سلام و صلوات بر صدیقهٔ زهرا (س) در روز یکشنبه,ziyarat,TG1,https://t.me/MahdiMedia5/305,100,ok,present,,auto: containment 100%
 ziyarat,tg_MahdiMedia5_452,سلام و صلوات بر امام کاظم، رضا، جواد و هادی (ع),ziyarat,TG1,https://t.me/MahdiMedia5/452,100,ok,present,,auto: containment 100%
-ziyarat,tg_MahdiMedia5_482,زیارت جعفر بن ابی‌طالب (جعفر طیار),ziyarat,TG1,https://t.me/MahdiMedia5/482,47,review,present,,auto: passage spans 482 .. 483; auto: containment 100%
+ziyarat,tg_MahdiMedia5_482,زیارت جعفر بن ابی‌طالب (جعفر طیار),ziyarat,TG1,https://t.me/MahdiMedia5/482,36,review,present,Hark,auto: passage spans 482 .. 483; auto: containment 100%; splice: +0 segs (0 words) from https://t.me/MahdiMedia5/482; 352 words after the last matching line not added (tail: may be the next text on the page)
 ziyarat,tg_MAFATIH10313_714,زیارت غدیریه (زیارت امیرالمؤمنین علیه‌السلام در روز غدیر),ziyarat,,,,no_source,present,,auto: best TG2 containment 11%
 ziyarat,tg_MAFATIH10313_797,زیارت غدیریه – فراز ۱۹: لعن غاصبان حق ولی خدا,ziyarat,TG2,https://t.me/MAFATIH10313/797,100,ok,present,,auto: containment 100%
-ziyarat,tg_MahdiMedia5_1090,سلام و صلوات بر حضرت صدیقه زهرا (س) در روز یکشنبه,ziyarat,ERF,https://erfan.ir/mafatih33/,47,review,present,,"auto: containment 47%, not the linked source"
+ziyarat,tg_MahdiMedia5_1090,سلام و صلوات بر حضرت صدیقه زهرا (س) در روز یکشنبه,ziyarat,ERF,https://erfan.ir/mafatih33/,47,review,present,Hark,"auto: containment 47%, not the linked source; splice: no covered segment"
 ziyarat,tg_MAFATIH10313_1452,زیارت امام سجاد و امام باقر و امام صادق (ع) در روز سه‌شنبه,ziyarat,,,,no_source,present,,auto: best Y13 containment 1%
 ziyarat,tg_MAFATIH10313_1453,زیارت امام سجاد (ع),ziyarat,TG2,https://t.me/MAFATIH10313/1453,100,ok,present,,auto: containment 100%
-ziyarat,tg_MAFATIH10313_1471,زیارت امام حسن و امام حسین(ع) در روز دوشنبه,ziyarat,TG2,https://t.me/MAFATIH10313/446,51,review,present,,"auto: passage spans 446 .. 448; auto: containment 42%, not the linked source"
-ziyarat,tg_MAFATIH10313_1517,زیارت رسول الله(ص) در روز شنبه,ziyarat,TG2,https://t.me/MAFATIH10313/1517,41,review,present,,auto: passage spans 1517 .. 1526; auto: containment 98%
+ziyarat,tg_MAFATIH10313_1471,زیارت امام حسن و امام حسین(ع) در روز دوشنبه,ziyarat,TG2,https://t.me/MAFATIH10313/446,51,review,present,Hark,"auto: passage spans 446 .. 448; auto: containment 42%, not the linked source; splice: dry run would add 4 lines (20 words) from t.me/MAFATIH10313 not applied in bulk — check by hand"
+ziyarat,tg_MAFATIH10313_1517,زیارت رسول الله(ص) در روز شنبه,ziyarat,TG2,https://t.me/MAFATIH10313/1517,99,review,present,Hark,"auto: passage spans 1517 .. 1526; auto: containment 98%; splice: +1 segs (4 words) from https://t.me/MAFATIH10313/1517; Persian-only lines would be inserted (possible headers), not applied"
 ziyarat,tg_MAFATIH10313_1565,زیارت امام حسن عسکری(ع) در روز پنجشنبه,ziyarat,,,,no_source,present,,auto: best Y13 containment 4%
 ziyarat,tg_MAFATIH10313_1691,زیارت‌نامهٔ امیرالمؤمنین علی(ع),ziyarat,TG2,https://t.me/MAFATIH10313/1691,100,ok,present,,auto: containment 100%
 ziyarat,tg_MAFATIH10313_1825,زیارت امام صادق(ع) (از سید احمد الحسن ع),ziyarat,TG2,https://t.me/MAFATIH10313/1825,100,ok,present,,auto: also in SAH page=274 (88%); auto: containment 95%
 ziyarat,tg_MAFATIH10313_2248,زیارت رسول الله (ص),ziyarat,TG2,https://t.me/MAFATIH10313/2248,100,ok,present,,auto: containment 100%
 ziyarat,tg_MAFATIH10313_2390,زیارت حضرت فاطمه زهرا (س),ziyarat,TG2,https://t.me/MAFATIH10313/2390,96,ok,present,,auto: passage spans 2390 .. 2391; auto: containment 98%
 ziyarat,tg_MAFATIH10313_2592,زیارت امام هادی (ع),ziyarat,TG1,https://t.me/MahdiMedia5/2161,100,ok,present,,"auto: containment 98%, not the linked source"
-ziyarat,tg_MahdiMedia5_2648,زیارت حضرت زینب کبری (س) – الزیارة المفجعة للقلوب,ziyarat,TG1,https://t.me/MahdiMedia5/2648,100,review,present,,auto: containment 34%
-ziyarat,tg_MahdiMedia5_7037,زیارت امام حسین (ع) در روز عرفه,ziyarat,TG1,https://t.me/MahdiMedia5/7036,19,review,present,,"auto: passage spans 7036 .. 7037; auto: containment 47%, not the linked source"
+ziyarat,tg_MahdiMedia5_2648,زیارت حضرت زینب کبری (س) – الزیارة المفجعة للقلوب,ziyarat,TG1,https://t.me/MahdiMedia5/2648,100,ok,present,Hark,auto: containment 34%; splice: nothing missing after the source header (0 words)
+ziyarat,tg_MahdiMedia5_7037,زیارت امام حسین (ع) در روز عرفه,ziyarat,TG1,https://t.me/MahdiMedia5/7036,99,review,present,Hark,"auto: passage spans 7036 .. 7037; auto: containment 47%, not the linked source; splice: +9 segs (195 words) from https://t.me/MahdiMedia5/7036, spliced arabic lacks translation; inserted lines look like headers/undiacritized text, not applied"
 ziyarat,tg_MahdiMedia5_8190,زیارت امام زین‌العابدین (ع),ziyarat,TG1,https://t.me/MahdiMedia5/8190,95,ok,present,,auto: containment 98%
 ziyarat,tg_MahdiMedia5_8361,سلام امام احمدالحسن بر امام حسین (ع),ziyarat,TG2,https://t.me/MAFATIH10313/899,100,ok,present,,"auto: also in SAH page=286 (80%); auto: containment 93%, not the linked source"
 ziyarat,tg_MahdiMedia5_8441,زیارت حضرت رقیه (ع),ziyarat,TG1,https://t.me/MahdiMedia5/8441,100,ok,present,,auto: containment 99%
 ziyarat,tg_MahdiMedia5_9062,سلام بر رسول خدا (ص) در سالروز رحلت,ziyarat,TG1,https://t.me/MahdiMedia5/9062,100,ok,present,,auto: containment 98%
 ziyarat,tg_MahdiMedia5_10178,صلوات و سلام بر امامان در روز چهارشنبه,ziyarat,TG1,https://t.me/MahdiMedia5/452,100,ok,present,,"auto: containment 100%, not the linked source"
-ziyarat,tg_MahdiMedia5_12891,زیارت حضرت زینب کبری (س) (زیارت دل‌سوز),ziyarat,TG1,https://t.me/MahdiMedia5/2648,100,review,present,,"auto: containment 34%, not the linked source"
+ziyarat,tg_MahdiMedia5_12891,زیارت حضرت زینب کبری (س) (زیارت دل‌سوز),ziyarat,TG1,https://t.me/MahdiMedia5/2648,100,ok,present,Hark,"auto: containment 34%, not the linked source; splice: nothing missing after the source header (0 words)"
 ziyarat,tg_MahdiMedia5_13369,زیارت امام سجاد (ع),ziyarat,TG1,https://t.me/MahdiMedia5/13369,100,ok,present,,auto: containment 99%
 ziyarat,tg_MahdiMedia5_13677,زیارت حضرت رقیه بنت الحسین (ع),ziyarat,TG1,https://t.me/MahdiMedia5/13677,100,ok,present,,auto: containment 99%
-ziyarat,tg_MahdiMedia5_17078,زیارت حضرت فاطمه زهرا (س) در روز یکشنبه,ziyarat,ERF,https://erfan.ir/mafatih33/,47,review,present,,"auto: containment 78%, not the linked source"
+ziyarat,tg_MahdiMedia5_17078,زیارت حضرت فاطمه زهرا (س) در روز یکشنبه,ziyarat,ERF,https://erfan.ir/mafatih33/,47,review,present,Hark,"auto: containment 78%, not the linked source; splice: no covered segment"
 ziyarat,tg_MahdiMedia5_17267,سلام امام احمد الحسن بر جدش امام حسین (ع),ziyarat,TG2,https://t.me/MAFATIH10313/899,100,ok,present,,"auto: also in SAH page=286 (86%); auto: containment 100%, not the linked source"
-ziyarat,tg_MahdiMedia5_29260,سلام بر رسول خدا (ص) در سالروز رحلت,ziyarat,TG1,https://t.me/MahdiMedia5/29257,46,review,present,,"auto: passage spans 29257 .. 29260; auto: containment 100%, not the linked source"
+ziyarat,tg_MahdiMedia5_29260,سلام بر رسول خدا (ص) در سالروز رحلت,ziyarat,TG1,https://t.me/MahdiMedia5/29257,46,review,present,Hark,"auto: passage spans 29257 .. 29260; auto: containment 100%, not the linked source; splice: passage spans 4 docs"
 ziyarat,tg_MahdiMedia5_42757,زیارت حضرت رقیه (ع),ziyarat,TG1,https://t.me/MahdiMedia5/8441,100,ok,present,,"auto: containment 99%, not the linked source"
