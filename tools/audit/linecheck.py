@@ -19,7 +19,16 @@ def infound(line, app):
     t = splice.T(line)
     if len(t) > 1 and t[-1] == "و": t = t[:-1]  # line broken after a lone «و»
     q = " ".join(t)
-    return (" " + q + " ") in app or (" و" + q + " ") in app
+    if (" " + q + " ") in app or (" و" + q + " ") in app: return True
+    if len(t) >= 8:  # long line: same text with small wording/numbering differences
+        sh = shingles(t, 4); A = _app_sh(app)
+        return len(sh & A) / len(sh) >= 0.8
+    return False
+
+_SH = {}
+def _app_sh(app):
+    if app not in _SH: _SH.clear(); _SH[app] = shingles(app.split(), 4)
+    return _SH[app]
 
 def main():
     a = sys.argv[1:]; fname = a[0]
@@ -40,7 +49,7 @@ def main():
         it = items.get(r["id"])
         if not it: continue
         app = " " + " ".join(splice.T(" ".join((s.get("arabic") or "") + " " + (s.get("translation") or "") for s in it["sections"]))) + " "
-        lines = [l for l in splice.segments(doc, "Y13") if len(splice.T(l)) >= 2]
+        lines = [l for l in splice.segments(doc, r["source_code"]) if len(splice.T(l)) >= 2]
         found = [infound(l, app) for l in lines]
         isar = [splice.is_arabic(l) for l in lines]
         if not any(found):
