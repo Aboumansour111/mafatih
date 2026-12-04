@@ -44,7 +44,11 @@ jobs:
           export APP_VERSION_CODE=$((10000 + ${{ github.run_number }}))
           export APP_VERSION_NAME="2.0.${{ github.run_number }}"
           chmod +x gradlew
-          ./gradlew :app:assembleRelease --no-daemon --stacktrace
+          for i in 1 2 3; do
+            ./gradlew :app:assembleRelease --no-daemon --stacktrace && exit 0
+            echo "Build attempt $i failed; retrying (transient Maven 429s happen)"; sleep 30
+          done
+          exit 1
 
       - name: Show signing certificate
         continue-on-error: true
