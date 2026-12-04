@@ -153,7 +153,7 @@ object AppState {
 
     fun fontSize(kind: Kind): Float = Prefs.getDouble(fontKey(kind), DEFAULT_FONT.toDouble()).toFloat().coerceIn(MIN_FONT, MAX_FONT)
     fun setFontSize(kind: Kind, v: Float) = Prefs.setDouble(fontKey(kind), v.toString().toDouble())
-    fun setReaderTheme(t: ReaderTheme) { readerTheme = t; Prefs.setString("reader_theme", t.key) }
+    fun applyReaderTheme(t: ReaderTheme) { readerTheme = t; Prefs.setString("reader_theme", t.key) }
     fun setTranslation(v: Boolean) { showTranslation = v; Prefs.setBool("reader_show_translation", v) }
     fun setLine(v: Float) { lineHeight = v; Prefs.setDouble("reader_line_height", v.toString().toDouble()) }
 }

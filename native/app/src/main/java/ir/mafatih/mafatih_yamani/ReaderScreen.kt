@@ -411,7 +411,7 @@ private fun ReaderSettings(p: ReaderPalette, fontSize: Float, onFont: (Float) ->
                 Column(
                     Modifier.weight(1f).clip(RoundedCornerShape(16.dp))
                         .border(if (sel) 2.dp else 1.dp, if (sel) p.primary else p.muted.copy(alpha = 0.25f), RoundedCornerShape(16.dp))
-                        .clickable { AppState.setReaderTheme(mode) }.padding(vertical = 10.dp),
+                        .clickable { AppState.applyReaderTheme(mode) }.padding(vertical = 10.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                 ) {
                     val bg = preview?.background
