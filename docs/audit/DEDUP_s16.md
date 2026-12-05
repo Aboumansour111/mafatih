@@ -675,3 +675,12 @@ Keeper per ERF page = the copy holding the whole page; titles set to the ERF sou
 
 ### s24 wrap-up
 - dupstats docs/audit/DUPLICATES_s24 (before batch 11): 50 exact groups (121 items, 71 extra copies; s23 71/105); 85 near pairs (s23 105); item-level redundant Arabic 17.1% (s23 19.4%); shared 8-gram text 49.8% (s23 51.4%).
+
+## s25 (2026-12-06)
+
+### s25 batch 1 — owner answers Q1/Q3/Q4/Q6 (2026-12-06 00:23)
+- Q1: dua_yawm_al_ghadeer → ziyarat_ch_001 (word-for-word identical, ERF 226; only the short note «روز ۱۸ ذی‌الحجه؛ عیدالله الأکبر» lost, accepted). tg_MAFATIH10313_714 NOT deleted: it carries the Telegram post's own Persian intro, per-paragraph Persian headings and its own translation (58 lines absent from ziyarat_ch_001) → reported to owner.
+- Q3: dua_parishani → amal_ch_295 (post 110), dua_goshayesh_zanashuyi → amal_ch_289 (post 121), dua_hijab_shayatin and tg_MAFATIH10313_114 → amal_ch_306 (post 114), dua_hijab_koffar → tg_MAFATIH10313_120 (post 120). Extras (machine verse translations, star-of-David commentary, one dhikr translation, «مؤلف گوید…»+Ibrahim verse) dropped as accepted.
+- Q4: tg_MAFATIH10313_789 and tg_MAFATIH10313_1951 both stay (no change).
+- Q6: ziyarat_sajjad_baqir_sadiq_seshanbe → tg_MAFATIH10313_1452 (ERF 36); weekday references in lib/services/library_service.dart and native Data.kt repointed to ziyarat:tg_MAFATIH10313_1452.
+- Kit fix: refs() now also matches the «file:id» form ('ziyarat:…'); a full scan found no dangling «file:id» references from earlier sessions.

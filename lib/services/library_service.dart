@@ -284,7 +284,7 @@ class TodayPick {
       case DateTime.monday:
         return 'ziyarat:ziyarat_hasan_hussein_doshanbe';
       case DateTime.tuesday:
-        return 'ziyarat:ziyarat_sajjad_baqir_sadiq_seshanbe';
+        return 'ziyarat:tg_MAFATIH10313_1452';
       case DateTime.wednesday:
         return 'ziyarat:ziyarat_kazem_reza_jawad_hadi';
       case DateTime.thursday:

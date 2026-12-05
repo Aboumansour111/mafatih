@@ -362,7 +362,7 @@ object TodayPick {
         6 -> "ziyarat:ziyarat_rasul_shanbe"
         7 -> "ziyarat:ziyarat_amir_yekshanbe"
         1 -> "ziyarat:ziyarat_hasan_hussein_doshanbe"
-        2 -> "ziyarat:ziyarat_sajjad_baqir_sadiq_seshanbe"
+        2 -> "ziyarat:tg_MAFATIH10313_1452"
         3 -> "ziyarat:ziyarat_kazem_reza_jawad_hadi"
         4 -> "ziyarat:ziyarat_askari_panjshanbe"
         else -> "ziyarat:ziyarat_mahdi_jome"
