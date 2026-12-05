@@ -149,6 +149,7 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16 batch 3: 16 more mislabeled munajat items rebuilt verbatim from their own ERF 66–80 pages (were copies of ERF 514/515/517/518 texts or of another munajat); see DEDUP_s16.md | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16 batch 4: 9 contained duplicates deleted (same title/placement, keeper holds all content); see DEDUP_s16.md | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16 batch 5: mulhaq_d628 rebuilt verbatim from ERF 526 (held ERF 527 text); 15 mislabeled-identical items marked review; see DEDUP_s16.md | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s16 end: handoff prompt for s17 (docs/audit/HANDOFF_PROMPT_s17.txt) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
@@ -175,5 +176,5 @@ python3 match.py                         # تطبیق؛ ردیف‌های fixed 
 - روش تطبیق: نرمال‌سازی (حذف اعراب/تطویل/نیم‌فاصله، ی/ک، أإآ→ا، ة→ه)، شینگل ۴کلمه‌ای، پیدا کردن متراکم‌ترین خوشه در هر منبع. `match_percent` = درصدی از متن منبعِ هم‌تراز که در اپ هست (ok ≥۹۵، incomplete ۵۰–۹۵، review کمتر از ۵۰ یا تطبیق ضعیف). اگر منبع لینک‌شده نزدیک به بهترین باشد ترجیح دارد؛ در notes «not the linked source» یعنی منبع دیگری بهتر بود.
 - محدودیت‌ها: لایه متن PDF صحیفه حروف داخل لیگاتورها را جابه‌جا می‌کند (املهدویه، امحد)؛ برای SAH کلمات با حروف مرتب‌شده مقایسه می‌شوند (فقط برای تطبیق، نه برای کپی متن — برای انتقال متن از صحیفه باید متن را از نسخه دیگر یا OCR گرفت). اگر اپ فقط انتهای یک متن را نداشته باشد و منبع صفحه‌ای مشترک بین چند مورد باشد، ممکن است ok گزارش شود. ردیف‌های review و no_source بررسی دستی لازم دارند.
 
-**قدم بعدی:** s16: dedup batches per DEDUP_s16.md
+**قدم بعدی:** s17: owner decisions on DEDUP_s16.md §A (cross-section duplicates) and §D (mislabeled groups); see HANDOFF_PROMPT_s17.txt
 - محدودیت‌های splice: فقط بین سطرهای منطبق درج می‌کند (انتهای گم‌شده و مقدمه بیش از ۳۰ کلمه را review می‌کند)؛ سطر فارسی را فقط وقتی درج می‌کند که بعد از عربیِ گم‌شده بیاید (وگرنه نسخه دیگر ترجمه است)؛ عربی بدون اعراب، سطرهای دارای عدد یا «:» و سطرهای فقط‌فارسی را اعمال نمی‌کند. کش منابع باید از قبل ساخته شده باشد (`fetch_sources.py`).
