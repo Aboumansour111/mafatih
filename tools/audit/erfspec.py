@@ -24,9 +24,11 @@ def kind(w):
     if not re.search(r"[\u0600-\u06FF]", w): return None  # punctuation / brackets: neutral
     return "A" if len(HAR.findall(w)) >= 1 else "P"
 ks_ = [kind(w[2]) for w in words]
+for i in range(len(words) - 1):  # «پخش صوت» audio-player labels are dropped (run boundary)
+    if words[i][2] == "پخش" and words[i + 1][2].startswith("صوت"): ks_[i] = ks_[i + 1] = "X"
 # neutral words take the previous kind
 for i, k in enumerate(ks_):
-    if k is None: ks_[i] = ks_[i - 1] if i else "P"
+    if k is None: ks_[i] = ks_[i - 1] if i and ks_[i - 1] != "X" else "P"
 def runs(ks_):
     out = []
     for i, k in enumerate(ks_):
@@ -41,12 +43,12 @@ def smooth(kk, lim):
         r = runs(ks_)
         for j in range(1, len(r) - 1):
             k, x, y = r[j]
-            if k == kk and r[j - 1][0] == r[j + 1][0] != k and y - x + 1 <= lim:
+            if k == kk and r[j - 1][0] == r[j + 1][0] != k and r[j - 1][0] != "X" and y - x + 1 <= lim:
                 for q in range(x, y + 1): ks_[q] = r[j - 1][0]
                 changed = True; break
 smooth("P", 2)
 smooth("A", 4)
-r = runs(ks_)
+r = [x for x in runs(ks_) if x[0] != "X"]
 def mk(x, y, n=6):
     ws = [w[2] for w in words[x:y + 1]]
     st = " ".join(ws[:n]); en = " ".join(ws[-n:])
