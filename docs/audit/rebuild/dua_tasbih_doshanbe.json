@@ -1,0 +1,19 @@
+{
+ "file": "duas",
+ "id": "dua_tasbih_doshanbe",
+ "doc": "docs/audit/rebuild/src/tg_MahdiMedia5_344+MAFATIH10313_1463.txt",
+ "replace": "all",
+ "note": "s10: source found — Arabic = Telegram MahdiMedia5/344 (تسبيح يوم الإثنين، المصباح للكفعمي; item lacked the bracketed variants «[سبحانك]»، «[حليم]»، «[قريب]»), Persian = channel translation MAFATIH10313/1463 («ترجمه تسبیح روز دوشنبه»; the item's Persian was a non-source literal rendering); rebuilt verbatim from both posts (snapshot in docs/audit/rebuild/src/)",
+ "sections": [
+  {
+   "arabic": [
+    "بِسْمِ اللهِ الرَّحْمنِ",
+    "وَ آلِهِ الطَّاهِرِينَ"
+   ],
+   "translation": [
+    "با نام خداوند بخشنده",
+    "و خاندان پاک او باد."
+   ]
+  }
+ ]
+}

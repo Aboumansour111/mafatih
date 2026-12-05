@@ -115,15 +115,16 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s10 batch1 (گام ۱): بازبینی okهای «ویرایش قدیمی/فقط فارسی فرق دارد» — mulhaq_b593 خلاصهٔ بازنویسی‌شده بود ← عین ERF 420 بازسازی (fixed)؛ dua_la_hawla (ترجمهٔ فارسی عبارات عربی را ندارد) در فهرست تصمیم مالک است، دست نخورد؛ بقیهٔ ردیف‌های «wording/edition» (dua_qadha_hajat_40، mulhaq_adhkar_waswasa، ziyarat_muslim_aqil، mulhaq_b573، mulhaq_c596، namaz_mayyit، ziyarat_hussein_eid، ziyarat_masjid_boratha) بررسی: ترجمهٔ فارسی جاافتاده ندارند ← ok ماند | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s10 batch2 (گام ۲، بخش ۱): taqibat_mushtarak (no_source) ← کل ERF 349 عین منبع بازسازی (fixed؛ متن ویرایش قدیمی با «ص: 14xx»، تکهٔ HTML و بدون ترجمهٔ عبارات عربی بود)؛ amal_236 ← ERF 8 + ERF 10 عین منبع (fixed؛ تکراری taqibat_subh/dua_tulu_ghurub — تصمیم مالک)؛ شش آیتم ترکیبی با عنوان نامرتبط ← review با یادداشت (dua_parishani، dua_zakhireh، dua_baraat_al_dhimma، mulhaq_ar_taqib_asr، mulhaq_ar_taqib_sobh، amal_233): بخش‌ها تکهٔ پیوستهٔ ویرایش قدیمی مفاتیح‌اند که ۹۶–۹۹٪ در آیتم‌های دیگر هست؛ متن واقعی عنوان در فیلد سطح‌آیتم «arabic» (پست تلگرام) — تصمیم مالک | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s10 batch3 (گام ۲، بخش ۲): khawas_hamd_tawhid ← عین شش صفحهٔ کوتاه ERF 731/596/536/732/597/733 بازسازی (fixed؛ ترجمهٔ «اللهم اکشف عنی البلاء» نبود)؛ ziyarat_kazem_reza_jawad_hadi (بخش خودش = ERF 37 کامل) و namaz_askari (بخش خودش = ERF 612 کامل) ← review: بقیهٔ بخش‌ها ادامهٔ پیوستهٔ متن ویرایش قدیمی و متعلق به آیتم‌های دیگر — تصمیم مالک (برش به بخش خودش) | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s10 batch4 (گام ۳): dua_tasbih_doshanbe منبع پیدا شد ← عربی عین MahdiMedia5/344 (المصباح للکفعمی، با واریانت‌های [..]) و فارسی عین ترجمهٔ کانال MAFATIH10313/1463 (fixed)؛ ۱۰ آیتم دیگر منبع ندارند و no_source ماندند با یادداشت دقیق: amal_029، mulhaq_dream_prophet، mulhaq_namaz_layl، nawafil_mulhaq، mulhaq_b497 (خلاصه/جای‌نگهدار؛ متن عینی در آیتم دیگر هست) و amal_muharram، adab_taam، amal_awwal_shahr، amal_fatimiyya، namaz_ayat (متن عربی ساختهٔ AI، وضعیت «کلمه به کلمه» نادرست) — تصمیم مالک | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 558 | 1106 | 103 | 1767 |
-| fixed | 19 | 42 | 12 | 73 |
+| fixed | 20 | 42 | 12 | 74 |
 | review | 20 | 42 | 12 | 74 |
 | incomplete | 0 | 0 | 0 | 0 |
-| no_source | 23 | 21 | 2 | 46 |
+| no_source | 22 | 21 | 2 | 45 |
 | pending | 0 | 0 | 0 | 0 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
