@@ -138,11 +138,12 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15 گروه ۵ (تأیید مالک ۱۴۰۵/۰۹/۱۴): sah_ziyarat_sajjad و sah_shahadat_zahra بدون تغییر متن → ok؛ ۱۰ ردیف (dua_afzal_zikr، sah_ziyarat_kazim، amal_qiraat_sur_khas، mulhaq_safe_thief، namaz_kazem، mulhaq_b555، mulhaq_b577، mulhaq_b553، amal_010، amal_salat_kusuf) به دستور مالک فعلاً همان‌طور ماندند (review) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15 گروه ۲ (تأیید مالک ۱۴۰۵/۰۹/۱۴): بازسازی عین منبع — dua_hirz_amir ← ERF 477 (۸ بخش؛ دنبالهٔ نامرتبط چاپ قدیم حذف)، dua_qadha_hajat_40 ← ERF 424 (۵ بخش)، dua_istikhara_sahifa33 ← صحیفه سجادیه دعای ۳۳ کامل از erfan.ir/farsi/sahifeh33/10011 (عربی + ترجمه انصاریان، ۷ بخش)، mulhaq_awdha_yekshanbe ← تکمیل از ERF 12؛ adab_wudu اعمال نشد (ERF 341 = آداب بیت‌الخلا، نه وضو؛ متن وضو = ERF 343 که کامل در آیتم هست) → review با دلیل | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15 گروه ۴ (تأیید مالک ۱۴۰۵/۰۹/۱۴): mulhaq_c638 (فصل هشتم) ← کل ERF 490 عین منبع (۱۳ بخش، fixed)؛ dua_alam، dua_shifa_marad، mulhaq_c578، mulhaq_taawidh_head، dua_sahm اعمال نشد → review: ERF 490 فقط ۵ زیربخش دارد و هیچ‌کدام با عنوان‌ها نمی‌خواند؛ منبع واقعی عنوان‌ها صفحات باب سوم ملحقات است (ERF 449، 455، 458، 451/452، 453) — در notes | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s15 گروه ۴ (تکمیل): یادداشت review پنج آیتم dua_alam، dua_shifa_marad، mulhaq_c578، mulhaq_taawidh_head، dua_sahm با منبع پیشنهادی (ERF 449/455/458/451–453) ثبت شد و دو ردیف manifest که در کامیت قبل به هم چسبیده بود (ziyarat_amir_mutlaqa/ziyarat_arbaeen) ترمیم شد | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 547 | 1114 | 102 | 1763 |
+| ok | 547 | 1114 | 103 | 1764 |
 | fixed | 49 | 51 | 19 | 119 |
 | review | 2 | 13 | 5 | 20 |
 | incomplete | 0 | 0 | 0 | 0 |
