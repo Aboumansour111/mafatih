@@ -669,3 +669,9 @@ Keeper per ERF page = the copy holding the whole page; titles set to the ERF sou
 ### s24 batch 10 — ERF 569 «اللهم عرفني نفسك»
 - mulhaq_dua_ghaybat2 rebuilt in source order = ERF 569 (letters equal to the cached page); title → «دعای «اللهم عرفنی نفسک» برای زمان غیبت». Deleted dua_ghaybat (empty subcategory, non-verbatim translation, non-source note).
 - Checked, left: ziyarat_rasul (= ziyarat_rasul_shanbe text, ERF 31, but generic title of the general Prophet ziyarat → needs its own ERF page), ziyarat_sahib_zaman (placeholder note; = ziyarat_mahdi_jome text, post 194), dua_tahsin/dua_tahsin_ahmad, amal_233/tg_MAFATIH10313_1025, amal_224/tg_MAFATIH10313_338 (each side has lines the other lacks), ziyarat_sajjad_baqir_sadiq_seshanbe (6 lines found in no other item incl. Ghadir/Kufa fragments → not deleted).
+
+### s24 batch 11 — Sahifa reposts (MahdiMedia5)
+- tg_MahdiMedia5_1385 → tg_MahdiMedia5_28674 (du'a 32; keeper source_url corrected to /28674); tg_MahdiMedia5_744 and tg_MahdiMedia5_2714 → tg_MahdiMedia5_27965 (du'a 17). Arabic body letter-identical once the channel banner «لا تفوتك…», basmala and the «الإمام أحمد الحسن(ع) (كتاب) التيه…» attribution are removed; X differs only in its translation.
+
+### s24 wrap-up
+- dupstats docs/audit/DUPLICATES_s24 (before batch 11): 50 exact groups (121 items, 71 extra copies; s23 71/105); 85 near pairs (s23 105); item-level redundant Arabic 17.1% (s23 19.4%); shared 8-gram text 49.8% (s23 51.4%).
