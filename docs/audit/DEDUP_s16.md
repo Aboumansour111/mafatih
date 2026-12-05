@@ -665,3 +665,7 @@ Keeper per ERF page = the copy holding the whole page; titles set to the ERF sou
 - azkar_hifz_yamani → dua_hifz_1 (t.me/MahdiMedia5/19620; keeper title → «دعاء للحفظ»).
 - dua_arbia_amir → dua_chaharshanbe (Wednesday du'a, post 1701).
 - Left (identity unclear / needs source): dua_awza_chaharshanbe (Wednesday عوذه title, holds the Wednesday du'a), dua_zahra_doshanbe/seshanbe (ERF 13 text), dua_zikr_akhir_panjshanbe (ERF 11 text), dua_ch_024/dua_ch_029 (identical text under «خلاصی از زندان… حضرت زهرا» vs «دعای حضرت یوسف»; source_url MAFATIH10313/2586 wrong), dua_ayat_rizq/zekr_afzayesh_rizq_2 (identical yamani13 doaimammahdi extract), ERF 386 night-prayer group, amal_ch_271/amal_ch_277 (channel titles over ERF 648/122 text).
+
+### s24 batch 10 — ERF 569 «اللهم عرفني نفسك»
+- mulhaq_dua_ghaybat2 rebuilt in source order = ERF 569 (letters equal to the cached page); title → «دعای «اللهم عرفنی نفسک» برای زمان غیبت». Deleted dua_ghaybat (empty subcategory, non-verbatim translation, non-source note).
+- Checked, left: ziyarat_rasul (= ziyarat_rasul_shanbe text, ERF 31, but generic title of the general Prophet ziyarat → needs its own ERF page), ziyarat_sahib_zaman (placeholder note; = ziyarat_mahdi_jome text, post 194), dua_tahsin/dua_tahsin_ahmad, amal_233/tg_MAFATIH10313_1025, amal_224/tg_MAFATIH10313_338 (each side has lines the other lacks), ziyarat_sajjad_baqir_sadiq_seshanbe (6 lines found in no other item incl. Ghadir/Kufa fragments → not deleted).
