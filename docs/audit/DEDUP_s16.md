@@ -373,3 +373,14 @@ Each held the ERF «دعای روز …» text (identical to dua_<day>/amal_238;
 | mulhaq_awdha_yekshanbe | https://t.me/MahdiMedia5/10936 | https://t.me/MAFATIH10313/1476 |
 Batch-4 check: the tasbih translations link to MahdiMedia5 10040/9379/9905, whose normalized Arabic is identical to the 245/291/392 posts used.
 Skipped: dua_awza_chaharshanbe (= dua_chaharshanbe text; Arabic exists at MahdiMedia5/443 but no MAFATIH10313 Persian found in posts 1220–1698) → still mislabeled; mulhaq_awdha_jome (⊂ amal_242/tg_MAFATIH10313_1547), mulhaq_awdha_doshanbe (902 chars, not identical to dua_doshanbe), mulhaq_awdha_chaharshanbe (holds ERF 448 weekday-namaz text) → need a closer look.
+
+### s16c batch 6 — same-title duplicates exposed by batches 4–5
+| deleted | keeper | reason / checks |
+|---|---|---|
+| dua_tasbih_shanbe | tg_MahdiMedia5_245 | same section duas/اذکار, same title; after the batch-4 rebuild the Arabic+Persian are fully contained in keeper (same MahdiMedia5/245 Arabic, same MAFATIH10313/1509 translation); keeper also has the post heading and «المصباح للكفعمي» source line X lacks |
+| dua_tasbih_yekshanbe | tg_MahdiMedia5_291 | same section duas/اذکار, same title; after batch-4 rebuild fully contained in keeper (MahdiMedia5/291 + MAFATIH10313/1481); keeper has heading + source line |
+| dua_tasbih_seshanbe | tg_MahdiMedia5_392 | same section duas/اذکار, same title; after batch-4 rebuild fully contained in keeper (MahdiMedia5/392 + MAFATIH10313/1437); keeper has heading |
+| dua_awza_panjshanbe | tg_MahdiMedia5_1200 | same section duas/حفظ, same title; after batch-5 rebuild Arabic identical and translation contained in keeper; keeper has «منبع: المصباح کفعمی» line |
+| mulhaq_awdha_shanbe | dua_awza_shanbe | cross-section, same title, fully identical after batch-5 rebuild (symmetric); keeper in duas/حفظ with the other weekday عوذه items rather than amals/ملحقات |
+| mulhaq_awdha_yekshanbe | tg_MahdiMedia5_292 | same file amals, same title («عوذه/عوذهٔ روز یکشنبه»); after batch-5 rebuild fully contained in keeper (MahdiMedia5/292≡10936 + MAFATIH10313/1476); keeper in حرز و حفاظت (more related than ملحقات) and has heading |
+Not deletable (X has a translation line K lacks): dua_awza_doshanbe vs tg_MahdiMedia5_1116/5859; dua_awza_seshanbe vs tg_MahdiMedia5_34380. The rebuilt versions remain in docs/audit/replaced? no — deleted copies saved in docs/audit/deleted/ (they hold the verbatim rebuilt text).

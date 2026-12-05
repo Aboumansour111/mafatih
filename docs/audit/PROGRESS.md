@@ -158,17 +158,18 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16c دستهٔ ۳: حذف ۶ تکراری هم‌عنوان کاملاً یکسان/مشمول (salawat_shaban، mulhaq_awdha_panjshanbe، dua_zikr_safar، amal_namaz_ali، mulhaq_raf_faramoshi، azkar_nawm) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16c دستهٔ ۴: بازسازی عین منبع تسبیح شنبه/یکشنبه/سه‌شنبه (عربی MahdiMedia5 245/291/392، ترجمه MAFATIH10313 1509/1481/1437) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16c دستهٔ ۵: بازسازی عین منبع ۵ عوذهٔ برچسب‌اشتباه (dua_awza_doshanbe/seshanbe/panjshanbe، mulhaq_awdha_shanbe/yekshanbe) از MahdiMedia5 + MAFATIH10313 | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s16c دستهٔ ۶: حذف ۶ تکراری هم‌عنوان پس از بازسازی (تسبیح شنبه/یکشنبه/سه‌شنبه → tg_MahdiMedia5_245/291/392، dua_awza_panjshanbe → tg_MahdiMedia5_1200، mulhaq_awdha_shanbe → dua_awza_shanbe، mulhaq_awdha_yekshanbe → tg_MahdiMedia5_292) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 477 | 1063 | 97 | 1637 |
-| fixed | 59 | 52 | 18 | 129 |
+| fixed | 55 | 50 | 18 | 123 |
 | review | 8 | 19 | 5 | 32 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 7 | 0 | 0 | 7 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 69 | 77 | 9 | 155 |
+| deleted | 73 | 79 | 9 | 161 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 
