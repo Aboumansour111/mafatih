@@ -70,3 +70,33 @@ amal_ramadan_mushtarak in lib/services/library_service.dart monthAmal → repoin
 | mulhaq_c656 | حرز حضرت فاطمه (عَلَيهَا السَّلَامُ) | mulhaq_hirz_fatima | حرز حضرت فاطمه (س) | https://erfan.ir/mafatih499/ |
 | amal_037 | ذکر ماه شعبان | amal_035 | بهترین دعا و ذکر ماه شعبان | https://erfan.ir/mafatih811/ |
 | mulhaq_aqiqa | آداب و دعای عقیقه | mulhaq_d646 | آداب عقیقه | https://erfan.ir/mafatih556/ |
+
+## Batch 3 — other mislabeled-identical munajat groups (rebuilt, not deleted)
+
+Same approach as batch 1. Each item below held another munajat's text (whole groups shared one text); each was rebuilt verbatim
+from its own Munajat Khamsa Ashar page (heading + basmala + all Arabic/Ansarian translation), status fixed; old item in
+docs/audit/replaced/<id>.json. Before replacing, every section of the old text was checked to still exist in another item
+(secloss: 0 sections lost for all 16).
+
+| id | title | wrong text it held | rebuilt from |
+|---|---|---|---|
+| munajat_khaifin | مناجات خائفین | «مناجات سفر» (ERF 517), shared by 6 items | https://erfan.ir/mafatih68/ |
+| munajat_raghibin | مناجات راغبین | same | https://erfan.ir/mafatih70/ |
+| munajat_arefin | مناجات عارفین | same | https://erfan.ir/mafatih77/ |
+| munajat_muridin | مناجات مریدین | same | https://erfan.ir/mafatih73/ |
+| munajat_mutasimin | مناجات معتصمین | same | https://erfan.ir/mafatih79/ |
+| munajat_muftaqirin | مناجات مفتقرین | same | https://erfan.ir/mafatih76/ |
+| dua_munajat_taibin | مناجات التائبین | «مناجات استخاره» (ERF 515), shared by 3 items | https://erfan.ir/mafatih66/ |
+| munajat_taibin | مناجات تائبین | same | https://erfan.ir/mafatih66/ |
+| munajat_zahidin | مناجات زاهدین | same | https://erfan.ir/mafatih80/ |
+| munajat_muhibbin | مناجات محبین | «مناجات طلب روزی» (ERF 518), shared by 2 items | https://erfan.ir/mafatih74/ |
+| munajat_mutiin | مناجات مطیعین | same | https://erfan.ir/mafatih72/ |
+| munajat_motasemin | مناجات معتصمین (پناه‌جویان) | «مناجات متوسلین» (= munajat_motavasselin) | https://erfan.ir/mafatih79/ |
+| munajat_shakin | مناجات شاکین (شکایت‌کنندگان) | «مناجات تائبین» (= munajat_taebin) | https://erfan.ir/mafatih67/ |
+| dua_munajat_zahideen | مناجات الزاهدین (…) | «مناجات تائبین» (= munajat_taebin) | https://erfan.ir/mafatih80/ |
+| munajat_shakirin | مناجات شاکرین | «مناجات شکر» of the ERF 514 compilation (= mulhaq_d626 «مناجات شکر خدا») | https://erfan.ir/mafatih71/ |
+| munajat_shakerin | مناجات شاکرین (سپاس‌گزاران) | same | https://erfan.ir/mafatih71/ |
+
+Several items with a «جای‌نگهدار — محتوا بعداً از مفاتیح تکمیل می‌شود» item note kept that note (not touched). After batches 1+3
+each of the 15 Khamsa Ashar munajat exists 2–4 times (e.g. tayibin: dua_munajat_taibin, munajat_taibin, munajat_taebin; plus
+tg_MahdiMedia5_* copies) — owner decision needed before deleting any (owner said not to delete the rebuilt five).

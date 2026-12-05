@@ -1,0 +1,66 @@
+{
+"file": "duas",
+"id": "munajat_shakin",
+"doc": "docs/audit/cache/erfan/67.txt",
+"replace": "all",
+"note": "s16: owner-approved 2026-12-05 — item held the wrong text, «مناجات تائبین» (ERF 66; same text as munajat_taebin); rebuilt verbatim from its own Munajat Khamsa Ashar page ERF 67 (https://erfan.ir/mafatih67/), Arabic + Ansarian translation, 5 sections; replaced text kept in docs/audit/replaced/munajat_shakin.json and still present in other items",
+"sections": [
+{
+"arabic": [
+"المناجات الثانية: مناجاة",
+"الرَّحْمَنِ الرَّحِيمِ"
+],
+"translation": [
+"به نام خدا که",
+"همیشگی است؛"
+]
+},
+{
+"arabic": [
+"إِلٰهِى إِلَيْكَ أَشْكُو نَفْساً بِالسُّوءِ أَمَّارَةً،",
+"إِلى الْحَوْبَةِ ، وَتُسَوِّفُنِى بِالتَّوْبَةِ ."
+],
+"translation": [
+"معبودم، از نفسی که فراوان به",
+"و ندامت امروز و فردا می‌کند،"
+]
+},
+{
+"arabic": [
+"الِٰهِى أَشْكُو إِلَيْكَ عَدُوّاً يُضِلُّنِى، وَشَيْطاناً",
+"الدُّنْيا، وَيَحُولُ بَيْنِى وَبَيْنَ الطَّاعَةِ وَالزُّلْفىٰ؛"
+],
+"translation": [
+"معبودم، از دشمنی که گمراهم می‌کند",
+"بندگی و مقام قرب پرده می‌افکند؛"
+]
+},
+{
+"arabic": [
+"إِلٰهِى إِلَيْكَ أَشْكُو قَلْباً قاسِياً مَعَ",
+"وَ إِلىٰ ما تَسُرُّها طامِحَةً ."
+],
+"translation": [
+"معبودم، از دل همچون سنگی که",
+"خیره گشته به تو گلایه می‌کنم،"
+]
+},
+{
+"arabic": [
+"إِلٰهِى لَاحَوْلَ لِى وَلَا قُوَّةَ إِلّا",
+"عاصِماً، بِرَأْفَتِكَ وَرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ."
+],
+"translation": [
+"خدایا توان و نیرویی برای من",
+"مهر و رحمتت ای مهربان‌ترین مهربانان."
+]
+}
+],
+"manifest": {
+"source_code": "ERF",
+"source_url": "https://erfan.ir/mafatih67/",
+"match_percent": "100",
+"translation": "present"
+},
+"erfan_id": "67"
+}

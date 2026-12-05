@@ -1,0 +1,66 @@
+{
+"file": "duas",
+"id": "munajat_muhibbin",
+"doc": "docs/audit/cache/erfan/74.txt",
+"replace": "all",
+"note": "s16: owner-approved 2026-12-05 — item held the wrong text, «مناجات طلب روزی» of ERF 518 (identical in 2 items); rebuilt verbatim from its own Munajat Khamsa Ashar page ERF 74 (https://erfan.ir/mafatih74/), Arabic + Ansarian translation, 5 sections; replaced text kept in docs/audit/replaced/munajat_muhibbin.json and still present in other items",
+"sections": [
+{
+"arabic": [
+"المناجاة التاسعة: مناجاة",
+"الرَّحْمَنِ الرَّحِيمِ"
+],
+"translation": [
+"به نام خدا که",
+"همیشگی است؛"
+]
+},
+{
+"arabic": [
+"إِلٰهِى مَنْ ذَا الَّذِى ذاقَ حَلاوَةَ",
+"الَّذِى أَنَِسَ بِقُرْبِكَ فَابْتَغَىٰ عَنْكَ حِوَلاً"
+],
+"translation": [
+"؟ معبودم، کیست آن‌که شیرینی محبّتت",
+"به روی برتافتن از تو شد؟"
+]
+},
+{
+"arabic": [
+"إِلٰهِى فَاجْعَلْنا مِمَّنِ اصْطَفَيْتَهُ لِقُرْبِكَ وَوِلايَتِكَ،",
+"عَنْهُ كُلَّ شَىْءٍ يَقْطَعُهُ عَنْكَ ."
+],
+"translation": [
+"خدایا، ما را از کسانی قرار",
+"او را از تو جدا می‌کند،"
+]
+},
+{
+"arabic": [
+"اللّٰهُمَّ اجْعَلْنا مِمَّنْ دَأْبُهُمُ الارْتِياحُ إِلَيْكَ",
+"مُتَعَلِّقَةٌ بِمَحَبَّتِكَ، وَأَفْئِدَتُهُمْ مُنْخَلِعَةٌ مِنْ مَهَابَتِكَ؛"
+],
+"translation": [
+"خدایا ما را از کسانی قرار",
+"و ارجمندی‌ات از جا کنده است؛"
+]
+},
+{
+"arabic": [
+"يَا مَنْ أَنْوارُ قُدْسِهِ لِأَبْصَارِ مُحِبِّيهِ",
+"عِنْدَكَ، يَا مُجِيبُ، يَا أَرْحَمَ الرَّاحِمِينَ."
+],
+"translation": [
+"ای آن‌که انوار قدسش برای دیدگان",
+"ای اجابت کننده، ای مهربان‌ترین مهربانان."
+]
+}
+],
+"manifest": {
+"source_code": "ERF",
+"source_url": "https://erfan.ir/mafatih74/",
+"match_percent": "100",
+"translation": "present"
+},
+"erfan_id": "74"
+}

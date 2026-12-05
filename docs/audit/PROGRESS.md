@@ -146,12 +146,13 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15: duplicate-content statistics (read-only) → docs/audit/DUPLICATES_s15.md/.csv (tools/audit/dupstats.py): 170 exact groups (429 items), 145 near ≥90% pairs, 360 items fully contained in another; item-level redundant Arabic 31.1%, shared-passage coverage 60.0% (redundant 40.7%) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16 batch 1: munajat fix — dua_munajat_shakin/raghibin/muftaqirin/mutasim, munajat_mutawassilin rebuilt verbatim from ERF 67/70/76/79/75 (were 5 copies of the ERF 514 compilation); see DEDUP_s16.md | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16 batch 2: 30 identical duplicates deleted (same placement, keeper holds all Arabic/translation/notes; backups in docs/audit/deleted; monthAmal Ramadan → amal_082); see DEDUP_s16.md | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s16 batch 3: 16 more mislabeled munajat items rebuilt verbatim from their own ERF 66–80 pages (were copies of ERF 514/515/517/518 texts or of another munajat); see DEDUP_s16.md | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 533 | 1096 | 101 | 1730 |
-| fixed | 54 | 53 | 19 | 126 |
+| ok | 517 | 1096 | 101 | 1714 |
+| fixed | 70 | 53 | 19 | 142 |
 | review | 2 | 10 | 5 | 17 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 7 | 0 | 0 | 7 |
