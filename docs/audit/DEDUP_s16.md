@@ -612,3 +612,9 @@ Keepers keep their place/ids; Arabic replaced word-for-word by the newest Telegr
 - amal_093 (ERF 122) deleted → tg_MahdiMedia5_36366 (= post 36366/4231; Arabic «اللهم إن هذا شهر رمضان» vs ERF «إنه قد دخل»; X lacked only its Ansarian translation). refs 0.
 - dua_sahifeh_7: Arabic verbatim t.me/MAFATIH10313/78 (incl. «[سُنَّتِكَ]», bracketed ending); ERF 61 intro (حضرت هادی / کفعمی) merged verbatim as section 0. Deleted dua_al_khawf (ERF 61 copy, «فصلّ»/spacing variants; lacked only its translation) → dua_sahifeh_7. tg_MAFATIH10313_87 (post 87, different recension) kept.
 - Checked, unchanged (ERF item is a larger page of which the Telegram text is a part → not replaced, per s24 step 1): dua_ch_012 ⊂ amal_156 (ERF 879, spacing only), dua_ch_004 vs amal_003 (ERF 83 page holds several Rajab du'as).
+
+### s24 batch 3 — ERF 500 حرز امام زین العابدین (4 copies → 1)
+- Keeper mulhaq_hirz_shuroor (amals/ملحقات, next to the other Imams' حرز), title → source title «حرز امام زین العابدین حضرت سجاد(ع)» (owner decision A).
+- Deleted: awdha_general «عوذه‌های عمومی» and mulhaq_ch_hirz_jin «حرز حفظ از شر جنیان» (identical copies, lacks 0); hirz_shorur (same text + same Ansarian translation; Arabic differs only in hamza seat/spacing «اخسئوا/اخسؤا», «و الشياطين»; its title/link came from t.me/MAFATIH10313/5, a Persian star-of-David post that does not hold this text). refs 0.
+- Telegram check: t.me/MahdiMedia5/62 «أحراز» is a multi-hirz post with a longer recension of the Sajjad hirz (extra verses «وعنت الوجوه…»); it is not in the app as its own item → not imported (would need owner approval to add).
+- Checked, no action (ERF item = larger page or orthography only): tg_MAFATIH10313_1680 ⊂ amal_223 (ERF 184), tg_MAFATIH10313_2072 vs amal_096 (ERF 125 page), tg_MahdiMedia5_17078 vs ziyarat_fatima_yekshanbe (ERF 33; أسألك/أسئلك hamza spelling; post adds a second recension).
