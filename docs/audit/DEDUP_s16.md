@@ -593,3 +593,4 @@ Left for owner/source work: azkar_hifz_yamani/dua_hifz_1 (post MahdiMedia5/19620
 - dupstats docs/audit/DUPLICATES_s23: 71 exact groups (176 items, 105 extra copies; s22 92/129); 105 near pairs (s22 116); item-level redundant Arabic 19.4% (s22 21.5%); shared 8-gram text 51.4% (s22 53.1%).
 - Earlier "Telegram Arabic replaced by ERF" check (owner 23:33–23:34): 0 confirmed cases across replaced/ (24 items with changed Arabic) and deleted/ (Telegram items deleted for a non-Telegram keeper); details in HANDOFF_PROMPT_s24.txt.
 - Telegram↔ERF same-text conflicts with differing Arabic: tools in /workspace/work/s23/tgconf.py (182 overlapping pairs, ~20 high-overlap) → s24 step 1.
+- Batch 6: Sahifa reposts tg_MahdiMedia5_223, 13366, 2221 → tg_MahdiMedia5_27561 (du'a 5) and tg_MahdiMedia5_573, 2488 → tg_MahdiMedia5_27777 (du'a 12): same Arabic body (only promo/«كتاب»/basmala/heading «دعائه/دعاؤه»), no instruction loss, translation-only differences.
