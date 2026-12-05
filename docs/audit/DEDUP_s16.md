@@ -477,3 +477,8 @@ Held: dua_ch_009 ⊆ mulhaq_sajda_shokr_reza (keeper has unrelated «اعمال 
 ### s22 batch 3 (owner Q4)
 - New item tg_MAFATIH10313_1680 «اعمال روز نوروز» (amals/ماه‌های قمری و رومی, after amal_224), verbatim from t.me/MAFATIH10313/1680 (newer republish of 327; blank lines and channel footer dropped). The Arabic sajda dua has no Persian translation in the source (none added).
 - Deleted mulhaq_sajda_shokr_reza → dua_ch_009 (post 177 verbatim): its Reza sajda text ⊆ keeper, its doubled «اعمال روز نوروز» text now lives in the new item; lacks vs keeper+new item = 0; no refs.
+
+### s22 batch 4 (owner Q7, weekday عوذه/تسبیح variants)
+- tg_MahdiMedia5_1200 (Thursday عوذه keeper) made verbatim: duplicated Persian «به نام خداوند بخشنده مهربان» removed → Arabic 10838 (=1200) + Persian MAFATIH10313/1592 (fixed; backup replaced/).
+- Deleted (Arabic identical, or differing only by heading/source label/one doubled «وَ»; only their other Persian translation is lost, full JSON in deleted/): tg_MahdiMedia5_1116, tg_MahdiMedia5_5859 → dua_awza_doshanbe; tg_MahdiMedia5_34380 → dua_awza_seshanbe; tg_MahdiMedia5_44059 → tg_MahdiMedia5_1200; tg_MahdiMedia5_1227, tg_MahdiMedia5_9317 → dua_tasbih_jome; tg_MahdiMedia5_1228 → dua_awza_jome.
+- HELD (not deleted although listed in Q7): tg_MahdiMedia5_985 and tg_MahdiMedia5_158 («عوذه روز پنجشنبه», amals/حرز و حفاظت) carry a longer Arabic recension not in the keeper (985: «وَأُعِيذُ نَفْسِي بِقُدْرَةِ اللهِ وَعِزَّةِ اللهِ…» + sources «بحار الأنوار»; 158: «أُعِيذُ نَفْسِي وَوَالِدَيَّ وَوَلَدِي وَجَمِيعَ مَا رَزَقَنِي رَبِّي…» + «يُرِيدُ اللهُ أَنْ يُخَفِّفَ عَنْكُمْ وَخُلِقَ الْإِنْسَانُ ضَعِيفاً»), so deleting them would lose Arabic text → new owner question.
