@@ -86,13 +86,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | پاک‌سازی تکه‌های HTML «<A title=» در آیتم‌های review/no_source: mulhaq_ar_adhkar_nawm و amal_262 (ترجمهٔ بریده ← ترجمهٔ کامل ERF 581/386)، dua_zahra_arbia/panjshanbe و ziyarat_masjid_saasa (حذف پیشوند/بخش یتیم)، dua_fakk_al_sihr (ادامهٔ دعای رمضان عین ERF 838)، dua_zakhireh (پایان دعای نماز میت زن عین ERF 585). dua_hajat_sadiq و namaz_kazem و ziyarat_sajjad_baqir_sadiq(_seshanbe) و dua_ch_030 و dua_qunut یادداشت شدند. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | no_source (گام ۳): با تطبیق «بهترین سند» ۳۴ ردیف ok (مناجات‌های خمسه‌عشر ERF 73-76/515-518، namaz_jawad، namaz_rasul، dua_yastashir، khawas_*، ziyarat_kazemain، ziyarat_muslim_aqil و ...)؛ dua_samat fixed (درج «وبارکت لیعقوب اسرائیلک فی امة موسی علیهما السلام» عین ERF 43). گام ۶ (ترجمه/فرمت): ترجمهٔ AI برای amal_rajab_yamani (شش آیه) و ph_اذان_مهدیین (بازچینی عبارات عربی اذان/اقامه که در فیلد ترجمه بود)؛ انتقال متن فارسی/فوتر از فیلد arabic به translation در ۲۰ آیتم؛ dua_asharat بخش ۱۲. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | مرحله ۱ (review، دور ۴) با best_source + doccov: ۱۵ ok (mulhaq_b579، mulhaq_c568، adab_istiqa، mulhaq_b593، mulhaq_b597، mulhaq_istiqa_jawahir، mulhaq_b595، mulhaq_istiqa_tasbih، mulhaq_d646، mulhaq_b521، tg_MAFATIH10313_132، tg_MAFATIH10313_227، amal_182، mulhaq_b551، mulhaq_b569)؛ mulhaq_aqiqa fixed (جملهٔ پایانی صاحب جواهر عین ERF 556 با addsec). یادداشت ziyarat_wareth/ziyarat_warith_full (ادامهٔ شرح محدث قمی). | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | نشست ۵، review: ابزار جدید tools/audit/erfspec.py (پیش‌نویس spec برای rebuild/addsec با جداکردن خودکار عربی/فارسی سند و کنترل پوشش کامل). fixed: dua_mashlul (متن خلاصه/جابه‌جا و بخش‌های غیرمنبعی ← کل دعا عین ERF 44 با rebuild)، dua_yawm_al_ghadeer و ziyarat_ch_001 (زیارت غدیریه بریده ← ادامه تا «...ولا هم یحزنون» عین ERF 226)، tg_MAFATIH10313_714 (روز ۱، ۲ و ۱۹ سری غدیریه کانال از پست‌های 701، 709، 797 با addsec). | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 550 | 1060 | 94 | 1704 |
-| fixed | 6 | 18 | 6 | 30 |
-| review | 29 | 95 | 11 | 135 |
+| fixed | 8 | 18 | 8 | 34 |
+| review | 27 | 95 | 9 | 131 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 30 | 38 | 6 | 74 |
 | pending | 0 | 0 | 0 | 0 |
