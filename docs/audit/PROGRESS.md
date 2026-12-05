@@ -112,12 +112,13 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s8 batch2: ok ziyarat_adab (ERF 190), azkar_baad_namaz (ERF 353); rebuilt dua_baad_fariza_ramadan (ERF 109), mulhaq_c590 (465), dua_saa_at_yawm (401); review ziyarat_adab_safar, mulhaq_safe_thief, mulhaq_saat_day (decisions) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s8 handoff: continuation prompt appended (ok1769/fixed68/review66/no_source57) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s9: ziyarat_adab rebuilt from ERF 190 at user's request | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s10 batch1 (گام ۱): بازبینی okهای «ویرایش قدیمی/فقط فارسی فرق دارد» — mulhaq_b593 خلاصهٔ بازنویسی‌شده بود ← عین ERF 420 بازسازی (fixed)؛ dua_la_hawla (ترجمهٔ فارسی عبارات عربی را ندارد) در فهرست تصمیم مالک است، دست نخورد؛ بقیهٔ ردیف‌های «wording/edition» (dua_qadha_hajat_40، mulhaq_adhkar_waswasa، ziyarat_muslim_aqil، mulhaq_b573، mulhaq_c596، namaz_mayyit، ziyarat_hussein_eid، ziyarat_masjid_boratha) بررسی: ترجمهٔ فارسی جاافتاده ندارند ← ok ماند | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 558 | 1107 | 103 | 1768 |
-| fixed | 17 | 40 | 12 | 69 |
+| ok | 558 | 1106 | 103 | 1767 |
+| fixed | 17 | 41 | 12 | 70 |
 | review | 16 | 39 | 11 | 66 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 29 | 25 | 3 | 57 |
