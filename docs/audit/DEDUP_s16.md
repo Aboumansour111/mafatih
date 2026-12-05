@@ -100,3 +100,20 @@ docs/audit/replaced/<id>.json. Before replacing, every section of the old text w
 Several items with a «جای‌نگهدار — محتوا بعداً از مفاتیح تکمیل می‌شود» item note kept that note (not touched). After batches 1+3
 each of the 15 Khamsa Ashar munajat exists 2–4 times (e.g. tayibin: dua_munajat_taibin, munajat_taibin, munajat_taebin; plus
 tg_MahdiMedia5_* copies) — owner decision needed before deleting any (owner said not to delete the rebuilt five).
+
+## Batch 4 — contained duplicates (X's whole Arabic inside K, same title, same placement)
+
+Same checks as batch 2, except X's normalized Arabic is a verbatim substring of K's (K is the same post/page with a few more words,
+e.g. a longer repost of the same Telegram text) instead of equal. No references found.
+
+| deleted X | title | keeper K | title | source |
+|---|---|---|---|---|
+| dua_munajat_shabaniya | مناجات شعبانیه | munajat_shabaniyeh | مناجات شعبانیه | https://erfan.ir/mafatih101/ |
+| tg_MahdiMedia5_500 | اعمال شب جمعه | tg_MahdiMedia5_38824 | اعمال شب جمعه | https://t.me/MahdiMedia5/38824 |
+| tg_MahdiMedia5_4976 | فاطمه (ع) همان شب قدر است | tg_MahdiMedia5_14593 | فاطمه (ع) همان شب قدر است | https://t.me/MahdiMedia5/4976 |
+| tg_MahdiMedia5_1146 | عوذه روز سه‌شنبه | tg_MahdiMedia5_34380 | عوذه روز سه‌شنبه | https://t.me/MahdiMedia5/34380 |
+| tg_MahdiMedia5_1173 | عوذه روز چهارشنبه | tg_MahdiMedia5_34419 | عوذه روز چهارشنبه | https://t.me/MahdiMedia5/34419 |
+| mulhaq_ruqya_hajat2 | رقعه حاجت | mulhaq_b499 | مطلب ششم: رقعه ای که برای حاجت می نویسند و در آب جاری یا چاه می اندازند | https://erfan.ir/mafatih337/ |
+| tg_MahdiMedia5_7642 | دعای حضرت فاطمه (ع) در روز پنجشنبه | tg_MahdiMedia5_33913 | دعای حضرت فاطمه زهرا (ع) در روز پنجشنبه | https://t.me/MahdiMedia5/33913 |
+| tg_MahdiMedia5_957 | دعای حضرت فاطمه زهرا (ع) در روز چهارشنبه | tg_MahdiMedia5_39654 | دعای حضرت فاطمه زهرا (ع) در روز چهارشنبه | https://t.me/MahdiMedia5/39654 |
+| amal_ramadan_sahar | اعمال سحر رمضان | amal_073 | اعمال سحرهای ماه رمضان | https://erfan.ir/mafatih116/ |
