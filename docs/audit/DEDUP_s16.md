@@ -301,3 +301,17 @@ No references to any of these ids. Skipped: dua_munajat_raghibin→munajat_raghe
 munajat_mutawassilin→munajat_motavasselin — content-safe, but these are three of the five batch-1 items the owner earlier said not to delete (not explicitly revoked) → owner to confirm.
 Note: keeper munajat_raghebin has an empty subcategory (shows under a blank group); its siblings are in مشهور — owner may want subcategory set (not changed here).
 
+### s16b Ghadir near-duplicates — not deleted (left for owner)
+- dua_yawm_al_ghadeer (duas/روزانه) vs ziyarat_ch_001 (ziyarat/ائمه), both fixed from ERF 226: Arabic differs by «وهب لنا [من] لدنك» (dua_yawm_al_ghadeer lacks «من»)
+  AND dua_yawm_al_ghadeer has its own item note («روز ۱۸ ذی‌الحجه؛ عیدالله الأکبر.») and a differently punctuated/written Arabic section 24 → not "all else identical", so
+  under the owner rule it is not treated as an incomplete copy. Owner options: (a) fix dua_yawm_al_ghadeer's missing «من» verbatim from ERF 226 and keep both
+  (one per section), or (b) delete dua_yawm_al_ghadeer after moving its one-line note into ziyarat_ch_001.
+- tg_MAFATIH10313_714: two further word differences (lacks «عادل», «لا يطفى») and a different (numbered) Persian translation → keep.
+
+### s16b remaining cross-section pairs
+Only the three batch-1 X items above (dua_munajat_raghibin, dua_munajat_muftaqirin, munajat_mutawassilin) remain from §A; all are content-safe deletions
+pending the owner's confirmation that the earlier "do not delete the five batch-1 items" instruction no longer applies.
+
+### s16b statistics (docs/audit/DUPLICATES_s16b.md/.csv)
+1814 items (s16: 1871). Exact identical-Arabic groups 112 groups / 283 items / 171 redundant copies (s16: 148/368/220). Near-duplicate pairs 132 (s16: 136).
+Item-level redundant Arabic 24.5% (s16: 27.7%). Shared text (8-gram) 54.8%, redundant 36.9% (s16: 57.9% / 38.9%).

@@ -1,0 +1,72 @@
+روی اپ «مفاتیح یمانی» کار کن — پرامپت نشست s18. (جایگزین کامل s17؛ قوانین ثابت، ابزارها، MANIFEST BUG WORKAROUND و همهٔ قوانین حذف تکراری مالک — شامل قانون جدید بین‌بخشی ۲۰۲۶-۱۲-۰۵ ۲۱:۴۱ — همین‌جا تکرار شده‌اند.)
+
+ریپو: github.com/Aboumansour111/mafatih شاخه content-audit. هرگز به main پوش نکن. build فقط اگر مالک بخواهد.
+کلون موجود: /workspace/work/mafatih-audit (کلون کم‌عمق؛ tip واقعی را با git ls-remote origin content-audit بگیر). احراز GitHub فقط با shell credentials [{"provider":"github-pat"}].
+کامیت‌ها: s16: ecead53، 05e7c06، 95dd803، 0179763، 8999304، c8196e9، d15ead7 (handoff s17). s16b (owner=«Hark s16»، یادداشت «s16b:»): 303af31 (batch A: ۴۴ حذف بین‌بخشی + monthAmal ذی‌القعده → amal_149)، 3f724f7 (batch B: ۱۳ حذف کپی مناجات خمس عشر)، و کامیت آمار/handoff (همین فایل). tip را با ls-remote بگیر.
+
+وضعیت (manifest، ۱۹۶۰ ردیف): ok ۱۶۴۹، fixed ۱۲۶، review ۳۲، no_source ۷، deleted ۱۴۶. نشست بعدی: owner=«Hark s18»، یادداشت‌ها با «s18:» (setm.py را کپی کن و owner را عوض کن).
+
+قوانین ثابت:
+• متن ناقص فقط کلمه‌به‌کلمه از منبع کامل شود؛ هرگز خلاصه یا بازنویسی نکن. متن «...»دار باید کامل بازسازی شود.
+• dua_kumayl (نسخهٔ yamani13) و ziyarat_ashura دست نخورند. گروه تکراری عنوانی هم دست نخورد (نه حذف نه ویرایش) مگر مالک صریحاً بگوید: amal_ruz_jome، amal_shab_jome، dua_jome_mafatih، dua_jome، dua_jome_ghadah_rida، dua_tasbih_jome، dua_tasbih_panjshanbe، ziyarat_wareth، ziyarat_warith_full، ziyarat_sajjad_baqir_sadiq، ziyarat_sajjad_baqir_sadiq_seshanbe. (می‌توانند «نگه‌داشته» باشند، هرگز حذف‌شده.)
+• عربی در arabic، فارسی در translation. متن فقط عربی ترجمهٔ فارسی AI بگیرد با translation=AI و پرچم آیتم «ترجمه_ماشینی»: true. متن فقط فارسی دست نخورد. idها عوض نشوند.
+• بعد از هر ویرایش JSON در native/app/src/main/assets/data → کپی به lib/data (diff -rq باید خالی باشد). JSONها با json.dumps(ensure_ascii=False, indent=2)+"\n".
+• هر دسته = یک کامیت + manifest (owner=«Hark s17»، status، notes با پیشوند «s17:») + PROGRESS.md با python3 tools/audit/progress.py "<شرح>" ["<قدم بعدی>"]؛ بعد push و تأیید ref ریموت.
+• اختلاف فقط در عنوان/فاصله = ok. ترجمهٔ ناقص/کوتاه‌شده/غیرمنبع = ok نزن؛ عین منبع بازسازی کن (نه ترجمهٔ ماشینی).
+• مرز عربی/فارسی خروجی erfspec را دستی چک کن («يا»/«لا» در انتهای translation، عبارت فارسی در arabic).
+• اگر مطمئن نیستی دنبالهٔ منبع مال همین آیتم است، چیزی اضافه نکن؛ review با دلیل در notes.
+• صحیفه مهدویه: هرگز از pdftotext کپی نکن؛ عربی را از تصویر صفحه (pdftoppm -r 200) بخوان و با docs/audit/sahifa_ocr مقایسه کن.
+• در shell زنجیره را با && بساز؛ heredoc زنجیره را می‌شکند — heredoc را جدا اجرا کن یا اسکریپت را در فایل بنویس.
+• قانون بودجه (مالک): بعد از هر دسته billing_status (از deferred_tool) → tokens.daily.percent_used؛ اگر ≥ ۹۰ دستهٔ تازه شروع نکن؛ در پایان (تمام یا ناتمام) پرامپت s18 بنویس (docs/audit/HANDOFF_PROMPT_s18.txt + /workspace/work/s18_prompt.txt)، کامیت و push کن.
+
+OWNER DEDUP RULES (2026-12-05, explicit) — delete item X in favour of keeper K only if ALL hold:
+1. X and K are the same text (same du'a/ziyarat/amal; titles equal or clearly naming the same thing).
+2. Normalized Arabic of X is identical to K's, or fully contained in K's (K ⊇ X).
+3. X has no content K lacks: compare Persian translation, intro/instruction text, sections (and item note). If X has a translation/notes/sections K lacks, either merge them into K verbatim (only when it's the same source wording) or do NOT delete X — mark it review with the reason.
+4. Keeper: prefer status ok/fixed with a real source_url, fuller text, better translation; protected items are never deleted but may be keepers.
+Identical text under DIFFERENT, unrelated titles = mislabeled content, not duplicates: do not delete; rebuild each verbatim from its correct source (status fixed); if no verbatim source, mark review.
+Near-duplicates (<100% identical): do not delete unless the only differences are diacritics/spacing/ZWNJ/punctuation; otherwise list for the owner.
+Procedure per deletion: JSON backup docs/audit/deleted/<id>.json ({file,index,item}); status deleted, note «s16/s17: duplicate of <keeper> — owner-approved 2026-12-05»; search references in all JSON, lib/**/*.dart and native kt; repoint to the keeper id (never ''). Copy data → lib/data. One commit per batch; log in docs/audit/DEDUP_s16.md (or DEDUP_s17.md): per deleted id → keeper, reason, checks; plus skipped groups and why.
+s16 same-section convention — LIFTED by owner 2026-12-05 21:41 (explicit): «بخش‌های مختلف باشن هم مهم نیست؛ تو بخشی که بهش بیشتر مرتبطه قرار می‌گیره، اون یکی پاک شه اگه کاملاً یکی هستند».
+NEW CROSS-SECTION RULE: X and K in different sections may be deleted only when COMPLETELY the same (normalized Arabic identical or X ⊆ K, AND X has no translation/intro/note/section K lacks; rules 1–4 still apply).
+Keeper = the copy in the section/category the text most belongs to (named du'a → duas; month-specific amal → that month's subcategory rather than the generic «اعمال ماهانه»; namaz → «نمازهای مستحب»; weekday tasbih → «اذکار» with its siblings; Khamsa Ashar → «مناجات»), unless only one direction is content-safe (then the copy holding the extra note/section is the keeper). Tie-break: status ok/fixed with real source, fuller text, better translation. Record the reasoning per pair.
+Repoint every reference to X (JSON, lib/**/*.dart e.g. library_service.dart monthAmal, native kt) to the keeper. Note: «s16b: duplicate of <keeper> (cross-section) — owner-approved 2026-12-05».
+Ghadir near-duplicates: the missing «من» is not a pure-diacritics difference; treat the copy lacking it as an incomplete copy only if everything else (notes, translation, sections) is identical, else leave for owner.
+
+ابزارها:
+• tools/audit: erfspec.py، rebuild.py، addsec.py، best_source.py، doccov.py، loc.py، linecheck.py، sibling_check.py، progress.py، api_push.py، fetch_sources.py، dupstats.py (آمار تکراری، فقط‌خواندنی: python3 tools/audit/dupstats.py docs/audit/DUPLICATES_s18 ؛ با timeout 115 اجرا کن، ~۱ دقیقه).
+• MANIFEST BUG WORKAROUND: rebuild.py (و هر ابزاری که manifest را با csv.DictWriter می‌نویسد) فایل manifest را با open(...) بدون close می‌نویسد؛ بافر هنگام خروج مفسر فلاش می‌شود و ردیف‌های نامرتبط به هم می‌چسبند. روش امن: rebuild.py/rb.py را برای JSON اجرا کن ← بلافاصله manifest را برگردان (git checkout docs/audit/manifest.csv یا بایت‌های ذخیره‌شدهٔ قبل از اجرا) ← ردیف را با setm بایت‌امن بنویس ← چک ۱۹۶۰ ردیف × ۱۱ ستون و git diff فقط ردیف‌های مقصد (s16w/mancheck.py همین را چاپ می‌کند). newline داخل متن کش را با فاصله جایگزین کن.
+• کمکی‌های s16b در /workspace/work/s16b: del16b.py pairs.txt why.txt [--apply] (مثل del16 ولی یادداشت s16b cross-section با دلیل بخش از why.txt «X | reason»)؛ rev.py pairs.txt (lacks دوطرفه + بخش/وضعیت/منبع هر دو)؛ jchk.py pairs.txt (JSON جدید = قبلی منهای Xها)؛ bA/bB/whyA/whyB نمونه.
+• push: قبل از push «git config core.quotePath false» (api_push با نام فایل فارسی خطا می‌دهد). push.sh پس از push کامیت را با reset --soft روی FETCH_HEAD می‌برد؛ والد را با API چک کن.
+• کمکی‌های s16 در /workspace/work/s16w (خارج از ریپو):
+  – setm.py: setm({id: (status|'-', note|None, {col: val}|None)}) بایت‌امن، owner=«Hark s16» (برای s17 کپی کن و s16→s17).
+  – mancheck.py: تعداد ردیف/ستون، idهای تغییرکرده در git diff، شمارش وضعیت‌ها.
+  – fetchE.py N…: کش صفحات erfan.ir/mafatihN در docs/audit/cache/erfan (gitignore). کش اکنون: 11–17، 31–39، 66–80، 340–343، 422–425، 448–459، 476–478، 489–491، 514–528.
+  – scan.py [N]: گروه‌های عربی یکسان (نرمال‌سازی dupstats + حذف فاصله) با keeper پیشنهادی و DEL-OK/NO/PROT و «lacks». lacks(X,K) بخش‌های عربی/ترجمه/یادداشت X که در K نیست.
+  – scanc.py: همهٔ جفت‌های X⊆K با lacks خالی (SAME/diff جایگاه).
+  – evalc.py pairs.txt: بررسی جفت‌های «X K» (AReq، X⊆K، placement، prot، ارجاع‌ها).
+  – del16.py pairs.txt [--apply]: حذف با پشتیبان + manifest بایت‌امن (deleted + یادداشت s16) + کپی lib/data؛ اگر ارجاع یا lacks باشد رد می‌کند. برای s17 متن یادداشت را s17 کن.
+  – apply_rb.py id1,id2: اجرای rb.py برای docs/audit/rebuild/<id>.json، پشتیبان آیتم قبلی در docs/audit/replaced/<id>.json، بازگرداندن manifest، تنظیم source_url/erfan_id، setm (fixed + note).
+  – mkmun2.py: نمونهٔ ساخت spec از کل صفحهٔ ERF (erfspec با ۳ کلمهٔ اول و ۹ کلمهٔ آخر + بخش سرتیتر/بسمله) و chk.py --whole.
+  – secloss.py X excl: بخش‌هایی از X که در هیچ آیتم دیگری نیست (پیش از جایگزینی متن).
+  – rev5.py: نمونهٔ علامت‌گذاری review گروهی.
+• کمکی‌های s15 در /workspace/work/s15h: push.sh (bash s15h/push.sh با credentials github-pat: api_push + fetch + reset --soft + ls-remote)، rb.py (rebuild.py با برش ZWNJ درست)، chk.py spec.json [--whole]، show.py <id> [w]، delC.py (قدیمی؛ manifest را کامل بازنویسی می‌کند — از del16.py استفاده کن).
+• منابع: erfan.ir/mafatih<N>/ (عنوان در <title>)؛ مناجات خمس عشر = ERF 66 تائبین، 67 شاکین، 68 خائفین، 69 راجین، 70 راغبین، 71 شاکرین، 72 مطیعین، 73 مریدین، 74 محبین، 75 متوسلین، 76 مفتقرین، 77 عارفین، 78 ذاکرین، 79 معتصمین، 80 زاهدین. ERF 514 «الوسائل الی المسائل»، 515 استخاره، 516 استقاله، 517 سفر، 518 طلب روزی، 519 استعاذه، 520 طلب توبه، 521 طلب حج، 522 کشف ظلم، 523 شکر، 524 طلب حوائج، 525 حجاب امام صادق، 526 حجاب امام کاظم، 527 حجاب امام جواد، 528 «تعبیر الرؤیا». ERF 11–17 دعای روزهای هفته (شنبه…جمعه)، 31–39 زیارت روزهای هفته. صحیفه سجادیه با ترجمهٔ انصاریان: https://erfan.ir/farsi/sahifeh<N>/10011/؛ yamani13.com/doa؛ تلگرام MahdiMedia5 و MAFATIH10313 (https://t.me/s/CH?before=N+1)؛ PDF صحیفه مهدویه در docs/audit/sources.
+
+انجام‌شده تا اینجا:
+• s16 (جزئیات DEDUP_s16.md batch 1–5 و §A–F): ۵+۱۶ مناجات عین ERF 66–80 بازسازی؛ ۳۹ حذف هم‌بخش؛ mulhaq_d628 عین ERF 526؛ ۱۵ آیتم برچسب‌اشتباه → review.
+• s16b (DEDUP_s16.md «s16b cross-section»): ۵۷ حذف بین‌بخشی کاملاً یکسان با دلیل بخش برای هر جفت (پشتیبان در docs/audit/deleted). ارجاع تنها: library_service.dart monthAmal amal_dhu_qada → amal_149.
+  جفت‌های برعکس‌شده نسبت به پیشنهاد §A (keeper بر اساس بخش): ziyarat_hasan_doshanbe→ziyarat_ch_010، mulhaq_salawat_zarrab→dua_ch_001، amal_rajab_mabath→amal_031، ziyarat_ch_004→ziyarat_ch_005، amal_rajab_shab1→amal_020، amal_rajab_laylat_raghaib→amal_017.
+• آمار DUPLICATES_s16b.md/.csv: ۱۸۱۴ آیتم؛ ۱۱۲ گروه یکسان (۲۸۳ آیتم، ۱۷۱ نسخهٔ اضافه)؛ ۱۳۲ جفت شبه‌تکراری؛ عربی زائد سطح آیتم ۲۴٫۵٪ (s16: ۲۷٫۷٪)؛ متن مشترک ۸-گرام ۵۴٫۸٪ و زائد ۳۶٫۹٪.
+
+باقی‌مانده (به‌ترتیب):
+۱. از مالک بپرس: سه آیتم batch-1 (dua_munajat_raghibin→munajat_raghebin، dua_munajat_muftaqirin→munajat_moftagherin، munajat_mutawassilin→munajat_motavasselin) از نظر محتوا قابل حذف‌اند؛ مالک قبلاً گفته بود پنج آیتم batch-1 حذف نشوند — تأیید بگیر. همچنین munajat_raghebin زیربخش خالی دارد (پیشنهاد: «مشهور» یا «مناجات»؛ فقط با تأیید).
+۲. غدیریه: dua_yawm_al_ghadeer فاقد «من» در «وهب لنا من لدنك» و یادداشت خودش را دارد → حذف نشد. گزینه‌ها برای مالک: (الف) «من» را عین ERF 226 اضافه کن و هر دو بمانند؛ (ب) یادداشت را به ziyarat_ch_001 منتقل و dua_yawm_al_ghadeer را حذف کن. tg_MAFATIH10313_714 دو کلمهٔ کم + ترجمهٔ دیگر → بماند.
+۳. §B DEDUP_s16 (همان عربی ولی X محتوای اضافه دارد): فقط با ادغام عین منبع یا تأیید مالک.
+۴. §D گروه‌های برچسب‌اشتباه (تسبیح/عوذهٔ روزهای هفته و …) و ۱۵ review batch 5: منبع عین پیدا کن و بازسازی، وگرنه review.
+۵. پیشنهاد آیتم برای ERF 524/525/528 و تکمیل mulhaq_d624 از ERF 522 — فقط با تأیید مالک. موارد باز s15 (mulhaq_taawidh_head، dua_shifa_marad، dua_sahm؛ کارت محرم = amal_187).
+۶. در پایان dupstats با پیشوند docs/audit/DUPLICATES_s18 و پرامپت s19.
+
+فهرست review (۳۲) بدون تغییر نسبت به s17: dua_afzal_zikr، namaz_kazem، mulhaq_b555، dua_shifa_marad، mulhaq_safe_thief، mulhaq_taawidh_head، amal_010، mulhaq_b577، amal_salat_kusuf، dua_sahm، mulhaq_b553، amal_qiraat_sur_khas، ziyarat_sajjad_baqir_sadiq_seshanbe، ziyarat_sajjad_baqir_sadiq، ziyarat_wareth، ziyarat_warith_full، sah_ziyarat_kazim، dua_zahra_doshanbe، dua_zahra_seshanbe، dua_salawat_askari، dua_salawat_fulk، amal_170، amal_172، dua_ch_029، amal_ch_277، amal_142، amal_143، amal_144، amal_097، amal_099، amal_150، dua_zikr_akhir_panjshanbe.
+
+قدم‌های s18: (۱) tip را با ls-remote تأیید کن؛ (۲) فقط تصمیم‌های مالک را اجرا کن، هر تصمیم یک دسته (owner=Hark s18، JSON، کپی lib/data، manifest بایت‌امن + PROGRESS با progress.py، کامیت، push، ls-remote)؛ (۳) بعد از هر دسته billing_status → tokens.daily.percent_used؛ اگر ≥ ۹۰ توقف؛ (۴) در پایان پرامپت s19 بنویس.
