@@ -700,3 +700,7 @@ Searched the full MAFATIH10313 channel (posts 1–3268 indexed from t.me/s pages
 - dua_zahra_doshanbe = Arabic MahdiMedia5/12406 + translation MAFATIH10313/1468; dua_zahra_seshanbe = MahdiMedia5/12425 + MAFATIH10313/1448 (الصحيفة الفاطمية).
 - dua_zikr_akhir_panjshanbe = first paragraph of t.me/MAFATIH10313/458 (Arabic letter-identical to Mafatih) + Ansarian translation (from amal_268).
 - dua_awza_chaharshanbe = MahdiMedia5/10807 «عوذة يوم الأربعاء» (المصباح للكفعمي); no MAFATIH10313 translation post exists → AI translation, flag ترجمه_ماشینی, manifest translation=AI.
+
+### s25 batch 4 — Q5 ziyarat titles rebuilt from ERF (status fixed)
+- ziyarat_rasul «زیارت رسول خدا (ص)» = ERF 195 «کیفیت زیارت حضرت رسول خدا(ص) در مدینه», whole page, letters equal (old content = Saturday ziyarat ERF 31, kept in ziyarat_rasul_shanbe; non-source note removed). Note: ziyarat_fazilat_madina is a multi-page compilation (ERF 194+195+196+197) and now overlaps ziyarat_rasul — split it page-by-page in a later session (no deletion without check).
+- ziyarat_sahib_zaman «زیارات حضرت صاحب‌الامر (عج)» = ERF 310 «زیارت های امام زمان، حضرت مهدی(ع)», whole page (40 sections; reciters' «پخش صوت» labels dropped), letters equal (old content = Friday ziyarat, kept in ziyarat_mahdi_jome; placeholder note removed). ziyarat_adab_sardab (65% of ERF 310) and ziyarat_ale_yasin now overlap it — compare in a later session.
