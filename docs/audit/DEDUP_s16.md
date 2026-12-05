@@ -628,3 +628,15 @@ Keepers keep their place/ids; Arabic replaced word-for-word by the newest Telegr
 - tg_MahdiMedia5_17840 deleted → tg_MahdiMedia5_42598 (newer repost, same Arabic, only translation differs); keeper source_url corrected to /42598.
 - amal_ch_296 deleted → tg_MAFATIH10313_2931 (same post text; X had no translation, only the slogan «السلام علی الحسین» and channel tag).
 - Kept: amal_199 (ERF page: Persian intro + Ibn Tawus line) and tg_MahdiMedia5_42598 (Arabic intro + zikr) and tg_MAFATIH10313_2931 (Persian channel post) — zikr Arabic identical, no Arabic conflict; different presentations.
+
+### s24 batch 6 — un-split ERF page copies (step 2; owner decision A)
+Keeper per ERF page = the copy holding the whole page; titles set to the ERF source title where the keeper had a sub-title. All deletions: X ⊆ K in Arabic, lacks 0 (or only a re-split line / the page title), refs 0.
+- ERF 135 «اعمال شب بیست و سوم ماه رمضان»: amal_124 → amal_122 (retitled). amal_123 (cut sub-part «دعای سلامتی امام زمان») kept.
+- ERF 105: amal_shaban_mawlid → amal_049 (identical ziyarat sub-part, keeper in «شعبان»); amal_047 → amal_048.
+- ERF 89: amal_022 → amal_rajab_ruz1. ERF 183: amal_222 → amal_220 (letter-identical Arabic).
+- ERF 578 «اهمیت و آداب وصیت کردن»: mulhaq_ahd_mayyit → mulhaq_wasaya (retitled). ERF 586: mulhaq_dua_royat_janaza → mulhaq_d662.
+- ERF 581: mulhaq_d660 → adab_ihtidar. ERF 483 «دعاهای وقت بیرون آمدن از منزل»: mulhaq_c624 → adab_dukhul_manzil (retitled).
+- ERF 890: amal_ch_280 → amal_dhu_hijja_mushtarak (monthAmal card; title kept). ERF 185 «اعمال ماه های رومی (شمسی)»: amal_226, amal_229 → amal_225 (retitled).
+- ERF 337: mulhaq_b499 → ruqya_hajat (retitled «نامه‌ای که برای حاجت می نویسند و در آب جاری یا چاه می اندازند»).
+- ERF 676: salawat_mukhtasar «صلوات‌های موجز» (mislabeled; held ERF 676 letters) → dua_salawat_wali_amr. Telegram MahdiMedia5/195 vs ERF 676: only «و» spacing + heading → no Telegram conflict.
+- Left for s25: ERF 159 Arafa group (amal_169 page vs amal_arafah/amal_170/amal_172 — each side has paragraphs the other lacks).
