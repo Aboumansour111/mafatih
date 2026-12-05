@@ -63,15 +63,16 @@
 | ۱۴۰۵/۰۹/۱۳ | Hark | دور ۲ ادامه: linecheck با تقسیم جمله‌ای برای ERF و تطبیق شینگلی سطرهای بلند (۸۰٪) ← ۷۰ review دیگر ok. دستی: `amal_namaz_mahdi` (پاراگراف طرز خواندن نماز از ERF mafatih26 اضافه شد ← fixed)، `namaz_mahdi` ← ok، `tg_MAFATIH10313_118` ← ok، `ziyarat_qobur_momenin` ← review با فهرست دقیق کمبودها در notes. ابزار `fill.py` (درج سطرهای عربیِ گم‌شده داخل بازه، با کنترل‌های ایمنی) ساخته شد؛ روی duas هیچ مورد امنی پیدا نکرد. OCR عربی صحیفه شروع شد (`tools/audit/ocr_sahifa.sh` ← `docs/audit/sahifa_ocr/`). | انجام شد |
 | ۱۴۰۵/۰۹/۱۳ | Hark | linecheck: تطبیق بدون فاصله (بنورالله/بنور الله) ← ۲۵ review دیگر ok. fill.py روی amals/ziyarat: ۱۰ کاندید بررسی و همه رد شد (نسخه دیگر یا سطر تکراری) — تکمیل خودکار به سقف رسیده و بقیه review نیاز به قضاوت انسانی دارند. `tg_MAFATIH10313_1471` بررسی شد (ok). `tools/audit/api_push.py` برای push از راه API. | انجام شد |
 | ۱۴۰۵/۰۹/۱۳ | Hark | مرحله ۵ آماده‌سازی: OCR عربی هر ۵۵۰ صفحه صحیفه (`tools/audit/ocr_sahifa.sh`، tesseract `ara` با psm 4) در `docs/audit/sahifa_ocr/pNNN.txt`. اسکریپت `tools/audit/sahifa_coverage.py` ← `docs/audit/sahifa_coverage.csv`: برای هر صفحه درصد پوشش در اپ (از OCR و از لایه متنی با حروف مرتب‌شده) و نزدیک‌ترین آیتم اپ. | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | linecheck: (۱) حذف پیشوندهای شماره/«میرزا حسین کاظم»/«پخش صوت» و تطبیق دوکلمه‌ای (۷۵٪) برای اختلاف یک‌کلمه‌ای، (۲) بررسی پست تلگرام خودِ آیتم (از id یا telegram_link) وقتی manifest به پست اشتباه لینک داده؛ اگر کامل بود source_url اصلاح و ok. نتیجه: review ← ok حدود ۱۳۰ مورد، no_source ← ok ۷۴ مورد. دستی: ۱۱ دعای روزهای رمضان ok (صفحه Y13 همه ۳۰ روز را دارد)، `dua_zikr_safar` ok، یادداشت دلیل review برای `dua_hasadat`، `dua_tasbih_zahra`، `tasbihat_zahra`، `dua_taqib_sobh_ahmad`. | انجام شد |
 
-### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۳)
+### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 341 | 765 | 53 | 1159 |
+| ok | 413 | 898 | 57 | 1368 |
 | fixed | 2 | 1 | 0 | 3 |
-| review | 101 | 341 | 11 | 453 |
+| review | 61 | 250 | 7 | 318 |
 | incomplete | 0 | 0 | 0 | 0 |
-| no_source | 171 | 104 | 53 | 328 |
+| no_source | 139 | 62 | 53 | 254 |
 | pending | 0 | 0 | 0 | 0 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
