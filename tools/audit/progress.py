@@ -30,7 +30,7 @@ def main():
     i = s.index("\n### آمار وضعیت"); s = s[:i].rstrip("\n") + "\n" + row + s[i:]
     c = Counter((r["file"], r["status"]) for r in csv.DictReader(open(MANIFEST, encoding="utf-8")))
     tab = ["### آمار وضعیت (به‌روز در %s)" % jdate(), "| status | duas | amals | ziyarat | جمع |", "|---|---|---|---|---|"]
-    for st in ("ok", "fixed", "review", "incomplete", "no_source", "pending"):
+    for st in ("ok", "fixed", "review", "incomplete", "no_source", "pending", "deleted"):
         v = [c[(f, st)] for f in ("duas", "amals", "ziyarat")]
         tab.append("| %s | %d | %d | %d | %d |" % (st, *v, sum(v)))
     a = s.index("### آمار وضعیت"); b = s.index("منبع انتخاب‌شده")

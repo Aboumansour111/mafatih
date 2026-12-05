@@ -1,0 +1,25 @@
+{
+ "file": "amals",
+ "index": 199,
+ "item": {
+  "id": "mulhaq_namaz_layl",
+  "title": "برخاستن از خواب و نماز شب (ملحقات)",
+  "category": "other",
+  "subcategory": "ملحقات",
+  "source": "عرفان / ترجمه انصاریان (مفاتیح الجنان)",
+  "source_url": "https://erfan.ir/mafatih386/",
+  "erfan_id": "386",
+  "content_type": "salat",
+  "status": "کلمه به کلمه از عرفان — کامل",
+  "sections": [
+   {
+    "arabic": "",
+    "translation": "برخاستن از خواب و نماز شب؛ روایات فضیلت و نهی از ترک در عرفان mafatih386 و کیفیت در mafatih387."
+   },
+   {
+    "arabic": "وَعَلَيْكَ بِصَلَاةِ اللَّيْلِ وَعَلَيْكَ بِصَلَاةِ اللَّيْلِ وَعَلَيْكَ بِصَلَاةِ اللَّيْلِ.",
+    "translation": "بر تو باد به نماز شب."
+   }
+  ]
+ }
+}

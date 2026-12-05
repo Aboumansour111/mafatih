@@ -1,0 +1,26 @@
+{
+ "file": "amals",
+ "index": 677,
+ "item": {
+  "id": "nawafil_mulhaq",
+  "title": "نوافل در باقیات الصالحات",
+  "category": "amal",
+  "subcategory": "نمازها",
+  "source": "عرفان / ترجمه انصاریان (مفاتیح الجنان)",
+  "source_url": "https://erfan.ir/mafatih386/",
+  "erfan_id": "386",
+  "content_type": "amal_steps",
+  "status": "کلمه به کلمه از عرفان — کامل",
+  "type": "عمل",
+  "sections": [
+   {
+    "arabic": "",
+    "translation": "نوافل در باقیات الصالحات؛ فضیلت نماز شب و نوافل یومیه در عرفان."
+   },
+   {
+    "arabic": "وَعَلَيْكَ بِصَلَاةِ اللَّيْلِ وَعَلَيْكَ بِصَلَاةِ الزَّوَالِ.",
+    "translation": "بر تو باد به نماز شب و نماز اول ظهر (نافله ظهر)."
+   }
+  ]
+ }
+}
