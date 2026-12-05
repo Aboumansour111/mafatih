@@ -315,3 +315,13 @@ pending the owner's confirmation that the earlier "do not delete the five batch-
 ### s16b statistics (docs/audit/DUPLICATES_s16b.md/.csv)
 1814 items (s16: 1871). Exact identical-Arabic groups 112 groups / 283 items / 171 redundant copies (s16: 148/368/220). Near-duplicate pairs 132 (s16: 136).
 Item-level redundant Arabic 24.5% (s16: 27.7%). Shared text (8-gram) 54.8%, redundant 36.9% (s16: 57.9% / 38.9%).
+
+## s16c (owner-approved 2026-12-05 21:50: «اره عین منبع باشه»)
+
+### s16c batch 1 — three batch-1 munajat copies deleted
+| deleted | keeper | reason / checks |
+|---|---|---|
+| dua_munajat_raghibin | munajat_raghebin | normalized Arabic identical (945 chars), no translation/intro/note X lacks; keeper holds the source heading «مناجات پنجم: راز و نیاز دلدادگان» (ERF 70) X lacks, so only this direction is content-safe; X erfan_id/source_url copied into keeper JSON |
+| dua_munajat_muftaqirin | munajat_moftagherin | identical (937), keeper holds heading «مناجات یازدهم: راز و نیاز نیازمندان» (ERF 76); erfan_id/source_url copied |
+| munajat_mutawassilin | munajat_motavasselin | identical (544), keeper holds heading «مناجات دهم: راز و نیاز توسل جویان» (ERF 75); X note was only a stale placeholder («جای‌نگهدار — محتوا بعداً از مفاتیح تکمیل می‌شود»); erfan_id/source_url copied |
+No references to these ids (JSON, lib/**/*.dart, native kt). Backups in docs/audit/deleted/. munajat_raghebin's empty subcategory left unchanged (not approved).
