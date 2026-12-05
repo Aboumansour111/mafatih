@@ -1,0 +1,38 @@
+{
+ "file": "amals",
+ "id": "dua_alam",
+ "doc": "docs/audit/cache/erfan/449.txt",
+ "replace": "all",
+ "note": "s15: owner-delegated 2026-12-05 («هرکار صلاح میدونی انجام بده، فقط محتوا با منابع فرق نکنن»): rebuilt verbatim from the opening sub-section of ERF 449 «دعا برای رفع انواع دردها و بیماری ها» (https://erfan.ir/mafatih449/) = Mafatih Bab 3 (ملحقات) first entry «ادعیه آلام و اسقام»: Ibn Tawus / Sa'id b. Abi al-Fath narration + the 40-times du'a «بسم الله الرحمن الرحيم الحمد لله رب العالمين حسبنا الله…» + its sequel, up to the source's next heading «دعای یا من کبس الارض» (3 sections). The rest of ERF 449 is not added: its sub-sections are separate items (mulhaq_c568 یا من کبس، mulhaq_c570 دعای عافیت، mulhaq_c572، mulhaq_c574، mulhaq_c576); its unheaded passages (عدة الداعی «اللهم إنك عيّرت أقواما…»؛ «وننزل من القرآن…»؛ and from «شیخ شهید نقل کرده» to the end: «اللهم أزل عنه العلل…»، «يا منزل الشفاء…»، «إلهي كلما أنعمت علي…»، two Najashi hirz) are in no app item — owner may want them added later. Old text (= first two duas of ERF 490, duplicate of mulhaq_c638) replaced; match is by heading (exact Mafatih entry title); textual overlap with the old text is only the Sadiq narration formula",
+ "sections": [
+  {
+   "arabic": "",
+   "translation": [
+    "سید ابن طاووس در کتاب",
+    "«چهل بار» بگوید:"
+   ]
+  },
+  {
+   "arabic": [
+    "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ، الْحَمْدُ",
+    "بِاللّٰهِ الْعَلِيِّ الْعَظِيمِ."
+   ],
+   "translation": [
+    "به نام خدا که رحمتش بسیار",
+    "جز به خداى بلندمرتبه بزرگ."
+   ]
+  },
+  {
+   "arabic": "",
+   "translation": [
+    "دست به موضع بیماری بمالد،",
+    "و اسلامش نیکو گردید."
+   ]
+  }
+ ],
+ "manifest": {
+  "source_url": "https://erfan.ir/mafatih449/",
+  "match_percent": "100"
+ },
+ "erfan_id": "449"
+}
