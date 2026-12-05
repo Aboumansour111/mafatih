@@ -303,8 +303,8 @@ class TodayPick {
       'amal_215',
       'amal_jamadi1',
       'amal_jamadi2',
-      'amal_rajab_mushtarak',
-      'amal_shaban_mushtarak',
+      'amal_002', // Rajab card -> full ERF 83 item (amal_rajab_mushtarak deleted in s15: truncated duplicate)
+      'amal_034', // Sha'ban card -> full ERF 99 item (amal_shaban_mushtarak deleted in s15: truncated duplicate)
       'amal_ramadan_mushtarak',
       'amal_shawal',
       'amal_dhu_qada',
