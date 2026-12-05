@@ -169,12 +169,13 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s21 دسته ۱: dua_doshanbe عین ERF 13 (fixed)؛ حذف mulhaq_awdha_doshanbe→dua_doshanbe و mulhaq_awdha_chaharshanbe→mulhaq_c566 (عنوان عوذه، محتوا صفحهٔ ERF) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s21 دسته ۲: amal_namaz_hadi و dua_yekshanbe عین ERF 611/12 (fixed)؛ حذف namaz_hadi→amal_namaz_hadi، amal_238→dua_yekshanbe، munajat_khaefin→munajat_khaifin (به مشهور) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s21 دسته ۳: munajat_shabaniyeh/shabaniyya عین ERF 101، mulhaq_namaz_laylat_dafn عین کل ERF 413، amal_tolue_ghorub عین ERF 378 (fixed؛ بدون حذف) | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s21 دسته ۴: amal_249 ترتیب عین ERF 386 (fixed)؛ یافته: ترجمهٔ dua_jome از پست 1547 است نه انصاریان ERF 17 (تصمیم مالک) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 467 | 1048 | 97 | 1612 |
-| fixed | 63 | 53 | 18 | 134 |
+| ok | 467 | 1047 | 97 | 1611 |
+| fixed | 63 | 54 | 18 | 135 |
 | review | 9 | 19 | 3 | 31 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
