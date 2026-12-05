@@ -91,6 +91,7 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | review: fixed taqibat_subh (یادداشت مؤلف و دعای «لا حول... توکلت علی الحی...» پایان ERF 8)، sajda_shukr (پایان فصل سجده شکر ERF 370)، mulhaq_c624 و adab_dukhul_manzil (دعاهای ۴ تا ۸ بیرون رفتن از منزل، ERF 483) — همه با addsec. ok: azkar_masa (مرز با salawat_zarrab)، amal_232، amal_235. یادداشت: amal_namaz_kazim و amal_ch_292 (عنوان با محتوا نمی‌خواند). | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | review: fixed nawafil_yawmiyya (حذف «<P» و افزودن «وعلیک بصلاة اللیل...» عین ERF 386)؛ پاک‌سازی تکهٔ HTML در dua_qunut (بخش یتیم حذف شد)؛ یادداشت dua_zikr_wahid_qahhar (ترکیبی با عنوان نامرتبط). erfspec.py: برچسب «پخش صوت» از بخش‌ها حذف می‌شود. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | no_source (گام ۲): best_source روی ۷۴ ردیف؛ ziyarat_salawat_hujaj fixed (ادامهٔ صلوات بر حجج از امام حسن و حسین تا ولی امر، عین ERF 322 با rebuild). erfspec.py: حذف «پخش صوت: نام قاری» و جدا کردن سرتیتر پیش از آن. یادداشت: ۵ آیتم جمعه (amal_ruz_jome، amal_shab_jome، dua_jome_mafatih، dua_jome، dua_jome_ghadah_rida) محتوای یکسان و نامرتبط دارند (سوره جمعه/ملک)؛ ziyarat_sayyid_muhammad ترکیبی بریده. | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | گام ۶ (فرمت): فقط ۲ آیتم بخش «عربیِ بی‌ترجمه» داشتند که در واقع فارسی بودند: mulhaq_c582 و amal_138 (سرتیترهای «شب اول:»...) ← انتقال از فیلد arabic به translation بدون تغییر متن. یادداشت no_source: dua_tasbih_jome/dua_tasbih_panjshanbe (تجمیع پست‌های تقویم روزانه). | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
