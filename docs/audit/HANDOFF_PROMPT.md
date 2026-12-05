@@ -31,3 +31,41 @@ docs/audit/PROGRESS.md
 - متن را با OCR عربی (مثلاً tesseract با زبان ara) از تصویر صفحه بخوان و خروجی را با تصویر صفحه مقایسه کن.
 - هیچ کلمه‌ای را حدسی تبدیل یا «اصلاح» نکن. هر کلمه‌ای که وارد اپ می‌شود باید یک کلمه درست و معنی‌دار عربی/فارسی باشد، دقیقاً مطابق متن چاپی صحیفه.
 - اگر کلمه‌ای خوانا نبود یا مطمئن نبودی، آن مورد را وارد نکن و در manifest با review و شماره صفحه علامت بزن.
+
+---
+
+## پرامپت ادامه (پایان نشست ۶ — ۱۴۰۵/۰۹/۱۴)
+
+وضعیت: از ۱۹۶۰ ردیف manifest (۱۷ آیتم sah_ جدید در نشست ۶)، ok ۱۷۴۰، fixed ۵۰، review ۹۸، no_source ۷۲. ردیف‌های ok و fixed را دوباره کار نکن. از docs/audit/PROGRESS.md و docs/audit/HANDOFF_PROMPT.md و ستون status/notes در docs/audit/manifest.csv پیروی کن (یادداشت‌های نشست ۵ با پیشوند s5: و نشست ۶ با s6:). فهرست مطالب صحیفه و حکم هر مدخل: docs/audit/sahifa_toc.csv (ستون verdict).
+
+منابع: yamani13.com/doa، erfan.ir (صفحات ۱ تا ۱۰۰۹؛ کش در گیت نیست: اول pip install beautifulsoup4 lxml، بعد ERF_ALL=1 python3 tools/audit/fetch_sources.py erfan و سپس fetch_sources.py telegram، yamani، sahifa)، تلگرام MahdiMedia5 و MAFATIH10313، و PDF صحیفه مهدویه.
+
+قوانین ثابت:
+• متن ناقص فقط کلمه‌به‌کلمه از منبع کامل شود؛ هرگز خلاصه یا بازنویسی نکن. متنی که با «...» خلاصه شده باید کامل بازسازی شود.
+• دعای کمیل باید نسخه yamani13 باشد. dua_kumayl و ziyarat_ashura دست نخورند.
+• عربی در arabic، فارسی در translation. متن فقط عربی ترجمه فارسی AI بگیرد با translation=AI. متن فقط فارسی دست نخورد. id ها عوض نشوند.
+• بعد از هر ویرایش JSON در native/app/src/main/assets/data، کپی به lib/data. قبل از هر دسته owner پر شود. هر دسته یک کامیت + به‌روزرسانی manifest و PROGRESS.md (با tools/audit/progress.py "<شرح>"). آخر کار push. build فقط اگر خواستم.
+• اختلاف فقط در واژه‌های فارسی، عنوان‌ها یا فاصله = ok. GAP که متنش در آیتم هم‌منبع مجاور هست (مرز آیتم، و عنوان آیتم نشان می‌دهد زیربخش است) = ok با ذکر نام آیتم در notes. اگر آیتم کلی و آیتم مجاور کپی کامل‌تر آن است، ok نزن.
+• اگر مطمئن نیستی دنبالهٔ منبع مال همین آیتم است، چیزی اضافه نکن و review بزن با دلیل در notes.
+• صحیفه: لایه متنی PDF خراب است؛ هرگز از pdftotext کپی نکن (فقط شمارهٔ صفحه‌های فهرست از آن قابل‌اعتماد است). عربی را از تصویر صفحه (pdftoppm -f N -l N -r 200 -png؛ برای اعراب ریز -r 300 و برش) بخوان و با OCR در docs/audit/sahifa_ocr مقایسه کن؛ حدس نزن؛ مورد مشکوک review با شماره صفحه. آیتم جدید: source_code=SAH، شماره صفحه در notes، id با پیشوند sah_. اگر جای‌نگهدار خالی هم‌موضوع در اپ هست، به‌جای آیتم جدید همان را پر کن (مثل dua_hajar_aswad).
+
+ابزارها (tools/audit):
+• پوش با api_push.py: python3 tools/audit/api_push.py . Aboumansour111/mafatih content-audit سپس git fetch --depth 1 origin content-audit و git reset --soft FETCH_HEAD.
+• erfspec.py <doc> "<عبارت شروع>" "<عبارت پایان>" --file F --id ID [--mode rebuild --replace all|a,b | --mode addsec --after N] [--intro] --note "..." --out spec.json — پوشش باید 1.000 باشد؛ بعد rebuild.py/addsec.py <spec> اول --dry. نشانهٔ end یکتا بده. (متن فقط‌فارسی: --intro لازم است.)
+• best_source.py، doccov.py <id> <erfan id> [--fa] [--ctx]، loc.py، linecheck.py، sibling_check.py <file>، addsec.py، rebuild.py، fill.py (اول --dry)، match.py (فقط روی کپی)، sahifa_coverage.py، sahifa_toc.py (جدید: فهرست صحیفه ← sahifa_toc.csv؛ اجرا ستون verdict را پاک می‌کند، قبلش پشتیبان بگیر)، progress.py.
+• کمکی‌های نشست ۶ (در /tmp بودند، اگر لازم شد دوباره بساز): بررسی سطربه‌سطر پست تلگرامِ خودِ آیتم از docs/audit/cache/telegram/<chan>.json (کلید = شمارهٔ پست؛ برای پست ریپلای که در کش فقط نقل‌قول دارد: https://t.me/<chan>/<n>?embed=1)؛ جستجوی عبارت نرمال‌شده در کل اپ؛ پوشش اجتماعِ آیتم‌های هم‌منبع روی یک صفحهٔ ERF.
+
+قدم‌های بعدی به ترتیب:
+1. صحیفه (گام ۵) — باقی‌ماندهٔ فهرست: ۱۶ مدخل sahifa_toc.csv با verdict «بررسی نشد (s6)» (اعمال روزانه ص ۹۱–۱۴۵، دعای افتتاح ص ۲۱۴–۲۱۹، قراءة سورة القدر ص ۲۲۵) را با تصویر صفحه بررسی کن (متن‌های اعراب‌دار با OCR پوشش کم نشان می‌دهند؛ با عبارت کلیدی در اپ جستجو کن). کاندیدهای no_source که احتمالاً از صحیفه‌اند (پوشش OCR): azkar_subh ص ۹۳–۹۵ (۶۸٪)، dua_hayat_qalb ص ۱۴۱–۱۴۳، mulhaq_b539 ص ۹۳–۹۵، dua_salat_nashiya ص ۱۲۵–۱۲۷؛ و dua_reza_li_mahdi (ص ۱۶۰–۱۶۴)، amal_qabl_al_nawm_sahifa، dua_azkar_rajab_sahifa، amal_qiraat_sur_khas (ص ۱۳۱)، dua_marifat_al_haqq (ص ۳۰۰) — با تصویر صفحه تطبیق و اگر کامل بود source=SAH و ok.
+2. review باقی‌مانده (۹۸): عمدتاً ترکیبی یا عنوان نامرتبط؛ گروه صفحات چندآیتمی ERF 349 (تسبیح زهرا/تربت) و ERF 361 (تعقیبات صبح) و ERF 2 (amal_taqibat_moshtarak) و ERF 449 (mulhaq_c572) — محتوای زیادی از این صفحات در هیچ آیتمی نیست؛ برای هر آیتم فقط زیربخش خودش را بسنج. mulhaq_safe_burn_drown (ERF 493)، mulhaq_safe_morning (ERF 510)، mulhaq_c654 (ERF 497)، mulhaq_b525/b529/b533/b535/b537/b541، dua_la_hawla، amal_ch_337، mulhaq_dua_tamjid (ERF 680)، mulhaq_b553 (ERF 389).
+3. no_source (۷۲): عمدتاً ترکیبی‌های ERF 579–600، 370–389، و آیتم‌های mulhaq_ar_* کانال الأعمال العبادية.
+4. ترجمه (گام ۶): آیتم‌های sah_ نشست ۶ ترجمهٔ AI دارند؛ فقط بازبینی.
+
+موارد منتظر تصمیم من (دست نزن مگر بگویم):
+- dua_alam/dua_shifa_marad/mulhaq_c578/mulhaq_taawidh_head/dua_sahm/mulhaq_c638، dua_afzal_zikr، mulhaq_b555، dua_ch_036، amal_010، amal_salat_kusuf، adab_wudu
+- amal_rajab_mushtarak/amal_shaban_mushtarak/amal_shaban_nisf/amal_eid_fitr/amal_between_tulu/adab_bayn_tuluayn
+- mulhaq_awdha_yekshanbe، namaz_kazem، ziyarat_sajjad_baqir_sadiq(_seshanbe)، dua_hajat_sadiq، dua_hizb_bahr، dua_ism_azam_amir، dua_ch_025، ziyarat_rawda، ziyarat_askari، ziyarat_askari_panjshanbe، ziyarat_shuhada_karbala، ziyarat_askariyain، ziyarat_wada_aemma
+- dua_yawm_thalith_shaban، amal_namaz_kazim، amal_ch_292، dua_zikr_wahid_qahhar، amal_ruz_jome/amal_shab_jome/dua_jome_mafatih/dua_jome/dua_jome_ghadah_rida، ziyarat_sayyid_muhammad، dua_tasbih_jome/dua_tasbih_panjshanbe، mulhaq_b577، ziyarat_wareth/ziyarat_warith_full
+- نشست ۶: amal_162 (محتوای اعمال رجب با عنوان ذکر دههٔ اول ذی‌الحجه)، adab_libas (خلاصهٔ بی‌منبع)، mulhaq_d666 و mulhaq_b495 (جای‌نگهدار)، تکراری‌ها amal_122=amal_124 (کل ERF 135) و amal_027=amal_um_dawud (کل ERF 93)، sah_ziyarat_sajjad (متن صحیفه با «...» شروع می‌شود؛ منشور کامل ۲۱.۷.۲۰۲۵ پیدا نشد)، sah_ziyarat_kazim (اعراب شعر ص ۲۹۴: «عَبَرةٍ»، «الدُموعُ»، «للعَدوُّ» همان‌طور که چاپ شده)، sah_shahadat_zahra (ص ۲۷۴: «وأنا اليه» چاپی)، و بخش‌های نثری/پرسش‌وپاسخ/علاج‌های صحیفه (ص ۶۲–۸۷، ۱۶۹–۱۷۷، ۲۳۰–۲۳۲، ۲۵۴–۲۶۲، ۲۹۸–۳۶۹، ۴۱۵–۴۴۳) که در اپ نیستند — اضافه شوند یا نه.
+
+نزدیک ۹۵٪ سهمیه روزانه متوقف شو، push کن و یک پرامپت ادامه مثل همین بده.
