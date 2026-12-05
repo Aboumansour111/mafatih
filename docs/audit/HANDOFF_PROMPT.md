@@ -69,3 +69,14 @@ docs/audit/PROGRESS.md
 - نشست ۶: amal_162 (محتوای اعمال رجب با عنوان ذکر دههٔ اول ذی‌الحجه)، adab_libas (خلاصهٔ بی‌منبع)، mulhaq_d666 و mulhaq_b495 (جای‌نگهدار)، تکراری‌ها amal_122=amal_124 (کل ERF 135) و amal_027=amal_um_dawud (کل ERF 93)، sah_ziyarat_sajjad (متن صحیفه با «...» شروع می‌شود؛ منشور کامل ۲۱.۷.۲۰۲۵ پیدا نشد)، sah_ziyarat_kazim (اعراب شعر ص ۲۹۴: «عَبَرةٍ»، «الدُموعُ»، «للعَدوُّ» همان‌طور که چاپ شده)، sah_shahadat_zahra (ص ۲۷۴: «وأنا اليه» چاپی)، و بخش‌های نثری/پرسش‌وپاسخ/علاج‌های صحیفه (ص ۶۲–۸۷، ۱۶۹–۱۷۷، ۲۳۰–۲۳۲، ۲۵۴–۲۶۲، ۲۹۸–۳۶۹، ۴۱۵–۴۴۳) که در اپ نیستند — اضافه شوند یا نه.
 
 نزدیک ۹۵٪ سهمیه روزانه متوقف شو، push کن و یک پرامپت ادامه مثل همین بده.
+
+## پرامپت ادامه (پایان نشست ۷ — ۱۴۰۵/۰۹/۱۴)
+
+وضعیت: head ریموت eec0697. ok ۱۷۶۷، fixed ۶۰، review ۶۹، no_source ۶۴. ردیف‌های ok و fixed را دوباره کار نکن. منابع، قوانین ثابت و ابزارها همان پرامپت نشست ۶ (بالا) است؛ یادداشت‌های نشست ۷ با پیشوند s7:.
+
+قدم‌های بعدی به ترتیب:
+1. پنج خلاصهٔ AI را با erfspec.py (کل صفحه، --mode rebuild --replace all --intro) و rebuild.py (اول --dry) بازسازی کن و source_code=ERF و url بگذار: mulhaq_dream_matlab←ERF 546، mulhaq_d650←562، amal_110←855، amal_176←887، mulhaq_d644←552.
+2. no_source/review باقی‌مانده: بهترین صفحهٔ ERF را با shingle چهارکلمه‌ای روی کش عرفان پیدا کن؛ پوشش دوطرفه ≥۸۵٪ → بازه‌های گمشده را بررسی → ok یا بازسازی. کاندیدها: ziyarat_adab (ERF 190)، ziyarat_adab_safar (187)، dua_baad_fariza_ramadan (109)، azkar_baad_namaz (349)، mulhaq_c590 (465)، dua_saa_at_yawm و mulhaq_saat_day (392/401)، mulhaq_safe_thief، سپس ترکیبی‌های ERF 579–600 / 370–389، و mulhaq_ar_*.
+3. ترجمه: فقط بازبینی آیتم‌های sah_.
+
+موارد منتظر تصمیم من: همان فهرست پرامپت نشست ۶ به‌علاوهٔ amal_070، mulhaq_c674، mulhaq_b553، dua_salat_nashiya، amal_azkar_sahifa_daily، dua_tasbih_zahra/tasbihat_zahra، amal_ch_337/mulhaq_b535، dua_la_hawla/mulhaq_b537 (جزئیات در notes با پیشوند s7:).
