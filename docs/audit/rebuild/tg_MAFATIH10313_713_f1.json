@@ -1,0 +1,26 @@
+{
+ "file": "duas",
+ "id": "tg_MAFATIH10313_713",
+ "doc": "docs/audit/rebuild/src/tg_MAFATIH10313_716_769_788.txt",
+ "replace": [
+  2,
+  2
+ ],
+ "note": "s11: item (faraz series MAFATIH10313/713–788) lacked three passages; inserted verbatim from the channel posts (snapshot docs/audit/rebuild/src/tg_MAFATIH10313_716_769_788.txt): faraz 1 (post 716, «إلهي كم من عدو انتضى علي سيف عداوته…»)",
+ "sections": [
+  {
+   "arabic": "",
+   "translation": "فراز ۱"
+  },
+  {
+   "arabic": [
+    "اِلهی کمْ مِنْ عَدُوٍّ",
+    "وَلاِلاَّئِک مِنَ الذّ اکرینَ"
+   ],
+   "translation": [
+    "خدایا چه بسیار دشمنی",
+    "از ذاکران قرار ده،"
+   ]
+  }
+ ]
+}

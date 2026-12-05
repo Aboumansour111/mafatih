@@ -1,0 +1,27 @@
+{
+ "file": "duas",
+ "id": "tg_MAFATIH10313_713",
+ "doc": "docs/audit/rebuild/src/tg_MAFATIH10313_716_769_788.txt",
+ "replace": [
+  24,
+  24
+ ],
+ "note": "s11: item (faraz series MAFATIH10313/713–788) lacked three passages; inserted verbatim from the channel posts (snapshot docs/audit/rebuild/src/tg_MAFATIH10313_716_769_788.txt): faraz 13 (post 769, «إلهي وسيدي وكم من عبد أمسى وأصبح فقيراً عائلاً…»)",
+ "sections": [
+  {
+   "arabic": "",
+   "translation": "فراز ۱۳"
+  },
+  {
+   "arabic": [
+    "اِلهی وَسَیدی وکمْ مِنْ",
+    "وَلاِلاَّئِک مِنَ الذّ اکرینَ."
+   ],
+   "translation": [
+    "خدای من و آقای",
+    "از ذاکران قرار بده"
+   ]
+  }
+ ],
+ "start": "https://t.me/MAFATIH10313/769"
+}
