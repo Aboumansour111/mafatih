@@ -107,15 +107,16 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s7 batch4: mulhaq_dua_tamjid completed (Yusha' letter dua, ERF 680 segs 153–159); mulhaq_b553 analysed (composite, owner decision) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s7 batch5: review — real ERF pages found (653, 584, 353, 464, 408, 699, 406, 396) → ok; amal_108 ok; hirz_safar tail added (ERF 189) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s7 batch6: sources found by Persian shingle search — amal_138 (ERF 146), mulhaq_awdha_chaharshanbe/mulhaq_c566 (ERF 448), amal_namaz_hadi (ERF 611), mulhaq_c582, adab_wudu_mulhaq ok; namaz_hajat rebuilt verbatim (ERF 425) | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s7 batch7: mulhaq_hirz_sajjad rebuilt verbatim (ERF 57); sources found amal_141 (ERF 874), mulhaq_b587 (ERF 409); amal_070/mulhaq_c674 content found but title mismatch → review | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 557 | 1105 | 103 | 1765 |
-| fixed | 16 | 32 | 11 | 59 |
+| ok | 557 | 1107 | 103 | 1767 |
+| fixed | 16 | 33 | 11 | 60 |
 | review | 18 | 41 | 10 | 69 |
 | incomplete | 0 | 0 | 0 | 0 |
-| no_source | 29 | 33 | 5 | 67 |
+| no_source | 29 | 30 | 5 | 64 |
 | pending | 0 | 0 | 0 | 0 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
