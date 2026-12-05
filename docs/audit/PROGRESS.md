@@ -66,13 +66,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | linecheck: (۱) حذف پیشوندهای شماره/«میرزا حسین کاظم»/«پخش صوت» و تطبیق دوکلمه‌ای (۷۵٪) برای اختلاف یک‌کلمه‌ای، (۲) بررسی پست تلگرام خودِ آیتم (از id یا telegram_link) وقتی manifest به پست اشتباه لینک داده؛ اگر کامل بود source_url اصلاح و ok. نتیجه: review ← ok حدود ۱۳۰ مورد، no_source ← ok ۷۴ مورد. دستی: ۱۱ دعای روزهای رمضان ok (صفحه Y13 همه ۳۰ روز را دارد)، `dua_zikr_safar` ok، یادداشت دلیل review برای `dua_hasadat`، `dua_tasbih_zahra`، `tasbihat_zahra`، `dua_taqib_sobh_ahmad`. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | دانلود کل صفحات مفاتیح عرفان (ERF_ALL=1، ۱ تا ۱۱۰۰) و اجرای دوباره match: برای ۱۰۶ ردیف no_source منبع ERF پیدا شد (review)، و linecheck از این‌ها و review های قبلی ۴۹ مورد را ok کرد. دستی ok: namaz_mayyit، mulhaq_namaz_parents، mulhaq_c596 (اختلاف نسخه)، amal_namaz_jafar (فقط ترجمه‌های میان‌خطی)، چهار پست تلگرام که فقط خط «اضغط...» نداشتند. وضعیت: ok 1425، review 367، no_source 148، fixed 3. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | دستی زیارات: ziyarat_askariyain ok؛ برای ziyarat_amir_mutlaqa، ziyarat_masjid_boratha، tg_MAFATIH10313_714 یادداشت دقیق خطوط ناقص در notes (review). قدم بعدی: (۱) review های دارای GAP عربی ۱ تا ۳ خط در amals با linecheck --show و درج دستی، (۲) ziyarat_qobur_momenin و ziyarat_amir_mutlaqa و tg_MAFATIH10313_714 بازسازی دستی، (۳) ۱۴۸ no_source باقی‌مانده، (۴) صحیفه (گام ۵)، (۵) ترجمه AI (گام ۶). | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | تکمیل دستی (fixed، متن عینِ عرفان): `mulhaq_c628` دعای پنجم رزق (ابوبصیر/«اللهم انی اسالک حسن المعیشة...») + یادداشت نویسنده؛ `ziyarat_amir_mutlaqa` دستور «پس ضریح را ببوس...» + «یا مولای الیک وفودی...» + ترجمه، و حذف تکهٔ یتیم انتهای بخش ۴۹ که دنبالهٔ همین دعا بود؛ `tg_MAFATIH10313_714` فراز عربی «و یوم احد...» در بخش ۲۲. ابزار جدید `tools/audit/addsec.py` (برش عینی بین دو نشانه با تطبیق بدون اعراب؛ spec ها در `docs/audit/addsec/`). | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 437 | 912 | 77 | 1426 |
-| fixed | 2 | 1 | 0 | 3 |
-| review | 88 | 248 | 30 | 366 |
+| fixed | 2 | 2 | 2 | 6 |
+| review | 88 | 247 | 28 | 363 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 88 | 50 | 10 | 148 |
 | pending | 0 | 0 | 0 | 0 |
