@@ -350,3 +350,14 @@ Skipped in this pass (listed for owner):
 - mulhaq_b557 «عوذه عقرب» = mulhaq_c618 «عوذات عقرب و مار»; mulhaq_hirz_shuroor = mulhaq_ch_hirz_jin; dua_tulu_ghurub = dua_azkar_qabl_ghurub; amal_ch_280 = amal_dhu_hijja_mushtarak; mulhaq_d668 «اسناد حدیث کساء» = mulhaq_d670 — titles name different things → mislabel rule (no delete).
 - Weekday tasbih/awza/zahra groups, amal_142/143/144, amal_097/099/amal_ramadan_shab1, amal_122/124, amal_170/172, amal_149/150, amal_189/269 — identical text under different titles → mislabel rule; most already review.
 - Contained sub-parts (amal_051 ⊂ amal_046, amal_040 ⊂ amal_034, khawas_ayat ⊂ khawas_surahs, ziyarat_hussein_nisf_rajab ⊂ ziyarat_hussein_nisf_shaban, …) — different titled parts → §F, kept.
+
+### s16c batch 4 — mislabeled weekday tasbih rebuilt verbatim (§D)
+dua_tasbih_shanbe / dua_tasbih_yekshanbe / dua_tasbih_seshanbe held the ERF 11/12/14 «دعای روز …» text (present in dua_shanbe/dua_yekshanbe/dua_seshanbe; secloss = 0 sections lost).
+Rebuilt verbatim from the same source pair used for dua_tasbih_doshanbe (s10): Arabic from the MahdiMedia5 posts «تسبيح يوم …» (المصباح للكفعمي), Persian from the MAFATIH10313 «ترجمه تسبیح روز …» posts:
+| id | Arabic | Persian |
+|---|---|---|
+| dua_tasbih_shanbe | https://t.me/MahdiMedia5/245 | https://t.me/MAFATIH10313/1509 |
+| dua_tasbih_yekshanbe | https://t.me/MahdiMedia5/291 | https://t.me/MAFATIH10313/1481 |
+| dua_tasbih_seshanbe | https://t.me/MahdiMedia5/392 | https://t.me/MAFATIH10313/1437 |
+Only channel headers/footers/emoji removed; source brackets (e.g. «[اسْتَسْلَمَ‏]») kept. Old items in docs/audit/replaced/. Status fixed. (Saturday Arabic also matches ahlolbait.com/content/8452 «تسبیح روز شنبه (مصباح المتهجد)» apart from minor variants.)
+Same channels also hold the «عوذة/عوذه» texts (MahdiMedia5/244 Saturday; MAFATIH10313 1506 Sat, 1476 Sun, 1434 Tue, 1592 Thu, 1529 Fri) → next batch for the awza items.
