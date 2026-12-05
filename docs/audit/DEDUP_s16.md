@@ -553,3 +553,12 @@ Selection (tools: /workspace/work/s22/rep.py, rep3.py): same channel, same title
 - dua_raf_shayatin → amal_ch_281 (same post 108; X = 52% of the post, fully inside the verbatim keeper; lacks 0).
 - docs/audit/ERFSURVEY_s22.tsv: per-item letter diff of the ok items vs their cached ERF page (sorted by number of diff ops; NB: survey taken before batch 8 edits).
 - dupstats docs/audit/DUPLICATES_s22: 92 exact groups (221 items, 129 extra copies); 116 near pairs; item-level redundant Arabic 21.5% (s21: 23.1%); shared 8-gram text 53.1% (s21: 54.2%).
+
+## s23 (2026-12-05)
+Owner rule 2026-12-05 23:34 (standing): «اگه اصل نسخه فرق داشت، اصل و ترجمه از تلگرام بیان؛ ولی اگه فقط ترجمه فرق داره، اولویتش مهم نیست از هر کدوم اوردی».
+
+### Batch 1 — Thursday عوذه (owner 23:32: «عوذه پنجشنبه نسخه تلگرام قرار بگیره»)
+- Source posts compared: t.me/MahdiMedia5/1200 (= 10838, Kafʿami text, Persian in t.me/MAFATIH10313/1592), t.me/MahdiMedia5/985 (same Kafʿami Arabic + extra paragraph «وَأعِيذُ نَفْسِي بِقُدْرَةِ الله…حَسْبُنَا الله وَ نِعْمَ الْوَكِيلُ», sources المصباح للكفعمي + بحار الانوار; no Persian in the post), t.me/MahdiMedia5/158 (different, undiacritized recension «أعيذ نفسي ووالدي وولدي…» with extra Qur'anic clauses; no Persian). No MAFATIH10313 post links to 985 or 158 (all ~2380 posts scanned).
+- Keeper: tg_MahdiMedia5_985 — Arabic already word-for-word = post 985 (only the trailing «وَ» of sec 2 moved to sec 3, text unchanged); Persian secs 0–3 = MAFATIH10313/1592 verbatim (was an unsourced translation; old item in replaced/tg_MahdiMedia5_985.json); sec 4 (Bihar paragraph) keeps its earlier translation (no Telegram translation exists). Moved amals/other/حرز و حفاظت → duas/حفظ (with the other weekday عوذه items, at 1200's old position). Status fixed.
+- Deleted: tg_MahdiMedia5_1200 → tg_MahdiMedia5_985 (Arabic ⊂ keeper, Persian merged; only lack = label «منبع: المصباح کفعمی», keeper has «منابع: المصباح کفعمی؛ بحار الانوار…»). No references in JSON/dart/kt.
+- Kept: tg_MahdiMedia5_158 — different recension with unique passages not in post 985 (owner asked to keep both in that case).
