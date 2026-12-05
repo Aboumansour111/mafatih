@@ -569,3 +569,8 @@ Owner rule 2026-12-05 23:34 (standing): «اگه اصل نسخه فرق داشت
   - dua_arafa_hussein rebuilt verbatim from ERF 160 (page title = item title; 61 sections, letter-identical incl. the Ibn Tawus addition). fixed.
   - dua_arafeh deleted → tg_MAFATIH10313_88 (the Telegram تکمله, Telegram-first). dua_ch_027 deleted → tg_MAFATIH10313_798 (the Telegram «دعای رسول الله (ص) در روز عرفه»). Lost only old-print variants (spelled-out «طاها/ياسين/كاف ها يا عين صاد…», some Persian wording) — backups in deleted/ and replaced/.
   - Note: the Telegram تکمله posts differ: MahdiMedia5/7038 = ERF 160 letters; MAFATIH10313/88 has ~17 variant readings (kept as its own item).
+
+### Batch 3 — mislabeled ضراب copies + Telegram reposts
+- dua_salawat_askari, dua_salawat_sajjad_seshanbe, dua_salawat_fulk → salawat_zarrab: all three held the same صلوات ابوالحسن ضراب (t.me/MAFATIH10313/75–76) under unrelated titles; Arabic ⊂ keeper, lacks 0 (nothing lost). Real Askari salawat = tg_MahdiMedia5_164 / 10206; no source text found for «صلوات بر امام سجاد در روز سه‌شنبه» or «صلوات کشتی نجات».
+- Sahifa du'a 4 reposts: tg_MahdiMedia5_171, 5360, 2187 → tg_MahdiMedia5_27418 (newest; same Arabic apart from channel promo/source-label words; only AI/Persian translations differ — owner rule 23:34: translation-only differences don't matter).
+- Zaynab ziyarat «المفجعة للقلوب»: tg_MahdiMedia5_2648 → tg_MahdiMedia5_12891 (identical Arabic; only translation differs).
