@@ -594,3 +594,15 @@ Left for owner/source work: azkar_hifz_yamani/dua_hifz_1 (post MahdiMedia5/19620
 - Earlier "Telegram Arabic replaced by ERF" check (owner 23:33–23:34): 0 confirmed cases across replaced/ (24 items with changed Arabic) and deleted/ (Telegram items deleted for a non-Telegram keeper); details in HANDOFF_PROMPT_s24.txt.
 - Telegram↔ERF same-text conflicts with differing Arabic: tools in /workspace/work/s23/tgconf.py (182 overlapping pairs, ~20 high-overlap) → s24 step 1.
 - Batch 6: Sahifa reposts tg_MahdiMedia5_223, 13366, 2221 → tg_MahdiMedia5_27561 (du'a 5) and tg_MahdiMedia5_573, 2488 → tg_MahdiMedia5_27777 (du'a 12): same Arabic body (only promo/«كتاب»/basmala/heading «دعائه/دعاؤه»), no instruction loss, translation-only differences.
+
+## s24
+
+Owner rule (2026-12-05 23:34): if the Arabic differs between the Telegram post and Mafatih/ERF → Arabic and translation from Telegram; if only the translation differs → either is fine.
+
+### s24 batch 1 — Khams-Ashar munajats (Telegram-first Arabic)
+Keepers keep their place/ids; Arabic replaced word-for-word by the newest Telegram repost (re-split on the keeper's section boundaries, letters-identical to the post body); translation kept = Ansarian/ERF (posts have no translation). Channel epigraph «لا تفوتك أدعية الصحيفة السجادية…» / attribution «الإمام أحمد الحسن(ع) التيه أو الطريق الى الله ص٤٨» not copied (banner present in 60+ items). Backups docs/audit/replaced/<id>.s24.json.
+- munajat_arefin (ERF 77) ← t.me/MahdiMedia5/27727 (real difference: المصافاة→المصافات). Deleted (same Arabic body, only own translation + banner): tg_MahdiMedia5_27727, 2518, 1742, 9462.
+- munajat_shakerin (ERF 71) ← 28093 (ERF «وجب عليّ» vs Telegram «وجب»). Deleted: tg_MahdiMedia5_28093, 2144, 20081.
+- dua_munajat_mutasim (ERF 79) ← 27835 (اللاجين→اللاجيين). Deleted: tg_MahdiMedia5_27835, 2597.
+- dua_munajat_shakin (ERF 67) ← 20113 (تسرها→يسرها, مشيئتك). Deleted: tg_MahdiMedia5_20113, 9154.
+- Check per deletion: Arabic core (from first «إلهي/اللهم» to «الراحمين») letter-identical to keeper; refs 0.
