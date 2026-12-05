@@ -77,13 +77,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | review/no_source پست‌های تلگرام: ۱۴ ok (تنها TAIL خط ارجاع/فوتر)، ۹ ok (پست خودِ آیتم کامل؛ «مفاتيح الجنان»)، و بررسی همه آیتم‌های tg_ در برابر پست خودشان ← ۲۲ ok (۰ GAP، بدون TAIL، پوشش ≥۵۰٪). | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | جمع‌بندی این نشست: ۱۰ fixed جدید (ziyarat_qobur_momenin، amal_arafah/172/170، amal_025، amal_044، namaz_amir، dua_mujir/dua_mubin/amal_ch_326) و حدود ۱۲۰ ok؛ پوشش ok+fixed از ۷۴٪ به ۸۰٪. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | ziyarat_adab_sardab: بخش بریدهٔ ۱۹ با ادامهٔ زیارت عین ERF 310 تکمیل شد (۴ بخش)، هنوز review برای بخش ورود به سرداب. ابزار `tools/audit/boundary_check.py` (بعد از linecheck --show در /tmp/lcs_*.txt): اگر همه GAP/TAIL عربی در آیتم هم‌منبع (همان source_url) باشند ← کاندید ok؛ ۲۵ ردیف پس از بررسی ok شد (مثلاً amal_133 وداع رمضان: GAP ها اعمال ۳ و ۴ شب آخرند که در amal_132 هست). | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | ابزار `tools/audit/sibling_check.py`: سطرهای عربی منبعِ مشترک که آیتم ندارد (سر، وسط، انتها) اگر همه در آیتم هم‌منبع باشند ← کاندید مرز آیتم. پس از قضاوت بر اساس عنوان، ۳۹ review ← ok. موارد مشکوک به «کپی ناقصِ آیتم کلی» (amal_rajab_mushtarak، amal_shaban_mushtarak، amal_shaban_nisf، amal_eid_fitr) با یادداشت در review ماندند. | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 497 | 989 | 81 | 1567 |
+| ok | 503 | 1021 | 82 | 1606 |
 | fixed | 5 | 10 | 2 | 17 |
-| review | 56 | 171 | 24 | 251 |
+| review | 50 | 139 | 23 | 212 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 57 | 41 | 10 | 108 |
 | pending | 0 | 0 | 0 | 0 |
