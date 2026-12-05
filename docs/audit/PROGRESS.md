@@ -162,6 +162,7 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16c: آمار DUPLICATES_s16c (عربی زائد ۲۴٫۳٪) + HANDOFF_PROMPT_s19 | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16d A1: protected Friday group resolved (Quran-section text kept in dua_jome_mafatih; amal_ruz_jome=ERF 20, dua_jome=ERF 17, dua_jome_ghadah_rida=ERF 19 verbatim); deleted amal_shab_jome, tg_MAFATIH10313_1547, ziyarat_warith_full, ziyarat_sajjad_baqir_sadiq | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16d B1: 7 same-title duplicates deleted (identical/contained, nothing lost); remaining same-title groups listed in SAMETITLE_s16d.md | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s16d: DUPLICATES_s16d stats (item-level redundant Arabic 23.2%), handoff prompt s20 | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
@@ -188,5 +189,5 @@ python3 match.py                         # تطبیق؛ ردیف‌های fixed 
 - روش تطبیق: نرمال‌سازی (حذف اعراب/تطویل/نیم‌فاصله، ی/ک، أإآ→ا، ة→ه)، شینگل ۴کلمه‌ای، پیدا کردن متراکم‌ترین خوشه در هر منبع. `match_percent` = درصدی از متن منبعِ هم‌تراز که در اپ هست (ok ≥۹۵، incomplete ۵۰–۹۵، review کمتر از ۵۰ یا تطبیق ضعیف). اگر منبع لینک‌شده نزدیک به بهترین باشد ترجیح دارد؛ در notes «not the linked source» یعنی منبع دیگری بهتر بود.
 - محدودیت‌ها: لایه متن PDF صحیفه حروف داخل لیگاتورها را جابه‌جا می‌کند (املهدویه، امحد)؛ برای SAH کلمات با حروف مرتب‌شده مقایسه می‌شوند (فقط برای تطبیق، نه برای کپی متن — برای انتقال متن از صحیفه باید متن را از نسخه دیگر یا OCR گرفت). اگر اپ فقط انتهای یک متن را نداشته باشد و منبع صفحه‌ای مشترک بین چند مورد باشد، ممکن است ok گزارش شود. ردیف‌های review و no_source بررسی دستی لازم دارند.
 
-**قدم بعدی:** s16d/s20: same-title groups needing source checks
+**قدم بعدی:** s20: see docs/audit/HANDOFF_PROMPT_s20.txt
 - محدودیت‌های splice: فقط بین سطرهای منطبق درج می‌کند (انتهای گم‌شده و مقدمه بیش از ۳۰ کلمه را review می‌کند)؛ سطر فارسی را فقط وقتی درج می‌کند که بعد از عربیِ گم‌شده بیاید (وگرنه نسخه دیگر ترجمه است)؛ عربی بدون اعراب، سطرهای دارای عدد یا «:» و سطرهای فقط‌فارسی را اعمال نمی‌کند. کش منابع باید از قبل ساخته شده باشد (`fetch_sources.py`).
