@@ -361,3 +361,15 @@ Rebuilt verbatim from the same source pair used for dua_tasbih_doshanbe (s10): A
 | dua_tasbih_seshanbe | https://t.me/MahdiMedia5/392 | https://t.me/MAFATIH10313/1437 |
 Only channel headers/footers/emoji removed; source brackets (e.g. «[اسْتَسْلَمَ‏]») kept. Old items in docs/audit/replaced/. Status fixed. (Saturday Arabic also matches ahlolbait.com/content/8452 «تسبیح روز شنبه (مصباح المتهجد)» apart from minor variants.)
 Same channels also hold the «عوذة/عوذه» texts (MahdiMedia5/244 Saturday; MAFATIH10313 1506 Sat, 1476 Sun, 1434 Tue, 1592 Thu, 1529 Fri) → next batch for the awza items.
+
+### s16c batch 5 — mislabeled weekday «عوذه» items rebuilt verbatim (§D)
+Each held the ERF «دعای روز …» text (identical to dua_<day>/amal_238; nothing lost — checked with secloss + ERF 11). Rebuilt from the source pair used for dua_awza_shanbe: Persian = MAFATIH10313 «ترجمه عوذه روز …», Arabic = the MahdiMedia5 post that translation links to (المصباح للكفعمي; the older undiacritized MahdiMedia5 343/391/158 posts are a different, Bihar-al-Anwar wording and were NOT used):
+| id | Arabic | Persian |
+|---|---|---|
+| dua_awza_doshanbe | https://t.me/MahdiMedia5/10967 | https://t.me/MAFATIH10313/1460 |
+| dua_awza_seshanbe | https://t.me/MahdiMedia5/11000 | https://t.me/MAFATIH10313/1434 |
+| dua_awza_panjshanbe | https://t.me/MahdiMedia5/10838 | https://t.me/MAFATIH10313/1592 |
+| mulhaq_awdha_shanbe | https://t.me/MahdiMedia5/10905 | https://t.me/MAFATIH10313/1506 |
+| mulhaq_awdha_yekshanbe | https://t.me/MahdiMedia5/10936 | https://t.me/MAFATIH10313/1476 |
+Batch-4 check: the tasbih translations link to MahdiMedia5 10040/9379/9905, whose normalized Arabic is identical to the 245/291/392 posts used.
+Skipped: dua_awza_chaharshanbe (= dua_chaharshanbe text; Arabic exists at MahdiMedia5/443 but no MAFATIH10313 Persian found in posts 1220–1698) → still mislabeled; mulhaq_awdha_jome (⊂ amal_242/tg_MAFATIH10313_1547), mulhaq_awdha_doshanbe (902 chars, not identical to dua_doshanbe), mulhaq_awdha_chaharshanbe (holds ERF 448 weekday-namaz text) → need a closer look.
