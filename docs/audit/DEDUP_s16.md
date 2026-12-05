@@ -618,3 +618,7 @@ Keepers keep their place/ids; Arabic replaced word-for-word by the newest Telegr
 - Deleted: awdha_general «عوذه‌های عمومی» and mulhaq_ch_hirz_jin «حرز حفظ از شر جنیان» (identical copies, lacks 0); hirz_shorur (same text + same Ansarian translation; Arabic differs only in hamza seat/spacing «اخسئوا/اخسؤا», «و الشياطين»; its title/link came from t.me/MAFATIH10313/5, a Persian star-of-David post that does not hold this text). refs 0.
 - Telegram check: t.me/MahdiMedia5/62 «أحراز» is a multi-hirz post with a longer recension of the Sajjad hirz (extra verses «وعنت الوجوه…»); it is not in the app as its own item → not imported (would need owner approval to add).
 - Checked, no action (ERF item = larger page or orthography only): tg_MAFATIH10313_1680 ⊂ amal_223 (ERF 184), tg_MAFATIH10313_2072 vs amal_096 (ERF 125 page), tg_MahdiMedia5_17078 vs ziyarat_fatima_yekshanbe (ERF 33; أسألك/أسئلك hamza spelling; post adds a second recension).
+
+### s24 batch 4 — نماز امیرالمؤمنین (ع)
+- namaz_amir (ERF 23, duas/روزانه): Arabic differs from Telegram (post «أيا ربّاه», extra «يا متحنّن», «بك», «خلقي/خلفي», closing «ثمّ قال (ع)…») → prayer/narration/du'a = t.me/MahdiMedia5/202 (word-identical, checked against the post), Arabic + translation of tg_MahdiMedia5_202; ERF-only tail kept verbatim (author's note «نویسنده گوید…» + Friday salawat «اللّٰهُمَّ صَلِّ عَلَى النَّبِيِّ الْعَرَبِيِّ وَآلِهِ» with its hadith). Deleted tg_MahdiMedia5_202 → namaz_amir (lacks 0, refs 0).
+- Checked, no action: dua_sayfi_saghir vs dua_ism_azam_amir (different du'as sharing a passage).
