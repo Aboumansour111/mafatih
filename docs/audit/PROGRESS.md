@@ -133,17 +133,18 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s14 batch A (بخش ۲، تلگرام): dua_parishani ← MAFATIH10313/110، dua_goshayesh_zanashuyi ← 121، dua_dafe_tab ← 123 (عین پست؛ ترجمهٔ آیهٔ سخره AI) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s14 batch A (بخش ۳): dua_hijab_ali ← MAFATIH10313/106، dua_sahifeh_7 ← 78 (عربی) + ترجمهٔ موجود | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15 batch A (بخش ۴، تلگرام): جایگزینی بخش‌ها با متن واقعی عنوان، عین پست — dua_zakhireh ← MAFATIH10313/66 (ترجمهٔ AI)، dua_ch_035 ← 1521 (+ترجمهٔ پیوندی Varesin13/10175)، dua_ch_030 ← 178 (دعا: ترجمهٔ AI)، dua_ch_033 ← 176 (ترجمهٔ AI)، dua_zikr_safar ← 3007، dua_awza_jome ← MahdiMedia5/190 + MAFATIH10313/1529، dua_awza_shanbe ← MahdiMedia5/244 + MAFATIH10313/1506، dua_ru_yat_al_mahdi ← MahdiMedia5/1452 (ترجمهٔ AI) | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s15 گروه ۱ (تأیید مالک ۱۴۰۵/۰۹/۱۴): حذف ۱۵ آیتم با عنوان نادرست و بی‌منبع با پشتیبان در docs/audit/deleted (dua_marifat_al_haqq، dua_laylat_al_qadr، amal_qabl_al_nawm_sahifa، amal_243، dua_azkar_rajab_sahifa، amal_162، amal_070، mulhaq_c674، dua_hizb_bahr، dua_hajat_sadiq، dua_ch_036، dua_yawm_thalith_shaban، dua_zikr_wahid_qahhar، amal_namaz_kazim، amal_ch_292)؛ هیچ ارجاع کدی نداشتند | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 547 | 1114 | 101 | 1762 |
 | fixed | 46 | 49 | 19 | 114 |
-| review | 11 | 28 | 7 | 46 |
+| review | 5 | 21 | 7 | 33 |
 | incomplete | 0 | 0 | 0 | 0 |
-| no_source | 9 | 0 | 0 | 9 |
+| no_source | 7 | 0 | 0 | 7 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 7 | 20 | 2 | 29 |
+| deleted | 15 | 27 | 2 | 44 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 
