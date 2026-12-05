@@ -710,3 +710,8 @@ Searched the full MAFATIH10313 channel (posts 1–3268 indexed from t.me/s pages
 - mulhaq_b537 → dua_la_hawla (same ERF 361 passage «هفتم: فضیلت بسمله و حوقله»; keeper has the intro + translation) — keeper title → «فضیلت (بسم اللّه الرحمن الرحیم و لاحول ولا قوة الا باللّه)».
 - amal_jamadi2 → amal_217 (ERF 180; X ⊂ K, nothing lost); library_service.dart monthAmal → amal_217.
 - Left: namaz_mayyit / mulhaq_namaz_parents (42-letter fragments labelled ERF 413 — source_url likely wrong), khawas_ayat / khawas_surahs (ERF 545, source_url doubtful).
+
+### s25 wrap-up
+- dupstats docs/audit/DUPLICATES_s25 (after batch 5): 44 exact groups (99 items, 55 extra copies; s24 50/71); 81 near pairs (s24 85); item-level redundant Arabic 15.3% (s24 17.1%); shared 8-gram text 49.0% (s24 49.8%).
+- Not deleted: dua_ayat_rizq / zekr_afzayesh_rizq_2 (identical, but both titles name other texts — both hold the Imam-Zaman du'a «اللهم ارزقنا توفیق الطاعة» → Q5 policy in s26); namaz_mayyit / mulhaq_namaz_parents (different titles, 42-letter fragments).
+- Handoff: docs/audit/HANDOFF_PROMPT_s26.txt.
