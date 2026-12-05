@@ -84,15 +84,16 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | ziyarat_adab_sardab fixed (گام ۲): بخش ورود به سرداب عین ERF 310 با addsec (۸ بخش: «آنگاه نزد سرداب غیبت...»، «الله اکبر... هدانا لهذا»، «السلام علی ولی الله...»، «اللهم صل علیه وعلی خدامه...»، «اللهم طال الانتظار...»، «...اصحاب الحق»، «آنگاه وارد صفه شو» + «اللهم عبدک الزائر...»). پایان آیتم = پایان همین زیارت؛ زیارات بعدی صفحه («السلام علی الحق الجدید...») جدا هستند و اضافه نشدند. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | review (گام ۱، دور ۳): کش کامل دوباره ساخته شد (عرفان ۱۰۰۴، تلگرام ۳۰۵۶+۷۳۱۲، یمانی ۴۹). ابزار کمکی تطبیق با «بهترین سند» (به‌جای لینک manifest): بسیاری review ها به صفحه اشتباه لینک بودند (مثلاً دعای یکشنبه ERF 12 نه 11). fixed: amal_238 (دعای یکشنبه، rebuild از ERF 12)، mulhaq_b509 (پایان ERF 678)، ziyarat_hasan_doshanbe/ziyarat_ch_010/ziyarat_hasan_hussein_doshanbe (زیارت جمعه بریده با «<A title» ← عین ERF 39). حدود ۴۵ review ← ok (منبع درست در source_url). یافته: ۲۶ آیتم دارای تکهٔ HTML «<A title=» (نشانهٔ بریدگی متن در منبع اپ) — فهرست در گزارش نهایی. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | پاک‌سازی تکه‌های HTML «<A title=» در آیتم‌های review/no_source: mulhaq_ar_adhkar_nawm و amal_262 (ترجمهٔ بریده ← ترجمهٔ کامل ERF 581/386)، dua_zahra_arbia/panjshanbe و ziyarat_masjid_saasa (حذف پیشوند/بخش یتیم)، dua_fakk_al_sihr (ادامهٔ دعای رمضان عین ERF 838)، dua_zakhireh (پایان دعای نماز میت زن عین ERF 585). dua_hajat_sadiq و namaz_kazem و ziyarat_sajjad_baqir_sadiq(_seshanbe) و dua_ch_030 و dua_qunut یادداشت شدند. | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | no_source (گام ۳): با تطبیق «بهترین سند» ۳۴ ردیف ok (مناجات‌های خمسه‌عشر ERF 73-76/515-518، namaz_jawad، namaz_rasul، dua_yastashir، khawas_*، ziyarat_kazemain، ziyarat_muslim_aqil و ...)؛ dua_samat fixed (درج «وبارکت لیعقوب اسرائیلک فی امة موسی علیهما السلام» عین ERF 43). گام ۶ (ترجمه/فرمت): ترجمهٔ AI برای amal_rajab_yamani (شش آیه) و ph_اذان_مهدیین (بازچینی عبارات عربی اذان/اقامه که در فیلد ترجمه بود)؛ انتقال متن فارسی/فوتر از فیلد arabic به translation در ۲۰ آیتم؛ dua_asharat بخش ۱۲. | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 524 | 1042 | 91 | 1657 |
-| fixed | 5 | 17 | 6 | 28 |
-| review | 29 | 111 | 10 | 150 |
+| ok | 550 | 1045 | 94 | 1689 |
+| fixed | 6 | 17 | 6 | 29 |
+| review | 29 | 111 | 11 | 151 |
 | incomplete | 0 | 0 | 0 | 0 |
-| no_source | 57 | 41 | 10 | 108 |
+| no_source | 30 | 38 | 6 | 74 |
 | pending | 0 | 0 | 0 | 0 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
@@ -109,5 +110,5 @@ python3 match.py                         # تطبیق؛ ردیف‌های fixed 
 - روش تطبیق: نرمال‌سازی (حذف اعراب/تطویل/نیم‌فاصله، ی/ک، أإآ→ا، ة→ه)، شینگل ۴کلمه‌ای، پیدا کردن متراکم‌ترین خوشه در هر منبع. `match_percent` = درصدی از متن منبعِ هم‌تراز که در اپ هست (ok ≥۹۵، incomplete ۵۰–۹۵، review کمتر از ۵۰ یا تطبیق ضعیف). اگر منبع لینک‌شده نزدیک به بهترین باشد ترجیح دارد؛ در notes «not the linked source» یعنی منبع دیگری بهتر بود.
 - محدودیت‌ها: لایه متن PDF صحیفه حروف داخل لیگاتورها را جابه‌جا می‌کند (املهدویه، امحد)؛ برای SAH کلمات با حروف مرتب‌شده مقایسه می‌شوند (فقط برای تطبیق، نه برای کپی متن — برای انتقال متن از صحیفه باید متن را از نسخه دیگر یا OCR گرفت). اگر اپ فقط انتهای یک متن را نداشته باشد و منبع صفحه‌ای مشترک بین چند مورد باشد، ممکن است ok گزارش شود. ردیف‌های review و no_source بررسی دستی لازم دارند.
 
-**قدم بعدی:** (۱) `python3 tools/audit/sibling_check.py <file> --near` و linecheck --show: ردیف‌هایی که سطر بی‌جفت دارند را دستی ببین؛ پایان بریده ← addsec، متن خلاصه‌شده ← rebuild. (۲) ziyarat_adab_sardab: بخش ورود به سرداب («الله اکبر... السلام علی ولی الله...») از ERF 310. (۳) ۱۰۸ no_source. (۴) صحیفه گام ۵. (۵) ترجمه AI گام ۶. تصمیم ویراستاری: گروه dua_alam، dua_afzal_zikr، mulhaq_b555، dua_ch_036، amal_010، amal_salat_kusuf، adab_wudu، کپی‌های کوتاه amal_rajab_mushtarak/amal_shaban_mushtarak/amal_shaban_nisf/amal_eid_fitr/amal_between_tulu/adab_bayn_tuluayn.
+**قدم بعدی:** (۱) review باقی‌مانده (۱۵۱): بسیاری مرکب‌اند؛ ابزار پیشنهادی: تطبیق با بهترین سند در کل کش (نه source_url) و بررسی MISS ها. یادداشت‌های s3 در notes دلیل هر مورد را دارد. (۲) no_source باقی‌مانده (۷۴): عمدتاً آیتم‌های مرکب/خواص یا بدون منبع در کش. (۳) ۲۶ آیتم دارای تکهٔ HTML «<A title=» یا «href=#content_note» (نشانهٔ بریدگی) — آن‌هایی که ok هستند (dua_ism_azam_amir، dua_ch_025، ziyarat_rawda، ziyarat_askari، ziyarat_askari_panjshanbe، ziyarat_shuhada_karbala، ziyarat_askariyain، ziyarat_wada_aemma) نیاز به تصمیم مالک دارند. (۴) صحیفه گام ۵. (۵) تصمیم ویراستاری: گروه dua_alam، dua_afzal_zikr، mulhaq_b555، dua_ch_036، amal_010، amal_salat_kusuf، adab_wudu، کپی‌های کوتاه amal_rajab_mushtarak/amal_shaban_mushtarak/amal_shaban_nisf/amal_eid_fitr/amal_between_tulu/adab_bayn_tuluayn، و موارد s3: mulhaq_awdha_yekshanbe، namaz_kazem، ziyarat_sajjad_baqir_sadiq(_seshanbe)، dua_hajat_sadiq، dua_hizb_bahr.
 - محدودیت‌های splice: فقط بین سطرهای منطبق درج می‌کند (انتهای گم‌شده و مقدمه بیش از ۳۰ کلمه را review می‌کند)؛ سطر فارسی را فقط وقتی درج می‌کند که بعد از عربیِ گم‌شده بیاید (وگرنه نسخه دیگر ترجمه است)؛ عربی بدون اعراب، سطرهای دارای عدد یا «:» و سطرهای فقط‌فارسی را اعمال نمی‌کند. کش منابع باید از قبل ساخته شده باشد (`fetch_sources.py`).
