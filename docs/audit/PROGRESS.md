@@ -131,13 +131,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s14 batch B: برش آیتم‌های ترکیبی به بخش خودشان (namaz_askari، ziyarat_kazem_reza_jawad_hadi، ziyarat_hussein_doshanbe، dua_rizq، ziyarat_sayyid_muhammad، ziyarat_anbia)، بازسازی عین منبع (dua_baraat_al_dhimma و dua_la_hawla ← ERF 361، amal_233 ← ERF 7، ziyarat_masjid_saasa ← ERF 245)، حذف ضمیمهٔ «تکمیل از مفاتیح» در ۷ آیتم mulhaq_ar_*، حذف مقدمهٔ بی‌منبع dua_meraj | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s14 batch A (بخش ۱، منابع عرفان): جایگزینی بخش‌ها با متن واقعی عنوان، عین منبع — dua_reza_li_mahdi ← ERF 315، khawas_kursi ← ERF 596، dua_qunut ← ERF 347، amal_262 ← ERF 484، namaz_shab ← ERF 386–387 | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s14 batch A (بخش ۲، تلگرام): dua_parishani ← MAFATIH10313/110، dua_goshayesh_zanashuyi ← 121، dua_dafe_tab ← 123 (عین پست؛ ترجمهٔ آیهٔ سخره AI) | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s14 batch A (بخش ۳): dua_hijab_ali ← MAFATIH10313/106، dua_sahifeh_7 ← 78 (عربی) + ترجمهٔ موجود | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 547 | 1114 | 101 | 1762 |
-| fixed | 36 | 49 | 19 | 104 |
-| review | 21 | 28 | 7 | 56 |
+| fixed | 38 | 49 | 19 | 106 |
+| review | 19 | 28 | 7 | 54 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 9 | 0 | 0 | 9 |
 | pending | 0 | 0 | 0 | 0 |
