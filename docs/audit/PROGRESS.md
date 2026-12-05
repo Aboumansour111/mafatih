@@ -166,17 +166,18 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s20 B-1 batch1: 3 same-title deletions (amal_ch_325, namaz_reza, namaz_askari) + 2 keepers made verbatim | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s20 batch2: dua_tasbih_jome/panjshanbe rebuilt verbatim from Telegram (189+1534, 159+1583); 2 duplicate tg items deleted | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s20 batch3: dua_awza_jome verbatim (MahdiMedia5/10871 + MAFATIH10313/1529); tg_MahdiMedia5_190 deleted | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s21 دسته ۱: dua_doshanbe عین ERF 13 (fixed)؛ حذف mulhaq_awdha_doshanbe→dua_doshanbe و mulhaq_awdha_chaharshanbe→mulhaq_c566 (عنوان عوذه، محتوا صفحهٔ ERF) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 473 | 1053 | 97 | 1623 |
-| fixed | 59 | 51 | 18 | 128 |
+| ok | 472 | 1051 | 97 | 1620 |
+| fixed | 60 | 51 | 18 | 129 |
 | review | 9 | 19 | 3 | 31 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 79 | 88 | 11 | 178 |
+| deleted | 79 | 90 | 11 | 180 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 

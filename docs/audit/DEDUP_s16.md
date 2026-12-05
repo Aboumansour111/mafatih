@@ -435,3 +435,11 @@ Held: dua_ch_009 ⊆ mulhaq_sajda_shokr_reza (keeper has unrelated «اعمال 
 - dua_awza_jome rebuilt verbatim: Arabic t.me/MahdiMedia5/10871 (linked from the translation post), Persian t.me/MAFATIH10313/1529 «ترجمه عوذه روز جمعه» (fixed; backup replaced/dua_awza_jome.json).
 - Deleted tg_MahdiMedia5_190 → dua_awza_jome (identical Arabic; only extra = heading).
 - Kept: tg_MahdiMedia5_1228 (different translation + Arabic variant «وَ وَ اللَّبْسِ»). mulhaq_awdha_jome (title عوذه, content = ERF 17 dua text; 1 Arabic line «وَحْدَكَ لَا شَرِيكَ لَكَ وَ لَا عَدِيلَ…» found in no other item) → next: check that line against ERF 17/dua_jome, then rebuild as awdha (= dua_awza_jome) and delete.
+
+## s21
+
+### s21 batch 1 (mislabelled «عوذه» copies of ERF pages)
+- dua_doshanbe set verbatim to ERF 13 «دعای روز دوشنبه» (it lacked «وَ» before «آخِرَهُ»; letter-level compare with cached ERF 13 now differs only by the heading line = title) → fixed; old item docs/audit/replaced/dua_doshanbe.json.
+- mulhaq_awdha_doshanbe → dua_doshanbe: X titled «عوذه روز دوشنبه» but its content was ERF 13 (the Monday dua) word for word; after the fix above the keeper holds exactly the same sections (lacks 0, no refs). The real Monday عوذه stays as dua_awza_doshanbe. Cross-section (amals/ملحقات → duas/روزانه, named dua → duas).
+- mulhaq_awdha_chaharshanbe → mulhaq_c566: X titled «عوذه روز چهارشنبه» but content = ERF 448 «نمازهای ایام هفته» (whole page); sections byte-identical to mulhaq_c566, which carries the source title; same section amals/ملحقات; lacks 0, no refs (precedent: amal_shab_jome → amal_268, s16d).
+- Checked, not changed: mulhaq_sajda_shokr_reza ⊇ dua_ch_009 (both t.me/MAFATIH10313/177; dua_ch_009 is the post verbatim) but the keeper-candidate also carries a Telegram «اعمال روز نوروز» text (10 lines) found in no other item (amal_223 is the different ERF 184 text) → owner decision. dua_mubin («دعای مبین», placeholder note) holds the ERF 46 دعای مجیر text identical to dua_mujir → owner decision (rebuild as a real «دعای مبین» if one exists, or delete).
