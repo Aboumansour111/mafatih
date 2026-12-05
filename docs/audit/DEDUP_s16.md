@@ -658,3 +658,10 @@ Keeper per ERF page = the copy holding the whole page; titles set to the ERF sou
 - ERF 510: amal_100 → mulhaq_c672 (retitled «دعای رسول خدا، حضرت محمد(ص) برای امان از جن و انس»).
 - ERF 831: amal_075, amal_ch_282 → amal_ramadan_iftar.
 - Left (identity questions, not deleted): ERF 11 dua_zikr_akhir_panjshanbe = dua_shanbe text; ERF 13 dua_zahra_doshanbe/seshanbe = Monday du'a text; ERF 386 night-prayer group (amal_249 owner-kept; amal_189 «نماز شب اول محرم», amal_269 «نماز شب دوشنبه», amal_ch_297, mulhaq_b563, mulhaq_ar_dua_hazin hold the same page text under titles of other real texts); ERF 361 mulhaq_b537/dua_la_hawla; ERF 413 namaz_mayyit; ERF 545 khawas_ayat/khawas_surahs (source_url probably wrong); ERF 678 mulhaq_c626 ⊂ mulhaq_b509; ERF 180 amal_jamadi2 ⊂ amal_217 (keeper would be outside the month).
+
+### s24 batch 9 — identical same-thing pairs (/workspace/work/s24/eqscan.py)
+- mulhaq_d668 → mulhaq_d670 (t.me/MAFATIH10313/57; keeper title → source heading «متن حدیث شریف کساء یمانی»).
+- mulhaq_c612 «آیه سخره» → mulhaq_c610 «برای دفع شیطان و جادوگران و جنیان».
+- azkar_hifz_yamani → dua_hifz_1 (t.me/MahdiMedia5/19620; keeper title → «دعاء للحفظ»).
+- dua_arbia_amir → dua_chaharshanbe (Wednesday du'a, post 1701).
+- Left (identity unclear / needs source): dua_awza_chaharshanbe (Wednesday عوذه title, holds the Wednesday du'a), dua_zahra_doshanbe/seshanbe (ERF 13 text), dua_zikr_akhir_panjshanbe (ERF 11 text), dua_ch_024/dua_ch_029 (identical text under «خلاصی از زندان… حضرت زهرا» vs «دعای حضرت یوسف»; source_url MAFATIH10313/2586 wrong), dua_ayat_rizq/zekr_afzayesh_rizq_2 (identical yamani13 doaimammahdi extract), ERF 386 night-prayer group, amal_ch_271/amal_ch_277 (channel titles over ERF 648/122 text).
