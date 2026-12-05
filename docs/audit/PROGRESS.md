@@ -94,11 +94,12 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | گام ۶ (فرمت): فقط ۲ آیتم بخش «عربیِ بی‌ترجمه» داشتند که در واقع فارسی بودند: mulhaq_c582 و amal_138 (سرتیترهای «شب اول:»...) ← انتقال از فیلد arabic به translation بدون تغییر متن. یادداشت no_source: dua_tasbih_jome/dua_tasbih_panjshanbe (تجمیع پست‌های تقویم روزانه). | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | نشست ۶، صحیفه گام ۵: ۷ آیتم جدید در ziyarat.json (translation=AI، عربی از تصویر صفحه): sah_ziyarat_ansar (ص ۲۸۷–۲۸۹؛ تصمیم: یک آیتم مانند صحیفه، بخش دوم همان سلام محرم که در ziyarat_salam_ahmad_alhasan_husayn هست)، sah_ziyarat_shuhada (۲۸۹–۲۹۲)، sah_ziyarat_sajjad (۲۹۲–۲۹۳، review: متن صحیفه با «...» شروع می‌شود و منشور کامل پیدا نشد)، sah_ziyarat_kazim (۲۹۳–۲۹۴، review: اعراب مشکوک شعر ص ۲۹۴)، sah_ziyarat_kazim_ukhra (۲۹۵)، sah_shahadat_rida (۲۹۵–۲۹۶، متن کامل منشور از پانوشت ۲ به‌جای گزیدهٔ «...»)، sah_ziyarat_rida (۲۹۶–۲۹۷). | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | صحیفه گام ۵، مقایسهٔ فهرست مطالب (ص ۵۳۷–۵۴۸) با اپ: ابزار جدید tools/audit/sahifa_toc.py ← docs/audit/sahifa_toc.csv (۲۱۶ مدخل، بازهٔ صفحه، پوشش OCR/لایه متنی، نزدیک‌ترین آیتم، ستون verdict). ۸ آیتم جدید (عربی از تصویر صفحه، translation=AI): ziyarat.json — sah_shahadat_nabi (ص ۲۷۲)، sah_ziyarat_amir_shahada (۲۷۲–۲۷۳)، sah_shahadat_zahra (۲۷۴–۲۷۵، review)، sah_wiladat_hasan (۲۷۶)، sah_salam_hussein_ahmad (۲۷۶–۲۷۷)؛ duas.json — sah_dua_ramadan_ahmad (۲۰۴)، sah_dua_sal_miladi و sah_dua_wahhabiya (۴۰۷). بخش‌های نثر/پرسش‌وپاسخ و علاج‌ها (ص ۶۲–۸۷، ۲۹۸–۳۶۹، ۴۱۵–۴۴۳) در اپ نیستند ← تصمیم مالک. | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | صحیفه: ۳ آیتم جدید دیگر در duas.json (عربی از تصویر، translation=AI): sah_salawat_wiladat_hasan (ص ۲۲۰)، sah_dua_akhir_ramadan (ص ۲۲۱–۲۲۲، دو دعا)، sah_dua_hajar_aswad (ص ۲۵۲–۲۵۳). ستون verdict در sahifa_toc.csv برای بیشتر مدخل‌ها پر شد (۱۶ مدخل بخش اعمال روزانه ص ۹۱–۱۴۵ و افتتاح/سوره قدر هنوز «بررسی نشد»). | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 554 | 1062 | 103 | 1719 |
+| ok | 557 | 1062 | 103 | 1722 |
 | fixed | 11 | 20 | 11 | 42 |
 | review | 23 | 91 | 10 | 124 |
 | incomplete | 0 | 0 | 0 | 0 |
