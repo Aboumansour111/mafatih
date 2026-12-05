@@ -64,15 +64,16 @@
 | ۱۴۰۵/۰۹/۱۳ | Hark | linecheck: تطبیق بدون فاصله (بنورالله/بنور الله) ← ۲۵ review دیگر ok. fill.py روی amals/ziyarat: ۱۰ کاندید بررسی و همه رد شد (نسخه دیگر یا سطر تکراری) — تکمیل خودکار به سقف رسیده و بقیه review نیاز به قضاوت انسانی دارند. `tg_MAFATIH10313_1471` بررسی شد (ok). `tools/audit/api_push.py` برای push از راه API. | انجام شد |
 | ۱۴۰۵/۰۹/۱۳ | Hark | مرحله ۵ آماده‌سازی: OCR عربی هر ۵۵۰ صفحه صحیفه (`tools/audit/ocr_sahifa.sh`، tesseract `ara` با psm 4) در `docs/audit/sahifa_ocr/pNNN.txt`. اسکریپت `tools/audit/sahifa_coverage.py` ← `docs/audit/sahifa_coverage.csv`: برای هر صفحه درصد پوشش در اپ (از OCR و از لایه متنی با حروف مرتب‌شده) و نزدیک‌ترین آیتم اپ. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | linecheck: (۱) حذف پیشوندهای شماره/«میرزا حسین کاظم»/«پخش صوت» و تطبیق دوکلمه‌ای (۷۵٪) برای اختلاف یک‌کلمه‌ای، (۲) بررسی پست تلگرام خودِ آیتم (از id یا telegram_link) وقتی manifest به پست اشتباه لینک داده؛ اگر کامل بود source_url اصلاح و ok. نتیجه: review ← ok حدود ۱۳۰ مورد، no_source ← ok ۷۴ مورد. دستی: ۱۱ دعای روزهای رمضان ok (صفحه Y13 همه ۳۰ روز را دارد)، `dua_zikr_safar` ok، یادداشت دلیل review برای `dua_hasadat`، `dua_tasbih_zahra`، `tasbihat_zahra`، `dua_taqib_sobh_ahmad`. | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | دانلود کل صفحات مفاتیح عرفان (ERF_ALL=1، ۱ تا ۱۱۰۰) و اجرای دوباره match: برای ۱۰۶ ردیف no_source منبع ERF پیدا شد (review)، و linecheck از این‌ها و review های قبلی ۴۹ مورد را ok کرد. دستی ok: namaz_mayyit، mulhaq_namaz_parents، mulhaq_c596 (اختلاف نسخه)، amal_namaz_jafar (فقط ترجمه‌های میان‌خطی)، چهار پست تلگرام که فقط خط «اضغط...» نداشتند. وضعیت: ok 1425، review 367، no_source 148، fixed 3. | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 413 | 898 | 57 | 1368 |
+| ok | 437 | 912 | 76 | 1425 |
 | fixed | 2 | 1 | 0 | 3 |
-| review | 61 | 250 | 7 | 318 |
+| review | 88 | 248 | 31 | 367 |
 | incomplete | 0 | 0 | 0 | 0 |
-| no_source | 139 | 62 | 53 | 254 |
+| no_source | 88 | 50 | 10 | 148 |
 | pending | 0 | 0 | 0 | 0 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.

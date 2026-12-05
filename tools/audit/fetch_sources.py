@@ -41,6 +41,8 @@ ERF_CLS = re.compile(r"AboutText|TranslateText|paran")
 def erfan(limit=None):
     d = os.path.join(CACHE, "erfan"); os.makedirs(d, exist_ok=True)
     ids = sorted({m.group(1) for u in linked_urls() for m in [re.search(r"erfan\.ir/mafatih(\d+)", u)] if m}, key=int)
+    if os.environ.get("ERF_ALL"):  # whole book, not only linked pages (to find sources for no_source rows)
+        ids = sorted(set(ids) | {str(i) for i in range(1, int(os.environ.get("ERF_MAX", "1100")) + 1)}, key=int)
     todo = [i for i in ids if not os.path.exists(os.path.join(d, i + ".txt"))][:limit]
     def one(i):
         h = get("https://erfan.ir/mafatih%s/" % i)
