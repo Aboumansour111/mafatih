@@ -105,13 +105,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s7 batch2: review ERF 349/361 groups — dua_tasbih_zahra/tasbihat_zahra tail added; mulhaq_b533, mulhaq_b539 rebuilt verbatim (ERF 361); b525/b529/b535/b537/b541/amal_ch_337/dua_la_hawla ok (own subsection complete) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s7 batch3: amal_taqibat_moshtarak completed (ERF 2 tail), mulhaq_safe_morning rebuilt (ERF 568); mulhaq_c572/safe_burn_drown(ERF 538)/c654(ERF 498) ok | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s7 batch4: mulhaq_dua_tamjid completed (Yusha' letter dua, ERF 680 segs 153–159); mulhaq_b553 analysed (composite, owner decision) | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s7 batch5: review — real ERF pages found (653, 584, 353, 464, 408, 699, 406, 396) → ok; amal_108 ok; hirz_safar tail added (ERF 189) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 557 | 1090 | 103 | 1750 |
-| fixed | 15 | 31 | 11 | 57 |
-| review | 19 | 54 | 10 | 83 |
+| ok | 557 | 1099 | 103 | 1759 |
+| fixed | 15 | 32 | 11 | 58 |
+| review | 19 | 44 | 10 | 73 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 29 | 36 | 5 | 70 |
 | pending | 0 | 0 | 0 | 0 |
