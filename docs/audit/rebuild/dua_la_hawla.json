@@ -1,0 +1,26 @@
+{
+"file": "duas",
+"id": "dua_la_hawla",
+"doc": "docs/audit/cache/erfan/361.txt",
+"replace": "all",
+"note": "s14: owner-approved: rebuilt verbatim from ERF 361 part 7 (فضیلت بسمله و حوقله; adds the Persian translation of the Arabic formula); trailing piece of part 8 dropped (= mulhaq_b539)",
+"sections": [
+{
+"arabic": "",
+"translation": [
+"هفتم: فضیلت بسمله و حوقله («بسم",
+"از نماز صبح صد مرتبه بگوید:"
+]
+},
+{
+"arabic": [
+"بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ، لَاحَوْلَ وَلَا",
+"وَلَا قُوَّةَ إِلّا بِاللّٰهِ الْعَلِيِّ الْعَظِيمِ،"
+],
+"translation": [
+"به نام خدا که رحمتش بسیار",
+"بیشتر بگوید، ثوابش بیشتر خواهد بود."
+]
+}
+]
+}

@@ -1,0 +1,36 @@
+{
+"file": "duas",
+"id": "dua_baraat_al_dhimma",
+"doc": "docs/audit/cache/erfan/361.txt",
+"replace": "all",
+"note": "s14: owner-approved trim: item = ERF 361 part 9 «دعای ادای قرض» rebuilt verbatim (old text lacked the dua itself and ran on for 73 sections through ERF 361/370/372/377–379)",
+"sections": [
+{
+"arabic": "",
+"translation": [
+"نهم: دعای ادای قرض عیاشی از",
+"فرمود: پس از نماز صبح بگو:"
+]
+},
+{
+"arabic": [
+"تَوَكَّلْتُ عَلَى الْحَيِّ الْقَيُّومِ الَّذِي لَايَمُوتُ،",
+"حَقِّكَ إِلَيْكَ وَ إِلَى النَّاسِ ."
+],
+"translation": [
+"توکل کردم بر زنده پاینده‌ای که",
+"روایت شیخ و دیگران چنین است:"
+]
+},
+{
+"arabic": [
+"وَمِنْ غَلَبَةِ الدَّيْنِ، فَصَلِّ عَلَىٰ مُحَمَّدٍ",
+"حَقِّكَ إِلَيْكَ وَ إِلَى النَّاسِ ."
+],
+"translation": [
+"و از فشار قرض، پس بر",
+"به خود و مردم یاری کن."
+]
+}
+]
+}

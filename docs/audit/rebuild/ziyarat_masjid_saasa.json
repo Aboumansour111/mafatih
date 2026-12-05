@@ -1,0 +1,26 @@
+{
+"file": "ziyarat",
+"id": "ziyarat_masjid_saasa",
+"doc": "docs/audit/cache/erfan/245.txt",
+"replace": "all",
+"note": "s14: owner-approved: cut to the مسجد صعصعه part and rebuilt verbatim from ERF 245 (old secs 2–9 = run-on into ziyarat Imam Hussein, ERF 936/246/247, dropped; the Rajab dua is only cited, as in the source)",
+"sections": [
+{
+"arabic": "",
+"translation": [
+"و در نزدیکی مسجد او [مسجد",
+"و این دعا را خوانده است:"
+]
+},
+{
+"arabic": [
+"«اللّٰهُمَّ یَا ذَا الْمِنَنِ السَّابِغَةِ وَالْآلاءِ",
+"یَا ذَا الْمِنَنِ السَّابِغَةِ وَالْآلاءِ الْوَازِعَةِ»"
+],
+"translation": [
+"و ظاهر عمل آن حضرت نشان",
+"بخواهد می‌تواند مراجعه کند ان‌شاءالله تعالی."
+]
+}
+]
+}
