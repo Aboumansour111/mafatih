@@ -145,17 +145,18 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15 (owner-delegated 2026-12-05): illness items — dua_alam ← ERF 449 opening sub-section, mulhaq_c578 ← ERF 458 (verbatim, fixed); mulhaq_taawidh_head (ERF 455 already = dua_shifa_sar), dua_shifa_marad, dua_sahm stay review (no clear unique source) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15: duplicate-content statistics (read-only) → docs/audit/DUPLICATES_s15.md/.csv (tools/audit/dupstats.py): 170 exact groups (429 items), 145 near ≥90% pairs, 360 items fully contained in another; item-level redundant Arabic 31.1%, shared-passage coverage 60.0% (redundant 40.7%) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16 batch 1: munajat fix — dua_munajat_shakin/raghibin/muftaqirin/mutasim, munajat_mutawassilin rebuilt verbatim from ERF 67/70/76/79/75 (were 5 copies of the ERF 514 compilation); see DEDUP_s16.md | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s16 batch 2: 30 identical duplicates deleted (same placement, keeper holds all Arabic/translation/notes; backups in docs/audit/deleted; monthAmal Ramadan → amal_082); see DEDUP_s16.md | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 542 | 1113 | 103 | 1758 |
-| fixed | 54 | 55 | 19 | 128 |
+| ok | 533 | 1096 | 101 | 1730 |
+| fixed | 54 | 53 | 19 | 126 |
 | review | 2 | 10 | 5 | 17 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 7 | 0 | 0 | 7 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 15 | 33 | 2 | 50 |
+| deleted | 24 | 52 | 4 | 80 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 

@@ -29,3 +29,44 @@ Note for the owner: 13 of the 30 sections of the replaced 8007-char text (منا
 only in docs/audit/replaced/*.json. They can be added back as a correctly titled item (ERF 514 and the following pages) on request.
 Each rebuilt item now repeats an existing correctly sourced item (e.g. munajat_raghebin ERF 70, munajat_motavasselin ERF 75,
 munajat_moftagherin ERF 76) — candidates for a later dedup decision.
+
+## Batch 2 — identical groups, same section placement
+
+Deleted X in favour of keeper K. For every row: normalized Arabic of X == K (diacritics/spacing/ZWNJ/punctuation/letter-form
+normalization as dupstats.py, spaces ignored); every non-empty X section Arabic and Persian translation found verbatim
+(normalized) in K; X item note (non-placeholder) present in K; X not protected; X and K in the same file/category/subcategory
+(so no section of the app loses the entry); references searched in all JSON, lib/**/*.dart and native kt (none, except
+amal_ramadan_mushtarak in lib/services/library_service.dart monthAmal → repointed to amal_082). Backups: docs/audit/deleted/<X>.json.
+
+| deleted X | title | keeper K | title | source |
+|---|---|---|---|---|
+| dua_jawshan_kabir | جوشن کبیر | dua_joshane_kabir | دعای جوشن کبیر | https://erfan.ir/mafatih48/ |
+| dua_jawshan_saghir | جوشن صغیر | dua_joshan_saghir | دعای جوشن صغیر | https://erfan.ir/mafatih49/ |
+| ziyarat_ch_003 | زیارت سلمان محمدی (ره) | ziyarat_salman | زیارت سلمان فارسی | https://t.me/MAFATIH10313/966 |
+| dua_ch_048 | دعای خلاصی از زندان (از حضرت زهرا س) | dua_ch_024 | دعا برای خلاصی از زندان منقول از حضرت زهرا سلام الله علیها | https://t.me/MAFATIH10313/2586 |
+| tg_MahdiMedia5_44147 | صحیفه سجادیه – دعای ۵: دعا برای خود و اهل ولایتش | tg_MahdiMedia5_223 | دعای پنجم صحیفهٔ سجادیه: دعا برای خود و اهل ولایتش | https://t.me/MahdiMedia5/223 |
+| amal_057 | اعمال مشترک ماه رمضان | amal_082 | اعمال و دعاهای مشترک روزهای رمضان | https://erfan.ir/mafatih120/ |
+| amal_ramadan_mushtarak | اعمال مشترکه ماه رمضان | amal_082 | اعمال و دعاهای مشترک روزهای رمضان | https://erfan.ir/mafatih120/ |
+| mulhaq_hirz_reza | حرز امام رضا (ع) | mulhaq_c662 | رقعة الجیب | https://erfan.ir/mafatih503/ |
+| tg_MahdiMedia5_32787 | مناجات چهاردهم: مناجات المعتصمین | tg_MahdiMedia5_27835 | مناجات چهاردهم: مناجات المعتصمین | https://t.me/MahdiMedia5/27835 |
+| tg_MahdiMedia5_42757 | زیارت حضرت رقیه (ع) | tg_MahdiMedia5_8441 | زیارت حضرت رقیه (ع) | https://t.me/MahdiMedia5/8441 |
+| dua_ch_020 | دعای امام محمد جواد علیه السلام جهت برطرف شدن ظلم و ستم‏ | dua_ch_047 | دعای امام جواد (ع) برای رفع ظلم | https://t.me/MAFATIH10313/154 |
+| dua_ch_046 | حرز پیامبر (ص) | dua_ch_019 | حرز پیامبر اکرم صل الله علیه و آله الائمه و المهدیین و سلم تسلیما | https://t.me/MAFATIH10313/130 |
+| tg_MahdiMedia5_32819 | مناجات پانزدهم: مناجات الزاهدین | tg_MahdiMedia5_27871 | مناجات پانزدهم: مناجات زاهدین | https://t.me/MahdiMedia5/27871 |
+| mulhaq_namaz_hajat | نماز حاجت (ملحقات) | mulhaq_b601 | ایضاً نماز حاجت به سندهای معتبر | https://erfan.ir/mafatih436/ |
+| mulhaq_c676 | دعای حضرت رسول (صَلَّى اللّه عَلَيْهِ وَ آلِهِ وَسَلَّمَ) | mulhaq_c672 | دعای حضرت رسول (ص) برای امان از جن و انس | https://erfan.ir/mafatih510/ |
+| mulhaq_c660 | حرز امام موسی کاظم (عَلَيهِ السَّلَامُ) | mulhaq_hirz_kazem | حرز امام موسی کاظم (ع) | https://erfan.ir/mafatih502/ |
+| adab_wudu_mulhaq | آداب وضو (ملحقات) | adab_wudu | آداب وضو | https://erfan.ir/mafatih343/ |
+| tg_MahdiMedia5_32731 | حرز امیرالمؤمنین (ع) برای وسعت روزی و دفع شر و آزار | tg_MahdiMedia5_303 | حرز امیرالمؤمنین (ع) برای گشایش روزی و دفع شر | https://t.me/MahdiMedia5/303 |
+| adab_dukhul_masjid | آداب ورود به مسجد | adab_masjid | آداب مسجد رفتن | https://erfan.ir/mafatih344/ |
+| amal_ramadan_wada | وداع ماه رمضان | amal_133 | دعای وداع رمضان | https://erfan.ir/mafatih143/ |
+| mulhaq_dua_ghaybat | دعای زمان غیبت | mulhaq_dua_ghaybat2 | دعایی که در زمان غیبت باید خواند | https://erfan.ir/mafatih569/ |
+| dua_sham | دعای شامگاه | tg_MAFATIH10313_24 | دعای شامگاه | https://t.me/MAFATIH10313/24 |
+| tg_MahdiMedia5_40442 | سفارش امام احمد الحسن (ع) به نماز شب | tg_MahdiMedia5_88 | سفارش به نماز شب و گریه در آن | https://t.me/MahdiMedia5/88 |
+| mulhaq_c658 | حرز امام جعفر صادق (عَلَيهِ السَّلَامُ) | mulhaq_hirz_sadiq | حرز امام جعفر صادق (ع) | https://erfan.ir/mafatih501/ |
+| mulhaq_b591 | نماز هدیه معصومین (عَلَيهِمَا السَّلَامُ) | mulhaq_namaz_hadye | نماز هدیه معصومین (ع) | https://erfan.ir/mafatih412/ |
+| mulhaq_c668 | حرز حضرت مولانا القائم (عَلَيهِ السَّلَامُ) | mulhaq_hirz_qaem | حرز حضرت قائم (عج) | https://erfan.ir/mafatih508/ |
+| mulhaq_c666 | حرز امام حسن عسگری (عَلَيهِ السَّلَامُ) | mulhaq_hirz_askari | حرز امام حسن عسکری (ع) | https://erfan.ir/mafatih507/ |
+| mulhaq_c656 | حرز حضرت فاطمه (عَلَيهَا السَّلَامُ) | mulhaq_hirz_fatima | حرز حضرت فاطمه (س) | https://erfan.ir/mafatih499/ |
+| amal_037 | ذکر ماه شعبان | amal_035 | بهترین دعا و ذکر ماه شعبان | https://erfan.ir/mafatih811/ |
+| mulhaq_aqiqa | آداب و دعای عقیقه | mulhaq_d646 | آداب عقیقه | https://erfan.ir/mafatih556/ |
