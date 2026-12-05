@@ -733,3 +733,8 @@ Searched the full MAFATIH10313 channel (posts 1–3268 indexed from t.me/s pages
 - namaz_mayyit «نماز میت و آداب اموات» and namaz_mayyit_full «نماز میت (کامل)»: both held only a fragment of ERF 413 (لیلة الدفن prayer; whole page = mulhaq_namaz_laylat_dafn). Real text of the title = ERF 585 «حنوط و نماز میت» = item mulhaq_hanut_namaz → both deleted (orphan 0; namaz_mayyit_full's only extra was the non-source «فلان ابن فلان», ERF 413 has «قبر فلان»). No references.
 - mulhaq_namaz_parents «نماز برای والدین و اولاد و اموات»: held the same ERF 413 fragment; real text = ERF 415 «نماز فرزند برای پدر و مادر» (Baqiyat; no item had it) → rebuilt whole page verbatim (letters equal), title = source title, status fixed.
 - ERF titles 400–430 and 588–640 listed while searching (e.g. 414 «خیرات برای اموات», 412 «نماز هدیه معصومین(ع)», 416 «نماز گرسنه», 426–430 نمازهای حاجت).
+
+### s26 wrap-up
+- dupstats docs/audit/DUPLICATES_s26 (after batch 3): 42 exact groups (95 items, 53 extra copies; s25 44/55); 79 near pairs (s25 81); item-level redundant Arabic 14.4% (s25 15.3%); shared 8-gram text 48.0% (s25 49.0%).
+- Open owner question: keep the Uhud passage in tg_MAFATIH10313_714 day 13 (absent from post 757's Arabic, translated in post 758)?
+- Handoff: docs/audit/HANDOFF_PROMPT_s27.txt.

@@ -208,6 +208,7 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s26 batch 1: owner Q1 (Ghadiriya: keep tg_MAFATIH10313_714 verbatim from the channel series, delete ziyarat_ch_001) and Q2 (ziyarat_fazilat_madina = ERF 194 only) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s26 batch 2: Q5 mislabels — zekr_afzayesh_rizq_2, dua_ayat_rizq, amal_ch_285 deleted (real texts already items) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s26 batch 3: ERF 413 fragments — namaz_mayyit, namaz_mayyit_full deleted (real text mulhaq_hanut_namaz); mulhaq_namaz_parents = ERF 415 | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s26 wrap-up: dupstats DUPLICATES_s26; handoff prompt s27 | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
@@ -234,5 +235,5 @@ python3 match.py                         # تطبیق؛ ردیف‌های fixed 
 - روش تطبیق: نرمال‌سازی (حذف اعراب/تطویل/نیم‌فاصله، ی/ک، أإآ→ا، ة→ه)، شینگل ۴کلمه‌ای، پیدا کردن متراکم‌ترین خوشه در هر منبع. `match_percent` = درصدی از متن منبعِ هم‌تراز که در اپ هست (ok ≥۹۵، incomplete ۵۰–۹۵، review کمتر از ۵۰ یا تطبیق ضعیف). اگر منبع لینک‌شده نزدیک به بهترین باشد ترجیح دارد؛ در notes «not the linked source» یعنی منبع دیگری بهتر بود.
 - محدودیت‌ها: لایه متن PDF صحیفه حروف داخل لیگاتورها را جابه‌جا می‌کند (املهدویه، امحد)؛ برای SAH کلمات با حروف مرتب‌شده مقایسه می‌شوند (فقط برای تطبیق، نه برای کپی متن — برای انتقال متن از صحیفه باید متن را از نسخه دیگر یا OCR گرفت). اگر اپ فقط انتهای یک متن را نداشته باشد و منبع صفحه‌ای مشترک بین چند مورد باشد، ممکن است ok گزارش شود. ردیف‌های review و no_source بررسی دستی لازم دارند.
 
-**قدم بعدی:** s27: khawas_ayat/khawas_surahs (ERF 545), ziyarat_adab_sardab, step 4–5
+**قدم بعدی:** s27: see docs/audit/HANDOFF_PROMPT_s27.txt
 - محدودیت‌های splice: فقط بین سطرهای منطبق درج می‌کند (انتهای گم‌شده و مقدمه بیش از ۳۰ کلمه را review می‌کند)؛ سطر فارسی را فقط وقتی درج می‌کند که بعد از عربیِ گم‌شده بیاید (وگرنه نسخه دیگر ترجمه است)؛ عربی بدون اعراب، سطرهای دارای عدد یا «:» و سطرهای فقط‌فارسی را اعمال نمی‌کند. کش منابع باید از قبل ساخته شده باشد (`fetch_sources.py`).
