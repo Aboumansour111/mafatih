@@ -279,3 +279,25 @@ amal_rajab_mabath→amal_031, ziyarat_ch_004→ziyarat_ch_005, amal_rajab_shab1�
 Section preference overridden by content (keeper holds a note/section X lacks): amal_027→amal_um_dawud and amal_007→dua_ya_man_arju (Rajab text kept in اعمال ماهانه),
 ziyarat_dua_baad_aemma→dua_aliya_mazamin (kept in duas), dua_takhir_ajal→mulhaq_b531 (kept in ملحقات).
 
+### s16b batch B — 13 deletions (Munajat Khamsa Ashar cross-section copies, all verbatim ERF 66–80)
+
+| deleted X | keeper K | section reasoning |
+|---|---|---|
+| munajat_raghibin | munajat_raghebin | keeper has the source heading line (e.g. «مناجات پنجم: …») X lacks, so only X can go; Khamsa Ashar copy; X sat in مناسبتی |
+| munajat_muftaqirin | munajat_moftagherin | keeper has the source heading line (e.g. «مناجات پنجم: …») X lacks, so only X can go; Khamsa Ashar copy; X sat in مناسبتی |
+| munajat_mutasimin | dua_munajat_mutasim | keeper is the copy in duas/مناجات (Khamsa Ashar belongs with the munajat); X sat in مناسبتی |
+| munajat_motasemin | dua_munajat_mutasim | keeper is the copy in duas/مناجات (Khamsa Ashar belongs with the munajat); X sat in مشهور |
+| munajat_zahidin | munajat_zahedin | keeper has the source heading line (e.g. «مناجات پنجم: …») X lacks, so only X can go; Khamsa Ashar copy; X sat in مناسبتی |
+| dua_munajat_zahideen | munajat_zahedin | keeper has the source heading line (e.g. «مناجات پنجم: …») X lacks, so only X can go; Khamsa Ashar copy; X sat in مناجات |
+| munajat_muridin | munajat_moridin | keeper has the source heading line (e.g. «مناجات پنجم: …») X lacks, so only X can go; Khamsa Ashar copy; X sat in مناسبتی |
+| munajat_taibin | munajat_taebin | keeper has the source heading line (e.g. «مناجات پنجم: …») X lacks, so only X can go; Khamsa Ashar copy; X sat in مناسبتی |
+| dua_munajat_taibin | munajat_taebin | keeper has the source heading line (e.g. «مناجات پنجم: …») X lacks, so only X can go; Khamsa Ashar copy; X sat in مناجات |
+| munajat_muhibbin | munajat_mohebbin | keeper has the source heading line (e.g. «مناجات پنجم: …») X lacks, so only X can go; Khamsa Ashar copy; X sat in مناسبتی |
+| munajat_mutiin | munajat_motieen | keeper has the source heading line (e.g. «مناجات پنجم: …») X lacks, so only X can go; Khamsa Ashar copy; X sat in مناسبتی |
+| munajat_shakirin | munajat_shakerin | famous Khamsa Ashar munajat kept in duas/مشهور with its siblings rather than مناسبتی (both content-equal) |
+| munajat_shakin | dua_munajat_shakin | keeper is the copy in duas/مناجات; X sat in مشهور |
+
+No references to any of these ids. Skipped: dua_munajat_raghibin→munajat_raghebin, dua_munajat_muftaqirin→munajat_moftagherin,
+munajat_mutawassilin→munajat_motavasselin — content-safe, but these are three of the five batch-1 items the owner earlier said not to delete (not explicitly revoked) → owner to confirm.
+Note: keeper munajat_raghebin has an empty subcategory (shows under a blank group); its siblings are in مشهور — owner may want subcategory set (not changed here).
+
