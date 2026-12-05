@@ -96,15 +96,16 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | صحیفه گام ۵، مقایسهٔ فهرست مطالب (ص ۵۳۷–۵۴۸) با اپ: ابزار جدید tools/audit/sahifa_toc.py ← docs/audit/sahifa_toc.csv (۲۱۶ مدخل، بازهٔ صفحه، پوشش OCR/لایه متنی، نزدیک‌ترین آیتم، ستون verdict). ۸ آیتم جدید (عربی از تصویر صفحه، translation=AI): ziyarat.json — sah_shahadat_nabi (ص ۲۷۲)، sah_ziyarat_amir_shahada (۲۷۲–۲۷۳)، sah_shahadat_zahra (۲۷۴–۲۷۵، review)، sah_wiladat_hasan (۲۷۶)، sah_salam_hussein_ahmad (۲۷۶–۲۷۷)؛ duas.json — sah_dua_ramadan_ahmad (۲۰۴)، sah_dua_sal_miladi و sah_dua_wahhabiya (۴۰۷). بخش‌های نثر/پرسش‌وپاسخ و علاج‌ها (ص ۶۲–۸۷، ۲۹۸–۳۶۹، ۴۱۵–۴۴۳) در اپ نیستند ← تصمیم مالک. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | صحیفه: ۳ آیتم جدید دیگر در duas.json (عربی از تصویر، translation=AI): sah_salawat_wiladat_hasan (ص ۲۲۰)، sah_dua_akhir_ramadan (ص ۲۲۱–۲۲۲، دو دعا)، sah_dua_hajar_aswad (ص ۲۵۲–۲۵۳). ستون verdict در sahifa_toc.csv برای بیشتر مدخل‌ها پر شد (۱۶ مدخل بخش اعمال روزانه ص ۹۱–۱۴۵ و افتتاح/سوره قدر هنوز «بررسی نشد»). | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | review: dua_hajar_aswad (جای‌نگهدار «محتوا یافت نشد») fixed با متن «دعاء عند موافاة الحجر الاسود» صحیفه ص ۲۵۲–۲۵۳ (آیتم موقت sah_dua_hajar_aswad حذف شد تا تکراری نباشد)؛ amal_058 fixed (خلاصهٔ نمازهای شب ۱ تا ۸ ← کل ERF 146 عین متن با rebuild)؛ tg_MAFATIH10313_19 و tg_MAFATIH10313_2113 ok (پست خودشان کامل)؛ یادداشت تصمیم مالک برای adab_libas (خلاصهٔ بی‌منبع)، mulhaq_d666 و mulhaq_b495 (جای‌نگهدار). | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | review/no_source پست‌های کانال (بررسی سطربه‌سطر با پست خودِ آیتم): ۱۴ ok (tg_MAFATIH10313_120، 161، 744، 747، 825، 854، 1367، 1479، 1698، 1951، 2035، 2872، 3085، 256 — فقط تیتر/هشتگ/فوتر جا افتاده)؛ tg_MAFATIH10313_36 fixed (سری پست‌های ۳۶–۴۵: سه پست جاافتاده ۳۷، ۳۸، ۴۳ عین کانال اضافه شد، ترجمهٔ عربی AI). | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 556 | 1064 | 103 | 1723 |
-| fixed | 12 | 21 | 11 | 44 |
-| review | 22 | 88 | 10 | 120 |
+| ok | 556 | 1078 | 103 | 1737 |
+| fixed | 13 | 21 | 11 | 45 |
+| review | 21 | 75 | 10 | 106 |
 | incomplete | 0 | 0 | 0 | 0 |
-| no_source | 30 | 38 | 5 | 73 |
+| no_source | 30 | 37 | 5 | 72 |
 | pending | 0 | 0 | 0 | 0 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
