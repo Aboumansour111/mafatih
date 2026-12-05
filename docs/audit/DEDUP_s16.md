@@ -458,3 +458,10 @@ Held: dua_ch_009 ⊆ mulhaq_sajda_shokr_reza (keeper has unrelated «اعمال 
 ### s21 batch 4
 - amal_249: order fixed to ERF 386 (the Arabic «وعَلَيْكَ بِصَلاةِ الليْلِ …» stood before the whole intro; now intro up to «تا این‌که گفت:» → Arabic + «بر تو باد به نماز شب…»); text unchanged, letter-identical to ERF 386 (fixed). Open: its title «کیفیت نماز شب» names ERF 387, but the content is ERF 386 «فضیلت نماز شب»; namaz_shab (duas/روزانه) already holds ERF 386+387 (line-level lacks 0, Arabic not strictly contained due to spelling) → candidate: retitle to the source title or delete in favour of namaz_shab (next session / owner).
 - Found (owner decision): dua_jome (s16d «verbatim ERF 17») has the Persian of Telegram post MAFATIH10313/1547, not the Ansarian translation of ERF 17; mulhaq_awdha_jome holds ERF 17 Arabic + Ansarian translation letter-identical. Proposed: set dua_jome verbatim to ERF 17 (from mulhaq_awdha_jome; the 1547 translation stays in docs/audit/deleted/tg_MAFATIH10313_1547.json) and then delete mulhaq_awdha_jome (nothing lost).
+
+## s22 (owner approved all 9 open questions of s21 — «همه ش اوکیه», 2026-12-05 23:03)
+
+### s22 batch 1 (owner Q1, Q2, Q6)
+- dua_jome set verbatim to ERF 17 (Arabic + Ansarian translation, copied from mulhaq_awdha_jome which was letter-identical to cached ERF 17) → fixed; old item (Telegram 1547 translation) docs/audit/replaced/dua_jome.s22.json. Deleted mulhaq_awdha_jome → dua_jome (lacks 0, X⊆K, no refs).
+- dua_mujir set verbatim to ERF 46: intro replaced by the source wording, non-source tail «(عَالِی) أَجِرْنَا مِنَ النَّارِ یَا مُجِیرُ» removed from sec 7 → letter diff vs ERF 46 = heading line only (fixed; backup replaced/dua_mujir.json). Deleted amal_ch_326 → dua_mujir (second non-source translation lost, owner Q2) and dua_mubin → dua_mujir (title «دعای مبین», content = old dua_mujir copy, placeholder note). Refs (home_screen.dart, HomeScreen.kt) already point to dua_mujir.
+- Deleted namaz_jawad → amal_namaz_jawad (ERF 610) and namaz_rasul → amal_namaz_rasul (ERF 22); X's non-source variant words/sentences dropped per owner Q6; full JSON in docs/audit/deleted/.
