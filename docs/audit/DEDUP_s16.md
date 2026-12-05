@@ -423,3 +423,10 @@ Held: dua_ch_009 ⊆ mulhaq_sajda_shokr_reza (keeper has unrelated «اعمال 
 - namaz_askari → amal_namaz_askari_prayer: both ERF 612; keeper verbatim (cov2 only audio label); X had typos and lacked the «جمال الاسبوع» line; only X-extra = title line. Keeper in نمازهای مستحب.
 - Checked, NOT deleted: amal_239 vs dua_doshanbe (dua_doshanbe = ERF 13 verbatim, 2 tiny diffs; amal_239 carries an extra Persian line «1- به تو دل میبندم و به تو پناه می آورم…» (likely translation of the Monday awdha) and a non-ERF translation → rebuild/locate its Telegram source first). dua_mujir (ERF 46, 12 small diffs) vs amal_ch_326 (different, non-source translation, 184 diff chunks) → candidate: fix dua_mujir verbatim, delete amal_ch_326 (owner rule B) — pending.
 - Telegram repost pairs in B-1 (Shaban/Ramadan nights, شوال, مناجات شاکرین/عارفین, دعای چهارشنبه 8455/955 …): both are source posts with slightly different text → left (owner decision needed).
+
+### s20 A-rest batch 2 (Telegram-source tasbih rebuilds)
+- dua_tasbih_jome rebuilt verbatim: Arabic t.me/MahdiMedia5/189 (identical to the post linked from the translation, MahdiMedia5/10007), Persian t.me/MAFATIH10313/1534 «ترجمه تسبیح روز جمعه» (fixed; old calendar-scrape content backed up in docs/audit/replaced/dua_tasbih_jome.json).
+- dua_tasbih_panjshanbe rebuilt verbatim: Arabic MahdiMedia5/159 (= linked MahdiMedia5/9972), Persian MAFATIH10313/1583 (fixed; backup replaced/).
+- Deleted tg_MahdiMedia5_189 → dua_tasbih_jome, tg_MahdiMedia5_159 → dua_tasbih_panjshanbe (same Arabic; only extra = heading line = title).
+- Kept (different translation, not deletable without owner): tg_MahdiMedia5_1227, tg_MahdiMedia5_9317 (تسبیح روز جمعه).
+- Translation-post map found (MAFATIH10313 → linked MahdiMedia5 Arabic): tasbih سه‌شنبه 1437→9905, دوشنبه 1463→1297, یکشنبه 1481→9379, شنبه 1509→10040, جمعه 1534→10007, پنجشنبه 1583→9972; عوذه سه‌شنبه 1434→11000, دوشنبه 1460→10967, یکشنبه 1477→10936, شنبه 1506→10905, جمعه 1529→10871, پنجشنبه 1592→10838 (t.me/s data-post numbers +1; verify with tg.py). No عوذه چهارشنبه/تسبیح چهارشنبه translation found in 1395–1778.

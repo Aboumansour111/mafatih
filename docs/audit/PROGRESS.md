@@ -164,17 +164,18 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16d B1: 7 same-title duplicates deleted (identical/contained, nothing lost); remaining same-title groups listed in SAMETITLE_s16d.md | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16d: DUPLICATES_s16d stats (item-level redundant Arabic 23.2%), handoff prompt s20 | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s20 B-1 batch1: 3 same-title deletions (amal_ch_325, namaz_reza, namaz_askari) + 2 keepers made verbatim | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s20 batch2: dua_tasbih_jome/panjshanbe rebuilt verbatim from Telegram (189+1534, 159+1583); 2 duplicate tg items deleted | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 475 | 1054 | 97 | 1626 |
-| fixed | 57 | 51 | 18 | 126 |
+| ok | 473 | 1054 | 97 | 1624 |
+| fixed | 59 | 51 | 18 | 128 |
 | review | 9 | 19 | 3 | 31 |
 | incomplete | 0 | 0 | 0 | 0 |
-| no_source | 2 | 0 | 0 | 2 |
+| no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 77 | 87 | 11 | 175 |
+| deleted | 79 | 87 | 11 | 177 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 
@@ -190,5 +191,5 @@ python3 match.py                         # تطبیق؛ ردیف‌های fixed 
 - روش تطبیق: نرمال‌سازی (حذف اعراب/تطویل/نیم‌فاصله، ی/ک، أإآ→ا، ة→ه)، شینگل ۴کلمه‌ای، پیدا کردن متراکم‌ترین خوشه در هر منبع. `match_percent` = درصدی از متن منبعِ هم‌تراز که در اپ هست (ok ≥۹۵، incomplete ۵۰–۹۵، review کمتر از ۵۰ یا تطبیق ضعیف). اگر منبع لینک‌شده نزدیک به بهترین باشد ترجیح دارد؛ در notes «not the linked source» یعنی منبع دیگری بهتر بود.
 - محدودیت‌ها: لایه متن PDF صحیفه حروف داخل لیگاتورها را جابه‌جا می‌کند (املهدویه، امحد)؛ برای SAH کلمات با حروف مرتب‌شده مقایسه می‌شوند (فقط برای تطبیق، نه برای کپی متن — برای انتقال متن از صحیفه باید متن را از نسخه دیگر یا OCR گرفت). اگر اپ فقط انتهای یک متن را نداشته باشد و منبع صفحه‌ای مشترک بین چند مورد باشد، ممکن است ok گزارش شود. ردیف‌های review و no_source بررسی دستی لازم دارند.
 
-**قدم بعدی:** B-1: dua_mujir verbatim ERF 46 then delete amal_ch_326; amal_239 source check
+**قدم بعدی:** B-1/B-2 same-title groups; awdha items using the map in DEDUP_s16.md s20
 - محدودیت‌های splice: فقط بین سطرهای منطبق درج می‌کند (انتهای گم‌شده و مقدمه بیش از ۳۰ کلمه را review می‌کند)؛ سطر فارسی را فقط وقتی درج می‌کند که بعد از عربیِ گم‌شده بیاید (وگرنه نسخه دیگر ترجمه است)؛ عربی بدون اعراب، سطرهای دارای عدد یا «:» و سطرهای فقط‌فارسی را اعمال نمی‌کند. کش منابع باید از قبل ساخته شده باشد (`fetch_sources.py`).
