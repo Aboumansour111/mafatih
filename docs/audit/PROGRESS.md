@@ -88,13 +88,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | مرحله ۱ (review، دور ۴) با best_source + doccov: ۱۵ ok (mulhaq_b579، mulhaq_c568، adab_istiqa، mulhaq_b593، mulhaq_b597، mulhaq_istiqa_jawahir، mulhaq_b595، mulhaq_istiqa_tasbih، mulhaq_d646، mulhaq_b521، tg_MAFATIH10313_132، tg_MAFATIH10313_227، amal_182، mulhaq_b551، mulhaq_b569)؛ mulhaq_aqiqa fixed (جملهٔ پایانی صاحب جواهر عین ERF 556 با addsec). یادداشت ziyarat_wareth/ziyarat_warith_full (ادامهٔ شرح محدث قمی). | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | نشست ۵، review: ابزار جدید tools/audit/erfspec.py (پیش‌نویس spec برای rebuild/addsec با جداکردن خودکار عربی/فارسی سند و کنترل پوشش کامل). fixed: dua_mashlul (متن خلاصه/جابه‌جا و بخش‌های غیرمنبعی ← کل دعا عین ERF 44 با rebuild)، dua_yawm_al_ghadeer و ziyarat_ch_001 (زیارت غدیریه بریده ← ادامه تا «...ولا هم یحزنون» عین ERF 226)، tg_MAFATIH10313_714 (روز ۱، ۲ و ۱۹ سری غدیریه کانال از پست‌های 701، 709، 797 با addsec). | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | review: fixed ziyarat_adab_hussein (آداب ۱۳ تا ۲۰ عین ERF 247 با addsec؛ فقط ۱۳ و ۲۰ در آیتم‌های دیگر بود) و ziyarat_rasul_baeed (ادامهٔ زیارت از دور از «اللهم صل علیه وعلی اهل بیته...» تا وداع، عین ERF 198 با rebuild). یادداشت: dua_yawm_thalith_shaban (عنوان با محتوا نمی‌خواند — تصمیم مالک)، mulhaq_b577. | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | review: fixed taqibat_subh (یادداشت مؤلف و دعای «لا حول... توکلت علی الحی...» پایان ERF 8)، sajda_shukr (پایان فصل سجده شکر ERF 370)، mulhaq_c624 و adab_dukhul_manzil (دعاهای ۴ تا ۸ بیرون رفتن از منزل، ERF 483) — همه با addsec. ok: azkar_masa (مرز با salawat_zarrab)، amal_232، amal_235. یادداشت: amal_namaz_kazim و amal_ch_292 (عنوان با محتوا نمی‌خواند). | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 550 | 1060 | 94 | 1704 |
-| fixed | 8 | 18 | 10 | 36 |
-| review | 27 | 95 | 7 | 129 |
+| ok | 551 | 1062 | 94 | 1707 |
+| fixed | 10 | 20 | 10 | 40 |
+| review | 24 | 91 | 7 | 122 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 30 | 38 | 6 | 74 |
 | pending | 0 | 0 | 0 | 0 |
