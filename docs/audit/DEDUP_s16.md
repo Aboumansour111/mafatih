@@ -430,3 +430,8 @@ Held: dua_ch_009 ⊆ mulhaq_sajda_shokr_reza (keeper has unrelated «اعمال 
 - Deleted tg_MahdiMedia5_189 → dua_tasbih_jome, tg_MahdiMedia5_159 → dua_tasbih_panjshanbe (same Arabic; only extra = heading line = title).
 - Kept (different translation, not deletable without owner): tg_MahdiMedia5_1227, tg_MahdiMedia5_9317 (تسبیح روز جمعه).
 - Translation-post map found (MAFATIH10313 → linked MahdiMedia5 Arabic): tasbih سه‌شنبه 1437→9905, دوشنبه 1463→1297, یکشنبه 1481→9379, شنبه 1509→10040, جمعه 1534→10007, پنجشنبه 1583→9972; عوذه سه‌شنبه 1434→11000, دوشنبه 1460→10967, یکشنبه 1477→10936, شنبه 1506→10905, جمعه 1529→10871, پنجشنبه 1592→10838 (t.me/s data-post numbers +1; verify with tg.py). No عوذه چهارشنبه/تسبیح چهارشنبه translation found in 1395–1778.
+
+### s20 batch 3 (عوذه روز جمعه)
+- dua_awza_jome rebuilt verbatim: Arabic t.me/MahdiMedia5/10871 (linked from the translation post), Persian t.me/MAFATIH10313/1529 «ترجمه عوذه روز جمعه» (fixed; backup replaced/dua_awza_jome.json).
+- Deleted tg_MahdiMedia5_190 → dua_awza_jome (identical Arabic; only extra = heading).
+- Kept: tg_MahdiMedia5_1228 (different translation + Arabic variant «وَ وَ اللَّبْسِ»). mulhaq_awdha_jome (title عوذه, content = ERF 17 dua text; 1 Arabic line «وَحْدَكَ لَا شَرِيكَ لَكَ وَ لَا عَدِيلَ…» found in no other item) → next: check that line against ERF 17/dua_jome, then rebuild as awdha (= dua_awza_jome) and delete.
