@@ -110,6 +110,7 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s7 batch7: mulhaq_hirz_sajjad rebuilt verbatim (ERF 57); sources found amal_141 (ERF 874), mulhaq_b587 (ERF 409); amal_070/mulhaq_c674 content found but title mismatch → review | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s8 batch1: rebuilt 5 AI summaries verbatim from ERF (mulhaq_dream_matlab 546, mulhaq_d650 562, amal_110 855, amal_176 887, mulhaq_d644 552); s7 handoff prompt appended | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s8 batch2: ok ziyarat_adab (ERF 190), azkar_baad_namaz (ERF 353); rebuilt dua_baad_fariza_ramadan (ERF 109), mulhaq_c590 (465), dua_saa_at_yawm (401); review ziyarat_adab_safar, mulhaq_safe_thief, mulhaq_saat_day (decisions) | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s8 handoff: continuation prompt appended (ok1769/fixed68/review66/no_source57) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |

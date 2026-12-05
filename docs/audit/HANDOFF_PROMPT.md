@@ -80,3 +80,26 @@ docs/audit/PROGRESS.md
 3. ترجمه: فقط بازبینی آیتم‌های sah_.
 
 موارد منتظر تصمیم من: همان فهرست پرامپت نشست ۶ به‌علاوهٔ amal_070، mulhaq_c674، mulhaq_b553، dua_salat_nashiya، amal_azkar_sahifa_daily، dua_tasbih_zahra/tasbihat_zahra، amal_ch_337/mulhaq_b535، dua_la_hawla/mulhaq_b537 (جزئیات در notes با پیشوند s7:).
+
+## پرامپت ادامه (پایان نشست ۸ — ۱۴۰۵/۰۹/۱۴)
+
+ممیزی محتوای اپ «مفاتیح یمانی» را ادامه بده. مخزن github.com/Aboumansour111/mafatih، شاخهٔ content-audit (head ریموت را با git fetch بگیر؛ پایان نشست ۸ = کامیت «audit s8 handoff»). وضعیت: ok ۱۷۶۹، fixed ۶۸، review ۶۶، no_source ۵۷ (۱۹۶۰ ردیف). ردیف‌های ok و fixed را دوباره کار نکن. منابع، قوانین ثابت و ابزارها همان پرامپت نشست ۶ (بالا) است؛ یادداشت‌ها با پیشوند s8: (نشست بعد s9:). build نکن، به main دست نزن، PR نساز. بعد از هر دسته push (api_push.py، بعد fetch + reset --soft) و ref ریموت را تأیید کن.
+
+کمکی‌های نشست ۸ (در /tmp/s8؛ اگر پاک شد دوباره بساز): bs.py <ids> → سه صفحهٔ برتر ERF با پوشش دوطرفهٔ shingle چهارکلمه‌ای (ایندکس /tmp/s8/erf4.pkl)؛ un.py <id> <p1,p2> [minrun] → پوشش اجتماع صفحات روی آیتم + بازه‌های گمشده؛ rv.py <page> <ids> → پوشش صفحه با آیتم‌ها؛ arc.py <page> <ids> → تکه‌های عربی اعراب‌دار صفحه که در آیتم نیست؛ setm.py <id> <status|-> <erf|-> "<note>" → به‌روزرسانی ردیف manifest با owner.
+روش: آیتم فارسی ویرایش قدیمی‌تر انصاریان که همهٔ عربی صفحه را دارد و فقط واژه‌های فارسی فرق دارد = ok. آیتمی که ترجمه‌اش کوتاه‌شده/غیرمنبع یا با «...» است = بازسازی کامل با erfspec.py + rebuild.py.
+
+قدم‌های بعدی به ترتیب:
+1. no_source/review باقی‌مانده که ترکیبی‌اند (پوشش اجتماع ~۸۰٪، شکاف‌ها اغلب واریانت فاصله «و ال»/«وآل»): taqibat_mushtarak (ERF 349–353)، dua_parishani و dua_zakhireh (ERF 578–600)، dua_baraat_al_dhimma / mulhaq_ar_taqib_asr / mulhaq_ar_taqib_sobh (ERF 361–372)، amal_236 / amal_233 (ERF 8–10)، ziyarat_kazem_reza_jawad_hadi (ERF 40/293)، namaz_askari (ERF 20/27/29)، khawas_hamd_tawhid (ERF 596–597). برای هر کدام نرمال‌سازی «و» جداشده را در un.py اضافه کن، بعد بازه‌های گمشده را بسنج.
+2. آیتم‌های کوچک بی‌منبع (amal_029، amal_muharram، mulhaq_b497، adab_taam، mulhaq_dream_prophet، mulhaq_namaz_layl، nawafil_mulhaq، amal_awwal_shahr، amal_fatimiyya، dua_tasbih_doshanbe، namaz_ayat): پوشش ERF زیر ۲۵٪ — منبع دیگر (تلگرام/yamani13) را بگرد؛ اگر نبود no_source بماند.
+3. ترجمه: فقط بازبینی آیتم‌های sah_.
+
+موارد منتظر تصمیم من (دست نزن مگر بگویم):
+- dua_alam/dua_shifa_marad/mulhaq_c578/mulhaq_taawidh_head/dua_sahm/mulhaq_c638، dua_afzal_zikr، mulhaq_b555، dua_ch_036، amal_010، amal_salat_kusuf، adab_wudu
+- amal_rajab_mushtarak/amal_shaban_mushtarak/amal_shaban_nisf/amal_eid_fitr/amal_between_tulu/adab_bayn_tuluayn
+- mulhaq_awdha_yekshanbe، namaz_kazem، ziyarat_sajjad_baqir_sadiq(_seshanbe)، dua_hajat_sadiq، dua_hizb_bahr، dua_ism_azam_amir، dua_ch_025، ziyarat_rawda، ziyarat_askari، ziyarat_askari_panjshanbe، ziyarat_shuhada_karbala، ziyarat_askariyain، ziyarat_wada_aemma
+- dua_yawm_thalith_shaban، amal_namaz_kazim، amal_ch_292، dua_zikr_wahid_qahhar، amal_ruz_jome/amal_shab_jome/dua_jome_mafatih/dua_jome/dua_jome_ghadah_rida، ziyarat_sayyid_muhammad، dua_tasbih_jome/dua_tasbih_panjshanbe، mulhaq_b577، ziyarat_wareth/ziyarat_warith_full
+- نشست ۶: amal_162، adab_libas، mulhaq_d666، mulhaq_b495، amal_122=amal_124، amal_027=amal_um_dawud، sah_ziyarat_sajjad، sah_ziyarat_kazim، sah_shahadat_zahra، بخش‌های نثری صحیفه (ص ۶۲–۸۷، ۱۶۹–۱۷۷، ۲۳۰–۲۳۲، ۲۵۴–۲۶۲، ۲۹۸–۳۶۹، ۴۱۵–۴۴۳)
+- نشست ۷: amal_070، mulhaq_c674، mulhaq_b553، dua_salat_nashiya، amal_azkar_sahifa_daily، dua_tasbih_zahra/tasbihat_zahra، amal_ch_337/mulhaq_b535، dua_la_hawla/mulhaq_b537
+- نشست ۸: ziyarat_adab_safar (کپی ناقص ویرایش قدیمی adab_safar_amal از ERF 187؛ ۵۸٪ صفحه را ندارد — بازسازی از ERF 187 که کپی دقیق می‌شود، یا حذف/ادغام)، mulhaq_safe_thief (خود ERF 542 آیه را با «... تا ...» خلاصه کرده؛ اپ آیات کامل ۱۷:۱۱۰–۱۱۱ را دارد با ترجمهٔ «...»دار — آیهٔ کامل بماند یا عین ERF 542)، mulhaq_saat_day (خرده‌متن AI و تکراری dua_saa_at_yawm که حالا ERF 401 کامل است — حذف یا کپی ERF 401)
+
+سهمیه: بعد از هر دسته billing_status را چک کن؛ نزدیک سقف متوقف شو، push کن و یک پرامپت ادامه مثل همین بده.
