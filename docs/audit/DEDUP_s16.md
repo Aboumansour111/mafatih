@@ -606,3 +606,9 @@ Keepers keep their place/ids; Arabic replaced word-for-word by the newest Telegr
 - dua_munajat_mutasim (ERF 79) ← 27835 (اللاجين→اللاجيين). Deleted: tg_MahdiMedia5_27835, 2597.
 - dua_munajat_shakin (ERF 67) ← 20113 (تسرها→يسرها, مشيئتك). Deleted: tg_MahdiMedia5_20113, 9154.
 - Check per deletion: Arabic core (from first «إلهي/اللهم» to «الراحمين») letter-identical to keeper; refs 0.
+
+### s24 batch 2 — Telegram-first on 3 same-text conflicts
+- mulhaq_d624 «مناجات کشف ظلم» (ERF 522): Arabic ← t.me/MAFATIH10313/154 verbatim (ERF «أخمد/جبال/الغمّاء/حيوة» vs post «أحمد/حبال/الغناء/حياة», «فابتر (فابتزّ)»); post heading «دعای امام محمد جواد علیه السلام جهت برطرف شدن ظلم و ستم» added as section 0; Ansarian translation kept (post has none). Deleted dua_ch_047 (TG copy of post 154 with no translation, only the channel tag) → mulhaq_d624.
+- amal_093 (ERF 122) deleted → tg_MahdiMedia5_36366 (= post 36366/4231; Arabic «اللهم إن هذا شهر رمضان» vs ERF «إنه قد دخل»; X lacked only its Ansarian translation). refs 0.
+- dua_sahifeh_7: Arabic verbatim t.me/MAFATIH10313/78 (incl. «[سُنَّتِكَ]», bracketed ending); ERF 61 intro (حضرت هادی / کفعمی) merged verbatim as section 0. Deleted dua_al_khawf (ERF 61 copy, «فصلّ»/spacing variants; lacked only its translation) → dua_sahifeh_7. tg_MAFATIH10313_87 (post 87, different recension) kept.
+- Checked, unchanged (ERF item is a larger page of which the Telegram text is a part → not replaced, per s24 step 1): dua_ch_012 ⊂ amal_156 (ERF 879, spacing only), dua_ch_004 vs amal_003 (ERF 83 page holds several Rajab du'as).
