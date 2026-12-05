@@ -144,3 +144,74 @@ e.g. a longer repost of the same Telegram text) instead of equal. No references 
 | amal_099 | نماز روز اول رمضان | amal_ramadan_shab1 / amal_097 | اعمال شب اول رمضان |
 | amal_150 | نماز روز یکشنبه ذی‌القعده | amal_149 | اعمال ماه ذی‌القعده |
 | dua_zikr_akhir_panjshanbe | ذکر آخر روز پنج‌شنبه | dua_shanbe | دعای روز شنبه (ERF 11) |
+
+## Skipped — not deleted in s16, and why
+
+### A. Content-safe duplicates in a DIFFERENT section (file/category/subcategory)
+X ⊆ K on Arabic, translation and notes, title names the same text — but X and K sit in different app sections (e.g. an amal under
+«رجب» vs the same amal under «اعمال ماهانه», or a dua under duas vs under a month's amals). Deleting X would remove the entry from
+its section (CategoryScreen groups by subcategory), so s16 left them for the owner. Each line: X → proposed keeper K.
+amal_077 → dua_abu_hamza (Ramadan amals vs duas/مشهور); dua_arafeh_hussain → dua_arafa_hussein; dua_nadba_ziy (ziyarat) → dua_nudba;
+amal_027 → amal_um_dawud; ziyarat_dua_baad_aemma → dua_aliya_mazamin; ziyarat_ch_010 → ziyarat_hasan_doshanbe;
+mulhaq_hadith_kisa → hadith_kisa; dua_shanbe_amir, dua_shanbe_mafatih → dua_shanbe; dua_seshanbe_amir → dua_seshanbe;
+dua_yekshanbe_amir → dua_yekshanbe; ziyarat_ch_013 → ziyarat_rasul; dua_ch_001 → mulhaq_salawat_zarrab; amal_031 → amal_rajab_mabath;
+ziyarat_ch_005 → ziyarat_ch_004; dua_ya_man_tuhallu → dua_amn_uqad_makarih; dua_sahar_ramadan_yamani → amal_076;
+amal_020 → amal_rajab_shab1; dua_hifz_2 → dua_hifz_1; mulhaq_c630 → dua_rizq_mulhaq; namaz_fatima → amal_namaz_fatima;
+namaz_baqir/namaz_sajjad/namaz_hasan/namaz_sadiq → amal_namaz_baqir/_sajjad/_hasan/_sadiq; amal_rajab_nisf → amal_026;
+mulhaq_ruqya_hajat_water → ruqya_hajat; tg_MAFATIH10313_1463 → dua_tasbih_doshanbe; tg_MahdiMedia5_4231 → tg_MahdiMedia5_36366;
+amal_007 → dua_ya_man_arju; namaz_salman_rajab → amal_022; ph_دعای_یا_علی_و_یا_عظیم → amal_060;
+amal_dhu_qada → amal_149 (amal_dhu_qada is the monthAmal Dhu'l-Qa'da card — repoint first); mulhaq_dua_wada_ramadan → amal_133;
+dua_allahumma_adkhil_ala_ahl_alqubur → amal_061; amal_eid_adha → amal_174; dua_ch_031 → dua_asef; dua_ch_038 → tg_MAFATIH10313_637;
+dua_takhir_ajal → mulhaq_b531; dua_iftar, dua_iftar_yamani → amal_066; ghusl_jome → amal_ghusl_jome; dua_mutalaa → mulhaq_dua_motalea;
+amal_017 → amal_rajab_laylat_raghaib.
+Munajat Khamsa Ashar copies (all verbatim ERF 66–80 now, but in different subcategories مناسبتی/مشهور/مناجات): munajat_raghibin &
+dua_munajat_raghibin → munajat_raghebin; munajat_muftaqirin & dua_munajat_muftaqirin → munajat_moftagherin; munajat_mutasimin &
+munajat_motasemin → dua_munajat_mutasim; munajat_zahidin & dua_munajat_zahideen → munajat_zahedin; munajat_muridin → munajat_moridin;
+munajat_taibin & dua_munajat_taibin → munajat_taebin; munajat_muhibbin → munajat_mohebbin; munajat_mutiin → munajat_motieen;
+munajat_shakirin → munajat_shakerin; munajat_shakin → dua_munajat_shakin; munajat_mutawassilin → munajat_motavasselin
+(owner said not to delete the five batch-1 items; the others are rule-compliant except for placement). munajat_khaifin vs
+munajat_khaefin and munajat_arefin vs tg_MahdiMedia5_682 differ (heading/translation) → keep.
+
+### B. Same Arabic but X has content K lacks (translation / intro / item note) — not deletable without merging
+dua_abu_hamza vs amal_077 (note); munajat_shabaniyya (note) vs munajat_shabaniyeh; dua_mujir/dua_mubin vs amal_ch_326 (different
+intro + translation of the opening; dua_mubin title also differs); tg_MahdiMedia5_2648 vs tg_MahdiMedia5_12891 (Zainab ziyarat,
+different translations); dua_awza_panjshanbe vs mulhaq_awdha_panjshanbe (heading «دعای روز پنجشنبه»); amal_237 vs dua_shanbe
+(different translation); dua_meraj vs tg_MAFATIH10313_127 (sections/translation differ); tg_MAFATIH10313_1551 vs dua_panjshanbe,
+tg_MAFATIH10313_1499 vs amal_238, tg_MAFATIH10313_1335 vs dua_ya_man_arju, tg_MAFATIH10313_2931/dua_zikr_safar vs amal_safar,
+mulhaq_c664 vs mulhaq_c662, dua_hifz_1 vs azkar_hifz_yamani, mulhaq_c634 vs amal_100 (translations/notes differ);
+Sahifa/munajat Telegram reposts tg_MahdiMedia5_* (clusters 13, 16, 21, 22, 24 of DUPLICATES_s15) — different translations/headers.
+
+### C. Near-duplicates with a real word difference
+Ghadir: ziyarat_ch_001 / dua_yawm_al_ghadeer differ by one word («وهب لنا من لدنك» — dua_yawm_al_ghadeer lacks «من») and
+dua_yawm_al_ghadeer has its own item note; tg_MAFATIH10313_714 has a different (numbered) translation. Also dua_hadith_kisa_yamani vs
+hadith_kisa (8 chars differ). Listed for the owner.
+
+### D. Mislabeled-identical groups not fixed (no verbatim source pinned this session)
+Weekday items: dua_tasbih_shanbe / dua_tasbih_yekshanbe / dua_tasbih_seshanbe, dua_awza_seshanbe / dua_awza_doshanbe /
+dua_awza_panjshanbe / mulhaq_awdha_panjshanbe / mulhaq_awdha_shanbe / mulhaq_awdha_yekshanbe hold the text of the ERF 11–16
+«دعای روز …» pages (same as dua_shanbe / dua_yekshanbe / dua_doshanbe / dua_seshanbe / dua_panjshanbe); whether Mafatih has a
+separate «تسبیح»/«عوذه» text for each day was not established — needs a source check before rebuild/delete.
+Others: mulhaq_d668 «اسناد حدیث کساء» = mulhaq_d670 «حدیث کساء و آثار شگفت»; dua_ch_009 «سجده شکر» = dua_ch_002; mulhaq_c550 «نماز
+استغاثه» ≈ mulhaq_c552 «نماز استغاثه دیگر» (same Arabic, Persian slightly differs); mulhaq_hirz_shuroor = mulhaq_ch_hirz_jin =
+awdha_general; mulhaq_c610 = mulhaq_c612 «آیه سخره»; mulhaq_b557 «عوذه عقرب» = mulhaq_c618 «عوذات عقرب و مار»; mulhaq_ahd_mayyit =
+mulhaq_wasaya; amal_122 = amal_124; amal_089 = amal_088; ziyarat_fatima = ziyarat_fatima_yekshanbe (ERF 33); ziyarat_sahib_zaman =
+ziyarat_mahdi_jome (ERF 39); zekr_afzayesh_rizq_2 = dua_ayat_rizq; dua_tulu_ghurub = dua_azkar_qabl_ghurub; amal_049 =
+amal_shaban_mawlid; amal_199 ⊂ amal_safar; mulhaq_namaz_dayn = dua_qadha_hajat_40; mulhaq_dua_royat_janaza = mulhaq_d662;
+mulhaq_d660 = adab_ihtidar; dua_arafeh «تکمله…» = dua_arafa_hussein; the namaz-shab group (amal_189, amal_269, amal_ch_297,
+mulhaq_b563, amal_249 = mulhaq_ar_dua_hazin, 109 chars); 15 items marked review in batch 5 (above).
+Already review from earlier sessions (untouched): dua_shifa_marad = dua_sahm = mulhaq_taawidh_head; mulhaq_b555 = mulhaq_three_sleep.
+
+### E. Protected (never touched)
+dua_kumayl, ziyarat_ashura, the Friday group (amal_ruz_jome, amal_shab_jome, dua_jome_mafatih, dua_jome, dua_jome_ghadah_rida —
+identical 3416-char text), dua_tasbih_jome, dua_tasbih_panjshanbe, ziyarat_wareth = ziyarat_warith_full,
+ziyarat_sajjad_baqir_sadiq = ziyarat_sajjad_baqir_sadiq_seshanbe.
+
+### F. Contained sub-parts (not duplicates)
+~300 items whose Arabic lies inside a larger compilation with a different title (e.g. amal_015 ⊂ amal_002, mulhaq_c682–c688 ⊂
+mulhaq_c680, amal_147 ⊂ amal_145): a part with its own title is not the same text → kept.
+
+### Other observations
+- batch 1: 13 sections of the old 8007-char text are now only in docs/audit/replaced/*.json (their sources are ERF 521, 522, 524,
+  525 «حجاب امام صادق», 528 «تعبیر الرؤیا»; mulhaq_d622 «مناجات طلب حج» and mulhaq_d624 «مناجات کشف ظلم» exist but d624 matches
+  only 33% of ERF 514 — probably incomplete vs ERF 522). Owner may want items for ERF 524/525/528 added.
+- After s16 the duplicate statistics are in docs/audit/DUPLICATES_s16.md/.csv.
