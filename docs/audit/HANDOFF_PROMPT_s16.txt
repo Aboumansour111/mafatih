@@ -2,9 +2,9 @@
 
 ریپو: github.com/Aboumansour111/mafatih شاخه content-audit. هرگز به main پوش نکن. build فقط اگر مالک بخواهد.
 کلون موجود: /workspace/work/mafatih-audit (کلون کم‌عمق؛ tip واقعی را با git ls-remote origin content-audit بگیر). احراز GitHub فقط با shell credentials [{"provider":"github-pat"}].
-آخرین کامیت‌های s15 (به‌ترتیب): 6c65b05 (پایان batch A)، 37c6c54 (گروه ۱)، 8832070 (گروه ۳)، 4b75bca (گروه ۵)، e838ef5 (گروه ۲)، 1f20ba2 + 3a49903 (گروه ۴ + اصلاح)، de17344 (mulhaq_ar_taqib_zuhr)، و یک کامیت بعدی که فقط همین فایل (docs/audit/HANDOFF_PROMPT_s16.txt) را افزود.
+آخرین کامیت‌های s15 (به‌ترتیب): 6c65b05 (پایان batch A)، 37c6c54 (گروه ۱)، 8832070 (گروه ۳)، 4b75bca (گروه ۵)، e838ef5 (گروه ۲)، 1f20ba2 + 3a49903 (گروه ۴ + اصلاح)، de17344 (mulhaq_ar_taqib_zuhr)، b3122ae (همین فایل)، سپس ادامهٔ s15 با تفویض مالک: bd89642 (adab_wudu)، 12d4ffb (آیتم‌های درد)، cf13d5e (آمار تکراری‌ها)، و کامیت به‌روزرسانی همین پرامپت. tip را با ls-remote بگیر.
 
-وضعیت (progress.py / manifest، از ۱۹۶۰ ردیف): ok ۱۷۶۳، fixed ۱۲۰، review ۲۰، no_source ۷، deleted ۵۰. یادداشت‌ها s5: تا s15:؛ این نشست s16:.
+وضعیت (progress.py / manifest، از ۱۹۶۰ ردیف): ok ۱۷۶۳، fixed ۱۲۳، review ۱۷، no_source ۷، deleted ۵۰. یادداشت‌ها s5: تا s15:؛ این نشست s16:.
 
 قوانین ثابت:
 • متن ناقص فقط کلمه‌به‌کلمه از منبع کامل شود؛ هرگز خلاصه یا بازنویسی نکن. متن «...»دار باید کامل بازسازی شود.
@@ -25,7 +25,7 @@
 
 ابزارها:
 • tools/audit: erfspec.py، rebuild.py، addsec.py، best_source.py، doccov.py، loc.py، linecheck.py، sibling_check.py، progress.py، api_push.py، fetch_sources.py.
-  هشدار: rebuild.py (و هر ابزاری که manifest را با csv.DictWriter می‌نویسد) گاهی ردیف‌های نامرتبط manifest را به هم می‌چسباند (پایان‌خط گم می‌شود؛ در s15 ziyarat_amir_mutlaqa/ziyarat_arbaeen و ziyarat_hussein_doshanbe/arafa). rebuild.py را مستقیم اجرا نکن؛ از s15h/rb.py استفاده کن و بعد از هر دسته چک کن همهٔ ردیف‌ها ۱۱ ستون دارند و git diff فقط ردیف‌های مقصد را نشان می‌دهد.
+  هشدار: rebuild.py (و هر ابزاری که manifest را با csv.DictWriter می‌نویسد) گاهی ردیف‌های نامرتبط manifest را به هم می‌چسباند (پایان‌خط گم می‌شود؛ در s15 ziyarat_amir_mutlaqa/ziyarat_arbaeen و ziyarat_hussein_doshanbe/arafa). علت (یافتهٔ ادامهٔ s15): rebuild.py فایل manifest را با open(...) بدون close می‌نویسد و بافر هنگام خروج مفسر روی نوشتهٔ بایت‌امن بعدی فلاش می‌شود — پس rb.py هم همین خرابی را می‌دهد (در اجرای adab_wudu ردیف‌های ziyarat_masjid_saasa/ziyarat_masjid_kufa به هم چسبیدند). روش امن: rebuild.py (یا rb.py) را برای JSON اجرا کن ← بلافاصله git checkout docs/audit/manifest.csv ← ردیف را با setm (بایت‌امن) بنویس (status fixed، note «manual fix: …»، ستون‌های spec['manifest']) ← چک ۱۹۶۰ ردیف × ۱۱ ستون و git diff فقط ردیف‌های مقصد. نمونه: /workspace/work/s16w/post2.py. همچنین newline داخل متن کش (مثلاً «بوى خوش\nاستعمال») را بعد از برش با فاصله جایگزین کن (s16w/fixnl.py).
 • کمکی‌های s15 در /workspace/work/s15h (کمکی‌های s10–s14 مثل cover.py/rv.py/spec2txt.py/respec.py/delC.py قدیمی در این sandbox نیستند؛ در صورت نیاز بازنویسی کن):
   – push.sh: bash s15h/push.sh (api_push + fetch --depth 1 + reset --soft FETCH_HEAD + ls-remote) با credentials github-pat.
   – setm.py: setm({id: (status|'-', note|None, {col: val}|None)}) — ویرایش بایت‌امن ردیف manifest (owner را «Hark s15» می‌گذارد → برای s16 کپی کن و «Hark s15» را «Hark s16» کن).
@@ -34,6 +34,8 @@
   – chk.py spec.json [--whole] — کنترل پیوستگی: اسکلت متن برش‌ها = اسکلت بازهٔ منبع (و با --whole: هیچ متنی از ابتدا/انتهای صفحه جا نمانده). همیشه قبل از rb.py.
   – show.py <id> [w] — نمایش بخش‌های آیتم.
   – apply.py/build.py/tr.py/tg.py — نمونه‌های batch A (ساخت بخش از پست تلگرام + ترجمهٔ AI).
+• tools/audit/dupstats.py (جدید): آمار تکراری‌ها (فقط‌خواندنی) → docs/audit/DUPLICATES_s15.md و .csv؛ اجرا: python3 tools/audit/dupstats.py [prefix]. کمکی‌های ادامهٔ s15 در /workspace/work/s16w (find.py «عبارت…» = جستجوی اسکلتی عبارت در همهٔ آیتم‌ها؛ ov.py؛ post2.py؛ fixnl.py).
+• کش ERF اکنون شامل ۴۴۸–۴۵۹ هم هست (عنوان‌ها در /workspace/work/s16w/titles.txt).
 • specهای s15: docs/audit/rebuild/{dua_hirz_amir,dua_qadha_hajat_40,mulhaq_awdha_yekshanbe,mulhaq_c638}.json؛ snapshot صحیفه سجادیه ۳۳: docs/audit/rebuild/src/erfan_sahifeh33_10011.txt.
 
 انجام‌شده در s15 (همه با تأیید صریح مالک «همه‌ش اوکیه»، ۲۰۲۶-۱۲-۰۵):
@@ -45,13 +47,20 @@
 • گروه ۴ (1f20ba2، 3a49903): mulhaq_c638 ← کل ERF 490 (۱۳ بخش). پنج آیتم دیگر review ماندند (پایین).
 • de17344: mulhaq_ar_taqib_zuhr — ترجمهٔ AI برای دو بخش فقط‌عربی پست MahdiMedia5/67 (translation=AI، پرچم ترجمه_ماشینی)؛ سرتیتر «تعقيب صلاة العصر» به بخش جدا منتقل شد → fixed.
 
+ادامهٔ s15 (۲۰۲۶-۱۲-۰۵، مالک تصمیم را واگذار کرد: «هرکار صلاح میدونی انجام بده، فقط محتوا با منابع فرق نکنن»؛ owner=Hark s15، یادداشت‌ها «s15: owner-delegated 2026-12-05»):
+• bd89642: adab_wudu ← برش دوبارهٔ عین ERF 343 (۲۳ بخش، fixed، source_url → mafatih343). محتوایش با adab_wudu_mulhaq (ok، ERF 343) یکی است (۹۵٪، فقط املا/فاصله) — تکراری؛ حذف نشد.
+• 12d4ffb: dua_alam ← بخش آغازین ERF 449 (روایت ابن طاووس/سعید بن ابی الفتح + دعای چهل‌بار «بسم الله… حسبنا الله…» تا پیش از سرتیتر «دعای یا من کبس الارض»؛ ۳ بخش، fixed)؛ mulhaq_c578 ← کل ERF 458 «دعای درد دهان» (۳ بخش، fixed). mulhaq_taawidh_head، dua_shifa_marad، dua_sahm → review ماندند (دلیل در notes): ERF 455 قبلاً محتوای dua_shifa_sar است (که خودش ~۶۸٪ ERF 455 را دارد)؛ برای دو تای دیگر هیچ صفحه‌ای عنوانش روشن نمی‌خواند و متن‌هایشان قبلاً در mulhaq_c570/c572/c574 هست. هر سه هنوز متن یکسان (دو دعای اول ERF 490 = تکراری mulhaq_c638) دارند → پیشنهاد: حذف به‌عنوان تکراری یا تعیین دعای مقصود توسط مالک.
+• بخش‌های بی‌سرتیتر ERF 449 (عدة الداعی «اللهم إنك عيّرت أقواما…»، «وننزل من القرآن…»، و از «شیخ شهید نقل کرده» تا پایان: «اللهم أزل عنه العلل…»، «يا منزل الشفاء…»، «إلهي كلما أنعمت علي…»، دو حرز نجاشی) در هیچ آیتمی نیستند — با تأیید مالک می‌توان افزود.
+• cf13d5e: آمار تکراری‌ها (DUPLICATES_s15.md/.csv): از ۱۹۱۰ آیتم، ۱۷۰ گروه تکراری دقیق (۴۲۹ آیتم، ۲۵۹ نسخهٔ اضافه)، ۱۴۵ جفت شبه‌تکراری ≥۹۰٪، ۳۶۰ آیتم که کل عربی‌شان عیناً داخل آیتم دیگری است؛ عربی زائد در سطح آیتم ۳۱٫۱٪، پوشش متن مشترک (۸-گرام) ۶۰٫۰٪ و زائد ۴۰٫۷٪. نکتهٔ مهم: ۵ آیتم مناجات (dua_munajat_raghibin/shakin/mutasim/muftaqirin، munajat_mutawassilin) همه یک متن ۸۰۰۷ حرفی یکسان دارند — احتمالاً هرکدام کل مجموعه را دارد؛ نیاز به بررسی و تصمیم مالک.
+
 باقی‌مانده — منتظر تصمیم مالک (هیچ‌کدام بدون دستور صریح اجرا نشود):
-۱. adab_wudu: مالک گفت «تکمیل از ERF 341»، اما ERF 341 = «آداب بیت الخلا و دستشویی رفتن» و ERF 342 = «فضیلت‌های مسواک زدن»؛ متن وضو = ERF 343 «آداب وضو گرفتن» که کامل در آیتم هست (املای نرمال‌شده). گزینه‌ها: (الف، پیشنهادی) برش دوباره عین ERF 343؛ (ب) افزودن ERF 341 + 342 به‌عنوان مقدمهٔ فصل.
-۲. پنج آیتم درد (همه فعلاً = دو دعای اول ERF 490، تکراری mulhaq_c638 بخش ۰–۵). ERF 490 فقط پنج زیربخش دارد و با عنوان‌ها نمی‌خواند؛ منبع واقعی عنوان‌ها باب سوم ملحقات «ادعیه وعوذات آلام و اسقام» است: dua_alam «ادعیه آلام و اسقام» → ERF 449؛ mulhaq_taawidh_head «تعویذ درد سر و درد گوش» → ERF 455؛ mulhaq_c578 «برای درد دهان» → ERF 458؛ dua_shifa_marad «ادعیه شفا از بیماری» → مبهم (ERF 449/451/452 یا ERF 490 چهارم)؛ dua_sahm «عوذه درد و سختی» → مبهم (ERF 453 «دعای تسکین درد» یا 449). اگر مالک تأیید کرد: صفحه را کش کن، spec با erfspec/دستی، chk.py --whole، rb.py --dry، rb.py.
+۱. (انجام شد — bd89642) adab_wudu. باز: تکراری بودن با adab_wudu_mulhaq.
+۲. (بخشی انجام شد — 12d4ffb) آیتم‌های درد: باز ماندند mulhaq_taawidh_head، dua_shifa_marad، dua_sahm (بالا). 
 ۳. ده ردیف «keep as is for now» گروه ۵ (بالا) — فقط اگر مالک تصمیم تازه داد.
 ۴. تکراری‌های عنوانی (۷ no_source: amal_ruz_jome، amal_shab_jome، dua_tasbih_panjshanbe، dua_tasbih_jome، dua_jome_mafatih، dua_jome، dua_jome_ghadah_rida؛ و review: ziyarat_wareth، ziyarat_warith_full، ziyarat_sajjad_baqir_sadiq، ziyarat_sajjad_baqir_sadiq_seshanbe) — دست نزن تا مالک بگوید.
 ۵. اختیاری با تأیید مالک: کارت ماه محرم در monthAmal اکنون amal_187 است (s14).
+۶. خوشه‌های تکراری DUPLICATES_s15.md (۲۵ خوشهٔ بزرگ، ۲۵ ظرف بزرگ) — فقط با دستور مالک حذف/ادغام کن؛ اولویت پیشنهادی: ۵ مناجات با متن یکسان ۸۰۰۷ حرفی، تکراری‌های کامل (جوشن کبیر/صغیر، ابوحمزه، عرفه، مجیر/مبین، ندبه، کساء، غدیریه، ام داود).
 
-فهرست کامل review (۲۰): dua_afzal_zikr، namaz_kazem، adab_wudu، mulhaq_b555، dua_alam، dua_shifa_marad، mulhaq_safe_thief، mulhaq_c578، mulhaq_taawidh_head، amal_010، mulhaq_b577، amal_salat_kusuf، dua_sahm، mulhaq_b553، amal_qiraat_sur_khas، ziyarat_sajjad_baqir_sadiq_seshanbe، ziyarat_sajjad_baqir_sadiq، ziyarat_wareth، ziyarat_warith_full، sah_ziyarat_kazim. هر ردیف دلیل و پیشنهادش را در notes (s5:…s15:) دارد.
+فهرست کامل review (۱۷): dua_afzal_zikr، namaz_kazem، mulhaq_b555، dua_shifa_marad، mulhaq_safe_thief، mulhaq_taawidh_head، amal_010، mulhaq_b577، amal_salat_kusuf، dua_sahm، mulhaq_b553، amal_qiraat_sur_khas، ziyarat_sajjad_baqir_sadiq_seshanbe، ziyarat_sajjad_baqir_sadiq، ziyarat_wareth، ziyarat_warith_full، sah_ziyarat_kazim. هر ردیف دلیل و پیشنهادش را در notes (s5:…s15:) دارد.
 
 قدم‌های s16: (۱) tip را با ls-remote تأیید کن؛ (۲) فقط تصمیم‌های جدید مالک را اجرا کن، هر تصمیم یک دسته (owner=Hark s16، ویرایش JSON، کپی lib/data، manifest بایت‌امن + PROGRESS با progress.py، کامیت، push، ls-remote)؛ (۳) بعد از هر دسته بودجه را بسنج؛ (۴) در پایان پرامپت s17 بنویس (docs/audit/HANDOFF_PROMPT_s17.txt + /workspace/work/s17_prompt.txt).
