@@ -704,3 +704,9 @@ Searched the full MAFATIH10313 channel (posts 1–3268 indexed from t.me/s pages
 ### s25 batch 4 — Q5 ziyarat titles rebuilt from ERF (status fixed)
 - ziyarat_rasul «زیارت رسول خدا (ص)» = ERF 195 «کیفیت زیارت حضرت رسول خدا(ص) در مدینه», whole page, letters equal (old content = Saturday ziyarat ERF 31, kept in ziyarat_rasul_shanbe; non-source note removed). Note: ziyarat_fazilat_madina is a multi-page compilation (ERF 194+195+196+197) and now overlaps ziyarat_rasul — split it page-by-page in a later session (no deletion without check).
 - ziyarat_sahib_zaman «زیارات حضرت صاحب‌الامر (عج)» = ERF 310 «زیارت های امام زمان، حضرت مهدی(ع)», whole page (40 sections; reciters' «پخش صوت» labels dropped), letters equal (old content = Friday ziyarat, kept in ziyarat_mahdi_jome; placeholder note removed). ziyarat_adab_sardab (65% of ERF 310) and ziyarat_ale_yasin now overlap it — compare in a later session.
+
+### s25 batch 5 — page-copy duplicates (pagedup, step 3)
+- mulhaq_c626 (= ERF 678 «دعاهای کوتاه بعد از نماز», under heading «فصل چهارم») → mulhaq_b509 (ERF 677+678, contains it completely).
+- mulhaq_b537 → dua_la_hawla (same ERF 361 passage «هفتم: فضیلت بسمله و حوقله»; keeper has the intro + translation) — keeper title → «فضیلت (بسم اللّه الرحمن الرحیم و لاحول ولا قوة الا باللّه)».
+- amal_jamadi2 → amal_217 (ERF 180; X ⊂ K, nothing lost); library_service.dart monthAmal → amal_217.
+- Left: namaz_mayyit / mulhaq_namaz_parents (42-letter fragments labelled ERF 413 — source_url likely wrong), khawas_ayat / khawas_surahs (ERF 545, source_url doubtful).
