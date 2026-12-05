@@ -693,3 +693,10 @@ Searched the full MAFATIH10313 channel (posts 1–3268 indexed from t.me/s pages
 - amal_ch_277 «دعای استهلال ماه صفر» → tg_MAFATIH10313_942 (post 942, اقبال).
 - dua_ch_024 «دعا برای خلاصی از زندان (حضرت زهرا)» → tg_MAFATIH10313_158; dua_ch_029 «دعای حضرت یوسف…» → tg_MAFATIH10313_159.
 - mulhaq_b563 «فصل چهارم: برخاستن از خواب و نماز شب» → amal_249 (chapter's first page = ERF 386, word-for-word copy).
+
+### s25 batch 3 — Q5 rebuilds from the real Telegram source (status fixed; old items in docs/audit/replaced/)
+- amal_ch_297 «نماز شب شانزدهم ماه مبارک شعبان … بلد الامین» = t.me/MAFATIH10313/261 verbatim (Ayat al-Kursi untranslated, as in the post).
+- amal_ch_271 «اعمال ذی‌القعده و ذی‌الحجه (توصیه یمانی)» = t.me/MAFATIH10313/192 verbatim (15 acts, dated ۲۳ شوال ۱۴۲۴; Persian instructions / Arabic recitations split into sections; letter check: item ⊂ post, only the channel tag outside).
+- dua_zahra_doshanbe = Arabic MahdiMedia5/12406 + translation MAFATIH10313/1468; dua_zahra_seshanbe = MahdiMedia5/12425 + MAFATIH10313/1448 (الصحيفة الفاطمية).
+- dua_zikr_akhir_panjshanbe = first paragraph of t.me/MAFATIH10313/458 (Arabic letter-identical to Mafatih) + Ansarian translation (from amal_268).
+- dua_awza_chaharshanbe = MahdiMedia5/10807 «عوذة يوم الأربعاء» (المصباح للكفعمي); no MAFATIH10313 translation post exists → AI translation, flag ترجمه_ماشینی, manifest translation=AI.

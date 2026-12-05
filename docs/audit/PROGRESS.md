@@ -201,13 +201,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s24 پایان: پرامپت handoff s25 | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s25 batch1: owner Q1/Q3/Q6 deletions (Ghadir dup, 5 Telegram-post duas copies, Tuesday ziyarat mixture → 1452) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s25 batch2: Q5 — 7 mislabeled items removed; real texts already verbatim items (871, 1103, 984, 942, 158, 159, amal_249) | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s25 batch3: Q5 — 6 mislabeled items rebuilt verbatim from their real Telegram posts | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 403 | 951 | 93 | 1447 |
-| fixed | 58 | 60 | 18 | 136 |
-| review | 6 | 8 | 2 | 16 |
+| ok | 402 | 949 | 93 | 1444 |
+| fixed | 62 | 62 | 18 | 142 |
+| review | 3 | 8 | 2 | 13 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
@@ -227,5 +228,5 @@ python3 match.py                         # تطبیق؛ ردیف‌های fixed 
 - روش تطبیق: نرمال‌سازی (حذف اعراب/تطویل/نیم‌فاصله، ی/ک، أإآ→ا، ة→ه)، شینگل ۴کلمه‌ای، پیدا کردن متراکم‌ترین خوشه در هر منبع. `match_percent` = درصدی از متن منبعِ هم‌تراز که در اپ هست (ok ≥۹۵، incomplete ۵۰–۹۵، review کمتر از ۵۰ یا تطبیق ضعیف). اگر منبع لینک‌شده نزدیک به بهترین باشد ترجیح دارد؛ در notes «not the linked source» یعنی منبع دیگری بهتر بود.
 - محدودیت‌ها: لایه متن PDF صحیفه حروف داخل لیگاتورها را جابه‌جا می‌کند (املهدویه، امحد)؛ برای SAH کلمات با حروف مرتب‌شده مقایسه می‌شوند (فقط برای تطبیق، نه برای کپی متن — برای انتقال متن از صحیفه باید متن را از نسخه دیگر یا OCR گرفت). اگر اپ فقط انتهای یک متن را نداشته باشد و منبع صفحه‌ای مشترک بین چند مورد باشد، ممکن است ok گزارش شود. ردیف‌های review و no_source بررسی دستی لازم دارند.
 
-**قدم بعدی:** Q5 rebuilds: amal_ch_297, amal_ch_271, dua_zahra_*, zikr_akhir_panjshanbe, awza_chaharshanbe, ziyarat_rasul, ziyarat_sahib_zaman
+**قدم بعدی:** Q5: ziyarat_rasul (ERF 195), ziyarat_sahib_zaman (ERF 310)
 - محدودیت‌های splice: فقط بین سطرهای منطبق درج می‌کند (انتهای گم‌شده و مقدمه بیش از ۳۰ کلمه را review می‌کند)؛ سطر فارسی را فقط وقتی درج می‌کند که بعد از عربیِ گم‌شده بیاید (وگرنه نسخه دیگر ترجمه است)؛ عربی بدون اعراب، سطرهای دارای عدد یا «:» و سطرهای فقط‌فارسی را اعمال نمی‌کند. کش منابع باید از قبل ساخته شده باشد (`fetch_sources.py`).
