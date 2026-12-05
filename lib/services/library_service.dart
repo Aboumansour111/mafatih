@@ -298,7 +298,7 @@ class TodayPick {
   static String monthAmal(HijriDate h) {
     const ids = [
       'amal_187', // Muharram card -> Mafatih ERF 898 (amal_muharram deleted in s14: AI-made, no source)
-      'amal_safar',
+      'amal_199',
       'amal_rabi1',
       'amal_215',
       'amal_jamadi1',

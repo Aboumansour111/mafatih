@@ -191,17 +191,18 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s24 دستهٔ ۲: قانون تلگرام‌اول: mulhaq_d624 عربی پست 154 (حذف dua_ch_047)، amal_093→tg_MahdiMedia5_36366، dua_sahifeh_7 عین پست 78 + مقدمهٔ ERF 61 (حذف dua_al_khawf) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s24 دستهٔ ۳: چهار کپی ERF 500 (حرز امام سجاد) → mulhaq_hirz_shuroor با عنوان منبع؛ حذف awdha_general، mulhaq_ch_hirz_jin، hirz_shorur | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s24 دستهٔ ۴: namaz_amir عین پست MahdiMedia5/202 (+ دنبالهٔ مفاتیح)؛ حذف tg_MahdiMedia5_202 | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s24 دستهٔ ۵: خوشهٔ صفر — حذف amal_safar (→amal_199، monthAmal)، tg_MahdiMedia5_17840 (→42598)، amal_ch_296 (→tg_MAFATIH10313_2931) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 414 | 982 | 93 | 1489 |
+| ok | 414 | 979 | 93 | 1486 |
 | fixed | 61 | 60 | 18 | 139 |
 | review | 7 | 19 | 3 | 29 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 139 | 153 | 15 | 307 |
+| deleted | 139 | 156 | 15 | 310 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 

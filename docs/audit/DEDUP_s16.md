@@ -622,3 +622,9 @@ Keepers keep their place/ids; Arabic replaced word-for-word by the newest Telegr
 ### s24 batch 4 — نماز امیرالمؤمنین (ع)
 - namaz_amir (ERF 23, duas/روزانه): Arabic differs from Telegram (post «أيا ربّاه», extra «يا متحنّن», «بك», «خلقي/خلفي», closing «ثمّ قال (ع)…») → prayer/narration/du'a = t.me/MahdiMedia5/202 (word-identical, checked against the post), Arabic + translation of tg_MahdiMedia5_202; ERF-only tail kept verbatim (author's note «نویسنده گوید…» + Friday salawat «اللّٰهُمَّ صَلِّ عَلَى النَّبِيِّ الْعَرَبِيِّ وَآلِهِ» with its hadith). Deleted tg_MahdiMedia5_202 → namaz_amir (lacks 0, refs 0).
 - Checked, no action: dua_sayfi_saghir vs dua_ism_azam_amir (different du'as sharing a passage).
+
+### s24 batch 5 — Safar cluster (ERF 173)
+- amal_safar (اعمال ماهانه) deleted → amal_199 (subcategory «صفر»; identical ERF 173 copy, lacks 0); keeper title → source title «نحسی ماه صفر و راه رفع آن»; lib/services/library_service.dart monthAmal Safar card → amal_199.
+- tg_MahdiMedia5_17840 deleted → tg_MahdiMedia5_42598 (newer repost, same Arabic, only translation differs); keeper source_url corrected to /42598.
+- amal_ch_296 deleted → tg_MAFATIH10313_2931 (same post text; X had no translation, only the slogan «السلام علی الحسین» and channel tag).
+- Kept: amal_199 (ERF page: Persian intro + Ibn Tawus line) and tg_MahdiMedia5_42598 (Arabic intro + zikr) and tg_MAFATIH10313_2931 (Persian channel post) — zikr Arabic identical, no Arabic conflict; different presentations.
