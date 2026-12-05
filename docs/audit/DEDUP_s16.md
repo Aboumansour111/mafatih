@@ -334,3 +334,19 @@ Source: https://erfan.ir/mafatih226/ (raw HTML checked). Item kept (status fixed
 - sections 1–2 (Persian intro): replaced with erfan's intro verbatim (old text was another printing: «امیر المؤمنان»/«امیرالمؤمنین»، «به این نحو»/«به این شیوه و روش»، «نمایی»/«کنی»، «کردند»/«کرد», print page refs «[صفحه 863]»، «ص: 893»).
 Heading section 0 left (heading only). Previous item: docs/audit/replaced/dua_yawm_al_ghadeer.json.
 Not changed (outside this decision): ziyarat_ch_001 still carries the two parentheticals «(عادلٌ)», «(لا يُطْفَیٰ)» absent from ERF 226.
+
+### s16c batch 3 — further same-title identical/contained duplicates (owner rules 2026-12-05)
+| deleted | keeper | reason / checks |
+|---|---|---|
+| salawat_shaban | dua_salawat_shabaniya | cross-section; same title «صلوات شعبانیه», normalized Arabic identical (894), nothing X-only (symmetric); keeper in duas/صلوات (named salawat) rather than generic amals/اعمال ماهانه; both src yamani13 shabaniye |
+| mulhaq_awdha_panjshanbe | dua_awza_panjshanbe | cross-section; same title «عوذه روز پنجشنبه», Arabic identical (645), X lacks nothing; keeper duas/حفظ also holds the heading line X lacks (only safe direction). Both still carry the ERF 16 «دعای روز پنجشنبه» text (mislabel, §D) — not fixed here |
+| dua_zikr_safar | tg_MAFATIH10313_2931 | cross-section; same title «ذکر روزانه ماه صفر», Arabic identical (204), X lacks nothing; keeper in the Safar month subcategory (amals/صفر, ERF 173) and holds «منبع: مفاتیح الجنان» line X lacks |
+| amal_namaz_ali | namaz_amir | cross-section; same title «نماز امیرالمؤمنین (ع)», X Arabic (138) and its intro/translation fully contained in keeper (ERF 23, 1381); only safe direction is X→K, so the fuller copy is keeper even though X sat in نمازهای مستحب |
+| mulhaq_raf_faramoshi | dua_darman_faramoshi | cross-section; «دعای رفع فراموشی» = «درمان فراموشی» (same ERF 574 text), Arabic identical (130), X lacks nothing; keeper duas/حاجات holds an extra source line X lacks |
+| azkar_nawm | dua_qabl_nawm | same section duas; «اذکار خواب» = «اذکار قبل از خواب» (same ERF 547 text), Arabic identical (40), X lacks nothing (its note was only a stale placeholder); keeper duas/اذکار holds an extra source passage |
+No references (JSON, lib/**/*.dart, native kt) beyond the items themselves. Backups in docs/audit/deleted/.
+Skipped in this pass (listed for owner):
+- dua_ch_009 «سجده شکر» ⊆ mulhaq_sajda_shokr_reza (same title) — keeper candidate carries unrelated Telegram Nowruz-amal sections (🙌🏻 مفاتیح یمانی…) → not a clean keeper; dua_ch_009 is also identical to dua_ch_002 (different title, mislabel §D).
+- mulhaq_b557 «عوذه عقرب» = mulhaq_c618 «عوذات عقرب و مار»; mulhaq_hirz_shuroor = mulhaq_ch_hirz_jin; dua_tulu_ghurub = dua_azkar_qabl_ghurub; amal_ch_280 = amal_dhu_hijja_mushtarak; mulhaq_d668 «اسناد حدیث کساء» = mulhaq_d670 — titles name different things → mislabel rule (no delete).
+- Weekday tasbih/awza/zahra groups, amal_142/143/144, amal_097/099/amal_ramadan_shab1, amal_122/124, amal_170/172, amal_149/150, amal_189/269 — identical text under different titles → mislabel rule; most already review.
+- Contained sub-parts (amal_051 ⊂ amal_046, amal_040 ⊂ amal_034, khawas_ayat ⊂ khawas_surahs, ziyarat_hussein_nisf_rajab ⊂ ziyarat_hussein_nisf_shaban, …) — different titled parts → §F, kept.
