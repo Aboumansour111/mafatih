@@ -103,3 +103,46 @@ docs/audit/PROGRESS.md
 - نشست ۸: ziyarat_adab_safar (کپی ناقص ویرایش قدیمی adab_safar_amal از ERF 187؛ ۵۸٪ صفحه را ندارد — بازسازی از ERF 187 که کپی دقیق می‌شود، یا حذف/ادغام)، mulhaq_safe_thief (خود ERF 542 آیه را با «... تا ...» خلاصه کرده؛ اپ آیات کامل ۱۷:۱۱۰–۱۱۱ را دارد با ترجمهٔ «...»دار — آیهٔ کامل بماند یا عین ERF 542)، mulhaq_saat_day (خرده‌متن AI و تکراری dua_saa_at_yawm که حالا ERF 401 کامل است — حذف یا کپی ERF 401)
 
 سهمیه: بعد از هر دسته billing_status را چک کن؛ نزدیک سقف متوقف شو، push کن و یک پرامپت ادامه مثل همین بده.
+
+## پرامپت ادامه (پایان نشست ۱۰ — ۱۴۰۵/۰۹/۱۴)
+
+روی اپ «مفاتیح یمانی» کار کن: ریپو github.com/Aboumansour111/mafatih شاخه content-audit (head ریموت را با git fetch بگیر؛ پایان نشست ۱۰ = کامیت «audit s10 handoff»).
+
+وضعیت: از ۱۹۶۰ ردیف manifest، ok ۱۷۶۷، fixed ۷۴، review ۷۴، no_source ۴۵. ردیف‌های ok و fixed را دوباره کار نکن (مگر مورد قدم ۱ پایین). از docs/audit/PROGRESS.md و docs/audit/HANDOFF_PROMPT.md و ستون status/notes در docs/audit/manifest.csv پیروی کن (یادداشت‌ها: s5: تا s10:؛ این نشست s11:). فهرست صحیفه: docs/audit/sahifa_toc.csv.
+
+منابع: yamani13.com/doa، erfan.ir (صفحات ۱ تا ۱۰۰۹؛ کش در گیت نیست: اول pip install beautifulsoup4 lxml، بعد ERF_ALL=1 python3 tools/audit/fetch_sources.py erfan (چند بار با timeout تا ۱۰۰۴ فایل) و سپس fetch_sources.py telegram --limit 70 (چند بار تا «referenced missing: 0»)، yamani، sahifa)، تلگرام MahdiMedia5 و MAFATIH10313، و PDF صحیفه مهدویه.
+
+قوانین ثابت:
+• متن ناقص فقط کلمه‌به‌کلمه از منبع کامل شود؛ هرگز خلاصه یا بازنویسی نکن. متنی که با «...» خلاصه شده باید کامل بازسازی شود.
+• دعای کمیل باید نسخه yamani13 باشد. dua_kumayl و ziyarat_ashura دست نخورند.
+• عربی در arabic، فارسی در translation. متن فقط عربی ترجمه فارسی AI بگیرد با translation=AI. متن فقط فارسی دست نخورد. id ها عوض نشوند.
+• بعد از هر ویرایش JSON در native/app/src/main/assets/data، کپی به lib/data. قبل از هر دسته owner پر شود. هر دسته یک کامیت + به‌روزرسانی manifest و PROGRESS.md (با tools/audit/progress.py). بعد از هر دسته push و تأیید ref ریموت. build فقط اگر خواستم.
+• اختلاف فقط در عنوان‌ها یا فاصله = ok. اگر ترجمهٔ فارسی بخشی از منبع را ندارد، کوتاه‌شده، غیرمنبع یا «...»دار است = ok نزن؛ با erfspec.py و rebuild.py (اول --dry) عین منبع بازسازی کن (نه ترجمهٔ ماشینی). GAP که متنش در آیتم هم‌منبع مجاور هست = ok با ذکر نام آیتم در notes. اگر آیتم کلی و آیتم مجاور کپی کامل‌تر آن است، ok نزن.
+• خروجی erfspec را قبل از اعمال چک کن: مرز عربی/فارسی گاهی اشتباه است (مثلاً ««دُرّه» فرموده است:» در arabic یا «يا»/«لا» در انتهای translation، یا چند ذکر عربی کوتاه داخل یک translation)؛ دستی اصلاح کن. آیهٔ کوتاهی که وسط جملهٔ فارسی است (مثل «خواندن سوره ﴿قل هو الله احد﴾ را ترک نکند») در translation بماند.
+• rebuild.py متنِ بین دو cut را بی‌صدا دور می‌ریزد؛ بعد از ویرایش دستی spec پیوستگی را بسنج (کمکی respec.py پایین).
+• اگر مطمئن نیستی دنبالهٔ منبع مال همین آیتم است، چیزی اضافه نکن و review بزن با دلیل در notes.
+• صحیفه: هرگز از pdftotext کپی نکن. عربی را از تصویر صفحه (pdftoppm -f N -l N -r 200 -png) بخوان و با OCR در docs/audit/sahifa_ocr مقایسه کن؛ مورد مشکوک review با شماره صفحه. آیتم جدید: source_code=SAH، id با پیشوند sah_.
+
+ابزارها (tools/audit):
+• پوش: python3 tools/audit/api_push.py . Aboumansour111/mafatih content-audit سپس git fetch --depth 1 origin content-audit و git reset --soft FETCH_HEAD و git ls-remote برای تأیید. (فایل‌های جدید مثل specها را قبل از کامیت git add کن.)
+• erfspec.py <doc> "<شروع>" "<پایان>" --file F --id ID [--mode rebuild --replace all|a,b | --mode addsec --after N] [--intro] --note "..." --out spec.json (پوشش باید 1.000؛ نشانهٔ end یکتا)، rebuild.py، addsec.py (اول --dry)، best_source.py، doccov.py، loc.py، linecheck.py، sibling_check.py، fill.py، match.py (فقط روی کپی)، sahifa_toc.py (ستون verdict را پاک می‌کند)، progress.py. برای منبع تلگرامی: متن پست را در docs/audit/rebuild/src/ ذخیره کن و همان را doc بده (نمونه: dua_tasbih_doshanbe).
+• کمکی‌های نشست ۱۰ (در /tmp/s10؛ اگر پاک شد دوباره بساز): cover.py <id> [--ar] → پوشش حریصانهٔ آیتم با همهٔ صفحات ERF/پست‌های تلگرام/Y13 (shingle چهارکلمه‌ای، نرمال‌سازی «و ال»/«وال»)؛ un.py <id> <p1,p2> [minrun] [--ar] → پوشش اجتماع + بازه‌های گمشدهٔ آیتم؛ rv.py <id> <pages> [--ar] → قطعه‌های صفحه که در آیتم نیست (Y/V=واریانت/N)؛ elsewhere.py <id> → درصد تکرار هر بخش در آیتم‌های دیگر؛ spec2txt.py → متن cutها، autofix.py → جابه‌جایی «يا» و گزارش مرز، edit.py merge:i/split:i، respec.py → ساخت دوبارهٔ نشانه‌ها و کنترل پیوستگی؛ setm.py <id> <status|-> <url|-> "<note>" و setm.py --owner ids.
+
+قدم‌های بعدی به ترتیب:
+1. ۲۲ ردیف ok که نشانهٔ صفحهٔ چاپ قدیم «ص: ۱۴xx–۱۸xx» دارند (همان الگوی آیتم‌های ترکیبیِ پیوسته که در نشست ۱۰ پیدا شد): dua_goshayesh_zanashuyi، dua_hirz_amir، khawas_kursi، dua_ru_yat_al_mahdi، dua_qadha_hajat_40، dua_istikhara_sahifa33، dua_hijab_ali، dua_dafe_tab، dua_rizq، dua_ch_035، dua_ch_033، dua_sahifeh_7، dua_zikr_safar، dua_awza_jome، dua_awza_shanbe، namaz_shab، tg_MahdiMedia5_24064، ziyarat_amir، ziyarat_anbia (و dua_ism_azam_amir، dua_ch_025، ziyarat_shuhada_karbala که در فهرست تصمیم‌اند — دست نزن). برای هر کدام: بخش خودِ عنوان را با cover.py/rv.py پیدا کن؛ اگر ادامهٔ پیوستهٔ نامرتبط دارد → review با پیشنهاد برش؛ اگر ترجمهٔ فارسی بخشی از منبع را ندارد → عین منبع بازسازی.
+2. review باقی‌ماندهٔ خارج از فهرست تصمیم (۲۲): dua_azkar_baad_fajr، dua_ch_045، dua_meraj_khawas، dua_qunut، dua_sahifa_39، dua_ch_030، dua_meraj، dua_shenakht_raah، dua_ayat_kursi، tg_MAFATIH10313_713، mulhaq_adhkar_sobh_sham، amal_ch_311، mulhaq_ar_taqib_zuhr، amal_ch_340، amal_262، amal_ch_329، amal_ch_325، amal_ch_291، amal_012، ziyarat_masjid_kufa، ziyarat_hussein_mutlaqa، ziyarat_hussein_doshanbe.
+3. no_source باقی‌ماندهٔ خارج از فهرست تصمیم (۲۵): dua_azkar_rajab_sahifa، azkar_subh، dua_fakk_al_sihr، dua_marifat_al_haqq، dua_reza_li_mahdi، dua_zahra_panjshanbe، dua_zahra_arbia، ch_دعای_شب_پنجشنبه، ch_دعای_شب_دوشنبه، dua_laylat_al_qadr، ch_دعای_شب_متن_کانال_بدون_عنوان_مشخص، dua_meraj_shan، dua_falq_kursi_hasad، mulhaq_ar_adhkar_nawm، amal_qabl_al_nawm_sahifa، amal_231، mulhaq_ar_taqib_maghrib، mulhaq_ar_dua_baad_layl، amal_243، dua_hayat_qalb، mulhaq_b599، mulhaq_ch_khawas_meraj2، amal_qiraat_sur_khas، mulhaq_ar_kayfiyat_layl، ziyarat_masjid_saasa — با cover.py (کش تلگرام MahdiMedia5 فقط ~۷۳۰۰ پست اطراف لینک‌هاست؛ برای پست‌های دیگر https://t.me/s/MahdiMedia5?before=N).
+
+موارد منتظر تصمیم من (دست نزن مگر بگویم):
+• dua_alam/dua_shifa_marad/mulhaq_c578/mulhaq_taawidh_head/dua_sahm/mulhaq_c638، dua_afzal_zikr، mulhaq_b555، dua_ch_036، amal_010 (منبع: ERF 799)، amal_salat_kusuf، adab_wudu (منبع: ERF 343)
+• amal_rajab_mushtarak/amal_shaban_mushtarak/amal_shaban_nisf/amal_eid_fitr/amal_between_tulu/adab_bayn_tuluayn
+• mulhaq_awdha_yekshanbe، namaz_kazem، ziyarat_sajjad_baqir_sadiq(_seshanbe)، dua_hajat_sadiq، dua_hizb_bahr، dua_ism_azam_amir، dua_ch_025، ziyarat_rawda، ziyarat_askari، ziyarat_askari_panjshanbe، ziyarat_shuhada_karbala، ziyarat_askariyain، ziyarat_wada_aemma
+• dua_yawm_thalith_shaban، amal_namaz_kazim، amal_ch_292، dua_zikr_wahid_qahhar، amal_ruz_jome/amal_shab_jome/dua_jome_mafatih/dua_jome/dua_jome_ghadah_rida، ziyarat_sayyid_muhammad، dua_tasbih_jome/dua_tasbih_panjshanbe، mulhaq_b577، ziyarat_wareth/ziyarat_warith_full
+• amal_162، adab_libas، mulhaq_d666، mulhaq_b495، amal_122=amal_124، amal_027=amal_um_dawud، sah_ziyarat_sajjad، sah_ziyarat_kazim، sah_shahadat_zahra، بخش‌های نثری/پرسش‌وپاسخ صحیفه (ص ۶۲–۸۷، ۹۱–۹۴، ۱۱۳–۱۴۵، ۱۶۹–۱۷۷، ۲۲۵–۲۳۲، ۲۵۴–۲۶۲، ۲۹۸–۳۶۹، ۴۱۵–۴۴۳)، آیهٔ اعراف پایان ص ۱۱۲
+• amal_070، mulhaq_c674، mulhaq_b553، dua_salat_nashiya، amal_azkar_sahifa_daily، dua_tasbih_zahra/tasbihat_zahra، amal_ch_337/mulhaq_b535، dua_la_hawla/mulhaq_b537 (نشست ۱۰: dua_la_hawla ترجمهٔ فارسی عبارات عربی ERF 361 بخش ۷ را ندارد — اگر اجازه دهی عین منبع بازسازی شود)
+• ziyarat_adab_safar (کپی ناقص adab_safar_amal از ERF 187: بازسازی یا حذف/ادغام)، mulhaq_safe_thief (آیهٔ کامل بماند یا عین ERF 542)، mulhaq_saat_day (حذف یا کپی ERF 401)
+• جدید نشست ۱۰ — آیتم‌های ترکیبی با عنوان نامرتبط (بخش‌ها تکهٔ پیوستهٔ ویرایش قدیمی مفاتیح، ۹۶–۹۹٪ تکراریِ آیتم‌های دیگر): dua_parishani و dua_zakhireh (متن واقعی عنوان = پست MAFATIH10313/110 و /66 که فقط در فیلد سطح‌آیتم «arabic» است و نمایش داده نمی‌شود — جایگزینی بخش‌ها با پست عین متن؟)، dua_baraat_al_dhimma (برش به ERF 361 بخش ۹ «دعای ادای قرض»؟)، mulhaq_ar_taqib_asr و mulhaq_ar_taqib_sobh (حذف ضمیمهٔ «تکمیل از مفاتیح» و نگه‌داشتن پست کانال؟)، amal_233 (برش به دعای رزق ERF 7؟)، ziyarat_kazem_reza_jawad_hadi (برش به ERF 37؟)، namaz_askari (برش به ERF 612؟)، amal_236 (اکنون عین ERF 8 + 10 = تکراری taqibat_subh و dua_tulu_ghurub — نگه‌داشتن یا حذف)
+• جدید نشست ۱۰ — خلاصه/جای‌نگهدار که متن عینی‌اش در آیتم دیگر هست: amal_029 (← amal_030/amal_031)، mulhaq_dream_prophet (← mulhaq_d642)، mulhaq_namaz_layl و nawafil_mulhaq (← mulhaq_b563)، mulhaq_b497 (← dua_aliya_mazamin): بازسازی تکراری یا حذف
+• جدید نشست ۱۰ — متن عربیِ ساختهٔ AI بدون منبع (با وضعیت نادرست «کلمه به کلمه از عرفان»): amal_muharram، adab_taam، amal_awwal_shahr، amal_fatimiyya، namaz_ayat: حذف یا جایگزینی با منبع واقعی
+
+نزدیک ۹۵٪ سهمیه روزانه متوقف شو، push کن و یک پرامپت ادامه مثل همین بده.
