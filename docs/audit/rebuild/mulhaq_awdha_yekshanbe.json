@@ -1,0 +1,32 @@
+{
+ "file": "amals",
+ "id": "mulhaq_awdha_yekshanbe",
+ "doc": "docs/audit/cache/erfan/12.txt",
+ "replace": "all",
+ "note": "s15: owner-approved 2026-12-05 (group 2): completed verbatim from ERF 12 (https://erfan.ir/mafatih12/, دعای روز یکشنبه): section 0 re-cut identical, section 1 «فَتَقَبَّلْ مَا كَانَ مِنْ صَلَاتِى … الْغَفُورُ الرَّحِيمُ» + its Persian added (was cut after «…من جور السلاطین»)",
+ "sections": [
+  {
+   "arabic": [
+    "بِسْمِ اللّهِ الرَّحْمنِ الرَّحِيمِ، بِسْمِ اللّٰهِ الَّذِى",
+    "مِنْ جَوْرِ السَّلَاطِينِ؛"
+   ],
+   "translation": [
+    "به نام خدا که رحتمش بسیار",
+    "می‌پرهیزم از ستم پادشاهان،"
+   ]
+  },
+  {
+   "arabic": [
+    "فَتَقَبَّلْ مَا كَانَ مِنْ صَلَاتِى",
+    "إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ."
+   ],
+   "translation": [
+    "پس آنچه از نماز و روزه‌ام",
+    "همانا تویی بسیار آمرزنده و مهربان."
+   ]
+  }
+ ],
+ "manifest": {
+  "match_percent": "100"
+ }
+}

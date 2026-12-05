@@ -136,13 +136,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15 گروه ۱ (تأیید مالک ۱۴۰۵/۰۹/۱۴): حذف ۱۵ آیتم با عنوان نادرست و بی‌منبع با پشتیبان در docs/audit/deleted (dua_marifat_al_haqq، dua_laylat_al_qadr، amal_qabl_al_nawm_sahifa، amal_243، dua_azkar_rajab_sahifa، amal_162، amal_070، mulhaq_c674، dua_hizb_bahr، dua_hajat_sadiq، dua_ch_036، dua_yawm_thalith_shaban، dua_zikr_wahid_qahhar، amal_namaz_kazim، amal_ch_292)؛ هیچ ارجاع کدی نداشتند | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15 گروه ۳ (تأیید مالک ۱۴۰۵/۰۹/۱۴): حذف ۶ تکراری ناقص با پشتیبان — amal_eid_fitr (کامل: amal_145)، amal_rajab_mushtarak (amal_002/amal_008)، amal_shaban_mushtarak (amal_034)، amal_shaban_nisf (amal_051)، amal_between_tulu و adab_bayn_tuluayn (mulhaq_b503)؛ ارجاع monthAmal در library_service.dart به amal_002 و amal_034 تغییر کرد | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15 گروه ۵ (تأیید مالک ۱۴۰۵/۰۹/۱۴): sah_ziyarat_sajjad و sah_shahadat_zahra بدون تغییر متن → ok؛ ۱۰ ردیف (dua_afzal_zikr، sah_ziyarat_kazim، amal_qiraat_sur_khas، mulhaq_safe_thief، namaz_kazem، mulhaq_b555، mulhaq_b577، mulhaq_b553، amal_010، amal_salat_kusuf) به دستور مالک فعلاً همان‌طور ماندند (review) | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s15 گروه ۲ (تأیید مالک ۱۴۰۵/۰۹/۱۴): بازسازی عین منبع — dua_hirz_amir ← ERF 477 (۸ بخش؛ دنبالهٔ نامرتبط چاپ قدیم حذف)، dua_qadha_hajat_40 ← ERF 424 (۵ بخش)، dua_istikhara_sahifa33 ← صحیفه سجادیه دعای ۳۳ کامل از erfan.ir/farsi/sahifeh33/10011 (عربی + ترجمه انصاریان، ۷ بخش)، mulhaq_awdha_yekshanbe ← تکمیل از ERF 12؛ adab_wudu اعمال نشد (ERF 341 = آداب بیت‌الخلا، نه وضو؛ متن وضو = ERF 343 که کامل در آیتم هست) → review با دلیل | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 547 | 1114 | 103 | 1764 |
-| fixed | 46 | 49 | 19 | 114 |
-| review | 5 | 15 | 5 | 25 |
+| fixed | 49 | 50 | 19 | 118 |
+| review | 2 | 14 | 5 | 21 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 7 | 0 | 0 | 7 |
 | pending | 0 | 0 | 0 | 0 |

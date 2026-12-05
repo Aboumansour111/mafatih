@@ -1,0 +1,53 @@
+{
+ "file": "duas",
+ "id": "dua_qadha_hajat_40",
+ "doc": "docs/audit/cache/erfan/424.txt",
+ "replace": "all",
+ "note": "s15: owner-approved 2026-12-05 (group 2): rebuilt verbatim from ERF 424 (https://erfan.ir/mafatih424/, نماز قضای دین و کفایت ظلم سلطان = old sections 0–8, 5 sections now); non-source heading and the «(یا اَیُّهاَ الحُجَّةُ)» insertion dropped; the unrelated continuous run of the old print (ص ۱۵۸۴–۱۵۸۵: نماز حاجت، نماز برای مهمّات …) trimmed",
+ "sections": [
+  {
+   "arabic": "",
+   "translation": [
+    "شیخ طوسی روایت کرده",
+    "بر سر خود بگذار و بگو:"
+   ]
+  },
+  {
+   "arabic": [
+    "بِحَقِّ هٰذَا الْقُرْآنِ",
+    "أَعْرَفُ بِحَقِّكَ مِنْكَ."
+   ],
+   "translation": [
+    "به حق این قرآن",
+    "به حق تو از تو نیست."
+   ]
+  },
+  {
+   "arabic": "",
+   "translation": [
+    "آنگاه هر یک از این اذکار",
+    "«ده مرتبه» بگو:"
+   ]
+  },
+  {
+   "arabic": [
+    "بِكَ  يَا اللّٰهُ",
+    "بِالْحُجَّةِ."
+   ],
+   "translation": [
+    "به ذاتت ای خدا",
+    "بالحجّه."
+   ]
+  },
+  {
+   "arabic": "",
+   "translation": [
+    "سپس حاجت خود را بطلب",
+    "پس از نماز بجا آورده می‌شود."
+   ]
+  }
+ ],
+ "manifest": {
+  "match_percent": "100"
+ }
+}
