@@ -640,3 +640,10 @@ Keeper per ERF page = the copy holding the whole page; titles set to the ERF sou
 - ERF 337: mulhaq_b499 → ruqya_hajat (retitled «نامه‌ای که برای حاجت می نویسند و در آب جاری یا چاه می اندازند»).
 - ERF 676: salawat_mukhtasar «صلوات‌های موجز» (mislabeled; held ERF 676 letters) → dua_salawat_wali_amr. Telegram MahdiMedia5/195 vs ERF 676: only «و» spacing + heading → no Telegram conflict.
 - Left for s25: ERF 159 Arafa group (amal_169 page vs amal_arafah/amal_170/amal_172 — each side has paragraphs the other lacks).
+(Correction: batch 6 = 14 deletions, not 15 as in its commit message.)
+
+### s24 batch 7 — Ramadan daily du'as page, Shawwal / Dhu-l-Qa'da / Ramadan-hilal page copies
+- amal_139 rebuilt word-for-word from the whole ERF 147 «دعاهای مختصر هر یک از روزهای ماه رمضان» (intro, 30 daily du'as + Ansarian translation, author's closing note; «روز …:» labels as own sections; split checked letter-identical to the cached page) — it held only day 1 + a non-source note. Title = source title.
+- Deleted day-1 copies (mislabeled, contained in amal_139, lacks 0): amal_097 «غسل روز اول رمضان», amal_099 «نماز روز اول رمضان» (real texts in amal_096 = ERF 125), amal_ramadan_shab1 «اعمال شب اول رمضان» (real text = ERF 122, amal_088).
+- ERF 148 «اعمال شب عید فطر»: amal_142, amal_143, amal_144 → amal_shawal (monthAmal card). ERF 648: amal_150 → amal_149 (monthAmal card). ERF 122: amal_089 → amal_088. All lacks 0, refs 0.
+- Left: amal_ch_277 «دعای استهلال ماه صفر» and amal_ch_271 «اعمال ذی‌القعده و ذی‌الحجه (توصیه یمانی)» hold ERF 122 / ERF 648 text under titles of other (channel) texts → mislabeled; need their MAFATIH10313 posts (not deleted).
