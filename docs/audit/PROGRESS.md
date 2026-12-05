@@ -101,15 +101,16 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | review: amal_027 و amal_um_dawud fixed (کل دعای ام داود خلاصه شده بود به یک سطر «سپس صلوات بر جبرئیل و ...» ← کل ERF 93 عین متن با rebuild، ۲۵ بخش؛ دو آیتم اکنون یکسان‌اند ← تصمیم مالک)؛ mulhaq_bismillah_door ok؛ یادداشت amal_162 (محتوای اعمال رجب با عنوان ذی‌الحجه — تصمیم مالک). | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | review ERF 449 (دعاهای شفا، صفحهٔ چندزیربخشی): mulhaq_c574 fixed (سطر عربی «اللّٰهُمَّ أَنْتَ لَها وَ لِكُلِّ عَظِيمَةٍ فَفَرِّجْها عَنِّي» + ترجمه، عین ERF 449)، mulhaq_c576 ok (زیربخش کامل). | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | جمع‌بندی نشست ۶: ۱۷ آیتم جدید/پرشده از صحیفه (۱۶ آیتم sah_ + dua_hajar_aswad)، sahifa_toc.csv، و review: amal_058، amal_122، amal_124، amal_027، amal_um_dawud، mulhaq_c574، tg_MAFATIH10313_36 fixed؛ حدود ۲۰ ok. پرامپت ادامه در HANDOFF_PROMPT.md. | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s7 batch1: Sahifa step5 — 16 remaining TOC entries (p91–145, 214–219, 225) verified by page image; Sahifa no_source candidates checked (not Sahifa); dua_salat_nashiya → review (summary duplicate) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 556 | 1081 | 103 | 1740 |
 | fixed | 13 | 26 | 11 | 50 |
-| review | 21 | 67 | 10 | 98 |
+| review | 22 | 67 | 10 | 99 |
 | incomplete | 0 | 0 | 0 | 0 |
-| no_source | 30 | 37 | 5 | 72 |
+| no_source | 29 | 37 | 5 | 71 |
 | pending | 0 | 0 | 0 | 0 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
