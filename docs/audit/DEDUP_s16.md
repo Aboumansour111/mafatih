@@ -684,3 +684,12 @@ Keeper per ERF page = the copy holding the whole page; titles set to the ERF sou
 - Q4: tg_MAFATIH10313_789 and tg_MAFATIH10313_1951 both stay (no change).
 - Q6: ziyarat_sajjad_baqir_sadiq_seshanbe → tg_MAFATIH10313_1452 (ERF 36); weekday references in lib/services/library_service.dart and native Data.kt repointed to ziyarat:tg_MAFATIH10313_1452.
 - Kit fix: refs() now also matches the «file:id» form ('ziyarat:…'); a full scan found no dangling «file:id» references from earlier sessions.
+
+### s25 batch 2 — Q5 mislabeled titles whose real text is already an item
+Searched the full MAFATIH10313 channel (posts 1–3268 indexed from t.me/s pages) by title words. For these titles the real text is already a verbatim Telegram/ERF item, so the mislabeled copy was removed (its wrong copied content exists in other items — orphan check 0):
+- amal_189 «نماز شب اول محرم» → tg_MAFATIH10313_871 (post 871 «اعمال شب اول محرم», اقبال).
+- amal_269 «نماز شب دوشنبه» → tg_MahdiMedia5_1103 (post 1103 «صلاة ليلة الاثنين»).
+- mulhaq_ar_dua_hazin «دعای حزین پس از نماز شب» → tg_MAFATIH10313_984 (post 984; also tg_MahdiMedia5_1109).
+- amal_ch_277 «دعای استهلال ماه صفر» → tg_MAFATIH10313_942 (post 942, اقبال).
+- dua_ch_024 «دعا برای خلاصی از زندان (حضرت زهرا)» → tg_MAFATIH10313_158; dua_ch_029 «دعای حضرت یوسف…» → tg_MAFATIH10313_159.
+- mulhaq_b563 «فصل چهارم: برخاستن از خواب و نماز شب» → amal_249 (chapter's first page = ERF 386, word-for-word copy).
