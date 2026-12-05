@@ -325,3 +325,12 @@ Item-level redundant Arabic 24.5% (s16: 27.7%). Shared text (8-gram) 54.8%, redu
 | dua_munajat_muftaqirin | munajat_moftagherin | identical (937), keeper holds heading «مناجات یازدهم: راز و نیاز نیازمندان» (ERF 76); erfan_id/source_url copied |
 | munajat_mutawassilin | munajat_motavasselin | identical (544), keeper holds heading «مناجات دهم: راز و نیاز توسل جویان» (ERF 75); X note was only a stale placeholder («جای‌نگهدار — محتوا بعداً از مفاتیح تکمیل می‌شود»); erfan_id/source_url copied |
 No references to these ids (JSON, lib/**/*.dart, native kt). Backups in docs/audit/deleted/. munajat_raghebin's empty subcategory left unchanged (not approved).
+
+### s16c batch 2 — Ghadir: dua_yawm_al_ghadeer made verbatim with ERF 226 (owner «اره عین منبع باشه»)
+Source: https://erfan.ir/mafatih226/ (raw HTML checked). Item kept (status fixed). Changes (all else already matched the source; و-spacing differences left as is):
+- section 24 Arabic: «وَ هَبْ لَنَا لَدُنْكَ» → «وَ هَبْ لَنَا مِنْ لَدُنْكَ» (added «مِنْ»).
+- section 10 Arabic: removed the non-source parenthetical «(عادلٌ)» after «عانِدٌ».
+- section 18 Arabic: removed the non-source parenthetical «(لا يُطْفَیٰ)» after «لا يُطْفَأُ».
+- sections 1–2 (Persian intro): replaced with erfan's intro verbatim (old text was another printing: «امیر المؤمنان»/«امیرالمؤمنین»، «به این نحو»/«به این شیوه و روش»، «نمایی»/«کنی»، «کردند»/«کرد», print page refs «[صفحه 863]»، «ص: 893»).
+Heading section 0 left (heading only). Previous item: docs/audit/replaced/dua_yawm_al_ghadeer.json.
+Not changed (outside this decision): ziyarat_ch_001 still carries the two parentheticals «(عادلٌ)», «(لا يُطْفَیٰ)» absent from ERF 226.
