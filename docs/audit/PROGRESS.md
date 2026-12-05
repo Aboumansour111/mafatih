@@ -144,12 +144,13 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15 (owner-delegated 2026-12-05): adab_wudu re-cut verbatim from ERF 343 (23 sections) → fixed; same content as adab_wudu_mulhaq | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15 (owner-delegated 2026-12-05): illness items — dua_alam ← ERF 449 opening sub-section, mulhaq_c578 ← ERF 458 (verbatim, fixed); mulhaq_taawidh_head (ERF 455 already = dua_shifa_sar), dua_shifa_marad, dua_sahm stay review (no clear unique source) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15: duplicate-content statistics (read-only) → docs/audit/DUPLICATES_s15.md/.csv (tools/audit/dupstats.py): 170 exact groups (429 items), 145 near ≥90% pairs, 360 items fully contained in another; item-level redundant Arabic 31.1%, shared-passage coverage 60.0% (redundant 40.7%) | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s16 batch 1: munajat fix — dua_munajat_shakin/raghibin/muftaqirin/mutasim, munajat_mutawassilin rebuilt verbatim from ERF 67/70/76/79/75 (were 5 copies of the ERF 514 compilation); see DEDUP_s16.md | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 547 | 1113 | 103 | 1763 |
-| fixed | 49 | 55 | 19 | 123 |
+| ok | 542 | 1113 | 103 | 1758 |
+| fixed | 54 | 55 | 19 | 128 |
 | review | 2 | 10 | 5 | 17 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 7 | 0 | 0 | 7 |
@@ -170,5 +171,5 @@ python3 match.py                         # تطبیق؛ ردیف‌های fixed 
 - روش تطبیق: نرمال‌سازی (حذف اعراب/تطویل/نیم‌فاصله، ی/ک، أإآ→ا، ة→ه)، شینگل ۴کلمه‌ای، پیدا کردن متراکم‌ترین خوشه در هر منبع. `match_percent` = درصدی از متن منبعِ هم‌تراز که در اپ هست (ok ≥۹۵، incomplete ۵۰–۹۵، review کمتر از ۵۰ یا تطبیق ضعیف). اگر منبع لینک‌شده نزدیک به بهترین باشد ترجیح دارد؛ در notes «not the linked source» یعنی منبع دیگری بهتر بود.
 - محدودیت‌ها: لایه متن PDF صحیفه حروف داخل لیگاتورها را جابه‌جا می‌کند (املهدویه، امحد)؛ برای SAH کلمات با حروف مرتب‌شده مقایسه می‌شوند (فقط برای تطبیق، نه برای کپی متن — برای انتقال متن از صحیفه باید متن را از نسخه دیگر یا OCR گرفت). اگر اپ فقط انتهای یک متن را نداشته باشد و منبع صفحه‌ای مشترک بین چند مورد باشد، ممکن است ok گزارش شود. ردیف‌های review و no_source بررسی دستی لازم دارند.
 
-**قدم بعدی:** owner decisions on duplicate clusters / remaining review items
+**قدم بعدی:** s16: dedup batches per DEDUP_s16.md
 - محدودیت‌های splice: فقط بین سطرهای منطبق درج می‌کند (انتهای گم‌شده و مقدمه بیش از ۳۰ کلمه را review می‌کند)؛ سطر فارسی را فقط وقتی درج می‌کند که بعد از عربیِ گم‌شده بیاید (وگرنه نسخه دیگر ترجمه است)؛ عربی بدون اعراب، سطرهای دارای عدد یا «:» و سطرهای فقط‌فارسی را اعمال نمی‌کند. کش منابع باید از قبل ساخته شده باشد (`fetch_sources.py`).

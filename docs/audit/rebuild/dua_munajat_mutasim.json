@@ -1,0 +1,56 @@
+{
+"file": "duas",
+"id": "dua_munajat_mutasim",
+"doc": "docs/audit/cache/erfan/79.txt",
+"replace": "all",
+"note": "s16: owner-approved 2026-12-05 — item held the wrong text (the 8007-char «الوسائل الی المسائل» munajat compilation of ERF 514, shared by 5 differently-titled items); rebuilt verbatim from its own Munajat Khamsa Ashar page ERF 79 (https://erfan.ir/mafatih79/), Arabic + Ansarian translation, 4 sections",
+"sections": [
+{
+"arabic": [
+"المناجاة الرابعة عشرة:",
+"الرَّحْمَنِ الرَّحِيمِ"
+],
+"translation": [
+"به نام خدا که",
+"همیشگی است؛"
+]
+},
+{
+"arabic": [
+"اللّٰهُمَّ يَا مَلاذَ اللَّائِذِينَ، وَيَا مَعَاذَ",
+"إِنْ لَمْ أَلُذْ بِقُدْرَتِكَ فَبِمَنْ أَلُوذُ"
+],
+"translation": [
+"؟ خدایا، ای پشتیبان پناه‌جویان و",
+"درهای چشم‌پوشی‌ات را بر من بگشایی؛"
+]
+},
+{
+"arabic": [
+"وَقَدْ أَلْجَأَتْنِى الذُّنُوبُ إِلَى التَّشَبُّثِ بِأَذْيَالِ",
+"بِعِزِّكَ أَنْ يُسْلَمَ أَوْ يُهْمَلَ ."
+],
+"translation": [
+"گناهان وادارم ساخته که به دامان",
+"نیست رها گردد یا واگذاشته شود،"
+]
+},
+{
+"arabic": [
+"إِلٰهِى فَلا تُخْلِنا مِنْ حِمَايَتِكَ، وَلَا",
+"عِصْمَتِكَ، بِرَأْفَتِكَ وَرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ."
+],
+"translation": [
+"خدایا ما را از حمایتت محروم",
+"مهر و رحمتت ای مهربان‌ترین مهربانان."
+]
+}
+],
+"manifest": {
+"source_code": "ERF",
+"source_url": "https://erfan.ir/mafatih79/",
+"match_percent": "100",
+"translation": "present"
+},
+"erfan_id": "79"
+}

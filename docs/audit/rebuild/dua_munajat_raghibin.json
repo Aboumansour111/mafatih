@@ -1,0 +1,66 @@
+{
+"file": "duas",
+"id": "dua_munajat_raghibin",
+"doc": "docs/audit/cache/erfan/70.txt",
+"replace": "all",
+"note": "s16: owner-approved 2026-12-05 — item held the wrong text (the 8007-char «الوسائل الی المسائل» munajat compilation of ERF 514, shared by 5 differently-titled items); rebuilt verbatim from its own Munajat Khamsa Ashar page ERF 70 (https://erfan.ir/mafatih70/), Arabic + Ansarian translation, 5 sections",
+"sections": [
+{
+"arabic": [
+"المناجات الخامسة: مناجاة",
+"الرَّحْمَنِ الرَّحِيمِ"
+],
+"translation": [
+"به نام خدا که",
+"همیشگی است؛"
+]
+},
+{
+"arabic": [
+"إِلٰهِى إِنْ كانَ قَلَّ زادِى فِى",
+"وَالطُّغْيانِ، فَقَدْ آنَسَنِى بُشْرَى الْغُفْرانِ وَالرِّضْوانِ؛"
+],
+"translation": [
+"معبودم، هرچند در آمدن به‌سویت توشه‌ام",
+"خشنودی‌ات با من انس گرفته است؛"
+]
+},
+{
+"arabic": [
+"أَسْأَلُكَ بِسُبُحاتِ وَجْهِكَ وَبِأَنْوارِ قُدْسِكَ، وَأَبْتَهِلُ",
+"عَلىٰ مَواهِبِكَ، مُفْتَقِرٌ إِلىٰ رِعايَتِكَ ."
+],
+"translation": [
+"از تو می‌خواهم به شکوه و",
+"می‌کنم، به توجّه و حمایتت نیازمندم،"
+]
+},
+{
+"arabic": [
+"إِلٰهِى مَا بَدَأْتَ بِهِ مِنْ فَضْلِكَ",
+"وَما عَلِمْتَهُ مِنْ قَبِيحِ فِعْلِى فَاغْفِرْهُ؛"
+],
+"translation": [
+"معبودم، آنچه را از احسانت بر",
+"را از زشتی کردارم دانستی بیامرز؛"
+]
+},
+{
+"arabic": [
+"إِلٰهِى اسْتَشْفَعْتُ بِكَ إِلَيْكَ، وَاسْتَجَرْتُ بِكَ",
+"الْعَذابِ وَالنِّقْمَةِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ."
+],
+"translation": [
+"معبودم! از تو به وسیلۀ تو",
+"انتقامم، به مهربانی‌ات ای مهربان‌ترین مهربانان."
+]
+}
+],
+"manifest": {
+"source_code": "ERF",
+"source_url": "https://erfan.ir/mafatih70/",
+"match_percent": "100",
+"translation": "present"
+},
+"erfan_id": "70"
+}

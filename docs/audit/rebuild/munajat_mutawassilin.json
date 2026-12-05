@@ -1,0 +1,46 @@
+{
+"file": "duas",
+"id": "munajat_mutawassilin",
+"doc": "docs/audit/cache/erfan/75.txt",
+"replace": "all",
+"note": "s16: owner-approved 2026-12-05 — item held the wrong text (the 8007-char «الوسائل الی المسائل» munajat compilation of ERF 514, shared by 5 differently-titled items); rebuilt verbatim from its own Munajat Khamsa Ashar page ERF 75 (https://erfan.ir/mafatih75/), Arabic + Ansarian translation, 3 sections",
+"sections": [
+{
+"arabic": [
+"المناجاة العاشرة: مناجاة",
+"الرَّحْمَنِ الرَّحِيمِ"
+],
+"translation": [
+"به نام خدا که",
+"همیشگی است؛"
+]
+},
+{
+"arabic": [
+"إِلٰهِى لَيْسَ لِى وَسِيلَةٌ إِلَيْكَ إِلّا",
+"وَأَوْرَثْتَهُمْ مَنَازِلَ الصِّدْقِ فِى جِوارِكَ ."
+],
+"translation": [
+"معبودم، به پیشگاهت وسیله‌ای جز عواطف",
+"در جوارت به آنان واگذار نمودی،"
+]
+},
+{
+"arabic": [
+"يَا مَنْ لَايَفِدُ الْوَافِدُونَ عَلَىٰ أَكْرَمَ",
+"يَا سَمِيعَ الدُّعاءِ، يَا أَرْحَمَ الرَّاحِمِينَ."
+],
+"translation": [
+"ای آن‌که باریافتگان بر کریم‌تر از",
+"ای شنوای دعا، ای مهربان‌ترین مهربانان."
+]
+}
+],
+"manifest": {
+"source_code": "ERF",
+"source_url": "https://erfan.ir/mafatih75/",
+"match_percent": "100",
+"translation": "present"
+},
+"erfan_id": "75"
+}
