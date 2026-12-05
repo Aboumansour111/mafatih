@@ -92,13 +92,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | review: fixed nawafil_yawmiyya (حذف «<P» و افزودن «وعلیک بصلاة اللیل...» عین ERF 386)؛ پاک‌سازی تکهٔ HTML در dua_qunut (بخش یتیم حذف شد)؛ یادداشت dua_zikr_wahid_qahhar (ترکیبی با عنوان نامرتبط). erfspec.py: برچسب «پخش صوت» از بخش‌ها حذف می‌شود. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | no_source (گام ۲): best_source روی ۷۴ ردیف؛ ziyarat_salawat_hujaj fixed (ادامهٔ صلوات بر حجج از امام حسن و حسین تا ولی امر، عین ERF 322 با rebuild). erfspec.py: حذف «پخش صوت: نام قاری» و جدا کردن سرتیتر پیش از آن. یادداشت: ۵ آیتم جمعه (amal_ruz_jome، amal_shab_jome، dua_jome_mafatih، dua_jome، dua_jome_ghadah_rida) محتوای یکسان و نامرتبط دارند (سوره جمعه/ملک)؛ ziyarat_sayyid_muhammad ترکیبی بریده. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | گام ۶ (فرمت): فقط ۲ آیتم بخش «عربیِ بی‌ترجمه» داشتند که در واقع فارسی بودند: mulhaq_c582 و amal_138 (سرتیترهای «شب اول:»...) ← انتقال از فیلد arabic به translation بدون تغییر متن. یادداشت no_source: dua_tasbih_jome/dua_tasbih_panjshanbe (تجمیع پست‌های تقویم روزانه). | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | نشست ۶، صحیفه گام ۵: ۷ آیتم جدید در ziyarat.json (translation=AI، عربی از تصویر صفحه): sah_ziyarat_ansar (ص ۲۸۷–۲۸۹؛ تصمیم: یک آیتم مانند صحیفه، بخش دوم همان سلام محرم که در ziyarat_salam_ahmad_alhasan_husayn هست)، sah_ziyarat_shuhada (۲۸۹–۲۹۲)، sah_ziyarat_sajjad (۲۹۲–۲۹۳، review: متن صحیفه با «...» شروع می‌شود و منشور کامل پیدا نشد)، sah_ziyarat_kazim (۲۹۳–۲۹۴، review: اعراب مشکوک شعر ص ۲۹۴)، sah_ziyarat_kazim_ukhra (۲۹۵)، sah_shahadat_rida (۲۹۵–۲۹۶، متن کامل منشور از پانوشت ۲ به‌جای گزیدهٔ «...»)، sah_ziyarat_rida (۲۹۶–۲۹۷). | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 551 | 1062 | 94 | 1707 |
+| ok | 551 | 1062 | 99 | 1712 |
 | fixed | 11 | 20 | 11 | 42 |
-| review | 23 | 91 | 7 | 121 |
+| review | 23 | 91 | 9 | 123 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 30 | 38 | 5 | 73 |
 | pending | 0 | 0 | 0 | 0 |
