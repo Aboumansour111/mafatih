@@ -401,3 +401,16 @@ Shared text of amal_ruz_jome / amal_shab_jome / dua_jome_mafatih / dua_jome / du
 | ziyarat_sajjad_baqir_sadiq | DELETED → ziyarat_sajjad_baqir_sadiq_seshanbe (29 identical sections; keeper in ziyarat/هفتگی, referenced by Data.kt). | — |
 | tg_MAFATIH10313_1452 | title set to source title «زیارت روز سه‌شنبه امام سجاد، امام باقر و امام صادق (ع)» (ERF 36, ok). | ERF 36 |
 Left for later: ziyarat_sajjad_baqir_sadiq_seshanbe still holds a compilation of weekday-ziyarat/Kufa/Ghadir fragments (3 lines found in no other item: Persian of «إلهي أترانى…» sec 17, «بار خدایا از آنچه در گذشته…», Arabic «السلام عليك يا مولاي يا أمير المؤمنين يا أمين الله…» sec 28); the proper ERF 36 text is tg_MAFATIH10313_1452 — rebuild verbatim from ERF 36 and delete one only after those fragments are placed. dua_tasbih_jome / dua_tasbih_panjshanbe: daily-calendar scrapes (Ramadan day duas, Zarrab notes, dates) holding a tasbih translation that differs from tg_MahdiMedia5_189/159 (29/33 lines found nowhere else) → rebuild verbatim from the Telegram pair (MahdiMedia5 Arabic + MAFATIH10313 «ترجمه تسبیح روز …» post) before any dedup.
+
+### Batch B1 — same-title groups, fully identical/contained (nothing lost)
+Scan: 191 normalized-title groups (478 items) after A1. Only 8 pairs satisfy X ⊆ K with nothing lost; 7 deleted:
+| deleted | keeper | reason |
+|---|---|---|
+| amal_216 | amal_jamadi1 | same title «اعمال ماه جمادی‌الاول», identical Persian-only text; X sat under the wrong month (ربیع‌الثانی); no جمادی subcategory, keeper in اعمال ماهانه |
+| tg_MAFATIH10313_999 | amal_ch_291 | same title & section (نمازهای مستحب), contained |
+| mulhaq_ch_khawas_meraj2 | dua_meraj_shan | cross-section, identical; keeper with the dua (duas/مشهور) |
+| tg_MAFATIH10313_1617 | tg_MAFATIH10313_324 | «نماز شب نهم ماه رمضان», same section, contained |
+| tg_MAFATIH10313_1625 | tg_MAFATIH10313_343 | «نماز شب یازدهم ماه رمضان», same section, contained |
+| tg_MahdiMedia5_4914 | tg_MahdiMedia5_14540 | «نماز شب بیست‌ویکم ماه رمضان», same section, contained |
+| tg_MahdiMedia5_4949 | tg_MahdiMedia5_14571 | «نماز شب بیست‌ودوم ماه رمضان», same section, contained |
+Held: dua_ch_009 ⊆ mulhaq_sajda_shokr_reza (keeper has unrelated «اعمال روز نوروز» sections). Remaining 186 groups listed by class in docs/audit/SAMETITLE_s16d.md (33 same Arabic/different translation-notes, 50 containment with extra content, 103 different Arabic) — each needs a source check.

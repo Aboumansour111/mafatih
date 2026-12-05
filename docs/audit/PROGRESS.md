@@ -161,17 +161,18 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16c دستهٔ ۶: حذف ۶ تکراری هم‌عنوان پس از بازسازی (تسبیح شنبه/یکشنبه/سه‌شنبه → tg_MahdiMedia5_245/291/392، dua_awza_panjshanbe → tg_MahdiMedia5_1200، mulhaq_awdha_shanbe → dua_awza_shanbe، mulhaq_awdha_yekshanbe → tg_MahdiMedia5_292) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16c: آمار DUPLICATES_s16c (عربی زائد ۲۴٫۳٪) + HANDOFF_PROMPT_s19 | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16d A1: protected Friday group resolved (Quran-section text kept in dua_jome_mafatih; amal_ruz_jome=ERF 20, dua_jome=ERF 17, dua_jome_ghadah_rida=ERF 19 verbatim); deleted amal_shab_jome, tg_MAFATIH10313_1547, ziyarat_warith_full, ziyarat_sajjad_baqir_sadiq | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s16d B1: 7 same-title duplicates deleted (identical/contained, nothing lost); remaining same-title groups listed in SAMETITLE_s16d.md | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 476 | 1063 | 97 | 1636 |
-| fixed | 58 | 50 | 18 | 126 |
+| ok | 476 | 1057 | 97 | 1630 |
+| fixed | 58 | 49 | 18 | 125 |
 | review | 9 | 19 | 3 | 31 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 2 | 0 | 0 | 2 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 75 | 79 | 11 | 165 |
+| deleted | 75 | 86 | 11 | 172 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 
@@ -187,5 +188,5 @@ python3 match.py                         # تطبیق؛ ردیف‌های fixed 
 - روش تطبیق: نرمال‌سازی (حذف اعراب/تطویل/نیم‌فاصله، ی/ک، أإآ→ا، ة→ه)، شینگل ۴کلمه‌ای، پیدا کردن متراکم‌ترین خوشه در هر منبع. `match_percent` = درصدی از متن منبعِ هم‌تراز که در اپ هست (ok ≥۹۵، incomplete ۵۰–۹۵، review کمتر از ۵۰ یا تطبیق ضعیف). اگر منبع لینک‌شده نزدیک به بهترین باشد ترجیح دارد؛ در notes «not the linked source» یعنی منبع دیگری بهتر بود.
 - محدودیت‌ها: لایه متن PDF صحیفه حروف داخل لیگاتورها را جابه‌جا می‌کند (املهدویه، امحد)؛ برای SAH کلمات با حروف مرتب‌شده مقایسه می‌شوند (فقط برای تطبیق، نه برای کپی متن — برای انتقال متن از صحیفه باید متن را از نسخه دیگر یا OCR گرفت). اگر اپ فقط انتهای یک متن را نداشته باشد و منبع صفحه‌ای مشترک بین چند مورد باشد، ممکن است ok گزارش شود. ردیف‌های review و no_source بررسی دستی لازم دارند.
 
-**قدم بعدی:** s16d: search subtitle (C), then same-title groups (B)
+**قدم بعدی:** s16d/s20: same-title groups needing source checks
 - محدودیت‌های splice: فقط بین سطرهای منطبق درج می‌کند (انتهای گم‌شده و مقدمه بیش از ۳۰ کلمه را review می‌کند)؛ سطر فارسی را فقط وقتی درج می‌کند که بعد از عربیِ گم‌شده بیاید (وگرنه نسخه دیگر ترجمه است)؛ عربی بدون اعراب، سطرهای دارای عدد یا «:» و سطرهای فقط‌فارسی را اعمال نمی‌کند. کش منابع باید از قبل ساخته شده باشد (`fetch_sources.py`).
