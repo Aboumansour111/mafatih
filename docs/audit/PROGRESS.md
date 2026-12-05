@@ -90,15 +90,16 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | review: fixed ziyarat_adab_hussein (آداب ۱۳ تا ۲۰ عین ERF 247 با addsec؛ فقط ۱۳ و ۲۰ در آیتم‌های دیگر بود) و ziyarat_rasul_baeed (ادامهٔ زیارت از دور از «اللهم صل علیه وعلی اهل بیته...» تا وداع، عین ERF 198 با rebuild). یادداشت: dua_yawm_thalith_shaban (عنوان با محتوا نمی‌خواند — تصمیم مالک)، mulhaq_b577. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | review: fixed taqibat_subh (یادداشت مؤلف و دعای «لا حول... توکلت علی الحی...» پایان ERF 8)، sajda_shukr (پایان فصل سجده شکر ERF 370)، mulhaq_c624 و adab_dukhul_manzil (دعاهای ۴ تا ۸ بیرون رفتن از منزل، ERF 483) — همه با addsec. ok: azkar_masa (مرز با salawat_zarrab)، amal_232، amal_235. یادداشت: amal_namaz_kazim و amal_ch_292 (عنوان با محتوا نمی‌خواند). | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | review: fixed nawafil_yawmiyya (حذف «<P» و افزودن «وعلیک بصلاة اللیل...» عین ERF 386)؛ پاک‌سازی تکهٔ HTML در dua_qunut (بخش یتیم حذف شد)؛ یادداشت dua_zikr_wahid_qahhar (ترکیبی با عنوان نامرتبط). erfspec.py: برچسب «پخش صوت» از بخش‌ها حذف می‌شود. | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | no_source (گام ۲): best_source روی ۷۴ ردیف؛ ziyarat_salawat_hujaj fixed (ادامهٔ صلوات بر حجج از امام حسن و حسین تا ولی امر، عین ERF 322 با rebuild). erfspec.py: حذف «پخش صوت: نام قاری» و جدا کردن سرتیتر پیش از آن. یادداشت: ۵ آیتم جمعه (amal_ruz_jome، amal_shab_jome، dua_jome_mafatih، dua_jome، dua_jome_ghadah_rida) محتوای یکسان و نامرتبط دارند (سوره جمعه/ملک)؛ ziyarat_sayyid_muhammad ترکیبی بریده. | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 551 | 1062 | 94 | 1707 |
-| fixed | 11 | 20 | 10 | 41 |
+| fixed | 11 | 20 | 11 | 42 |
 | review | 23 | 91 | 7 | 121 |
 | incomplete | 0 | 0 | 0 | 0 |
-| no_source | 30 | 38 | 6 | 74 |
+| no_source | 30 | 38 | 5 | 73 |
 | pending | 0 | 0 | 0 | 0 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.

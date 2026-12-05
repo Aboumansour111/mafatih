@@ -25,7 +25,11 @@ def kind(w):
     return "A" if len(HAR.findall(w)) >= 1 else "P"
 ks_ = [kind(w[2]) for w in words]
 for i in range(len(words) - 1):  # «پخش صوت» audio-player labels are dropped (run boundary)
-    if words[i][2] == "پخش" and words[i + 1][2].startswith("صوت"): ks_[i] = ks_[i + 1] = "X"
+    if words[i][2] == "پخش" and words[i + 1][2].startswith("صوت"):
+        ks_[i] = ks_[i + 1] = "X"
+        if words[i + 1][2].endswith(":"):  # «پخش صوت: <reciter name>» — drop the name too
+            q = i + 2
+            while q < len(words) and kind(words[q][2]) == "P": ks_[q] = "X"; q += 1
 # neutral words take the previous kind
 for i, k in enumerate(ks_):
     if k is None: ks_[i] = ks_[i - 1] if i and ks_[i - 1] != "X" else "P"
@@ -48,7 +52,21 @@ def smooth(kk, lim):
                 changed = True; break
 smooth("P", 2)
 smooth("A", 4)
-r = [x for x in runs(ks_) if x[0] != "X"]
+changed = True
+while changed:  # a short diacritized run between Persian and an audio label is part of a Persian heading
+    changed = False; r = runs(ks_)
+    for j in range(1, len(r) - 1):
+        if r[j][0] == "A" and r[j - 1][0] == "P" and r[j + 1][0] == "X" and r[j][2] - r[j][1] < 4:
+            for q in range(r[j][1], r[j][2] + 1): ks_[q] = "P"
+            changed = True; break
+smooth("A", 4)
+r0 = runs(ks_); r = []
+for j, x in enumerate(r0):  # a short heading at the end of a Persian run, right before an audio label, becomes its own run
+    if x[0] == "P" and j + 1 < len(r0) and r0[j + 1][0] == "X":
+        ends = [q for q in range(x[1], x[2]) if re.search(r"[.!؟:؛]$", words[q][2])]
+        if ends and 1 <= x[2] - ends[-1] <= 12:
+            r.append(["P", x[1], ends[-1]]); r.append(["P", ends[-1] + 1, x[2]]); continue
+    if x[0] != "X": r.append(x)
 def mk(x, y, n=6):
     ws = [w[2] for w in words[x:y + 1]]
     st = " ".join(ws[:n]); en = " ".join(ws[-n:])
@@ -80,7 +98,12 @@ for s in secs:
             got += txt + " "; cur = cur2
 first = 0 if ("--intro" in a or not r or r[0][0] == "A") else 1
 st0 = words[r[first][1]][0] if first < len(r) else i0
-cov = len(skel(got)[0]) / max(1, len(skel(t[st0:i1])[0]))
+
+xs = [(w[0], w[1]) for w, k in zip(words, ks_) if k == "X" and w[0] >= st0]
+body, pos = [], st0
+for a0, b0 in xs: body.append(t[pos:a0]); pos = b0
+body.append(t[pos:i1])
+cov = len(skel(got)[0]) / max(1, len(skel("".join(body))[0]))
 for s in secs: s.pop("_len", None)
 mode = opt("--mode", "rebuild")
 spec = {"file": opt("--file"), "id": opt("--id"), "doc": doc}
@@ -90,6 +113,6 @@ else:
     spec["after"] = int(opt("--after", "-1"))
 spec["note"] = opt("--note", "")
 spec["sections"] = secs
-print("sections:", len(secs), "skeleton coverage of range: %.3f" % cov, "(must be ~1.0; end-marker repeats show as >1 or <1)")
+print("sections:", len(secs), "skeleton coverage of range: %.3f" % cov, "(vs range minus «پخش صوت» labels; must be 1.000)")
 out = opt("--out")
 if out: json.dump(spec, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=0); print("spec ->", out)
