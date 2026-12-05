@@ -148,13 +148,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16 batch 2: 30 identical duplicates deleted (same placement, keeper holds all Arabic/translation/notes; backups in docs/audit/deleted; monthAmal Ramadan → amal_082); see DEDUP_s16.md | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16 batch 3: 16 more mislabeled munajat items rebuilt verbatim from their own ERF 66–80 pages (were copies of ERF 514/515/517/518 texts or of another munajat); see DEDUP_s16.md | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s16 batch 4: 9 contained duplicates deleted (same title/placement, keeper holds all content); see DEDUP_s16.md | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s16 batch 5: mulhaq_d628 rebuilt verbatim from ERF 526 (held ERF 527 text); 15 mislabeled-identical items marked review; see DEDUP_s16.md | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 512 | 1092 | 101 | 1705 |
-| fixed | 70 | 53 | 19 | 142 |
-| review | 2 | 10 | 5 | 17 |
+| ok | 506 | 1084 | 101 | 1691 |
+| fixed | 70 | 52 | 19 | 141 |
+| review | 8 | 19 | 5 | 32 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 7 | 0 | 0 | 7 |
 | pending | 0 | 0 | 0 | 0 |

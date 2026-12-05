@@ -1,0 +1,26 @@
+{
+"file": "amals",
+"id": "mulhaq_d628",
+"doc": "docs/audit/cache/erfan/526.txt",
+"replace": "all",
+"note": "s16: owner-approved 2026-12-05 — item held the text of «حجاب امام جواد» (ERF 527, identical to mulhaq_d630); rebuilt verbatim from ERF 526 «حجاب حضرت امام موسی بن جعفر (ع) (دعای پرده نگهدار)» (https://erfan.ir/mafatih526/), Arabic + Ansarian translation, 1 sections; replaced text in docs/audit/replaced/mulhaq_d628.json (still in mulhaq_d630)",
+"sections": [
+{
+"arabic": [
+"تَوَكَّلْتُ عَلَى الْحَيِّ الَّذِي لَا يَمُوتُ،",
+"أَجْمَعِينَ، وَاشْفِنِي وَعافِنِي يَا أَرْحَمَ الرَّاحِمِينَ."
+],
+"translation": [
+"توکل کردم بر زنده‌ای که هرگز",
+"و تندرستی بخش، ای مهربان‌ترین مهربانان."
+]
+}
+],
+"manifest": {
+"source_code": "ERF",
+"source_url": "https://erfan.ir/mafatih526/",
+"match_percent": "100",
+"translation": "present"
+},
+"erfan_id": "526"
+}

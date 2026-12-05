@@ -117,3 +117,30 @@ e.g. a longer repost of the same Telegram text) instead of equal. No references 
 | tg_MahdiMedia5_7642 | دعای حضرت فاطمه (ع) در روز پنجشنبه | tg_MahdiMedia5_33913 | دعای حضرت فاطمه زهرا (ع) در روز پنجشنبه | https://t.me/MahdiMedia5/33913 |
 | tg_MahdiMedia5_957 | دعای حضرت فاطمه زهرا (ع) در روز چهارشنبه | tg_MahdiMedia5_39654 | دعای حضرت فاطمه زهرا (ع) در روز چهارشنبه | https://t.me/MahdiMedia5/39654 |
 | amal_ramadan_sahar | اعمال سحر رمضان | amal_073 | اعمال سحرهای ماه رمضان | https://erfan.ir/mafatih116/ |
+
+## Batch 5 — one more verbatim rebuild + mislabeled-identical items marked review
+
+- mulhaq_d628 «حجاب امام موسی بن جعفر» held the text of «حجاب امام جواد» (identical to mulhaq_d630, ERF 527) → rebuilt verbatim
+  from https://erfan.ir/mafatih526/ «حجاب حضرت امام موسی بن جعفر (ع) (دعای پرده نگهدار)» (1 section, Arabic + Ansarian), fixed;
+  old item in docs/audit/replaced/mulhaq_d628.json.
+- Marked review (status only, content untouched): items whose whole normalized Arabic AND Persian are identical to another item
+  whose title names a different text — the title does not match the content and no verbatim source for the titled text was
+  located in s16 (owner: rebuild from the right source, or delete):
+
+| id (now review) | its title | identical to | that item's title |
+|---|---|---|---|
+| dua_zahra_doshanbe | دعای حضرت زهرا (س) در روز دوشنبه | dua_doshanbe | دعای روز دوشنبه (ERF 13) |
+| dua_zahra_seshanbe | دعای حضرت زهرا (س) در روز سه‌شنبه | dua_doshanbe | دعای روز دوشنبه (ERF 13) |
+| dua_salawat_askari | صلوات خاص امام حسن عسکری (ع) | dua_salawat_sajjad_seshanbe | صلوات بر امام سجاد (ع) در روز سه‌شنبه |
+| dua_salawat_fulk | صلوات کشتی نجات | dua_salawat_sajjad_seshanbe | صلوات بر امام سجاد (ع) در روز سه‌شنبه |
+| amal_170 | صلوات روز عرفه | amal_arafah | اعمال روز عرفه (whole ERF 159) |
+| amal_172 | دعای امام حسین(ع) در روز عرفه | amal_arafah | اعمال روز عرفه (whole ERF 159) |
+| dua_ch_029 | دعای حضرت یوسف (ع) برای آزادی و رهایی از زندان | dua_ch_024 | دعا برای خلاصی از زندان منقول از حضرت زهرا (س) |
+| amal_ch_277 | دعای استهلال ماه صفر | amal_088 | اعمال شب اول و رؤیت هلال رمضان (ERF 122) |
+| amal_142 | دعای حاجت شب عید فطر | amal_143 / amal_144 (same text), ⊂ amal_shawal | — |
+| amal_143 | نماز حاجت و آمرزش گناهان شب عید فطر | amal_142 / amal_144 | — |
+| amal_144 | نماز شب عید فطر | amal_142 / amal_143 | — |
+| amal_097 | غسل روز اول رمضان | amal_ramadan_shab1 / amal_099 | اعمال شب اول رمضان |
+| amal_099 | نماز روز اول رمضان | amal_ramadan_shab1 / amal_097 | اعمال شب اول رمضان |
+| amal_150 | نماز روز یکشنبه ذی‌القعده | amal_149 | اعمال ماه ذی‌القعده |
+| dua_zikr_akhir_panjshanbe | ذکر آخر روز پنج‌شنبه | dua_shanbe | دعای روز شنبه (ERF 11) |
