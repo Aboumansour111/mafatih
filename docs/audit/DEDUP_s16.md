@@ -215,3 +215,67 @@ mulhaq_c680, amal_147 ⊂ amal_145): a part with its own title is not the same t
   525 «حجاب امام صادق», 528 «تعبیر الرؤیا»; mulhaq_d622 «مناجات طلب حج» and mulhaq_d624 «مناجات کشف ظلم» exist but d624 matches
   only 33% of ERF 514 — probably incomplete vs ERF 522). Owner may want items for ERF 524/525/528 added.
 - After s16 the duplicate statistics are in docs/audit/DUPLICATES_s16.md/.csv.
+
+## s16b cross-section
+
+Owner decision 2026-12-05 21:41 (explicit): «بخش‌های مختلف باشن هم مهم نیست؛ تو بخشی که بهش بیشتر مرتبطه قرار می‌گیره، اون یکی پاک شه اگه کاملاً یکی هستند».
+Same-section restriction lifted. Delete X only if normalized Arabic identical (or X ⊆ K) AND X has no translation/intro/note/section K lacks.
+Keeper = copy in the section the text most belongs to, unless only one direction loses nothing (then that direction decides). Backups in docs/audit/deleted/<id>.json;
+manifest status deleted, note «s16b: duplicate of <keeper> (cross-section) — owner-approved 2026-12-05». Checks per pair: AReq (normalized Arabic equal) = True for all,
+lacks(X,K) empty, X not protected, references searched in lib/**/*.dart, native kt and all JSON.
+
+### s16b batch A — 44 deletions (DEDUP_s16 §A non-munajat pairs)
+
+| deleted X | keeper K | section reasoning |
+|---|---|---|
+| amal_077 | dua_abu_hamza | named du'a belongs in duas/مشهور; keeper also has item note |
+| dua_arafeh_hussain | dua_arafa_hussein | duas/مشهور is the canonical home of the Arafa du'a; keeper has item note |
+| dua_nadba_ziy | dua_nudba | a du'a, belongs in duas/مشهور not ziyarat/ائمه |
+| amal_027 | amal_um_dawud | keeper (amals/اعمال ماهانه) has an item note X lacks, so only X can go |
+| ziyarat_dua_baad_aemma | dua_aliya_mazamin | keeper (duas/مشهور) has a translation section X lacks |
+| ziyarat_hasan_doshanbe | ziyarat_ch_010 | Imam Hasan ziyarat belongs in ziyarat/ائمه rather than مناسبتی |
+| mulhaq_hadith_kisa | hadith_kisa | Hadith al-Kisa main entry in duas; keeper has item note |
+| dua_shanbe_amir | dua_shanbe | day-of-week du'a belongs in duas/روزانه; keeper has item note |
+| dua_shanbe_mafatih | dua_shanbe | day-of-week du'a belongs in duas/روزانه; keeper has item note |
+| dua_seshanbe_amir | dua_seshanbe | day-of-week du'a belongs in duas/روزانه; keeper has item note |
+| dua_yekshanbe_amir | dua_yekshanbe | day-of-week du'a belongs in duas/روزانه; keeper has item note |
+| ziyarat_ch_013 | ziyarat_rasul | Prophet's ziyarat in ziyarat/ائمه with sibling ma'sum ziyarat; keeper has item note |
+| mulhaq_salawat_zarrab | dua_ch_001 | a salawat/du'a belongs in duas rather than the generic ملحقات appendix |
+| amal_rajab_mabath | amal_031 | Mab'ath (27 Rajab) belongs in amals/رجب rather than the generic اعمال ماهانه list |
+| ziyarat_ch_004 | ziyarat_ch_005 | Lady Narjis is not an Imam: ziyarat/اهل‌بیت fits better than ائمه |
+| dua_ya_man_tuhallu | dua_amn_uqad_makarih | keeper (duas/مشهور) has an intro section and item note X lacks |
+| dua_sahar_ramadan_yamani | amal_076 | Ramadan sahar du'a belongs in amals/رمضان rather than duas/متفرقه |
+| amal_rajab_shab1 | amal_020 | first night of Rajab belongs in amals/رجب rather than اعمال ماهانه |
+| dua_hifz_2 | dua_hifz_1 | keeper (duas/حاجات) has item-level Arabic+translation X lacks; X has empty subcategory |
+| mulhaq_c630 | dua_rizq_mulhaq | du'a for rizq/debt belongs in other/حاجات rather than ملحقات |
+| namaz_fatima | amal_namaz_fatima | a namaz belongs in amals/نمازهای مستحب rather than duas/روزانه |
+| namaz_baqir | amal_namaz_baqir | a namaz belongs in amals/نمازهای مستحب rather than duas/روزانه |
+| namaz_sajjad | amal_namaz_sajjad | a namaz belongs in amals/نمازهای مستحب rather than duas/روزانه |
+| namaz_hasan | amal_namaz_hasan | a namaz belongs in amals/نمازهای مستحب rather than duas/روزانه |
+| namaz_sadiq | amal_namaz_sadiq | a namaz belongs in amals/نمازهای مستحب rather than duas/روزانه |
+| amal_rajab_nisf | amal_026 | mid-Rajab amal belongs in amals/رجب; keeper has intro sections X lacks |
+| mulhaq_ruqya_hajat_water | ruqya_hajat | a ruq'a for hajat belongs in other/حاجات rather than ملحقات |
+| tg_MAFATIH10313_1463 | dua_tasbih_doshanbe | weekday tasbih belongs in duas/اذکار with all other dua_tasbih_* items; keeper status fixed |
+| tg_MahdiMedia5_4231 | tg_MahdiMedia5_36366 | du'a on entering Ramadan belongs in amals/رمضان rather than duas/مناسبتی |
+| amal_007 | dua_ya_man_arju | keeper (amals/اعمال ماهانه) has an item note X lacks, so only X can go |
+| namaz_salman_rajab | amal_022 | Salman's Rajab prayer belongs in amals/رجب rather than اعمال ماهانه |
+| ph_دعای_یا_علی_و_یا_عظیم | amal_060 | X has no category/subcategory; keeper in amals/رمضان has intro section |
+| amal_dhu_qada | amal_149 | Dhu'l-Qa'da amals belong in amals/ذی‌القعده; monthAmal card repointed to keeper |
+| mulhaq_dua_wada_ramadan | amal_133 | Ramadan farewell du'a belongs in amals/رمضان rather than ملحقات |
+| dua_allahumma_adkhil_ala_ahl_alqubur | amal_061 | keeper (amals/رمضان, after-prayer du'a) has intro section X lacks |
+| amal_eid_adha | amal_174 | Eid al-Adha belongs in amals/ذی‌الحجه; keeper has intro sections X lacks |
+| dua_ch_031 | dua_asef | keeper (duas/مشهور) has item-level Arabic+translation X lacks |
+| dua_ch_038 | tg_MAFATIH10313_637 | keeper in duas/مناجات with fuller title |
+| dua_takhir_ajal | mulhaq_b531 | keeper (ملحقات) has an extra instruction section X lacks, so only X can go |
+| dua_iftar | amal_066 | iftar du'a in amals/رمضان (both in Ramadan sections); dua_iftar_yamani folds into the same keeper |
+| dua_iftar_yamani | amal_066 | keeper (amals/رمضان) has intro section X lacks |
+| ghusl_jome | amal_ghusl_jome | Friday ghusl belongs in amals/جمعه و ایام هفته (X sat alone in اعمال هفتگی) |
+| dua_mutalaa | mulhaq_dua_motalea | X has empty subcategory; keeper in ملحقات |
+| amal_rajab_laylat_raghaib | amal_017 | Laylat al-Raghaib (first Thursday night of Rajab) belongs in amals/رجب rather than اعمال ماهانه |
+
+Reference repointed: lib/services/library_service.dart monthAmal Dhu'l-Qa'da card amal_dhu_qada → amal_149. No other references to any deleted id (JSON/dart/kt).
+Flipped vs the §A proposal (keeper chosen by section, both directions content-safe): ziyarat_hasan_doshanbe→ziyarat_ch_010, mulhaq_salawat_zarrab→dua_ch_001,
+amal_rajab_mabath→amal_031, ziyarat_ch_004→ziyarat_ch_005, amal_rajab_shab1→amal_020, amal_rajab_laylat_raghaib→amal_017.
+Section preference overridden by content (keeper holds a note/section X lacks): amal_027→amal_um_dawud and amal_007→dua_ya_man_arju (Rajab text kept in اعمال ماهانه),
+ziyarat_dua_baad_aemma→dua_aliya_mazamin (kept in duas), dua_takhir_ajal→mulhaq_b531 (kept in ملحقات).
+

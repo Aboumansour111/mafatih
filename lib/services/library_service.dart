@@ -307,7 +307,7 @@ class TodayPick {
       'amal_034', // Sha'ban card -> full ERF 99 item (amal_shaban_mushtarak deleted in s15: truncated duplicate)
       'amal_082', // Ramadan card -> ERF 120 item (amal_ramadan_mushtarak deleted in s16: identical duplicate)
       'amal_shawal',
-      'amal_dhu_qada',
+      'amal_149', // Dhu'l-Qa'da card -> ERF 648 item (amal_dhu_qada deleted in s16b: identical cross-section duplicate)
       'amal_dhu_hijja_mushtarak',
     ];
     return 'amal:${ids[h.month - 1]}';
