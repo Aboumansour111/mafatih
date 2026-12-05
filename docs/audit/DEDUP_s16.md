@@ -414,3 +414,12 @@ Scan: 191 normalized-title groups (478 items) after A1. Only 8 pairs satisfy X �
 | tg_MahdiMedia5_4914 | tg_MahdiMedia5_14540 | «نماز شب بیست‌ویکم ماه رمضان», same section, contained |
 | tg_MahdiMedia5_4949 | tg_MahdiMedia5_14571 | «نماز شب بیست‌ودوم ماه رمضان», same section, contained |
 Held: dua_ch_009 ⊆ mulhaq_sajda_shokr_reza (keeper has unrelated «اعمال روز نوروز» sections). Remaining 186 groups listed by class in docs/audit/SAMETITLE_s16d.md (33 same Arabic/different translation-notes, 50 containment with extra content, 103 different Arabic) — each needs a source check.
+
+## s20
+
+### B-1 batch 1 (same-title groups, owner rule B 2026-12-05)
+- amal_ch_325 → tg_MAFATIH10313_240 («ذکر مستحب بعد از هر نماز شکسته واجب»): Arabic identical; keeper's intro + citation set verbatim to t.me/MAFATIH10313/240 (copied from X); keeper's dhikr translation is not in the post → flagged ترجمه_ماشینی; keeper already in تعقیبات نماز. Nothing lost.
+- namaz_reza → amal_namaz_reza_prayer: both ERF 609; X was verbatim (cov2 only audio label), keeper lacked «دعاى آن حضرت:» and punctuation → keeper got X's sections verbatim; keeper in نمازهای مستحب. Nothing lost.
+- namaz_askari → amal_namaz_askari_prayer: both ERF 612; keeper verbatim (cov2 only audio label); X had typos and lacked the «جمال الاسبوع» line; only X-extra = title line. Keeper in نمازهای مستحب.
+- Checked, NOT deleted: amal_239 vs dua_doshanbe (dua_doshanbe = ERF 13 verbatim, 2 tiny diffs; amal_239 carries an extra Persian line «1- به تو دل میبندم و به تو پناه می آورم…» (likely translation of the Monday awdha) and a non-ERF translation → rebuild/locate its Telegram source first). dua_mujir (ERF 46, 12 small diffs) vs amal_ch_326 (different, non-source translation, 184 diff chunks) → candidate: fix dua_mujir verbatim, delete amal_ch_326 (owner rule B) — pending.
+- Telegram repost pairs in B-1 (Shaban/Ramadan nights, شوال, مناجات شاکرین/عارفین, دعای چهارشنبه 8455/955 …): both are source posts with slightly different text → left (owner decision needed).
