@@ -647,3 +647,14 @@ Keeper per ERF page = the copy holding the whole page; titles set to the ERF sou
 - Deleted day-1 copies (mislabeled, contained in amal_139, lacks 0): amal_097 «غسل روز اول رمضان», amal_099 «نماز روز اول رمضان» (real texts in amal_096 = ERF 125), amal_ramadan_shab1 «اعمال شب اول رمضان» (real text = ERF 122, amal_088).
 - ERF 148 «اعمال شب عید فطر»: amal_142, amal_143, amal_144 → amal_shawal (monthAmal card). ERF 648: amal_150 → amal_149 (monthAmal card). ERF 122: amal_089 → amal_088. All lacks 0, refs 0.
 - Left: amal_ch_277 «دعای استهلال ماه صفر» and amal_ch_271 «اعمال ذی‌القعده و ذی‌الحجه (توصیه یمانی)» hold ERF 122 / ERF 648 text under titles of other (channel) texts → mislabeled; need their MAFATIH10313 posts (not deleted).
+
+### s24 batch 8 — whole-page copies found by /workspace/work/s24/pagedup.py (X ⊆ K, ≥60% of K, lacks 0, refs 0)
+- ERF 159: amal_172 «دعای امام حسین(ع) در روز عرفه» (mislabeled; real du'a = dua_arafa_hussein / ERF 160) and amal_170 «صلوات روز عرفه» → amal_arafah.
+- ERF 162: amal_ghadir (partial page copy) → amal_178 «فضیلت و اعمال روز عید غدیر». (Not the owner's open Ghadiriyya question.)
+- ERF 10: dua_azkar_qabl_ghurub → dua_tulu_ghurub (retitled «دعاهای زمان طلوع و غروب آفتاب»).
+- ERF 482: mulhaq_three_sleep → mulhaq_b555 (retitled «دعاهای زمان خوابیدن و بیدار شدن»).
+- ERF 485: dua_rizq_mulhaq (partial) → mulhaq_c628.
+- ERF 490: dua_sahm, mulhaq_taawidh_head → dua_shifa_marad (retitled «دعاهای برطرف شدن دردها و بیماری ها») — closes the s15 open items.
+- ERF 510: amal_100 → mulhaq_c672 (retitled «دعای رسول خدا، حضرت محمد(ص) برای امان از جن و انس»).
+- ERF 831: amal_075, amal_ch_282 → amal_ramadan_iftar.
+- Left (identity questions, not deleted): ERF 11 dua_zikr_akhir_panjshanbe = dua_shanbe text; ERF 13 dua_zahra_doshanbe/seshanbe = Monday du'a text; ERF 386 night-prayer group (amal_249 owner-kept; amal_189 «نماز شب اول محرم», amal_269 «نماز شب دوشنبه», amal_ch_297, mulhaq_b563, mulhaq_ar_dua_hazin hold the same page text under titles of other real texts); ERF 361 mulhaq_b537/dua_la_hawla; ERF 413 namaz_mayyit; ERF 545 khawas_ayat/khawas_surahs (source_url probably wrong); ERF 678 mulhaq_c626 ⊂ mulhaq_b509; ERF 180 amal_jamadi2 ⊂ amal_217 (keeper would be outside the month).
