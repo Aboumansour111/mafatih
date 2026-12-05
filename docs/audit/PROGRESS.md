@@ -135,13 +135,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15 batch A (بخش ۴، تلگرام): جایگزینی بخش‌ها با متن واقعی عنوان، عین پست — dua_zakhireh ← MAFATIH10313/66 (ترجمهٔ AI)، dua_ch_035 ← 1521 (+ترجمهٔ پیوندی Varesin13/10175)، dua_ch_030 ← 178 (دعا: ترجمهٔ AI)، dua_ch_033 ← 176 (ترجمهٔ AI)، dua_zikr_safar ← 3007، dua_awza_jome ← MahdiMedia5/190 + MAFATIH10313/1529، dua_awza_shanbe ← MahdiMedia5/244 + MAFATIH10313/1506، dua_ru_yat_al_mahdi ← MahdiMedia5/1452 (ترجمهٔ AI) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15 گروه ۱ (تأیید مالک ۱۴۰۵/۰۹/۱۴): حذف ۱۵ آیتم با عنوان نادرست و بی‌منبع با پشتیبان در docs/audit/deleted (dua_marifat_al_haqq، dua_laylat_al_qadr، amal_qabl_al_nawm_sahifa، amal_243، dua_azkar_rajab_sahifa، amal_162، amal_070، mulhaq_c674، dua_hizb_bahr، dua_hajat_sadiq، dua_ch_036، dua_yawm_thalith_shaban، dua_zikr_wahid_qahhar، amal_namaz_kazim، amal_ch_292)؛ هیچ ارجاع کدی نداشتند | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s15 گروه ۳ (تأیید مالک ۱۴۰۵/۰۹/۱۴): حذف ۶ تکراری ناقص با پشتیبان — amal_eid_fitr (کامل: amal_145)، amal_rajab_mushtarak (amal_002/amal_008)، amal_shaban_mushtarak (amal_034)، amal_shaban_nisf (amal_051)، amal_between_tulu و adab_bayn_tuluayn (mulhaq_b503)؛ ارجاع monthAmal در library_service.dart به amal_002 و amal_034 تغییر کرد | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s15 گروه ۵ (تأیید مالک ۱۴۰۵/۰۹/۱۴): sah_ziyarat_sajjad و sah_shahadat_zahra بدون تغییر متن → ok؛ ۱۰ ردیف (dua_afzal_zikr، sah_ziyarat_kazim، amal_qiraat_sur_khas، mulhaq_safe_thief، namaz_kazem، mulhaq_b555، mulhaq_b577، mulhaq_b553، amal_010، amal_salat_kusuf) به دستور مالک فعلاً همان‌طور ماندند (review) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 547 | 1114 | 101 | 1762 |
+| ok | 547 | 1114 | 103 | 1764 |
 | fixed | 46 | 49 | 19 | 114 |
-| review | 5 | 15 | 7 | 27 |
+| review | 5 | 15 | 5 | 25 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 7 | 0 | 0 | 7 |
 | pending | 0 | 0 | 0 | 0 |
