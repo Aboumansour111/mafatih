@@ -118,13 +118,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s10 batch4 (گام ۳): dua_tasbih_doshanbe منبع پیدا شد ← عربی عین MahdiMedia5/344 (المصباح للکفعمی، با واریانت‌های [..]) و فارسی عین ترجمهٔ کانال MAFATIH10313/1463 (fixed)؛ ۱۰ آیتم دیگر منبع ندارند و no_source ماندند با یادداشت دقیق: amal_029، mulhaq_dream_prophet، mulhaq_namaz_layl، nawafil_mulhaq، mulhaq_b497 (خلاصه/جای‌نگهدار؛ متن عینی در آیتم دیگر هست) و amal_muharram، adab_taam، amal_awwal_shahr، amal_fatimiyya، namaz_ayat (متن عربی ساختهٔ AI، وضعیت «کلمه به کلمه» نادرست) — تصمیم مالک | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s10 batch5 (گام ۴): ترجمهٔ AI هر ۱۷ آیتم sah_ و dua_hajar_aswad سطربه‌سطر با عربی بازبینی شد: کامل و وفادار، بدون خلاصه؛ تنها ابهام: sah_ziyarat_kazim «حتی نعت موتک بالفرج» (معلوم/مجهول) — یادداشت در notes، تغییری داده نشد | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s10 handoff: پرامپت ادامه در HANDOFF_PROMPT.md (ok1767/fixed74/review74/no_source45) | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s11 batch1 (گام ۱): ۱۹ ردیف ok با نشانهٔ «ص: ۱۴xx–۱۸xx» بررسی شد — ۱۸ مورد ترکیبیِ پیوستهٔ ویرایش قدیمی با عنوان نامرتبط/کلی ← review با پیشنهاد برش و منبع واقعی عنوان (پست‌های پیداشده: MAFATIH10313/121، 106، 123، 70، 1521، 176، 78، 3007، 1529، 1506؛ MahdiMedia5/1452، 190، 244؛ ERF 596، 529، 386–387)؛ ziyarat_amir/ziyarat_anbia تکراری کلی ← review؛ tg_MahdiMedia5_24064 «ص» ارجاع کتاب است ← ok ماند | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 558 | 1106 | 103 | 1767 |
+| ok | 542 | 1106 | 101 | 1749 |
 | fixed | 20 | 42 | 12 | 74 |
-| review | 20 | 42 | 12 | 74 |
+| review | 36 | 42 | 14 | 92 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 22 | 21 | 2 | 45 |
 | pending | 0 | 0 | 0 | 0 |
