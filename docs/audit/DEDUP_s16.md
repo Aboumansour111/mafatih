@@ -588,3 +588,8 @@ Skipped (instruction/intro lines differ both ways, or titles mark a different na
 - mulhaq_b557 → mulhaq_c618 (both = whole ERF 480 «دعا و وردهای دفع عقرب و مار»).
 - ziyarat_fatima → ziyarat_fatima_yekshanbe (both = ERF 33 «زیارت روز یک‌شنبه حضرت زهرا (س)»; general Fatima ziyarat stays as tg_MAFATIH10313_2390).
 Left for owner/source work: azkar_hifz_yamani/dua_hifz_1 (post MahdiMedia5/19620 «دعاء للحفظ» from the Prophet — both titles differ from the source), dua_ch_024/dua_ch_029 (their source_url MAFATIH10313/2586 is a Baqir ziyarat — wrong link), mulhaq_d668/d670 (post 57 «حدیث کساء»), mulhaq_b555 (owner: keep as is), page-split sub-items of one ERF page (amal_122/124, amal_shaban_mawlid/amal_049, amal_rajab_ruz1/amal_022, amal_220/222, mulhaq_wasaya/ahd_mayyit, mulhaq_d662/dua_royat_janaza, adab_ihtidar/mulhaq_d660, adab_dukhul_manzil/mulhaq_c624, amal_dhu_hijja_mushtarak/amal_ch_280, amal_226/225, ruqya_hajat/mulhaq_b499, salawat_mukhtasar/dua_salawat_wali_amr: the sub-item holds the whole page; fix = trim each to its own part verbatim, or delete into the whole-page item).
+
+### s23 wrap-up
+- dupstats docs/audit/DUPLICATES_s23: 71 exact groups (176 items, 105 extra copies; s22 92/129); 105 near pairs (s22 116); item-level redundant Arabic 19.4% (s22 21.5%); shared 8-gram text 51.4% (s22 53.1%).
+- Earlier "Telegram Arabic replaced by ERF" check (owner 23:33–23:34): 0 confirmed cases across replaced/ (24 items with changed Arabic) and deleted/ (Telegram items deleted for a non-Telegram keeper); details in HANDOFF_PROMPT_s24.txt.
+- Telegram↔ERF same-text conflicts with differing Arabic: tools in /workspace/work/s23/tgconf.py (182 overlapping pairs, ~20 high-overlap) → s24 step 1.
