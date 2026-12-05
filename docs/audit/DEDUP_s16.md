@@ -473,3 +473,7 @@ Held: dua_ch_009 ⊆ mulhaq_sajda_shokr_reza (keeper has unrelated «اعمال 
 - munajat_raghebin subcategory '' → «مشهور».
 - mulhaq_d624 «مناجات کشف ظلم» completed verbatim from the whole ERF 522 page (was shortened with «...»).
 - New items (amals/ملحقات, verbatim whole page, letter-identical): mulhaq_erf524 «مناجات طلب حوائج» (ERF 524; note: the same text is also inside mulhaq_c680 «الوسائل الی المسائل», like its siblings 515–523), mulhaq_erf525 «حجاب حضرت امام جعفر صادق(ع) (دعای پرده نگهبان)» (ERF 525), mulhaq_erf528 «دعا برای رفع سختی‌ها و گرفتاری‌ها» (ERF 528 — source title; the page quotes «تعبیر الرؤیا» of Kulayni). Manifest rows added (now 1963 data rows).
+
+### s22 batch 3 (owner Q4)
+- New item tg_MAFATIH10313_1680 «اعمال روز نوروز» (amals/ماه‌های قمری و رومی, after amal_224), verbatim from t.me/MAFATIH10313/1680 (newer republish of 327; blank lines and channel footer dropped). The Arabic sajda dua has no Persian translation in the source (none added).
+- Deleted mulhaq_sajda_shokr_reza → dua_ch_009 (post 177 verbatim): its Reza sajda text ⊆ keeper, its doubled «اعمال روز نوروز» text now lives in the new item; lacks vs keeper+new item = 0; no refs.

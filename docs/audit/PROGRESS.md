@@ -173,17 +173,18 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s21: dupstats DUPLICATES_s21 + پرامپت s22 | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s22 دسته ۱ (تأیید مالک Q1/Q2/Q6): dua_jome و dua_mujir عین ERF 17/46؛ حذف mulhaq_awdha_jome، amal_ch_326، dua_mubin، namaz_jawad، namaz_rasul | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s22 دسته ۲ (تأیید مالک Q3/Q8/Q9): مناجات شعبانیه فقط munajat_shabaniyeh؛ amal_249 عنوان منبع؛ ziyarat_ch_001 و dua_yawm_al_ghadeer عین ERF 226؛ mulhaq_d624 کامل از ERF 522؛ آیتم‌های تازهٔ ERF 524/525/528؛ munajat_raghebin به مشهور | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s22 دسته ۳ (تأیید مالک Q4): آیتم تازهٔ tg_MAFATIH10313_1680 «اعمال روز نوروز» عین پست 1680؛ حذف mulhaq_sajda_shokr_reza به نفع dua_ch_009 | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 465 | 1044 | 97 | 1606 |
-| fixed | 61 | 57 | 18 | 136 |
+| ok | 465 | 1043 | 97 | 1605 |
+| fixed | 61 | 58 | 18 | 137 |
 | review | 9 | 19 | 3 | 31 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 85 | 94 | 11 | 190 |
+| deleted | 85 | 95 | 11 | 191 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 
