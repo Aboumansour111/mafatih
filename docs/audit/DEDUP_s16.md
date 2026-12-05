@@ -550,3 +550,6 @@ Selection (tools: /workspace/work/s22/rep.py, rep3.py): same channel, same title
 - Fixed verbatim: adab_ihtidar («و» before «نزد محتضر», ERF 581), amal_018 + amal_019 («[بگذر که]», ERF 1011), dua_ada_dayn + mulhaq_dayn2 («هرگاه», «از تو», ERF 533).
 - Then deleted (identical whole-page copies): mulhaq_dayn2 → dua_ada_dayn (ERF 533; keeper amals/حاجات), amal_018 → amal_019 (ERF 1011 «ثواب حج عمره در ماه رجب»).
 - Left: amal_069 (دعای افتتاح) follows the owner-chosen yamani13 version (lacks the ERF intro line) — untouched. Remaining ≤3-op items differ by AI-added Persian glosses or reordered instruction lines (amal_171, amal_268, adab_namaz, mulhaq_taawidh_sahr, amal_180, talqin_mayyit, dafn_mayyit, mulhaq_c632, mulhaq_navishta_mayyit, amal_030, amal_namaz_kamele_jome, mulhaq_c600) → s23.
+- dua_raf_shayatin → amal_ch_281 (same post 108; X = 52% of the post, fully inside the verbatim keeper; lacks 0).
+- docs/audit/ERFSURVEY_s22.tsv: per-item letter diff of the ok items vs their cached ERF page (sorted by number of diff ops; NB: survey taken before batch 8 edits).
+- dupstats docs/audit/DUPLICATES_s22: 92 exact groups (221 items, 129 extra copies); 116 near pairs; item-level redundant Arabic 21.5% (s21: 23.1%); shared 8-gram text 53.1% (s21: 54.2%).

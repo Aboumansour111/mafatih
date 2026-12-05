@@ -1,0 +1,170 @@
+روی اپ «مفاتیح یمانی» کار کن — پرامپت نشست s23 (جایگزین کامل s22؛ همهٔ قوانین ثابت، ابزارها، MANIFEST BUG WORKAROUND و قوانین مالک اینجا تکرار شده‌اند).
+
+ریپو: github.com/Aboumansour111/mafatih شاخه content-audit. هرگز به main یا app-redesign پوش نکن. build فقط اگر مالک بخواهد.
+کلون: /workspace/work/mafatih-audit (کم‌عمق؛ tip را با git ls-remote origin content-audit تأیید کن). احراز GitHub فقط با shell credentials [{"provider":"github-pat"}]. قبل از push: git config core.quotePath false. push: bash /workspace/work/s15h/push.sh (api_push + fetch + reset --soft FETCH_HEAD)؛ بعد ref ریموت و والد کامیت را با API چک کن.
+هرگز dua_kumayl و ziyarat_ashura را ویرایش/حذف نکن.
+flutter analyze فایل‌های تولیدی (pubspec.lock، */flutter/generated_*، GeneratedPluginRegistrant…) را تغییر می‌دهد؛ قبل از کامیت با git checkout برگردان و فقط فایل مقصد را کامیت کن.
+
+کامیت‌های s16d (owner=«Hark s16»، یادداشت‌ها «s16d: …»): 39e18a2 (A1)، 577f11a (C: زیرعنوان جست‌وجو)، 7157d93 (B1)، و کامیت این handoff (tip را با ls-remote بگیر). قبلی‌ها: s16c a077c20، 93f2709، 20fee27، 10c0ae8، f630e3d، ebc66dd، 5e1302c.
+
+وضعیت manifest (۱۹۶۰ ردیف × ۱۱ ستون): ok ۱۶۳۰، fixed ۱۲۵، review ۳۱، no_source ۲، deleted ۱۷۲.
+آمار DUPLICATES_s16d: ۱۰۴ گروه عربی یکسان (۲۵۶ آیتم، ۱۵۲ نسخهٔ اضافه)؛ ۱۳۲ جفت شبه‌تکراری؛ عربی زائد سطح آیتم ۲۳٫۲٪ (s16c: ۲۴٫۳٪)؛ متن مشترک ۸-گرام ۵۴٫۴٪.
+
+تصمیم‌های صریح مالک ۲۰۲۶-۱۲-۰۵ ۲۲:۱۴ (s16d):
+A) گروه تکراری عنوانی سابق آزاد شد: «ببین تو منبع به چه اسمی هستش همونو بزن بقیه حذف بشن». برای هر خوشه: متن مشترک را در منبع (erfan.ir/mafatihN یا پست تلگرام) پیدا کن، آیتم نگه‌داشته عنوان منبع بگیرد و محتوایش کلمه‌به‌کلمه عین منبع شود؛ آیتمی که عنوانش نام متن واقعی دیگری است (مثلاً اعمال شب جمعه/اعمال روز جمعه/دعای روز جمعه = فصل‌های جدا) از صفحهٔ منبع خودش عین منبع بازسازی شود (fixed) نه حذف؛ فقط آنچه واقعاً همان متن است و چیزی از دست نمی‌رود حذف شود (پشتیبان، deleted، یادداشت «s16d: … owner-approved 2026-12-05»، ارجاع‌ها در JSON/dart/kt از جمله library_service.dart و Data.kt به keeper).
+B) گروه‌های هم‌عنوان: اگر کاملاً یکسان یا یکی کاملاً درون دیگری بی‌هیچ کمبود → یکی (در مرتبط‌ترین بخش) بماند بقیه حذف؛ اگر متفاوت‌اند → منبع را ببین، آنکه عین منبع است را نگه دار/بازسازی کن؛ اگر واقعاً متن‌های متفاوت با عنوان مشترک‌اند → بمانند و فهرست شوند. محتوا باید عین منبع باشد؛ هیچ چیز از دست نرود.
+C) جست‌وجو: زیرعنوان نتایج = مسیر بخش (انجام شد، 577f11a).
+
+تصمیم‌های صریح مالک (۲۰۲۶-۱۲-۰۵ ۲۱:۵۰، «اره عین منبع باشه»): حذف فقط وقتی کاملاً یکسان و هیچ چیز از دست نرود؛ متن باید کلمه‌به‌کلمه عین منبع باشد؛ keeper در بخشی که بیشتر به آن مربوط است. سه کپی مناجات batch-1 حذف شدند (اجرا شد). dua_yawm_al_ghadeer عین ERF 226 شد و بماند (اجرا شد).
+
+قوانین ثابت:
+• متن ناقص فقط کلمه‌به‌کلمه از منبع کامل شود؛ هرگز خلاصه یا بازنویسی نکن. متن «...»دار باید کامل بازسازی شود.
+• dua_kumayl (نسخهٔ yamani13) و ziyarat_ashura دست نخورند. (گروه تکراری عنوانی سابق دیگر قفل نیست — تصمیم A مالک در پایین.)
+• عربی در arabic، فارسی در translation. متن فقط عربی ترجمهٔ فارسی AI بگیرد با translation=AI و پرچم آیتم «ترجمه_ماشینی»: true. متن فقط فارسی دست نخورد. idها عوض نشوند.
+• بعد از هر ویرایش JSON در native/app/src/main/assets/data → کپی به lib/data (diff -rq باید خالی باشد). JSONها با json.dumps(ensure_ascii=False, indent=2)+"\n".
+• هر دسته = یک کامیت + manifest (owner=«Hark s19»، status، notes با پیشوند «s19:») + PROGRESS.md با python3 tools/audit/progress.py "<شرح>" ["<قدم بعدی>"]؛ بعد push و تأیید ref ریموت.
+• اختلاف فقط در عنوان/فاصله = ok. ترجمهٔ ناقص/کوتاه‌شده/غیرمنبع = ok نزن؛ عین منبع بازسازی کن (نه ترجمهٔ ماشینی).
+• مرز عربی/فارسی خروجی erfspec را دستی چک کن («يا»/«لا» در انتهای translation، عبارت فارسی در arabic).
+• اگر مطمئن نیستی دنبالهٔ منبع مال همین آیتم است، چیزی اضافه نکن؛ review با دلیل در notes.
+• صحیفه مهدویه: هرگز از pdftotext کپی نکن؛ عربی را از تصویر صفحه (pdftoppm -r 200) بخوان و با docs/audit/sahifa_ocr مقایسه کن.
+• در shell زنجیره را با && بساز؛ heredoc زنجیره را می‌شکند — heredoc را جدا اجرا کن یا اسکریپت را در فایل بنویس.
+• قانون بودجه (مالک): بعد از هر دسته billing_status (از deferred_tool) → tokens.daily.percent_used؛ اگر ≥ ۹۰ دستهٔ تازه شروع نکن؛ در پایان (تمام یا ناتمام) پرامپت s20 بنویس (docs/audit/HANDOFF_PROMPT_s20.txt + /workspace/work/s20_prompt.txt)، کامیت و push کن.
+
+OWNER DEDUP RULES (2026-12-05, explicit) — delete item X in favour of keeper K only if ALL hold:
+1. X and K are the same text (same du'a/ziyarat/amal; titles equal or clearly naming the same thing).
+2. Normalized Arabic of X is identical to K's, or fully contained in K's (K ⊇ X).
+3. X has no content K lacks: compare Persian translation, intro/instruction text, sections (and item note). If X has a translation/notes/sections K lacks, either merge them into K verbatim (only when it's the same source wording) or do NOT delete X — mark it review with the reason.
+4. Keeper: prefer status ok/fixed with a real source_url, fuller text, better translation; protected items are never deleted but may be keepers.
+Identical text under DIFFERENT, unrelated titles = mislabeled content, not duplicates: do not delete; rebuild each verbatim from its correct source (status fixed); if no verbatim source, mark review.
+Near-duplicates (<100% identical): do not delete unless the only differences are diacritics/spacing/ZWNJ/punctuation; otherwise list for the owner.
+Procedure per deletion: JSON backup docs/audit/deleted/<id>.json ({file,index,item}); status deleted, note «s19: duplicate of <keeper> — owner-approved 2026-12-05»; search references in all JSON, lib/**/*.dart and native kt; repoint to the keeper id (never ''). Copy data → lib/data. One commit per batch; log in docs/audit/DEDUP_s16.md (section «s19»): per deleted id → keeper, reason, checks; plus skipped groups and why.
+s16 same-section convention — LIFTED by owner 2026-12-05 21:41 (explicit): «بخش‌های مختلف باشن هم مهم نیست؛ تو بخشی که بهش بیشتر مرتبطه قرار می‌گیره، اون یکی پاک شه اگه کاملاً یکی هستند».
+NEW CROSS-SECTION RULE: X and K in different sections may be deleted only when COMPLETELY the same (normalized Arabic identical or X ⊆ K, AND X has no translation/intro/note/section K lacks; rules 1–4 still apply).
+Keeper = the copy in the section/category the text most belongs to (named du'a → duas; month-specific amal → that month's subcategory rather than the generic «اعمال ماهانه»; namaz → «نمازهای مستحب»; weekday tasbih → «اذکار» with its siblings; Khamsa Ashar → «مناجات»), unless only one direction is content-safe (then the copy holding the extra note/section is the keeper). Tie-break: status ok/fixed with real source, fuller text, better translation. Record the reasoning per pair.
+Repoint every reference to X (JSON, lib/**/*.dart e.g. library_service.dart monthAmal, native kt) to the keeper. Note: «s16b: duplicate of <keeper> (cross-section) — owner-approved 2026-12-05».
+Ghadir near-duplicates: the missing «من» is not a pure-diacritics difference; treat the copy lacking it as an incomplete copy only if everything else (notes, translation, sections) is identical, else leave for owner.
+
+ابزارها:
+• tools/audit: erfspec.py، rebuild.py، addsec.py، best_source.py، doccov.py، loc.py، linecheck.py، sibling_check.py، progress.py، api_push.py، fetch_sources.py، dupstats.py (آمار تکراری، فقط‌خواندنی: python3 tools/audit/dupstats.py docs/audit/DUPLICATES_s19 ؛ با timeout 115 اجرا کن، ~۱ دقیقه).
+• MANIFEST BUG WORKAROUND: rebuild.py (و هر ابزاری که manifest را با csv.DictWriter می‌نویسد) فایل manifest را با open(...) بدون close می‌نویسد؛ بافر هنگام خروج مفسر فلاش می‌شود و ردیف‌های نامرتبط به هم می‌چسبند. روش امن: rebuild.py/rb.py را برای JSON اجرا کن ← بلافاصله manifest را برگردان (git checkout docs/audit/manifest.csv یا بایت‌های ذخیره‌شدهٔ قبل از اجرا) ← ردیف را با setm بایت‌امن بنویس ← چک ۱۹۶۰ ردیف × ۱۱ ستون و git diff فقط ردیف‌های مقصد (s16w/mancheck.py همین را چاپ می‌کند). newline داخل متن کش را با فاصله جایگزین کن.
+• کمکی‌های s16c در /workspace/work/s16c: del16c.py pairs.txt why.txt [--apply] (حذف با یادداشت «s16c: duplicate of K — owner-approved 2026-12-05 (why)»؛ متن یادداشت را برای s19 عوض کن)؛ chk1.py pairs (lacks/refs/جایگاه/کلیدها)؛ cand.py (جفت‌های هم‌عنوان یکسان از scanc.txt)؛ tasbih.py 'J={"id":[MahdiMedia5_post,MAFATIH10313_post]}' duas|amals [--apply] (بازسازی عین منبع تلگرام: عربی = پستی که ترجمه به آن لینک می‌دهد؛ پشتیبان replaced/؛ manifest fixed)؛ gdiff.py/gfa.py (مقایسهٔ کلمه‌به‌کلمه با کش ERF 226)؛ awz.py (وضعیت تسبیح/عوذه‌ها). پست‌های تلگرام خام: python3 /workspace/work/s15h/tg.py CH N → /tmp/raw_CH_N.json (در /tmp اجرا کن)؛ لینک «🔗 متن …» هر پست MAFATIH10313 را از HTML صفحهٔ t.me/s بگیر.
+• کمکی‌های s16b در /workspace/work/s16b: del16b.py pairs.txt why.txt [--apply] (مثل del16 ولی یادداشت s16b cross-section با دلیل بخش از why.txt «X | reason»)؛ rev.py pairs.txt (lacks دوطرفه + بخش/وضعیت/منبع هر دو)؛ jchk.py pairs.txt (JSON جدید = قبلی منهای Xها)؛ bA/bB/whyA/whyB نمونه.
+• push: قبل از push «git config core.quotePath false» (api_push با نام فایل فارسی خطا می‌دهد). push.sh پس از push کامیت را با reset --soft روی FETCH_HEAD می‌برد؛ والد را با API چک کن.
+• کمکی‌های s16 در /workspace/work/s16w (خارج از ریپو):
+  – setm.py: setm({id: (status|'-', note|None, {col: val}|None)}) بایت‌امن، owner=«Hark s16» (برای s19 کپی کن و s16→s19).
+  – mancheck.py: تعداد ردیف/ستون، idهای تغییرکرده در git diff، شمارش وضعیت‌ها.
+  – fetchE.py N…: کش صفحات erfan.ir/mafatihN در docs/audit/cache/erfan (gitignore). کش اکنون: 11–17، 31–39، 66–80، 340–343، 422–425، 448–459، 476–478، 489–491، 514–528.
+  – scan.py [N]: گروه‌های عربی یکسان (نرمال‌سازی dupstats + حذف فاصله) با keeper پیشنهادی و DEL-OK/NO/PROT و «lacks». lacks(X,K) بخش‌های عربی/ترجمه/یادداشت X که در K نیست.
+  – scanc.py: همهٔ جفت‌های X⊆K با lacks خالی (SAME/diff جایگاه).
+  – evalc.py pairs.txt: بررسی جفت‌های «X K» (AReq، X⊆K، placement، prot، ارجاع‌ها).
+  – del16.py pairs.txt [--apply]: حذف با پشتیبان + manifest بایت‌امن (deleted + یادداشت s16) + کپی lib/data؛ اگر ارجاع یا lacks باشد رد می‌کند. برای s19 متن یادداشت را s19 کن.
+  – apply_rb.py id1,id2: اجرای rb.py برای docs/audit/rebuild/<id>.json، پشتیبان آیتم قبلی در docs/audit/replaced/<id>.json، بازگرداندن manifest، تنظیم source_url/erfan_id، setm (fixed + note).
+  – mkmun2.py: نمونهٔ ساخت spec از کل صفحهٔ ERF (erfspec با ۳ کلمهٔ اول و ۹ کلمهٔ آخر + بخش سرتیتر/بسمله) و chk.py --whole.
+  – secloss.py X excl: بخش‌هایی از X که در هیچ آیتم دیگری نیست (پیش از جایگزینی متن).
+  – rev5.py: نمونهٔ علامت‌گذاری review گروهی.
+• کمکی‌های s15 در /workspace/work/s15h: push.sh (bash s15h/push.sh با credentials github-pat: api_push + fetch + reset --soft + ls-remote)، rb.py (rebuild.py با برش ZWNJ درست)، chk.py spec.json [--whole]، show.py <id> [w]، delC.py (قدیمی؛ manifest را کامل بازنویسی می‌کند — از del16.py استفاده کن).
+• منابع: erfan.ir/mafatih<N>/ (عنوان در <title>)؛ مناجات خمس عشر = ERF 66 تائبین، 67 شاکین، 68 خائفین، 69 راجین، 70 راغبین، 71 شاکرین، 72 مطیعین، 73 مریدین، 74 محبین، 75 متوسلین، 76 مفتقرین، 77 عارفین، 78 ذاکرین، 79 معتصمین، 80 زاهدین. ERF 514 «الوسائل الی المسائل»، 515 استخاره، 516 استقاله، 517 سفر، 518 طلب روزی، 519 استعاذه، 520 طلب توبه، 521 طلب حج، 522 کشف ظلم، 523 شکر، 524 طلب حوائج، 525 حجاب امام صادق، 526 حجاب امام کاظم، 527 حجاب امام جواد، 528 «تعبیر الرؤیا». ERF 11–17 دعای روزهای هفته (شنبه…جمعه)، 31–39 زیارت روزهای هفته. صحیفه سجادیه با ترجمهٔ انصاریان: https://erfan.ir/farsi/sahifeh<N>/10011/؛ yamani13.com/doa؛ تلگرام MahdiMedia5 و MAFATIH10313 (https://t.me/s/CH?before=N+1)؛ PDF صحیفه مهدویه در docs/audit/sources.
+
+
+قوانین تکمیلی s16d:
+• del16d.py (/workspace/work/s16d/del16d.py pairs why [--apply]) = del16c با یادداشت «s16d:» و PROT فقط dua_kumayl/ziyarat_ashura.
+• tgroups.py → /workspace/work/s16d/tgroups.json و tgroups_left.json (گروه‌های هم‌عنوان، جفت‌های قابل‌حذف بی‌کمبود، طبقه‌بندی باقی‌مانده). srcmatch.py: پوشش ترجمهٔ هر آیتم با پست تلگرام منبعش (کش /tmp/tgc). lineloss.py X excl: سطرهای X که در هیچ آیتم دیگری نیست. fold.py id: ادغام قطعه‌های فارسیِ دارای اعراب («…») که erfspec در arabic گذاشته به ترجمهٔ قبلی. cov2.py id doc file: مقایسهٔ اسکلتی آیتم با کل صفحهٔ ERF (باید فقط برچسب‌های «پخش صوت» فرق کند).
+• erfspec برای صفحه‌های بلند: coverage باید ۱٫۰۰۰ باشد (جز «پخش صوت»)؛ اگر نبود با cov.py (difflib) جای گم‌شده را پیدا کن و end-markerهای تکراری (مثل صلوات‌های «وَوَارِثِ الْمُرْسَلِينَ») را یکتا کن.
+• پست‌های تلگرام کانال MAFATIH10313 اغلب دو نسخه دارند (پست اول و بازنشر ویرایش‌شده با شمارهٔ بالاتر، مثلاً 441/1650، 262/1500، 314/1607، 348/1631): هر دو «منبع» محسوب می‌شوند و متنشان کمی فرق دارد (پاورقی، «روایت‌شده»، «مبارک») → بدون تصمیم مالک حذف نکن.
+
+انجام‌شده در s16d (جزئیات DEDUP_s16.md بخش «s16d»):
+• A1 (39e18a2): متن مشترک ۵ آیتم جمعه = بخش قرآن مفاتیح (فضیلت سوره ملک/سورة الملک/فضیلت سوره نبأ/سورة النبأ/فضیلت سوره اعلی/سورة الأعلی، erfan.ir/book/book/131/18–21) → dua_jome_mafatih با عنوان «سوره‌های ملک، نبأ و اعلی (با فضیلت)» به duas/قرآن رفت، ترتیب منبع برگشت، زباله‌های اسکرپ حذف شد، دنبالهٔ سوره جمعه (۹–۱۱) حذف (پشتیبان replaced/)؛ status review: ترجمهٔ فارسی آیات باید با erfan.ir/quran (fa_ansarian) کلمه‌به‌کلمه چک شود. amal_ruz_jome = عین ERF 20 «اعمال و دعاهای روز جمعه» (fixed، ۳۲ بخش). dua_jome = عین ERF 17 (fixed). dua_jome_ghadah_rida = دعای «وَهَبْ لِىَ الْغَداةَ رِضَاكَ» عین ERF 19 با یادداشت خودش (fixed). حذف: amal_shab_jome→amal_268 (عنوان «اعمال و دعاهای شب جمعه»)، tg_MAFATIH10313_1547→dua_jome، ziyarat_warith_full→ziyarat_wareth، ziyarat_sajjad_baqir_sadiq→ziyarat_sajjad_baqir_sadiq_seshanbe. عنوان tg_MAFATIH10313_1452 = «زیارت روز سه‌شنبه امام سجاد، امام باقر و امام صادق (ع)» (ERF 36).
+• C (577f11a): lib/screens/search_screen.dart — متد _sectionPath(fallback, category, subcategory) با نام‌های categories.json؛ زیرعنوان «سرعنوان • زیربخش» (اگر نام زیربخش خودش سرعنوان را دارد فقط زیربخش). flutter analyze: فقط info قدیمی deprecated material.dart. نسخهٔ app-redesign این فایل عیناً همان نسخهٔ قبل از تغییر content-audit است → کامیت 577f11a تمیز cherry-pick می‌شود (فقط اگر مالک بخواهد؛ به app-redesign پوش نکن).
+• B1 (7157d93): ۷ حذف بی‌کمبود: amal_216→amal_jamadi1، tg_MAFATIH10313_999→amal_ch_291، mulhaq_ch_khawas_meraj2→dua_meraj_shan، tg_MAFATIH10313_1617→tg_MAFATIH10313_324، tg_MAFATIH10313_1625→tg_MAFATIH10313_343، tg_MahdiMedia5_4914→tg_MahdiMedia5_14540، tg_MahdiMedia5_4949→tg_MahdiMedia5_14571.
+
+باقی‌مانده s16d (به‌ترتیب):
+1. A باقی‌مانده: dua_tasbih_jome و dua_tasbih_panjshanbe = اسکرپ پست‌های تقویم روزانه (دعای روزهای رمضان، صلوات ضراب، تاریخ‌ها) + یک ترجمهٔ متفاوت تسبیح (۲۹/۳۳ سطر در هیچ آیتم دیگری نیست، lineloss.py). کار: با tasbih.py (s16c) عین منبع بازسازی کن: J={"dua_tasbih_jome":[189,<پست MAFATIH10313 «ترجمه تسبیح روز جمعه»>],"dua_tasbih_panjshanbe":[159,<پست …پنجشنبه>]} (پست ترجمه را در MAFATIH10313 حوالی 1420–1560 بیاب؛ بخش 6 dua_tasbih_jome «🔗 متن تسبیح روز جمعه» به پست عربی لینک دارد)، بعد اگر با tg_MahdiMedia5_189/159 یکسان یا زیرمجموعه شد حذف با del16d. ziyarat_sajjad_baqir_sadiq_seshanbe: مجموعهٔ قطعه‌های زیارت روزها/کوفه/غدیر (۳ سطر یکتا: فارسی «إلهي أترانى…» بخش 17، «بار خدایا از آنچه در گذشته…»، عربی «السلام عليك يا مولاي يا أمير المؤمنين يا أمين الله…» بخش 28) — متن درست ERF 36 در tg_MAFATIH10313_1452 است؛ ارجاع Data.kt خط ~365 به همین id است: بازسازی عین ERF 36 و سپس حذف یکی (ارجاع Data.kt را به keeper بده) فقط پس از اطمینان که آن ۳ سطر جای دیگری هستند یا مالک تأیید کند. amal_ruz_jome در duas/روزانه است؛ اگر مالک بخواهد به amals «جمعه و ایام هفته» منتقل شود (id ثابت).
+2. B: ۱۸۶ گروه هم‌عنوان باقی‌مانده در docs/audit/SAMETITLE_s16d.md (B-1: ۳۳ عربی یکسان/ترجمه یا یادداشت متفاوت؛ B-2: ۵۰ شمول با محتوای اضافه؛ B-3: ۱۰۳ عربی متفاوت). روش: tgroups.py را دوباره اجرا کن؛ برای هر گروه منبع (ERF یا پست تلگرام) را بیاور و آنکه عین منبع است نگه دار؛ اگر هیچ‌کدام عین نیست یکی را عین منبع بازسازی و بقیه را حذف کن (فقط وقتی چیزی از دست نرود). نمونه‌های شروع: «ذکر مستحب بعد از هر نماز شکسته واجب» (amal_ch_325 پوشش ۱٫۰ با پست 240؛ tg_MAFATIH10313_240 ۰٫۵۷ — keeper amal_ch_325 به زیربخش «تعقیبات نماز»)، «احیای شب عرفه» (tg_MAFATIH10313_1951 کامل؛ 789 پیام کلی کانال — احتمالاً متن متفاوت: بماند)، «روزه‌های مستحبی» (هر دو زیرمجموعهٔ پست 239 با بخش‌های متفاوت → یکی را عین پست بازسازی، دیگری حذف)، «دعای مجیر» (amal_ch_326/dua_mujir هر دو ERF 46 با ترجمه‌های کمی متفاوت؛ و dua_mubin همان عربی)، «دعای روز دوشنبه» (amal_239/dua_doshanbe هر دو ERF 13)، «نماز امام رضا/عسکری» (ERF 609/612)، «دعای معراج» و «دعای عظیم الشان…» (یکی AI ترجمه دارد؛ آنکه ترجمهٔ منبع دارد بماند). dua_ch_009 ⊆ mulhaq_sajda_shokr_reza (keeper بخش‌های نامربوط «اعمال روز نوروز» دارد؛ اول پاک‌سازی).
+3. سپس موارد باقی‌ماندهٔ s19 (پایین)؛ در پایان dupstats (python3 tools/audit/dupstats.py docs/audit/DUPLICATES_s20، timeout 115) و پرامپت s21.
+
+باقی‌مانده (به‌ترتیب):
+۱. عوذه‌های باقی‌ماندهٔ برچسب‌اشتباه: dua_awza_chaharshanbe (= متن dua_chaharshanbe؛ عربی کفعمی احتمالاً در MahdiMedia5 حوالی 10800–11000، ترجمهٔ MAFATIH10313 «عوذه روز چهارشنبه» در پست‌های 1220–1698 پیدا نشد — جست‌وجوی بیشتر)، mulhaq_awdha_jome (⊂ amal_242/tg_MAFATIH10313_1547؛ منبع درست: MahdiMedia5/190 یا پست لینک‌شده از MAFATIH10313/1529)، mulhaq_awdha_doshanbe (۹۰۲ نویسه، با dua_doshanbe یکی نیست — بررسی)، mulhaq_awdha_chaharshanbe (متن ERF 448 نماز روزها). بعد از بازسازی، تکراری‌های هم‌عنوان را با del16c بررسی کن.
+۲. dua_awza_doshanbe و dua_awza_seshanbe اکنون عین منبع‌اند ولی با tg_MahdiMedia5_1116/5859 و tg_MahdiMedia5_34380 هم‌عنوان‌اند و یک سطر ترجمه دارند که آن‌ها ندارند → حذف نشدند؛ فقط با تأیید مالک.
+۳. §D دیگر (هویت متفاوت، عربی یکسان): dua_zahra_doshanbe/seshanbe، amal_142/143/144، amal_097/099/amal_ramadan_shab1، amal_122/124، amal_170/172، amal_149/150، amal_189/269، dua_ch_002/009، mulhaq_d668/d670، mulhaq_b557/c618، mulhaq_hirz_shuroor/ch_hirz_jin، dua_tulu_ghurub/dua_azkar_qabl_ghurub، amal_ch_280، dua_mubin/dua_mujir، dua_salawat_sajjad_seshanbe/askari/fulk، dua_arafeh: منبع عین پیدا کن و بازسازی، وگرنه review.
+۴. dua_ch_009 ⊆ mulhaq_sajda_shokr_reza (هم‌عنوان) — keeper بخش‌های نامربوط «اعمال روز نوروز» تلگرام دارد؛ اول آن را پاک‌سازی/بررسی کن.
+۵. §B DEDUP_s16 (همان عربی ولی X محتوای اضافه دارد): فقط با ادغام عین منبع یا تأیید مالک. ziyarat_ch_001: دو پرانتز غیرمنبع («(عادلٌ)»، «(لا يُطْفَیٰ)») — اگر مالک بخواهد عین ERF 226 شود. munajat_raghebin زیربخش خالی دارد (پیشنهاد «مشهور»؛ فقط با تأیید).
+۶. پیشنهاد آیتم برای ERF 524/525/528 و تکمیل mulhaq_d624 از ERF 522 — فقط با تأیید مالک. موارد باز s15 (mulhaq_taawidh_head، dua_shifa_marad، dua_sahm؛ کارت محرم = amal_187).
+۷. در پایان dupstats با پیشوند docs/audit/DUPLICATES_s19 و پرامپت s20.
+
+
+قانون بودجه (مالک): بعد از هر دسته billing_status (deferred_tool) → tokens.daily.percent_used؛ اگر ≥ ۸۸ فوراً بایست (سقف سخت مالک ۹۵٪). پیش از توقف پرامپت بعدی را بنویس (docs/audit/HANDOFF_PROMPT_s21.txt + /workspace/work/s21_prompt.txt)، کامیت و push کن.
+
+
+==================== s20 (انجام‌شده، ۲۰۲۶-۱۲-۰۵) ====================
+tip قبل از s20: b146839. کامیت‌های s20: 75320da (B-1 دسته ۱)، eaeeb8d (تسبیح جمعه/پنجشنبه)، 521c725 (عوذه جمعه)، و کامیت این handoff (tip را با git ls-remote origin content-audit تأیید کن).
+کمکی جدید: /workspace/work/s20/del20.py pairs why [--apply] = del16d با یادداشت «s20:» و متغیر محیطی ALLOW=id1,id2 برای Xهایی که lacks آن‌ها دستی بررسی شده (فقط سطر عنوان/غلط تایپی)؛ ed1.py نمونهٔ ویرایش keeper + setm.
+وضعیت manifest پس از s20 (۱۹۶۰ ردیف × ۱۱ ستون): ok ۱۶۲۳، fixed ۱۲۸، review ۳۱، deleted ۱۷۸، no_source ۰ (دو no_source = dua_tasbih_jome/panjshanbe که fixed شدند).
+• دسته ۱ (75320da): amal_ch_325→tg_MAFATIH10313_240 (keeper: مقدمه/ارجاع عین پست 240، ترجمهٔ ذکر ←ترجمه_ماشینی)، namaz_reza→amal_namaz_reza_prayer (keeper عین ERF 609 شد)، namaz_askari→amal_namaz_askari_prayer (keeper عین ERF 612).
+• دسته ۲ (eaeeb8d): dua_tasbih_jome = عربی MahdiMedia5/189 (=10007) + فارسی MAFATIH10313/1534؛ dua_tasbih_panjshanbe = 159 (=9972) + 1583 (fixed، پشتیبان replaced/). حذف tg_MahdiMedia5_189 و tg_MahdiMedia5_159 (فقط سطر عنوان اضافه).
+• دسته ۳ (521c725): dua_awza_jome = MahdiMedia5/10871 + MAFATIH10313/1529 (fixed). حذف tg_MahdiMedia5_190.
+• نقشهٔ پست‌های ترجمه (MAFATIH10313 → عربی لینک‌شده MahdiMedia5) در DEDUP_s16.md بخش «s20» (شمارهٔ data-post صفحهٔ t.me/s یکی کمتر از شمارهٔ واقعی است؛ با tg.py تأیید کن): تسبیح سه‌شنبه 1437→9905، دوشنبه 1463→1297، یکشنبه 1481→9379، شنبه 1509→10040، جمعه 1534→10007، پنجشنبه 1583→9972؛ عوذه سه‌شنبه 1434→11000، دوشنبه 1460→10967، یکشنبه 1477→10936، شنبه 1506→10905، جمعه 1529→10871، پنجشنبه 1592→10838. ترجمهٔ تسبیح/عوذهٔ چهارشنبه در 1395–1778 پیدا نشد.
+
+بررسی‌شده و نگه‌داشته (تصمیم مالک لازم یا کار بیشتر):
+– amal_239 vs dua_doshanbe: dua_doshanbe عین ERF 13 (۲ اختلاف ریز)؛ amal_239 سطر فارسی اضافهٔ «1- به تو دل میبندم و به تو پناه می آورم…» (احتمالاً ترجمهٔ عوذهٔ دوشنبه) و ترجمهٔ غیرعرفان دارد → اول منبع تلگرامش را بیاب.
+– dua_mujir (ERF 46، ۱۲ اختلاف ریز؛ ارجاع home_screen.dart و HomeScreen.kt) vs amal_ch_326 (ترجمهٔ دوم «1-/2-» غیرمنبع و جابه‌جا، ۱۸۴ تکهٔ اختلاف) → پیشنهاد: dua_mujir را عین ERF 46 بازسازی (erfspec/apply_rb) و amal_ch_326 را حذف — ترجمهٔ دوم غیرمنبع از دست می‌رود؛ با تأیید مالک.
+– جفت‌های بازنشر تلگرام B-1 (شب‌های شعبان/رمضان، شوال 531/1747، مناجات شاکرین/عارفین MahdiMedia5، دعای چهارشنبه 8455/955، احیای عرفه 1951/789، دعای ناظم عقیلی، دعای عظیم الشان، دعای معراج tg_127/dua_meraj، خواص معراج، اعمال پریشانی/زناشویی، روزه‌های مستحبی 239/amal_ch_300، شرافت مؤمن 715/20204): هر دو منبع‌اند با ترجمه/یادداشت کمی متفاوت → بدون تصمیم مالک حذف نشوند (فهرست برای مالک).
+– tg_MahdiMedia5_1227 و tg_MahdiMedia5_9317 (تسبیح روز جمعه) ترجمهٔ متفاوت دارند؛ tg_MahdiMedia5_1228 (عوذه جمعه) ترجمه و عربی کمی متفاوت («وَ وَ اللَّبْسِ») → نگه‌داشته.
+– dua_awza_shanbe از قبل «کلمه به کلمه» (MahdiMedia5/244) است و ۱۳ سطر ترجمهٔ یکتا دارد → با 10905+1506 بازسازی نشد؛ مقایسهٔ ترجمه‌اش با پست 1506 لازم.
+– mulhaq_awdha_jome (عنوان «عوذه روز جمعه»، amals/other/ملحقات، محتوا = دعای روز جمعه ERF 17): عربی‌اش کاملاً ⊆ dua_jome (بررسی s20: سطر «وَحْدَكَ لَا شَرِيكَ لَكَ…» هم در ERF 17 و هم در dua_jome هست)، ولی ترجمهٔ فارسی‌اش کاملاً متفاوت از ترجمهٔ ERF 17 در dua_jome است (۹۸۷ در برابر ۸۵۳ نویسهٔ اسکلت) → حذف نشد. گزینه برای مالک: بازسازی عین dua_awza_jome (عوذه) و حذف؛ ترجمهٔ جایگزین دعای جمعه از دست می‌رود (پشتیبان replaced/).
+
+
+==================== s21 (انجام‌شده، ۲۰۲۶-۱۲-۰۵) ====================
+tip قبل از s21: 3fdbf6f. کامیت‌های s21: e869a03 (دسته ۱)، c650729 (دسته ۲)، 7cc7695 (دسته ۳)، 3e61d39 (دسته ۴)، و کامیت این handoff (tip را با git ls-remote origin content-audit تأیید کن). جزئیات: docs/audit/DEDUP_s16.md بخش «s21».
+وضعیت manifest پس از s21 (۱۹۶۰ ردیف × ۱۱ ستون): ok ۱۶۱۱، fixed ۱۳۵، review ۳۱، deleted ۱۸۳، no_source ۰.
+dupstats (docs/audit/DUPLICATES_s21): ۱۰۲ گروه عربی یکسان (۲۵۲ آیتم، ۱۵۰ نسخهٔ اضافه)؛ ۱۳۱ جفت شبه‌تکراری؛ عربی زائد سطح آیتم ۲۳٫۱٪؛ متن مشترک ۸-گرام ۵۴٫۲٪.
+
+!! مهم — ابزارهای کمکی: در workspace نشست s21 پوشه‌های /workspace/work/s15h، s16w، s16b، s16c، s16d، s20 و کلون قبلی وجود نداشتند. s21 کلون تازه گرفت (/workspace/work/mafatih-audit، git clone --depth 3 -b content-audit) و کیت جایگزین ساخت در /workspace/work/s21 (اگر آن هم نبود از روی توضیح زیر بازسازی کن؛ ۱۰ دقیقه کار است):
+• kit.py (from kit import *، اجرا از /workspace/work/s21): norm/ns (نرمال‌سازی dupstats؛ ns = فقط حروف)، load/save(f) (ذخیره در native + lib/data با indent=2)، find(id)→(file,index,item)، lacks(X,K) (سطرهای عربی/ترجمه/یادداشت X که در K نیست)، refs(id) (JSON/dart/kt)، setm({id:(status|'-', note, {col:val})}) owner=«Hark s21» با csv.writer(lineterminator="\r\n") — رفت‌وبرگشت manifest بایت‌به‌بایت یکسان است (چک شد)، پس باگ manifest پیش نمی‌آید؛ mancheck()؛ delete(X,K,why,apply=True,allow=False|True|"nosub") (پشتیبان deleted/، حذف، ارجاع‌ها→K، manifest deleted + یادداشت «s21: duplicate of K — owner-approved 2026-12-05 (why); full JSON saved at …»؛ بدون allow اگر lacks یا X⊄K رد می‌کند). برای s22 متن «s21:» و owner را s22 کن.
+• tg.py CH N (کش /tmp/tg_CH_N.json؛ متن پست و لینک‌ها از t.me/s/CH?before=N+1). برخی پست‌ها (مثلاً MAFATIH10313/1477) متن خالی برمی‌گردانند (پست رسانه‌ای) — دستی ببین.
+• fetchE.py N… (کش erfan در docs/audit/cache/erfan؛ نیاز به pip install beautifulsoup4 lxml). کش فعلی: 4 12 13 17 22 27 33 36 46 67 68 71 77 79 86 93 101 350 378 386 413 420 448 450 485 494 496 507 560 574 604 610 611.
+• ediff.py N id… (مقایسهٔ حرف‌به‌حرف ns آیتم [عربی+ترجمه به ترتیب بخش] با صفحهٔ ERF؛ in_src/src_cov/nops)، xextra.py N id (نمایش هر اختلاف با بافت)، srccmp.py ACH AN FCH FN id… (مقایسه با جفت پست تلگرام)، scan.py (گروه‌های هم‌عنوان، جفت‌های X⊆K با lacks → scan.json)، push.sh (api_push + fetch + reset --soft + ls-remote + والد از API؛ با credentials github-pat اجرا کن).
+• b1.py…b4.py نمونهٔ دسته‌های s21 (بازسازی عین ERF با کپی بخش‌های نسخهٔ عین‌منبع، برش صفحهٔ ERF به بخش‌ها، جابه‌جایی ترتیب).
+
+انجام‌شده در s21:
+• دسته ۱ (e869a03): dua_doshanbe عین ERF 13 (fixed، «وَ» گم‌شده)؛ حذف mulhaq_awdha_doshanbe→dua_doshanbe (عنوان عوذه، محتوا ERF 13) و mulhaq_awdha_chaharshanbe→mulhaq_c566 (عنوان عوذه، محتوا ERF 448 «نمازهای ایام هفته»، بخش‌ها یکسان).
+• دسته ۲ (c650729): amal_namaz_hadi + برچسب منبع «دعاى آن حضرت:» (عین ERF 611)، حذف namaz_hadi؛ dua_yekshanbe عین ERF 12 (بسمله تکراری حذف)، حذف amal_238؛ munajat_khaifin (عین ERF 68) به مشهور کنار خمس عشر، حذف munajat_khaefin.
+• دسته ۳ (7cc7695): munajat_shabaniyeh و munajat_shabaniyya عین ERF 101 (زباله‌های اسکرپ و «المعیب» حذف)؛ mulhaq_namaz_laylat_dafn عین کل ERF 413؛ amal_tolue_ghorub عین ERF 378.
+• دسته ۴ (3e61d39): amal_249 ترتیب عین ERF 386.
+• بررسی‌شده و نگه‌داشته: namaz_jawad (کلمهٔ اضافه «أحبّائها» غیرمنبع)، namaz_rasul (عبارت‌های فارسی متفاوت + جملهٔ «نماز امیرالمؤمنین»)، namaz_hussein/amal_namaz_hussein (دعای بلند خارج از ERF 604)، namaz_jafar_tayyar/tg_MahdiMedia5_483 (≠ ERF 27)، mulhaq_hirz_askari (= ERF 507) vs tg_MahdiMedia5_2507 (تلگرام)، tg_MahdiMedia5_1200 عملاً عین 10838+1592 (فقط بسملهٔ فارسی تکراری)، dua_ya_man_arju ⊇ ERF 86 با محتوای اضافه، خمس عشرهای ERF 67/71/77/79 عین منبع‌اند و نسخه‌های MahdiMedia5 ترجمهٔ دیگر دارند.
+(سؤال‌های باز s21 همه در s22 با «همه ش اوکیه» مالک تأیید و اجرا شدند — پایین.)
+
+
+==================== s22 (انجام‌شده، ۲۰۲۶-۱۲-۰۵) ====================
+tip قبل از s22: 1eda11a. کامیت‌های s22 (owner=«Hark s22»، یادداشت‌ها «s22: …»): 0875fbb (دسته ۱)، d10f0b4 (۲)، 671c28d (۳)، abd7ccf (۴)، c7916da (۵)، b97a9d9 (۶)، e373e72 (۷)، d59697e (۸)، و کامیت این handoff (tip را با git ls-remote origin content-audit تأیید کن). جزئیات: docs/audit/DEDUP_s16.md بخش «s22».
+وضعیت manifest پس از s22: ۱۹۶۴ ردیف داده (+۱ سرتیتر) × ۱۱ ستون (۴ ردیف تازه برای آیتم‌های جدید): ok ۱۵۳۹، fixed ۱۴۱، review ۳۱، deleted ۲۵۳، no_source ۰.
+dupstats (docs/audit/DUPLICATES_s22، پیش از آخرین حذف dua_raf_shayatin): ۹۲ گروه عربی یکسان (۲۲۱ آیتم، ۱۲۹ نسخهٔ اضافه)؛ ۱۱۶ جفت شبه‌تکراری؛ عربی زائد سطح آیتم ۲۱٫۵٪ (s21: ۲۳٫۱٪)؛ متن مشترک ۸-گرام ۵۳٫۱٪.
+کیت s22: /workspace/work/s22 (= کیت s21 با یادداشت «s22:» و owner «Hark s22»): kit.py، ediff.py، xextra.py، srccmp.py، tg.py، fetchE.py (موازی: cat list | xargs -P 16 -n 4 python3 fetchE.py)، push.sh، split.py N (برش کل صفحهٔ ERF به بخش‌های عربی/فارسی + چک حرف‌به‌حرف → secs_N.json؛ کلمهٔ بی‌اعراب اول مثل «يا» را دستی به عربی بچسبان)، rep.py/rep3.py (جفت‌های بازنشر تلگرام)، survey.py (ediff همهٔ آیتم‌های ok با erfan_id → survey.json)، b1…b8.py نمونهٔ دسته‌ها. برای s23 کیت را کپی کن و «s22»→«s23» (setm owner و یادداشت delete). اگر نبود از روی توضیح کیت s21 بازسازی کن.
+کش ERF: همهٔ صفحه‌های ERF که آیتم ok دارند در docs/audit/cache/erfan کش شده (۴۱۳ صفحه؛ gitignore). نتیجهٔ مقایسه: docs/audit/ERFSURVEY_s22.tsv (قبل از دستهٔ ۸).
+نکتهٔ فنی: پشتیبان‌ها را بدون بازنویسی بنویس (اگر docs/audit/replaced/<id>.json هست، <id>.s22.json/…s23.json). ترتیب اعراب (شدّه/فتحه) در متن‌ها متفاوت است — برای برش متن از endswith با رشتهٔ تایپی استفاده نکن؛ rindex روی یک حرف ثابت یا ns() بزن.
+
+انجام‌شده در s22 (همه با تأیید مالک «همه ش اوکیه» ۲۰۲۶-۱۲-۰۵ ۲۳:۰۳):
+• Q1: dua_jome عین ERF 17 (ترجمهٔ انصاریان)؛ حذف mulhaq_awdha_jome.
+• Q2: dua_mujir عین ERF 46 (مقدمهٔ منبع، حذف «(عَالِی) أَجِرْنَا…» غیرمنبع)؛ حذف amal_ch_326 و dua_mubin.
+• Q3: فقط munajat_shabaniyeh (duas/مشهور)؛ حذف amal_041 و munajat_shabaniyya.
+• Q4: آیتم تازهٔ tg_MAFATIH10313_1680 «اعمال روز نوروز» (amals/ماه‌های قمری و رومی، عین پست 1680 = بازنشر 327؛ دعای عربی سجده در منبع ترجمه ندارد)؛ حذف mulhaq_sajda_shokr_reza به نفع dua_ch_009.
+• Q5: ۵۰ جفت بازنشر تلگرام (قدیمی حذف، جدید ماند؛ فهرست در DEDUP_s16.md) + amal_ch_300→tg_MAFATIH10313_239 (keeper به amal/اعمال مناسبتی منتقل شد) + tg_MahdiMedia5_6007→11051 + dua_raf_shayatin→amal_ch_281.
+• Q6: حذف namaz_jawad و namaz_rasul (keeperها عین ERF 610/22).
+• Q7: tg_MahdiMedia5_1200 عین 10838+1592 (عوذهٔ پنجشنبه)؛ حذف 1116، 5859 (دوشنبه)، 34380 (سه‌شنبه)، 44059 (پنجشنبه)، 1227، 9317 (تسبیح جمعه)، 1228 (عوذه جمعه). نگه‌داشته: 985 و 158 (عربی اضافه — سؤال ۲ پایین).
+• Q8: amal_249 عنوان منبع «فضیلت نماز شب» گرفت و ماند.
+• Q9: ziyarat_ch_001 و dua_yawm_al_ghadeer عین ERF 226 («إِنَّ» جابه‌جا درست شد، یادداشت پایانی «نویسنده گوید… غنیمت خواهند شمرد.» اضافه شد)؛ munajat_raghebin → مشهور؛ mulhaq_d624 کامل از ERF 522؛ آیتم‌های تازه mulhaq_erf524 «مناجات طلب حوائج»، mulhaq_erf525 «حجاب حضرت امام جعفر صادق(ع) (دعای پرده نگهبان)»، mulhaq_erf528 «دعا برای رفع سختی‌ها و گرفتاری‌ها» (amals/ملحقات، عین کل صفحه).
+• گام ۲/۳ پرامپت: dua_tasbih_zahra عین ERF 350؛ adab_ihtidar (581)، amal_019 (1011)، dua_ada_dayn (533) عین منبع؛ حذف mulhaq_dayn2→dua_ada_dayn و amal_018→amal_019 (کپی یکسان کل صفحه).
+• amal_ruz_jome به amals «جمعه و ایام هفته» منتقل نشد (در Q9 پیام مالک نبود) — اگر مالک بخواهد.
+
+سؤال‌های باز برای مالک (بدون «بله» انجام نده):
+1. زیارت غدیریه سه نسخه دارد: ziyarat_ch_001 «زیارت غدیریه» (بخش زیارات/ائمه) و dua_yawm_al_ghadeer «دعای روز غدیر» (دعاهای روزانه) حالا کلمه‌به‌کلمه یکی‌اند؛ tg_MAFATIH10313_714 «زیارت غدیریه (…)» هم تقریباً همان است. بله = فقط ziyarat_ch_001 بماند، dua_yawm_al_ghadeer حذف شود و 714 پس از مقایسه اگر چیز اضافه‌ای نداشت حذف شود. از دست می‌رود: جایگاه آن در «دعاهای روزانه» و یادداشت کوتاه «روز ۱۸ ذی‌الحجه؛ عیدالله الأکبر» (قبلاً گفته بودید dua_yawm_al_ghadeer بماند).
+2. عوذهٔ روز پنجشنبه: tg_MahdiMedia5_985 و tg_MahdiMedia5_158 نسخهٔ بلندتری‌اند و چند بند عربی دارند که در نسخهٔ اصلی (tg_MahdiMedia5_1200) نیست («وَأُعِيذُ نَفْسِي بِقُدْرَةِ اللهِ…»، «أُعِيذُ نَفْسِي وَوَالِدَيَّ وَوَلَدِي…» از بحار). بله = هر دو حذف شوند؛ آن بندهای عربی اضافه و ترجمه‌شان از اپ می‌رود (پشتیبان می‌ماند). نه = بمانند.
+3. چند متن تلگرامی دو نسخه از یک پست دارند: amal_ch_295/dua_parishani (پست 110)، amal_ch_289/dua_goshayesh_zanashuyi (121)، amal_ch_306/dua_hijab_shayatin/tg_MAFATIH10313_114 (114)، tg_MAFATIH10313_120/dua_hijab_koffar (120). نسخهٔ amal_ch_* (و 120) عین پست است؛ نسخه‌های duas چیز اضافه دارند: ترجمهٔ ماشینی آیه‌ها (dua_parishani، dua_goshayesh_zanashuyi)، توضیح «حرز تصویری/ستارهٔ داوود» (dua_hijab_shayatin)، ترجمهٔ یک ذکر (114)، و متن «مؤلف گوید…» با آیهٔ ابراهیم (dua_hijab_koffar). بله = نسخهٔ duas حذف و نسخهٔ عین پست بماند؛ آن اضافه‌ها از دست می‌روند. نه = هر دو بمانند.
+4. «احیای شب عرفه»: tg_MAFATIH10313_789 (پیام کانال: «معادل ۱۷۰ سال عبادت… یاری حجت خدا») و tg_MAFATIH10313_1951 (نقل زاد المعاد) دو متن متفاوت‌اند، بازنشر هم نیستند. پیشنهاد: هر دو بمانند. بله = هر دو بمانند.
+
+قدم‌های باقی‌مانده s23 (به‌ترتیب):
+1. ابزارها را چک کن (/workspace/work/s22 و کلون)؛ پاسخ مالک به سؤال‌های بالا را اگر در پیام آمده اجرا کن (هر کدام یک دسته، با پشتیبان و یادداشت «s23: … owner-approved <تاریخ>»).
+2. ERFSURVEY_s22.tsv: آیتم‌هایی با ≤۳ اختلاف که هنوز مانده‌اند (amal_171، amal_268، adab_namaz، mulhaq_taawidh_sahr، amal_180، talqin_mayyit، dafn_mayyit، mulhaq_c632، mulhaq_navishta_mayyit، amal_030، amal_namaz_kamele_jome، mulhaq_c600، munajat_motavasselin/moftagherin (فقط سرتیتر)): با xextra ببین؛ اگر اختلاف = جابه‌جایی برچسب یا ترجمهٔ AI افزوده بین فارسی منبع است، عین منبع کن (ترجمهٔ AI افزوده را فقط وقتی برداری که منبع فارسی همان جا را دارد). سپس ۳۵ آیتم «بخشی از صفحه» (in_src ≥۰٫۹۸، cov <۰٫۹) و ۹۱ آیتم in_src <۰٫۹ (منبع دیگر/ترجمهٔ دیگر — اول ببین source_url آیتم چیست؛ نسخه‌های yamani13 مثل amal_069 را دست نزن).
+3. خوشه‌های DUPLICATES_s22: dua_arafeh «تکمله دعای امام حسین (ع) در روز عرفه» = dua_arafa_hussein «دعای عرفه امام حسین (ع)» (عربی یکسان ۶۵۵۹ نویسه، عنوان‌ها متفاوت → منبع را ببین)؛ dua_salawat_sajjad_seshanbe/askari/fulk (سه عنوان، یک متن)؛ tg_MahdiMedia5_2648/12891 زیارت حضرت زینب؛ چهار نسخهٔ دعای چهارم صحیفه سجادیه (171/27418/5360/2187)؛ بقیهٔ گروه‌های عربی یکسان با قوانین مالک (حذف فقط وقتی هیچ چیز از دست نرود؛ بازنشر تلگرام: جدیدتر بماند).
+4. dua_rizq_mulhaq (ERF 485: فقط دعای اول از پنج دعا، بدون جملهٔ مقدمه) — اگر عنوانش کل صفحه را می‌طلبد، کل صفحه را عین منبع کن؛ ziyarat_sajjad_baqir_sadiq_seshanbe ↔ tg_MAFATIH10313_1452 (ERF 36؛ ارجاع Data.kt)؛ B-3 و §D (در پرامپت s19 بالا).
+5. در پایان dupstats (python3 tools/audit/dupstats.py docs/audit/DUPLICATES_s23، timeout 115) و پرامپت s24 (docs/audit/HANDOFF_PROMPT_s24.txt + /workspace/work/s24_prompt.txt)، کامیت و push.
+قانون بودجه (مالک): بعد از هر دسته billing_status (deferred_tool) → tokens.daily.percent_used؛ اگر ≥ ۸۶ دستهٔ تازه شروع نکن (سقف سخت مالک ۹۵٪)؛ پرامپت handoff پایان نشست اجباری است — حتی اگر زود متوقف شدی، بودجهٔ نوشتنش را نگه دار.
