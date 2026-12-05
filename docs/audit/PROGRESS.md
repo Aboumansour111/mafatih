@@ -89,13 +89,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | نشست ۵، review: ابزار جدید tools/audit/erfspec.py (پیش‌نویس spec برای rebuild/addsec با جداکردن خودکار عربی/فارسی سند و کنترل پوشش کامل). fixed: dua_mashlul (متن خلاصه/جابه‌جا و بخش‌های غیرمنبعی ← کل دعا عین ERF 44 با rebuild)، dua_yawm_al_ghadeer و ziyarat_ch_001 (زیارت غدیریه بریده ← ادامه تا «...ولا هم یحزنون» عین ERF 226)، tg_MAFATIH10313_714 (روز ۱، ۲ و ۱۹ سری غدیریه کانال از پست‌های 701، 709، 797 با addsec). | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | review: fixed ziyarat_adab_hussein (آداب ۱۳ تا ۲۰ عین ERF 247 با addsec؛ فقط ۱۳ و ۲۰ در آیتم‌های دیگر بود) و ziyarat_rasul_baeed (ادامهٔ زیارت از دور از «اللهم صل علیه وعلی اهل بیته...» تا وداع، عین ERF 198 با rebuild). یادداشت: dua_yawm_thalith_shaban (عنوان با محتوا نمی‌خواند — تصمیم مالک)، mulhaq_b577. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | review: fixed taqibat_subh (یادداشت مؤلف و دعای «لا حول... توکلت علی الحی...» پایان ERF 8)، sajda_shukr (پایان فصل سجده شکر ERF 370)، mulhaq_c624 و adab_dukhul_manzil (دعاهای ۴ تا ۸ بیرون رفتن از منزل، ERF 483) — همه با addsec. ok: azkar_masa (مرز با salawat_zarrab)، amal_232، amal_235. یادداشت: amal_namaz_kazim و amal_ch_292 (عنوان با محتوا نمی‌خواند). | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | review: fixed nawafil_yawmiyya (حذف «<P» و افزودن «وعلیک بصلاة اللیل...» عین ERF 386)؛ پاک‌سازی تکهٔ HTML در dua_qunut (بخش یتیم حذف شد)؛ یادداشت dua_zikr_wahid_qahhar (ترکیبی با عنوان نامرتبط). erfspec.py: برچسب «پخش صوت» از بخش‌ها حذف می‌شود. | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 551 | 1062 | 94 | 1707 |
-| fixed | 10 | 20 | 10 | 40 |
-| review | 24 | 91 | 7 | 122 |
+| fixed | 11 | 20 | 10 | 41 |
+| review | 23 | 91 | 7 | 121 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 30 | 38 | 6 | 74 |
 | pending | 0 | 0 | 0 | 0 |
