@@ -535,3 +535,8 @@ Selection (tools: /workspace/work/s22/rep.py, rep3.py): same channel, same title
 - tg_MahdiMedia5_4642 → tg_MahdiMedia5_14308 «نماز شب سیزدهم ماه رمضان» (min line match 0.86)
 - tg_MahdiMedia5_265 → tg_MahdiMedia5_10699 «نمازهای شب یکشنبه» (min line match 0.85)
 - tg_MahdiMedia5_14490 → tg_MahdiMedia5_37117 «دعای روز نوزدهم ماه رمضان» (min line match 0.85)
+
+### s22 batch 6 (owner Q5, named pairs)
+- amal_ch_300 → tg_MAFATIH10313_239 (same post 239 «روزه‌های مستحبی»; keeper has the full list, X lacked two fasts); keeper moved maaref/احکام و پرسش‌ها → amal/اعمال مناسبتی.
+- tg_MahdiMedia5_6007 → tg_MahdiMedia5_11051 (republish «ذکر صلوات»; same Arabic, edited Persian).
+- NOT done (same post, not a republish; the verbatim copy is the amal_ch_* item but the duas copy holds extra text → owner question): amal_ch_295/dua_parishani (post 110), amal_ch_281/dua_raf_shayatin (108; duas copy = 52% of post), amal_ch_289/dua_goshayesh_zanashuyi (121), amal_ch_306/dua_hijab_shayatin/tg_MAFATIH10313_114 (114), tg_MAFATIH10313_120/dua_hijab_koffar (120). 789/1951 احیای شب عرفه kept: different texts (channel message vs Zad al-Ma'ad quote).
