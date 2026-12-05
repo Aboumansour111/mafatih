@@ -103,13 +103,14 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | جمع‌بندی نشست ۶: ۱۷ آیتم جدید/پرشده از صحیفه (۱۶ آیتم sah_ + dua_hajar_aswad)، sahifa_toc.csv، و review: amal_058، amal_122، amal_124، amal_027، amal_um_dawud، mulhaq_c574، tg_MAFATIH10313_36 fixed؛ حدود ۲۰ ok. پرامپت ادامه در HANDOFF_PROMPT.md. | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s7 batch1: Sahifa step5 — 16 remaining TOC entries (p91–145, 214–219, 225) verified by page image; Sahifa no_source candidates checked (not Sahifa); dua_salat_nashiya → review (summary duplicate) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s7 batch2: review ERF 349/361 groups — dua_tasbih_zahra/tasbihat_zahra tail added; mulhaq_b533, mulhaq_b539 rebuilt verbatim (ERF 361); b525/b529/b535/b537/b541/amal_ch_337/dua_la_hawla ok (own subsection complete) | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s7 batch3: amal_taqibat_moshtarak completed (ERF 2 tail), mulhaq_safe_morning rebuilt (ERF 568); mulhaq_c572/safe_burn_drown(ERF 538)/c654(ERF 498) ok | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 557 | 1087 | 103 | 1747 |
-| fixed | 15 | 28 | 11 | 54 |
-| review | 19 | 60 | 10 | 89 |
+| ok | 557 | 1090 | 103 | 1750 |
+| fixed | 15 | 30 | 11 | 56 |
+| review | 19 | 55 | 10 | 84 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 29 | 36 | 5 | 70 |
 | pending | 0 | 0 | 0 | 0 |
