@@ -29,10 +29,11 @@ def cut(t, se, cur):
     ke = S.find(skel(e)[0], ks)
     if ke < 0: sys.exit("end not found: " + e[:40])
     i = I[ks]
+    while i > 0 and (t[i - 1] in "﴿«(" or (t[i - 1] == " " and i > 1 and t[i - 2] in "﴿«")): i -= 1
     j = I[ke + len(skel(e)[0]) - 1] + 1
     while j < len(t):  # take trailing marks and punctuation (also " ." / " ؛" after one space)
         if unicodedata.category(t[j]).startswith("M") or t[j] in ".،؛:!؟?»)﴾﴿": j += 1
-        elif t[j] == " " and j + 1 < len(t) and t[j + 1] in ".،؛:!؟?»": j += 1
+        elif t[j] == " " and j + 1 < len(t) and t[j + 1] in ".،؛:!؟?»﴾": j += 1
         else: break
     return t[i:j].strip(), j
 
@@ -47,7 +48,7 @@ for s in sp["sections"]:
     new.append(sec)
 path = os.path.join(DATA_DIR, sp["file"] + ".json")
 items = json.load(open(path, encoding="utf-8")); it = {i["id"]: i for i in items}[sp["id"]]
-pos = len(it["sections"]) if sp["after"] == -1 else sp["after"] + 1
+pos = 0 if sp["after"] == "start" else len(it["sections"]) if sp["after"] == -1 else sp["after"] + 1
 it["sections"][pos:pos] = new
 for x in new: print("+", x["arabic"][:60], "|", x["translation"][:60])
 if "--dry" in sys.argv: sys.exit()

@@ -1,0 +1,16 @@
+{
+ "file": "amals",
+ "id": "mulhaq_c618",
+ "doc": "docs/audit/cache/erfan/480.txt",
+ "after": "start",
+ "note": "added missing opening instruction (star سُهی / بنات نعش) verbatim from ERF 480",
+ "sections": [
+  {
+   "arabic": "",
+   "translation": [
+    "روایت شده: تیز نظر",
+    "«سه مرتبه» بگوید:"
+   ]
+  }
+ ]
+}
