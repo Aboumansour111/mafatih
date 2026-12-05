@@ -36,6 +36,7 @@ for r in rows:
         else: bad.append(l)
     mine = [l for l, f in zip(lines, found) if f and splice.is_arabic(l)]
     dup = [k for k in cover if mine and sum(infound(l, sibt[k]) for l in mine) / len(mine) >= 0.8]
+    if bad and len(bad) <= 2 and "--near" in a: print("NEAR", r["id"], it["title"], cover, " || ".join(b[:90] for b in bad))
     if not bad: out.append((r["id"], len(miss), cover, "DUP" if dup else "", it["title"], [allit[k]["title"] for k in cover]))
 for o in out: print("CAND", *o)
 print(fname, "candidates:", len(out))
