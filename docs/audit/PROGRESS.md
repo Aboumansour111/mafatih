@@ -206,17 +206,18 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s25 batch5: pagedup — 3 page-copy duplicates removed (c626, b537, amal_jamadi2) | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s25 wrap-up: dupstats DUPLICATES_s25 + handoff s26 | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s26 batch 1: owner Q1 (Ghadiriya: keep tg_MAFATIH10313_714 verbatim from the channel series, delete ziyarat_ch_001) and Q2 (ziyarat_fazilat_madina = ERF 194 only) | انجام شد |
+| ۱۴۰۵/۰۹/۱۴ | Hark | s26 batch 2: Q5 mislabels — zekr_afzayesh_rizq_2, dua_ayat_rizq, amal_ch_285 deleted (real texts already items) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۴)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 402 | 946 | 90 | 1438 |
+| ok | 400 | 945 | 90 | 1435 |
 | fixed | 62 | 62 | 20 | 144 |
 | review | 3 | 8 | 2 | 13 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 154 | 198 | 17 | 369 |
+| deleted | 156 | 199 | 17 | 372 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 
@@ -232,5 +233,5 @@ python3 match.py                         # تطبیق؛ ردیف‌های fixed 
 - روش تطبیق: نرمال‌سازی (حذف اعراب/تطویل/نیم‌فاصله، ی/ک، أإآ→ا، ة→ه)، شینگل ۴کلمه‌ای، پیدا کردن متراکم‌ترین خوشه در هر منبع. `match_percent` = درصدی از متن منبعِ هم‌تراز که در اپ هست (ok ≥۹۵، incomplete ۵۰–۹۵، review کمتر از ۵۰ یا تطبیق ضعیف). اگر منبع لینک‌شده نزدیک به بهترین باشد ترجیح دارد؛ در notes «not the linked source» یعنی منبع دیگری بهتر بود.
 - محدودیت‌ها: لایه متن PDF صحیفه حروف داخل لیگاتورها را جابه‌جا می‌کند (املهدویه، امحد)؛ برای SAH کلمات با حروف مرتب‌شده مقایسه می‌شوند (فقط برای تطبیق، نه برای کپی متن — برای انتقال متن از صحیفه باید متن را از نسخه دیگر یا OCR گرفت). اگر اپ فقط انتهای یک متن را نداشته باشد و منبع صفحه‌ای مشترک بین چند مورد باشد، ممکن است ok گزارش شود. ردیف‌های review و no_source بررسی دستی لازم دارند.
 
-**قدم بعدی:** s26: Q5 policy on new mislabels (dua_ayat_rizq, zekr_afzayesh_rizq_2, amal_ch_285, namaz_mayyit, mulhaq_namaz_parents, khawas_*)
+**قدم بعدی:** s27: namaz_mayyit / mulhaq_namaz_parents, khawas_ayat/khawas_surahs, ziyarat_rawda = ERF 196, s26 step 3–5
 - محدودیت‌های splice: فقط بین سطرهای منطبق درج می‌کند (انتهای گم‌شده و مقدمه بیش از ۳۰ کلمه را review می‌کند)؛ سطر فارسی را فقط وقتی درج می‌کند که بعد از عربیِ گم‌شده بیاید (وگرنه نسخه دیگر ترجمه است)؛ عربی بدون اعراب، سطرهای دارای عدد یا «:» و سطرهای فقط‌فارسی را اعمال نمی‌کند. کش منابع باید از قبل ساخته شده باشد (`fetch_sources.py`).
