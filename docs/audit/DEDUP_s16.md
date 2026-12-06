@@ -773,3 +773,9 @@ Owner answer 2026-12-06 06:08 («بله») to s26 Q1: in tg_MAFATIH10313_714 (Gh
 - amal_059 → amal_062: same du'a (yamani13.com/hajebeyt); K = page verbatim (letters equal); X had «في عامي هذا وفي كل عام» moved to the end and lines reordered.
 - mulhaq_c648 «دعای امام حسین (ع) در روز عاشورا» → amal_196: real text of the title = «اللّهم أنت متعالي المكان…» (Imam Husayn's last du'a on Ashura) already in amal_044 (ERF 97). X held ERF 169 «شومی روز عاشورا», all in amal_196 (= ERF 903) except a non-ERF one-line Persian rendering of «اللهم العن قتلة الحسين».
 - amal_197 «اعمال ساعات آخر روز عاشورا» → amal_196: real text = ERF 172, already inside amal_196 (src_cov 1.000); X held the same ERF 169 copy.
+
+### s27 wrap-up
+- dupstats docs/audit/DUPLICATES_s27 (after batch 7): 40 exact groups (91 items, 51 extra copies; s26 42/53); 71 near pairs (s26 79); item-level redundant Arabic 13.4% (s26 14.4%); shared 8-gram text 46.7% (s26 48.0%).
+- Manifest: ok 1419, fixed 147, review 13, deleted 385 (1579 live).
+- Open owner question: delete amal_184 «دعای مباهله» (partial copy of ERF 165; only extra = «فَاسْتَجِبْ لِى كَما» that ERF drops once) in favour of amal_183 (= ERF 165 verbatim)?
+- Handoff: docs/audit/HANDOFF_PROMPT_s28.txt.
