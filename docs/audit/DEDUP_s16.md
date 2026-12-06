@@ -932,3 +932,7 @@ Owner: «Telegram versions have priority; anything from erfan that conflicts goe
 - amal_003 «دعاهای هر روز ماه رجب»: du'a 1 removed (amal_004); the «دوّم: …» lead-in that shared its section kept.
 - deleted amal_015 «دعای آمرزش گناهان در ماه رجب» → amal_002: mislabeled fragment (tail of ERF 83 from the end of act 7 to act 15), lacks 0; ERF 83 has no du'a of that name.
 - Open (s32): tg_MAFATIH10313_1335 «دعای «یا من أرجوه»» is the Telegram text of the same du'a with different Arabic orthography and its own translation → Telegram rule: if the Arabic really differs, dua_ya_man_arju should take the Telegram Arabic+translation (or be deleted in favour of 1335 after merging the Ibn Tawus intro) — compare letter-by-letter first. ERF 84 «دعای هر روز ماه رجب» is a different selection (lacks ERF 83's du'a 3 and 6) — amal_003 kept as ERF 83's order.
+
+### s31 batch 5 — standalone-du'a rule
+- dua_azkar_ruzane «اذکار و اعمال عبادی روزانه» (channel list post MAFATIH10313/103, machine translation): morning du'a (item 10) → tg_MAFATIH10313_25 «دعای صبحگاه», «يا من أرجوه» (item 11, with its mid-instruction) → tg_MAFATIH10313_1335, afternoon/evening du'a (item 12) → tg_MAFATIH10313_24 «دعای شامگاه»; the numbered headings «۱۰- هنگام صبح:» etc. kept + «ر.ک.». Lost: only the container's AI translation of those du'as and its wording of the beard instruction (1335 has the channel's own wording and translation).
+- nawafil_yawmiyya: the sunrise/sunset du'as section (32–39) → amal_tolue_ghorub (ERF 378 verbatim; every line verified inside it).
