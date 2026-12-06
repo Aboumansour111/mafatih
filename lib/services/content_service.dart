@@ -18,14 +18,20 @@ class ContentService {
     final String jsonString = await rootBundle.loadString('lib/data/duas.json');
     final String correctionsString =
         await rootBundle.loadString('lib/data/dua_corrections.json');
-    return Isolate.run(() => _parseDuas(jsonString, correctionsString));
+    final String titleCorrectionsString =
+        await rootBundle.loadString('lib/data/title_corrections.json');
+    return Isolate.run(
+      () => _parseDuas(jsonString, correctionsString, titleCorrectionsString),
+    );
   }
 
   Future<List<Amal>> loadAmals() async {
     final String jsonString = await rootBundle.loadString(
       'lib/data/amals.json',
     );
-    return Isolate.run(() => _parseAmals(jsonString));
+    final String titleCorrectionsString =
+        await rootBundle.loadString('lib/data/title_corrections.json');
+    return Isolate.run(() => _parseAmals(jsonString, titleCorrectionsString));
   }
 
   Future<List<Category>> loadCategories() async {
@@ -38,7 +44,9 @@ class ContentService {
 
   Future<List<Ziyarat>> loadZiyarat() async {
     final String data = await rootBundle.loadString('lib/data/ziyarat.json');
-    return Isolate.run(() => _parseZiyarat(data));
+    final String titleCorrectionsString =
+        await rootBundle.loadString('lib/data/title_corrections.json');
+    return Isolate.run(() => _parseZiyarat(data, titleCorrectionsString));
   }
 
   Future<List<QuranSurah>> loadQuran() async {
@@ -47,7 +55,29 @@ class ContentService {
   }
 }
 
-List<Dua> _parseDuas(String jsonString, String correctionsString) {
+/// Applies a corrected title for distinct content that shared a title with
+/// another item (see docs/title_duplicate_decisions.csv).
+dynamic _applyTitleCorrection(
+  dynamic item,
+  String prefix,
+  Map<String, dynamic> titleCorrections,
+) {
+  if (item is Map<String, dynamic>) {
+    final corrected = titleCorrections['$prefix:${item['id']}'];
+    if (corrected is String) {
+      return <String, dynamic>{...item, 'title': corrected};
+    }
+  }
+  return item;
+}
+
+List<Dua> _parseDuas(
+  String jsonString,
+  String correctionsString,
+  String titleCorrectionsString,
+) {
+  final Map<String, dynamic> titleCorrections =
+      json.decode(titleCorrectionsString);
   final List<dynamic> jsonList = json.decode(jsonString);
   final Map<String, dynamic> corrections = json.decode(correctionsString);
 
@@ -60,9 +90,10 @@ List<Dua> _parseDuas(String jsonString, String correctionsString) {
       .map((item) {
     if (item is Map<String, dynamic>) {
       final correction = corrections[item['id']];
-      if (correction is Map<String, dynamic>) {
-        return <String, dynamic>{...item, ...correction};
-      }
+      final base = correction is Map<String, dynamic>
+          ? <String, dynamic>{...item, ...correction}
+          : item;
+      return _applyTitleCorrection(base, 'dua', titleCorrections);
     }
     return item;
   }).toList();
@@ -73,7 +104,9 @@ List<Dua> _parseDuas(String jsonString, String correctionsString) {
   );
 }
 
-List<Amal> _parseAmals(String jsonString) {
+List<Amal> _parseAmals(String jsonString, String titleCorrectionsString) {
+  final Map<String, dynamic> titleCorrections =
+      json.decode(titleCorrectionsString);
   final dynamic decoded = json.decode(jsonString);
 
   final List<dynamic> jsonList;
@@ -93,12 +126,16 @@ List<Amal> _parseAmals(String jsonString) {
               item is! Map<String, dynamic> ||
               !removedDuplicateKeys.contains('amal:${item['id']}'),
         )
-        .map((item) => Amal.fromJson(item)),
+        .map((item) => Amal.fromJson(
+              _applyTitleCorrection(item, 'amal', titleCorrections),
+            )),
     (a) => a.title,
   );
 }
 
-List<Ziyarat> _parseZiyarat(String data) {
+List<Ziyarat> _parseZiyarat(String data, String titleCorrectionsString) {
+  final Map<String, dynamic> titleCorrections =
+      json.decode(titleCorrectionsString);
   final List<dynamic> jsonResult = json.decode(data);
   return sortByPersianTitle(
     jsonResult
@@ -107,7 +144,9 @@ List<Ziyarat> _parseZiyarat(String data) {
               item is! Map<String, dynamic> ||
               !removedDuplicateKeys.contains('ziyarat:${item['id']}'),
         )
-        .map((item) => Ziyarat.fromJson(item)),
+        .map((item) => Ziyarat.fromJson(
+              _applyTitleCorrection(item, 'ziyarat', titleCorrections),
+            )),
     (z) => z.title,
   );
 }
