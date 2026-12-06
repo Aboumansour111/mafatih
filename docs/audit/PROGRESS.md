@@ -227,17 +227,18 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s29 batch2: Sahifa 6/16 keepers completed from continuation posts 27597/27928; older reposts 2260/707 deleted | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s29 batch3: 17 MahdiMedia5 repost deletions (DUPLICATES_s28 clusters) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s29 batch4: ERF 178/503 whole page; 12 exact-Arabic duplicates deleted (keeper = ERF-verbatim) | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s29 batch5: 3 uncategorized placeholder copies + Sahifa 39 repost deleted; amal_ch_273 heading restored | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 349 | 896 | 83 | 1328 |
-| fixed | 64 | 81 | 21 | 166 |
+| ok | 347 | 895 | 83 | 1325 |
+| fixed | 63 | 81 | 21 | 165 |
 | review | 3 | 8 | 2 | 13 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 205 | 229 | 23 | 457 |
+| deleted | 208 | 230 | 23 | 461 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 
@@ -253,5 +254,5 @@ python3 match.py                         # تطبیق؛ ردیف‌های fixed 
 - روش تطبیق: نرمال‌سازی (حذف اعراب/تطویل/نیم‌فاصله، ی/ک، أإآ→ا، ة→ه)، شینگل ۴کلمه‌ای، پیدا کردن متراکم‌ترین خوشه در هر منبع. `match_percent` = درصدی از متن منبعِ هم‌تراز که در اپ هست (ok ≥۹۵، incomplete ۵۰–۹۵، review کمتر از ۵۰ یا تطبیق ضعیف). اگر منبع لینک‌شده نزدیک به بهترین باشد ترجیح دارد؛ در notes «not the linked source» یعنی منبع دیگری بهتر بود.
 - محدودیت‌ها: لایه متن PDF صحیفه حروف داخل لیگاتورها را جابه‌جا می‌کند (املهدویه، امحد)؛ برای SAH کلمات با حروف مرتب‌شده مقایسه می‌شوند (فقط برای تطبیق، نه برای کپی متن — برای انتقال متن از صحیفه باید متن را از نسخه دیگر یا OCR گرفت). اگر اپ فقط انتهای یک متن را نداشته باشد و منبع صفحه‌ای مشترک بین چند مورد باشد، ممکن است ok گزارش شود. ردیف‌های review و no_source بررسی دستی لازم دارند.
 
-**قدم بعدی:** s29: standalone-du'a rule; remaining DUPLICATES_s28 clusters; tgconf
+**قدم بعدی:** s29: standalone-du'a rule; tgconf; dua_qamus/tg_124
 - محدودیت‌های splice: فقط بین سطرهای منطبق درج می‌کند (انتهای گم‌شده و مقدمه بیش از ۳۰ کلمه را review می‌کند)؛ سطر فارسی را فقط وقتی درج می‌کند که بعد از عربیِ گم‌شده بیاید (وگرنه نسخه دیگر ترجمه است)؛ عربی بدون اعراب، سطرهای دارای عدد یا «:» و سطرهای فقط‌فارسی را اعمال نمی‌کند. کش منابع باید از قبل ساخته شده باشد (`fetch_sources.py`).
