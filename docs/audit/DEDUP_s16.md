@@ -1047,3 +1047,13 @@ ERF 499 (dua_ch_032 section 3) reads «بِرَحْمَتِكَ أَسْتَغِ
 
 ### batch 3 — mulhaq_c644 «ترجمه_ماشینی» flag vs ERF 493
 - Only two Arabic lines have no Ansarian translation in ERF 493. «اللهم لاتجعلني من المعارين…»: ERF gives only the «یعنی:» gloss → the non-source AI line was removed and the gloss is now its translation (= ERF). «آمِینَ رَبَّ الْعالَمِینَ»: no ERF translation → AI line kept per rule → flag stays true (correct).
+
+### s38 checked and kept (no change)
+- amal_ch_295 / amal_ch_281 / amal_ch_289: three different posts (different instructions), only the shared آیه سخره Arabic → not duplicates.
+- tg_MAFATIH10313_1522/1641/1669 and 1475/1530/1549: different night prayers (different rak'at/reward), same surah text → kept.
+- amal_rajab_yamani / amal_ch_336: as s33 (two different presentations, each with unique lines).
+- dua_sahifeh_7 / tg_MAFATIH10313_87: posts 78 (Arabic only, 2021-12-19 16:05) and 87 (16:21, channel translation); Arabic differs in «فهي/وهي», «سننك [سنتك]»; dua_sahifeh_7 also has ERF intro + Ansarian → owner question.
+- dua_jome_mafatih: verse translations differ from erfan book 131/18–21 (older Ansarian edition) → owner question; status review.
+
+### s38 wrap-up
+- dupstats DUPLICATES_s38: 1485 live items; 18 exact groups (27 redundant); 4 near pairs; item-level redundant Arabic 193 items = 6.0% (s37: 196 = 6.1%); shared 8-gram text 38.0% (s37: 38.2%). Kit: tools/audit/s38kit.
