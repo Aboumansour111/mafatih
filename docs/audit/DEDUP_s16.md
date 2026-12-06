@@ -1014,3 +1014,6 @@ ERF 499 (dua_ch_032 section 3) reads «بِرَحْمَتِكَ أَسْتَغِ
 
 ### batch 2 — tgconf namaz_ghufayla / taqibat_maghrib
 - Post MAFATIH10313/2622 (2025-12-31) = namaz_ghufayla word-for-word. taqibat_maghrib's Ghufayla (ERF) differs in Arabic («وَ آلِهِ» vs post «وَ آلِ مُحَمَّدٍ», twice) → Telegram rule + standalone-dua rule: Ghufayla sections removed from taqibat_maghrib, intro sentence kept + «ر.ک. «نماز غفیله»». ERF instructions/hadith remain in amal_salat_ghafila and amal_230 (nothing lost). Not touched: amal_230/amal_232 (long mixed taqibat items that also hold Ghufayla) — candidates for the standalone-dua rule.
+
+### batch 3 — tgconf tg_MahdiMedia5_13189 / amal_031
+- Post MahdiMedia5/13189 (2024-02-08) = tg item word-for-word. ERF 97 copy inside amal_031 differs in Arabic (post lacks «الَّذِى أَكْرَمْتَنا بِهِ أَوَّلُ أَشْهُرِ الْحُرُمِ…», other readings) → Telegram rule + standalone-dua rule (as s34 batch 2): dua sections removed from amal_031, intro «هفتم…» ends «ر.ک. «دعای روز مبعث (۲۷ رجب)»»; «نویسنده گوید…» and «هشتم…» kept. Backup with ERF Arabic + Ansarian translation: replaced/amal_031.s35.json.
