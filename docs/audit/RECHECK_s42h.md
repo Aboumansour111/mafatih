@@ -16,3 +16,8 @@ manifest match_percent was NOT overwritten (it remains containment vs the row's 
 - sah_ziyarat_kazim: poem verified on Sahifa PDF p.294 → identical.
 - OPEN (owner decision): tg_MAFATIH10313_747 says «دعای مربوط (که در پست قبلی کانال آمده)»; that du'a
   (سبحان ذی العز الشامخ المنیف…, Mafatih erf157 / TG MahdiMedia5/203) is not in the app.
+
+## s43 — match_percent updated (owner-approved 2026-12-06, option ج)
+- 317 rows whose RECHECK coverage is >=95% (Arabic 4-gram coverage; Persian when Arabic < 8 words) now carry that value in manifest match_percent, with a note «s43: match_percent old→new …».
+- The 10 rows at 90–94% and 20 rows below 90% keep their old containment value (reviewed individually in s42i).
+- Live rows by match_percent after s43: 100% = 1044, 90–99% = 364, <90% = 30 (all 30 reviewed in s42i).
