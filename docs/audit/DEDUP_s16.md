@@ -1024,3 +1024,6 @@ ERF 499 (dua_ch_032 section 3) reads «بِرَحْمَتِكَ أَسْتَغِ
 ### batch 5 — tgconf tg_MahdiMedia5_3758 / tg_MahdiMedia5_35716 / amal_049
 - amal_049 «زیارت امام زمان در شب نیمه شعبان» (ERF 105) vs the dua inside two channel posts: posts lack «هٰذِهِ» after «لَيْلَتِنا» and differ in other readings → Telegram rule: amal_049 Arabic = newest post MahdiMedia5/35716 (2026-02-02) word-for-word; posts are Arabic-only → Ansarian translation kept. Status fixed.
 - Standalone-dua rule: the dua removed from tg_MahdiMedia5_35716 (sections 16 tail–20) and tg_MahdiMedia5_3758 (10–14); intros «أن يدعو بهذا الدعاء…» kept with «ر.ک.». 3758 (2023-03-07) and 35716 are not reposts (different intro/list texts) → both kept. 3758's only dua reading difference: no «عَنْ» in «الْمَسْتُورِ عَنْ عَوالِمِهِمْ». Backups replaced/*.s35.json.
+
+### batch 6 — DUPLICATES_s34 cluster amal_073 / amal_080
+- amal_073 «اعمال سحرهای ماه رمضان» sections 17–18 = amal_080 «تسبیحات سحر» (ERF 119) word-for-word in Arabic and translation → standalone-dua rule: removed from amal_073, «هشتم: این تسبیحات…» ends «ر.ک. «تسبیحات سحر»». Backup replaced/amal_073.s35.json.
