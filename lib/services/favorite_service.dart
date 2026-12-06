@@ -1,5 +1,7 @@
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../data/duplicate_aliases.dart';
+
 class FavoriteService {
   static const String _key = 'favorite_ids';
 
@@ -8,7 +10,13 @@ class FavoriteService {
 
     final favorites = prefs.getStringList(_key) ?? [];
 
-    return favorites.toSet();
+    // Migrate favorites that pointed at removed exact-duplicate content.
+    final migrated = favorites.map((id) => duplicateAliases[id] ?? id).toSet();
+    if (migrated.length != favorites.length ||
+        !migrated.containsAll(favorites)) {
+      await prefs.setStringList(_key, migrated.toList());
+    }
+    return migrated;
   }
 
   // ==========================================================
