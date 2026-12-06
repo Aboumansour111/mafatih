@@ -970,3 +970,7 @@ Owner: «Telegram versions have priority; anything from erfan that conflicts goe
 ### s32 batch 5 — Qamus, Hazin (Telegram rule / repost merge)
 - deleted dua_qamus → tg_MAFATIH10313_124 «دعای قاموس (سیفی صغیر)»: both pointed at post MAFATIH10313/124; dua_qamus held the yamani13 text whose Arabic differs from the post (basmala, «الطيبين الطاهرين») with another translation → Telegram rule. tg_MAFATIH10313_124 holds all 38 post lines verbatim; moved duas/حفظ → duas/مشهور (dua_qamus's position). Lost: yamani13 translation, the two Arabic additions, heading «دعای سیفی صغیر معروف به دعای قاموس».
 - deleted tg_MahdiMedia5_44243 «دعای حزین (… پس از نماز شب)» → tg_MAFATIH10313_984: body Arabic letter-identical; its Arabic heading «دعاء الحزين وهو دعاء الإمام زين العابدين عليه السلام بعد صلاة الليل» merged verbatim into 984 section 0 (whose Persian is that heading's translation); lost only its non-post Persian translation.
+
+### s32 wrap-up
+- dupstats docs/audit/DUPLICATES_s32 (after batch 5): 20 exact groups (50 items, 30 redundant; s31 20/30); 5 near-duplicate pairs (s31 7); item-level redundant Arabic 6.8% (s31 7.1%); shared 8-gram text 39.5% (s31 40.1%).
+- Manifest: 1976 data rows × 11: ok 1280, fixed 199, review 10, deleted 487 (1489 live; 4 new rows dua_erf59/60/64/65). Handoff: docs/audit/HANDOFF_PROMPT_s33.txt. Owner question c644 (s31) still unanswered — not acted on; new question: 1335 vs dua_ya_man_arju.
