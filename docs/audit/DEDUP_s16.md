@@ -1005,3 +1005,9 @@ ERF 499 (dua_ch_032 section 3) reads «بِرَحْمَتِكَ أَسْتَغِ
 ### s34 wrap-up
 - dupstats docs/audit/DUPLICATES_s34: 19 exact groups (47 items, 28 redundant); 4 near-duplicate pairs; item-level redundant Arabic 6.7%; shared 8-gram text 39.3% (unchanged from s33).
 - Manifest: 1976 data rows × 11: ok 1275, fixed 202, review 10, deleted 489 (1487 live). Handoff: docs/audit/HANDOFF_PROMPT_s35.txt. Owner questions (c644; 1335 vs dua_ya_man_arju) still unanswered — not acted on; no new question. Short session (daily budget 85% at start).
+
+## s35
+
+### batch 1 — tgconf ziyarat_shuhada_uhud / ziyarat_shuhada_karbala
+- Post MAFATIH10313/545 (2024-04-13) «زیارت شهدای احد» vs ERF 206 copy: ERF-derived Arabic lacked «أَشْهَدُ أَنَّ» and had typo «لرسوتله» → Telegram rule: ziyarat_shuhada_uhud Arabic = post 545 word-for-word (6 paragraphs on the 4 existing translation sections); post has no translation → Ansarian kept. Status fixed.
+- ziyarat_shuhada_karbala: its first sections were the same Uhud ziyarat (ERF 206) → removed with «ر.ک.». Item set to review: mislabel — no Karbala-martyrs text; holds ERF 207/208/209 (unique, no other item) + ERF 210+ (mostly in ziyarat_fazilat_amir). Real Karbala-martyrs text sits inside ziyarat_wareth / ziyarat_hussein_mutlaqa / amal_171.
