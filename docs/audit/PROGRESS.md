@@ -265,13 +265,14 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s38 دستهٔ ۳: پرچم ترجمه_ماشینی mulhaq_c644 با ERF 493 چک شد (یک سطر AI غیرلازم حذف؛ پرچم درست است) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s38 پایان: DUPLICATES_s38 (۶٫۰٪)، HANDOFF_PROMPT_s39، s38kit | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b1: Q1 dua_sahifeh_7 merged into tg_MAFATIH10313_87 (owner-approved) | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s39 b2: Q2 dua_jome_mafatih verse translations = erfan book 131 p.18–23 word-for-word (fixed) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 330 | 850 | 80 | 1260 |
-| fixed | 72 | 115 | 27 | 214 |
-| review | 3 | 5 | 2 | 10 |
+| fixed | 73 | 115 | 27 | 215 |
+| review | 2 | 5 | 2 | 9 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
