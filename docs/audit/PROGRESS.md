@@ -272,12 +272,13 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b6: Q3-2 namaz_kazem rebuilt verbatim ERF 282–284 | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b7: Q3-5 hajat prayer split from amal_salat_kusuf → new amal_erf430 (ERF 430) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b8: Q3-4 amal_010 source = ERF 799 (verbatim) | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s39 b9: ERF 382 → amal_erf382; adab_nawm_mulhaq 382–385 → ر.ک.; b559/awdha/b561 verified vs ERF 384/383/385 | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 331 | 851 | 80 | 1262 |
-| fixed | 74 | 118 | 29 | 221 |
+| ok | 331 | 850 | 80 | 1261 |
+| fixed | 74 | 120 | 29 | 223 |
 | review | 0 | 2 | 0 | 2 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
