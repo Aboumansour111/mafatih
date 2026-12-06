@@ -805,3 +805,11 @@ Mubahala question (amal_184 vs amal_183) still unanswered → not acted on.
 - amal_003 «دعاهای هر روز ماه رجب» = ERF 83 span from the start through the 4th du'a «اللهم يا ذا المنن السابغة…» and the author's note («…مسجد صعصعه هم خوانده می‌شود.»), stopping before «پنجم:». The old item lacked the end of that du'a («وأحيني ما أحييتني موفوراً … كثيراً»), repeated the intro and had two paraphrased Persian lines.
 - mulhaq_bayn_tulu_ghurub: removed the non-source editorial line «جزئیات هر بخش در صفحات جداگانه عرفان آمده است.» (now = ERF 699).
 - Backups replaced/.
+
+### Batch 5 (owner answer 2026-12-06 06:42 — Mubahala split, no overlap)
+- amal_183 «فضیلت و اعمال روز مباهله» (amals/ذی‌الحجه): the du'a text (16 sections) removed; keeps only the fazilat/acts of ERF 165 verbatim (opening through «چهارم: خواندن دعای مباهله … آن دعا این است:», then «پنجم…» and the closing paragraph). Pointer as note in the app's existing convention: «ر.ک. «دعای مباهله» (آیتم جداگانه در همین بخش)».
+- amal_184 «دعای مباهله» (amals/ذی‌الحجه): complete du'a word for word from ERF 165 with amal_183's ERF/Ansarian translation (sections moved from amal_183), opened by ERF 897's intro sentence («دعای مباهله شبیه به دعای سحر ماه رمضان است…»).
+- «فَاسْتَجِبْ لِى» decision: KEPT. ERF 897 «دعای مباهله» (erfan.ir's own standalone page of this du'a, Ansarian) has «…كَما أَمَرْتَنِى فَاسْتَجِبْ لِى كَما وَعَدْتَنِى» (the old amal_184 was letter-equal to ERF 897); ERF 165 drops it once («كما أمرتني وعدتني») while every other paragraph of the du'a has it. No Telegram post carries the du'a text: MahdiMedia5 «يوم المباهلة» posts (7447, 16893, 16913, 26947, 41139, 41155) give only the incipit «…موجود في مفاتيح الجنان»; MAFATIH10313/854 lists the acts only. Noted in the item note and manifest.
+- Translation: ERF 165 wording kept per owner (differs from ERF 897 only «به همه عزتت» vs «به همه توانمندی‌ات» in one paragraph).
+- amal_mubahila «اعمال روز مباهله (۲۴ ذی‌الحجه)» (generic «اعمال ماهانه»; = ERF 165 opening through the first du'a section) deleted → amal_183: after the split every line is in amal_183 or amal_184; no refs.
+- Rule going forward (owner): when a du'a exists only inside a larger page, give it its own standalone item with its own title and remove it from the larger item, so both are independent.
