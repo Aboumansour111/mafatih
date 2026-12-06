@@ -1027,3 +1027,6 @@ ERF 499 (dua_ch_032 section 3) reads «بِرَحْمَتِكَ أَسْتَغِ
 
 ### batch 6 — DUPLICATES_s34 cluster amal_073 / amal_080
 - amal_073 «اعمال سحرهای ماه رمضان» sections 17–18 = amal_080 «تسبیحات سحر» (ERF 119) word-for-word in Arabic and translation → standalone-dua rule: removed from amal_073, «هشتم: این تسبیحات…» ends «ر.ک. «تسبیحات سحر»». Backup replaced/amal_073.s35.json.
+
+### s35 wrap-up
+- All listed tgconf pairs closed. dupstats DUPLICATES_s35: 19 exact groups (28 redundant), 4 near pairs, item-level redundant Arabic 6.6%, shared 8-gram text 38.9%. New exact pair: amal_232 / taqibat_maghrib (both ERF 5) → s36 step 2. Kit copied to tools/audit/s35kit. Handoff: docs/audit/HANDOFF_PROMPT_s36.txt.
