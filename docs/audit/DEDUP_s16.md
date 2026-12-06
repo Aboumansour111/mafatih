@@ -748,3 +748,7 @@ Owner answer 2026-12-06 06:08 («بله») to s26 Q1: in tg_MAFATIH10313_714 (Gh
 
 ### Batch 2
 - ziyarat_rawda (placeholder note «جای‌نگهدار», 17 sections) rebuilt = whole ERF 196 «اعمال روضه منوره رسول خدا(ص)» verbatim (7 sections, letters equal; title = source title; fixed). ERF 196's content is the ziyarat of Fatima at the Rawda; ERF 197 «زیارت حضرت فاطمه زهراء(س)» is the same text minus the opening sentence (2 letters differ) → no separate item needed. Removed: old sections 11–16 = «زیارت حضرت رسول از راه دور» (ERF 198; every line already in ziyarat_rasul_baeed, src_cov 1.000) and a scraped HTML tooltip fragment. Backup docs/audit/replaced/ziyarat_rawda.json.
+
+### Batch 3
+- ziyarat_adab_sardab «آداب سرداب مطهر» (placeholder, AI translation, 31 sections) = ERF 309 preface + 72% of ERF 310. Real text of the title = ERF 309 «تاریخچه‌ی سرداب مطهر امام زمان(ع)» (no other item had it) → rebuilt verbatim (fixed; title = source title; AI flag removed). The ERF 310 part: every Arabic letter is in ziyarat_sahib_zaman (= ERF 310 verbatim); lost only the AI translation, a Persian chunk misplaced in arabic, and older-edition wording of ERF 310's Persian instructions. Backup docs/audit/replaced/ziyarat_adab_sardab.json.
+- ziyarat_ale_yasin kept: not identical to ziyarat_sahib_zaman (own translation lines, note, Arabic «والباطل ما سخطتموه»; refs in home_screen.dart / HomeScreen.kt).
