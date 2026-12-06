@@ -254,12 +254,13 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s33 batch3: Sahm al-Layl repost merge (tg_MAFATIH10313_2813 -> tg_MahdiMedia5_37683) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s33: dupstats DUPLICATES_s33; handoff prompt s34 | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s35 دستهٔ ۱: tgconf شهدای احد/کربلا — عربی ziyarat_shuhada_uhud عین پست 545؛ تکرار احد از ziyarat_shuhada_karbala برداشته شد (review: برچسب‌اشتباه) | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s35 دستهٔ ۲: tgconf غفیله — بخش غفیلهٔ taqibat_maghrib برداشته شد (ر.ک. namaz_ghufayla = پست 2622) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 335 | 857 | 81 | 1273 |
-| fixed | 72 | 109 | 22 | 203 |
+| ok | 334 | 857 | 81 | 1272 |
+| fixed | 73 | 109 | 22 | 204 |
 | review | 3 | 5 | 3 | 11 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
