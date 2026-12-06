@@ -226,17 +226,18 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s29 batch1: 32 MahdiMedia5 Sahifa repost deletions (older post deleted, newer kept) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s29 batch2: Sahifa 6/16 keepers completed from continuation posts 27597/27928; older reposts 2260/707 deleted | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s29 batch3: 17 MahdiMedia5 repost deletions (DUPLICATES_s28 clusters) | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s29 batch4: ERF 178/503 whole page; 12 exact-Arabic duplicates deleted (keeper = ERF-verbatim) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 349 | 908 | 83 | 1340 |
-| fixed | 66 | 79 | 21 | 166 |
+| ok | 349 | 896 | 83 | 1328 |
+| fixed | 64 | 81 | 21 | 166 |
 | review | 3 | 8 | 2 | 13 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 203 | 219 | 23 | 445 |
+| deleted | 205 | 229 | 23 | 457 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 
