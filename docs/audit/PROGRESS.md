@@ -268,13 +268,14 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b2: Q2 dua_jome_mafatih verse translations = erfan book 131 p.18–23 word-for-word (fixed) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b3: Q3-1/3/7 dua_afzal_zikr ok, mulhaq_safe_thief ok (translation completed, tanzil Ansarian), amal_qiraat_sur_khas sec0 only | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b4: Q3-8 ziyarat_wareth + Qummi commentary ERF 259 | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s39 b5: Q3-9 sah_ziyarat_kazim poem harakat fixed | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 331 | 851 | 80 | 1262 |
-| fixed | 73 | 116 | 28 | 217 |
-| review | 1 | 3 | 1 | 5 |
+| fixed | 73 | 116 | 29 | 218 |
+| review | 1 | 3 | 0 | 4 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
