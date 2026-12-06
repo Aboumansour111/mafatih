@@ -1,0 +1,309 @@
+id,source_code,match_percent,lang,words,cov4,unexplained_words,top_sources,verdict
+dua_qabl_nawm,ERF,92,ar,10,100,0,erf547 MahdiMedia5/44290 MahdiMedia5/44054,spacing/spelling only
+dua_azkar_ruzane,TG2,97,ar,473,100,0,MAFATIH10313/103 MAFATIH10313/104 MahdiMedia5/1849,spacing/spelling only
+dua_ayat_baad_fariza,TG2,90,ar,769,98,14,MAFATIH10313/34 MahdiMedia5/19396 MahdiMedia5/10118,"REAL: sec44 (صلاة الغنية) has corrupted «ث对被» for «ثُمَّ» and is an abridged summary (verse elided with …, AI Persian) of MahdiMedia5/2000 / MAFATIH10313/3122; separate item dua_salat_ghaniya exists — owner decision"
+dua_taqib_sobh_ahmad,TG2,99,ar,204,100,0,MAFATIH10313/1019 MahdiMedia5/44290 MahdiMedia5/44054,spacing/spelling only
+taqibat_isha,TG2,90,ar,120,99,1,MAFATIH10313/1025 erf747 erf7,spacing/spelling only
+taqibat_asr,ERF,95,ar,81,100,0,erf4 MahdiMedia5/1252 MahdiMedia5/27716,spacing/spelling only
+khawas_surahs,ERF,97,ar,1119,98,23,erf600 erf566 erf568,headings only
+khawas_hamd_tawhid,ERF,97,fa,242,100,1,erf536 erf597 erf596,spacing/spelling only
+dua_hasadat,ERF,98,ar,44,100,0,erf418 erf459 MahdiMedia5/1228,spacing/spelling only
+dua_faramoshi_hafizeh,TG2,97,ar,123,98,0,MAFATIH10313/80 MAFATIH10313/281 MahdiMedia5/1785,spacing/spelling only
+dua_darman_kuri,TG2,97,ar,9,100,0,MAFATIH10313/112 MAFATIH10313/113 MAFATIH10313/190,spacing/spelling only
+dua_ch_013,TG1,96,ar,217,100,0,MAFATIH10313/1653 MAFATIH10313/1651 MahdiMedia5/24073,spacing/spelling only
+dua_daily_ramadan_yamani,Y13,95,ar,740,100,0,https://yamani13.com/ramadan/ erf147 MahdiMedia5/23658,spacing/spelling only
+dua_abu_hamza,ERF,96,ar,3188,100,0,erf116 erf493 erf713,spacing/spelling only
+ch_دعای_امام_علی_ع_در_روز_جمعه,TG1,99,ar,1151,100,0,MahdiMedia5/1028 MahdiMedia5/40358 MahdiMedia5/8505,spacing/spelling only
+ch_دعای_امام_علی_ع_در_روز_یکشنبه,TG1,98,ar,1046,100,0,MahdiMedia5/883 MahdiMedia5/8738 MahdiMedia5/40459,spacing/spelling only
+dua_amn_uqad_makarih,Y13,91,ar,396,100,0,https://yamani13.com/tohel/ MahdiMedia5/31638 MahdiMedia5/46336,spacing/spelling only
+dua_hifz_1,TG1,95,ar,173,100,0,erf511 MahdiMedia5/19821 MahdiMedia5/19620,spacing/spelling only
+dua_musa,ERF,98,ar,516,100,0,erf158 erf892 MAFATIH10313/790,spacing/spelling only
+dua_ramadan_10,Y13,91,ar,24,100,0,https://yamani13.com/ramadan/ MahdiMedia5/4550 MAFATIH10313/2818,spacing/spelling only
+dua_ramadan_15,Y13,94,ar,18,100,0,MahdiMedia5/4720 https://yamani13.com/ramadan/ MahdiMedia5/24086,spacing/spelling only
+dua_ramadan_20,Y13,91,ar,25,100,0,https://yamani13.com/ramadan/ MahdiMedia5/14519 MahdiMedia5/24237,spacing/spelling only
+dua_ramadan_21,Y13,91,ar,32,100,0,https://yamani13.com/ramadan/ MahdiMedia5/4926 erf147,spacing/spelling only
+dua_ramadan_22,Y13,91,ar,27,100,0,https://yamani13.com/ramadan/ MahdiMedia5/4962 erf634,spacing/spelling only
+dua_ramadan_25,Y13,94,ar,19,100,0,https://yamani13.com/ramadan/ MahdiMedia5/5064 MahdiMedia5/14678,spacing/spelling only
+dua_ramadan_26,Y13,91,ar,21,100,0,https://yamani13.com/ramadan/ MahdiMedia5/5098 MahdiMedia5/37435,spacing/spelling only
+dua_ramadan_3,Y13,91,ar,26,100,0,MAFATIH10313/2768 MahdiMedia5/4315 https://yamani13.com/ramadan/,spacing/spelling only
+dua_ramadan_30,Y13,95,ar,27,100,0,https://yamani13.com/ramadan/ MahdiMedia5/5234 MahdiMedia5/37635,spacing/spelling only
+dua_ramadan_5,Y13,91,ar,24,100,0,MahdiMedia5/4380 https://yamani13.com/ramadan/ MAFATIH10313/2782,spacing/spelling only
+dua_ramadan_8,Y13,94,ar,21,100,0,https://yamani13.com/ramadan/ MAFATIH10313/2803 MahdiMedia5/4480,spacing/spelling only
+dua_panjshanbe,ERF,97,ar,174,100,0,erf16 MahdiMedia5/32378 MahdiMedia5/38201,spacing/spelling only
+dua_yekshanbe,ERF,99,ar,162,100,0,erf12 MahdiMedia5/29627 MahdiMedia5/26345,spacing/spelling only
+dua_roya_yamani,Y13,99,ar,393,100,0,https://yamani13.com/roya/ MAFATIH10313/125 MahdiMedia5/19441,spacing/spelling only
+dua_samat,ERF,99,ar,1085,99,4,erf43 MahdiMedia5/7110 MahdiMedia5/531,bracketed variants [مسکنا] (الزمان)
+dua_sayfi_saghir,TG2,98,ar,1340,99,15,erf52 https://yamani13.com/tavasol/ MAFATIH10313/2615,spelling variants مولینا/أسئلك
+dua_royaye_sadeqeh,TG1,91,ar,406,100,0,MAFATIH10313/125 MahdiMedia5/19465 MahdiMedia5/1452,spacing/spelling only
+dua_aliya_mazamin,ERF,99,ar,968,100,0,erf335 erf220 erf232,spacing/spelling only
+dua_adilah,TG2,99,ar,693,99,0,erf47 MAFATIH10313/71 MAFATIH10313/72,spacing/spelling only
+dua_arafa_hussein,ERF,98,ar,3362,100,0,erf160 MAFATIH10313/100 MAFATIH10313/88,spacing/spelling only
+dua_asharat,TG2,96,ar,1401,100,2,erf42 MAFATIH10313/73 MAFATIH10313/74,spacing/spelling only
+dua_ahd,TG2,95,ar,410,100,0,MAFATIH10313/2376 MahdiMedia5/18288 MahdiMedia5/18825,spacing/spelling only
+dua_eid_fitr,ERF,97,ar,736,98,9,erf148 MAFATIH10313/1747 MAFATIH10313/531,bracketed variants «(نفاع)» etc + Persian instruction; text matches
+dua_kumayl,Y13,96,ar,1508,100,0,https://yamani13.com/komeil/ erf41 MahdiMedia5/1633,spacing/spelling only
+dua_makarim,TG1,99,ar,989,100,0,MahdiMedia5/33890 MahdiMedia5/31788 MahdiMedia5/3119,spacing/spelling only
+dua_nudba,Y13,94,ar,1526,100,0,erf312 https://yamani13.com/nodbeh/ erf226,spacing/spelling only
+dua_yastashir,ERF,97,ar,578,99,3,erf45 MahdiMedia5/10119 MahdiMedia5/19397,spacing/spelling only
+zekr_afzayesh_rizq_1,ERF,97,ar,357,99,3,erf485 erf493 erf715,spacing/spelling only
+zekr_dafe_vasvas,ERF,98,ar,76,100,0,erf418 erf42 erf361,spacing/spelling only
+salawat_zarrab,TG2,95,ar,1205,100,2,MAFATIH10313/75 erf20 erf29,spacing/spelling only
+dua_salawat_muhammad,ERF,97,ar,134,99,0,erf199 erf200 MAFATIH10313/1002,spacing/spelling only
+dua_salawat_shabaniya,Y13,96,ar,204,100,0,https://yamani13.com/shabaniye/ MAFATIH10313/185 MAFATIH10313/156,spacing/spelling only
+dua_ch_001,Y13,97,ar,521,100,0,erf30 https://yamani13.com/zarab/ erf29,spacing/spelling only
+salawat_jome,TG2,98,ar,235,100,0,MAFATIH10313/185 MAFATIH10313/156 MAFATIH10313/1430,spacing/spelling only
+munajat_taebin,Y13,98,ar,285,100,0,https://yamani13.com/khansashar/ MahdiMedia5/1397 MahdiMedia5/10964,spacing/spelling only
+munajat_zakerin,TG1,93,ar,195,100,0,MahdiMedia5/719 erf78 MahdiMedia5/28923,spacing/spelling only
+munajat_zahedin,TG1,95,ar,120,100,0,MahdiMedia5/797 erf80 MahdiMedia5/25802,spacing/spelling only
+munajat_shabaniyeh,ERF,97,ar,766,100,0,erf101 erf99 MahdiMedia5/13355,spacing/spelling only
+munajat_mohebbin,ERF,99,ar,232,100,0,erf74 MahdiMedia5/26272 MahdiMedia5/1647,spacing/spelling only
+munajat_moridin,ERF,98,ar,264,100,0,erf73 MahdiMedia5/46540 MahdiMedia5/26577,spacing/spelling only
+namaz_hussein,ERF,96,ar,246,100,0,erf998 erf158 erf892,spacing/spelling only
+namaz_amir,TG,98,ar,467,100,0,MahdiMedia5/202 erf23 MahdiMedia5/9670,spacing/spelling only
+namaz_jafar_tayyar,TG2,97,ar,287,98,1,MAFATIH10313/1490 MAFATIH10313/2679 MAFATIH10313/260,spacing/spelling only
+namaz_ghufayla,TG2,99,ar,119,100,0,MAFATIH10313/2622 erf746 erf5,spacing/spelling only
+ph_وصیت_شب_وفات_پیامبر_ص,Y13,99,ar,322,100,0,https://yamani13.com/vasiyat/ MAFATIH10313/1039 MahdiMedia5/35501,spacing/spelling only
+tg_MAFATIH10313_70,TG2,97,ar,208,100,0,MAFATIH10313/70 MahdiMedia5/42253 MahdiMedia5/29826,spacing/spelling only
+tg_MAFATIH10313_87,TG2,94,ar,232,100,0,MAFATIH10313/87 MAFATIH10313/624 MAFATIH10313/78,spacing/spelling only
+tg_MAFATIH10313_124,TG2,93,ar,190,100,0,MAFATIH10313/33 MAFATIH10313/59 erf50,spacing/spelling only
+tg_MAFATIH10313_164,TG2,90,ar,16,100,0,MAFATIH10313/164 MahdiMedia5/9518 MahdiMedia5/24620,spacing/spelling only
+tg_MahdiMedia5_164,TG1,94,ar,54,100,0,MahdiMedia5/2506 MahdiMedia5/164 MahdiMedia5/10411,spacing/spelling only
+tg_MAFATIH10313_658,TG2,99,ar,35,100,0,erf974 MAFATIH10313/1881 MAFATIH10313/658,spacing/spelling only
+tg_MAFATIH10313_665,TG2,91,ar,19,100,0,MAFATIH10313/665 erf315,spacing/spelling only
+tg_MAFATIH10313_839,TG2,97,ar,264,100,0,MAFATIH10313/839 erf768 erf19,spacing/spelling only
+tg_MahdiMedia5_1073,TG1,99,ar,887,100,0,MahdiMedia5/1073 MahdiMedia5/9145 MahdiMedia5/1075,spacing/spelling only
+tg_MAFATIH10313_1340,TG2,91,ar,236,100,0,MAFATIH10313/1340 erf1000 MahdiMedia5/18288,spacing/spelling only
+tg_MAFATIH10313_1829,TG2,90,ar,18,100,0,MAFATIH10313/1829,spacing/spelling only
+tg_MahdiMedia5_5217,TG1,99,ar,771,100,0,MahdiMedia5/27242 MahdiMedia5/5217 MahdiMedia5/14827,spacing/spelling only
+tg_MahdiMedia5_8477,TG1,99,ar,689,100,0,MahdiMedia5/40662 MahdiMedia5/8847 MahdiMedia5/40930,spacing/spelling only
+tg_MahdiMedia5_10206,TG1,94,ar,48,100,0,MahdiMedia5/10206 MahdiMedia5/10411 MahdiMedia5/7467,spacing/spelling only
+tg_MahdiMedia5_13269,TG1,93,ar,25,100,0,MahdiMedia5/13796 MahdiMedia5/13753 MahdiMedia5/13316,spacing/spelling only
+tg_MahdiMedia5_26480,TG2,96,ar,249,100,0,MAFATIH10313/748 MahdiMedia5/40503 MahdiMedia5/40529,spacing/spelling only
+tg_MahdiMedia5_28674,TG1,99,ar,831,100,0,MahdiMedia5/28674 MahdiMedia5/7395 MahdiMedia5/27033,spacing/spelling only
+adab_bit_khala,ERF,98,ar,81,100,0,erf341 erf574 erf343,spacing/spelling only
+adab_nawm_mulhaq,ERF,94,ar,52,100,0,erf381 erf482 MAFATIH10313/613,spacing/spelling only
+ziyarat_ahl_qubur_adab,ERF,99,ar,177,100,0,erf329 MAFATIH10313/254 MAFATIH10313/141,spacing/spelling only
+adab_safar_amal,ERF,97,ar,213,100,0,erf187 erf920 erf487,spacing/spelling only
+mulhaq_d646,ERF,99,ar,10,100,0,erf556,spacing/spelling only
+adab_masjid,ERF,97,ar,112,100,0,erf344 MAFATIH10313/192 MAFATIH10313/613,spacing/spelling only
+adab_namaz,ERF,98,ar,201,100,0,erf345 MAFATIH10313/1001 erf243,spacing/spelling only
+mulhaq_c680,ERF,97,ar,1531,100,0,erf514 erf518 erf516,spacing/spelling only
+mulhaq_adhkar_waswasa,ERF,93,ar,92,100,0,erf418 MAFATIH10313/74 erf389,spacing/spelling only
+mulhaq_ch_azkar_daily,TG2,97,ar,181,100,0,MAFATIH10313/103 MahdiMedia5/1849 MahdiMedia5/2096,spacing/spelling only
+amal_ch_336,Y13,98,ar,351,100,0,https://yamani13.com/rajab/ MAFATIH10313/183 MAFATIH10313/144,spacing/spelling only
+mulhaq_istiqa_radi,ERF,96,ar,68,100,0,erf560,spacing/spelling only
+amal_186,ERF,96,ar,41,100,0,MahdiMedia5/41377 erf166 MahdiMedia5/27094,spacing/spelling only
+amal_157,ERF,97,fa,187,100,0,erf651 erf326 erf317,spacing/spelling only
+amal_163,ERF,96,ar,43,100,0,erf157 erf24 MahdiMedia5/203,spacing/spelling only
+amal_rajab_ruz1,ERF,90,ar,73,100,0,erf89 erf90 MahdiMedia5/22717,spacing/spelling only
+amal_096,ERF,95,ar,593,100,0,erf125 MAFATIH10313/2072 erf851,spacing/spelling only
+amal_043,ERF,98,fa,1987,100,0,erf102 erf103 erf162,spacing/spelling only
+amal_190,ERF,97,ar,153,100,0,erf167 MAFATIH10313/2838 MAFATIH10313/874,spacing/spelling only
+amal_218,ERF,92,ar,42,95,0,erf181 erf180 MAFATIH10313/1214,spacing/spelling only
+amal_196,ERF,97,ar,520,100,0,erf903 erf172 erf277,spacing/spelling only
+amal_145,ERF,98,ar,297,100,0,erf150 MahdiMedia5/24625 MahdiMedia5/37693,spacing/spelling only
+amal_026,ERF,96,ar,103,100,0,MahdiMedia5/34579 MahdiMedia5/22201 MahdiMedia5/34536,spacing/spelling only
+amal_054,ERF,98,ar,15,100,0,MAFATIH10313/2721 MAFATIH10313/276 erf643,spacing/spelling only
+amal_073,ERF,99,fa,239,97,6,erf114 MAFATIH10313/1573 erf836,owner-approved «ر.ک.» note
+amal_132,ERF,96,ar,120,100,0,erf143 MAFATIH10313/527 MAFATIH10313/1742,spacing/spelling only
+amal_020,ERF,95,ar,323,100,0,erf88 MahdiMedia5/2195 erf428,spacing/spelling only
+amal_117,Y13,97,ar,260,100,0,https://yamani13.com/21ramadan/ MAFATIH10313/1685 MAFATIH10313/478,spacing/spelling only
+amal_268,ERF,98,ar,163,100,0,erf19 MAFATIH10313/458 MAFATIH10313/460,spacing/spelling only
+amal_195,ERF,97,ar,18,100,0,erf168 MahdiMedia5/384 MahdiMedia5/34868,spacing/spelling only
+amal_140,ERF,97,ar,711,99,6,erf148 MAFATIH10313/1747 MAFATIH10313/531,«أتوب إلى الله» repetition per TG 1747 instruction
+amal_223,ERF,98,ar,134,100,0,erf184 MAFATIH10313/327 MAFATIH10313/1680,spacing/spelling only
+amal_ch_270,TG2,97,ar,267,100,0,MAFATIH10313/77 MahdiMedia5/1785 MahdiMedia5/2043,spacing/spelling only
+amal_017,ERF,97,ar,8,100,0,MAFATIH10313/2598 MahdiMedia5/12642 erf87,spacing/spelling only
+mulhaq_bayn_ghurub_nawm,ERF,93,ar,155,100,0,erf10 erf389 MahdiMedia5/5445,spacing/spelling only
+amal_rajab_yamani,Y13,98,ar,363,100,0,https://yamani13.com/rajab/ MahdiMedia5/13099 MahdiMedia5/22339,spacing/spelling only
+amal_shawal,ERF,99,ar,82,93,0,erf148 MAFATIH10313/1747 MAFATIH10313/531,spacing/spelling only
+amal_225,ERF,98,ar,106,100,0,erf186 erf185 MahdiMedia5/10197,spacing/spelling only
+amal_034,ERF,98,ar,31,100,0,MAFATIH10313/1427 MahdiMedia5/3341 MahdiMedia5/13263,spacing/spelling only
+amal_074,ERF,95,fa,88,100,0,erf114 MAFATIH10313/1573 erf836,spacing/spelling only
+mulhaq_pesar_haml,ERF,96,fa,74,100,0,erf554 erf487 erf490,spacing/spelling only
+mulhaq_lost_find,ERF,93,fa,22,100,0,erf541 erf416 erf20,spacing/spelling only
+mulhaq_c582,ERF,93,fa,125,100,0,erf729 erf493 erf461,spacing/spelling only
+mulhaq_c592,ERF,98,ar,119,100,0,erf54 erf566 erf232,spacing/spelling only
+mulhaq_c604,ERF,92,ar,36,100,0,erf470 erf490 MAFATIH10313/1960,spacing/spelling only
+mulhaq_c602,ERF,96,ar,37,100,0,erf469 MAFATIH10313/67 MAFATIH10313/2385,spacing/spelling only
+amal_051,ERF,98,ar,298,100,0,erf821 erf105 erf42,spacing/spelling only
+amal_080,ERF,98,ar,104,100,0,erf119 erf114 MahdiMedia5/23710,spacing/spelling only
+amal_084,ERF,96,ar,975,100,0,erf121 MahdiMedia5/46980 MahdiMedia5/1051,spacing/spelling only
+amal_taqibat_moshtarak,ERF,93,ar,761,99,0,erf2 erf349 erf678,spacing/spelling only
+mulhaq_b511,ERF,98,fa,382,100,0,erf349 erf350 erf368,spacing/spelling only
+mulhaq_taawidh_sahr,ERF,96,ar,142,100,0,erf473 erf474 MAFATIH10313/1545,spacing/spelling only
+mulhaq_taawidh_tab,ERF,94,ar,367,98,9,erf467 erf2 erf493,phrase present in ERF 467 (order/layout)
+mulhaq_d648,ERF,94,ar,17,100,0,erf558,spacing/spelling only
+talqin_mayyit,ERF,96,ar,318,99,0,erf593 erf47 erf580,spacing/spelling only
+amal_019,ERF,93,ar,8,100,0,erf1011 erf238 erf232,spacing/spelling only
+mulhaq_hirz_kazem,ERF,96,ar,124,100,0,erf502 MahdiMedia5/38236 MahdiMedia5/38109,spacing/spelling only
+hirz_imam_hadi,ERF,97,ar,43,100,0,erf506 MahdiMedia5/37770 MahdiMedia5/38408,spacing/spelling only
+mulhaq_hirz_nabi,ERF,98,ar,1233,100,0,erf158 erf892 MAFATIH10313/192,spacing/spelling only
+hirz_ayn,ERF,95,ar,125,100,0,erf477 erf5 erf187,spacing/spelling only
+mulhaq_c654,ERF,99,fa,449,100,0,erf498 erf493 erf329,spacing/spelling only
+mulhaq_hanut_namaz,ERF,99,ar,246,100,0,erf585 erf333 MAFATIH10313/1002,spacing/spelling only
+mulhaq_ch_khatm_fatiha,TG2,95,ar,972,100,0,MAFATIH10313/192 MAFATIH10313/260 MAFATIH10313/2679,spacing/spelling only
+mulhaq_khutba_fitr,ERF,96,ar,798,100,0,erf333 erf585 erf493,spacing/spelling only
+mulhaq_khawas_meraj,TG2,99,fa,964,100,1,snap:tg_MAFATIH10313_129.txt MAFATIH10313/128 MAFATIH10313/129,cache quirk: MAFATIH10313/129 cached as reply preview; vs snapshot rebuild/src/tg_MAFATIH10313_129.txt + post 128 = 100%
+ph_درسنامه_نماز,Y13,99,fa,4570,100,0,https://yamani13.com/namaz/ MahdiMedia5/37685 MahdiMedia5/24625,spacing/spelling only
+mulhaq_b567,ERF,98,ar,113,100,0,erf389 erf390 erf2,spacing/spelling only
+mulhaq_b551,ERF,93,ar,70,100,0,erf368 erf371 erf370,spacing/spelling only
+amal_005,ERF,96,ar,357,100,0,erf83 erf796 erf84,spacing/spelling only
+mulhaq_b587,ERF,93,ar,61,95,0,erf680 erf409 erf481,spacing/spelling only
+amal_069,Y13,96,ar,909,100,0,https://yamani13.com/efteteah/ erf111 erf2,spacing/spelling only
+amal_086,ERF,97,ar,430,100,0,erf840 erf165 erf897,spacing/spelling only
+amal_083,ERF,98,ar,1116,100,0,erf838 erf131 erf122,spacing/spelling only
+mulhaq_c678,ERF,96,ar,22,100,0,erf513 MahdiMedia5/5715 MahdiMedia5/400,spacing/spelling only
+amal_ch_284,TG2,97,ar,169,100,0,MAFATIH10313/2177 MAFATIH10313/652 MahdiMedia5/42253,spacing/spelling only
+mulhaq_c598,ERF,96,ar,74,100,0,erf728 erf449 erf451,spacing/spelling only
+amal_baad_tasbih_zahra,ERF,97,ar,126,100,0,erf744 erf2 erf271,spacing/spelling only
+amal_061,ERF,97,ar,69,100,0,erf830 MahdiMedia5/14758 MahdiMedia5/24019,spacing/spelling only
+amal_060,ERF,98,ar,77,100,0,erf109 erf829 MAFATIH10313/1333,spacing/spelling only
+amal_161,ERF,97,ar,106,100,0,erf155 erf889 MAFATIH10313/610,spacing/spelling only
+amal_ch_317,TG2,95,ar,8,75,0,MAFATIH10313/1448 MAFATIH10313/3084 MAFATIH10313/1220,spacing/spelling only
+mulhaq_dua_khatna,ERF,97,ar,54,100,0,erf557 erf484,spacing/spelling only
+mulhaq_daf_tab_ch,TG2,90,ar,1888,100,0,MAFATIH10313/494 MAFATIH10313/1700 MAFATIH10313/149,spacing/spelling only
+dua_daf_iblis,ERF,98,ar,68,100,0,erf530 erf493 MahdiMedia5/20900,spacing/spelling only
+amal_076,Y13,96,ar,332,100,0,https://yamani13.com/sahar/ erf115 MahdiMedia5/24006,spacing/spelling only
+amal_055,ERF,99,ar,312,100,0,erf107 MAFATIH10313/286 MahdiMedia5/36324,spacing/spelling only
+amal_126,ERF,99,ar,120,100,0,erf136 MAFATIH10313/496 MAFATIH10313/1701,spacing/spelling only
+amal_135,ERF,97,ar,132,100,0,MAFATIH10313/1741 erf144 MahdiMedia5/5220,spacing/spelling only
+amal_030,ERF,98,ar,428,100,0,MahdiMedia5/3198 erf96 erf94,spacing/spelling only
+mulhaq_b543,ERF,96,ar,79,100,0,erf367 erf361 erf579,spacing/spelling only
+mulhaq_dua_faraj_afat,ERF,94,ar,97,100,0,erf566 erf54 erf167,spacing/spelling only
+amal_094,ERF,92,ar,97,100,0,erf847 erf122 MAFATIH10313/2131,spacing/spelling only
+mulhaq_b527,ERF,96,ar,91,100,0,erf357 erf349 erf2,spacing/spelling only
+amal_090,ERF,98,ar,205,100,0,erf123 erf122 erf842,spacing/spelling only
+amal_ch_329,TG2,94,fa,45,100,0,MAFATIH10313/117 MAFATIH10313/118 MAFATIH10313/190,spacing/spelling only
+mulhaq_d652,ERF,98,ar,55,100,0,erf563 erf565,spacing/spelling only
+amal_200,ERF,96,ar,8,100,0,erf655,spacing/spelling only
+amal_211,ERF,98,fa,65,100,0,erf908,spacing/spelling only
+amal_171,ERF,97,ar,874,100,0,erf271 snap:erf_253-259.txt erf259,spacing/spelling only
+amal_049,ERF,98,ar,142,100,0,MahdiMedia5/13623 MahdiMedia5/35716 MahdiMedia5/35727,spacing/spelling only
+amal_006,ERF,94,ar,186,100,0,erf85 erf83 erf990,spacing/spelling only
+mulhaq_shahadat_40,ERF,96,ar,11,64,0,erf588 erf585,spacing/spelling only
+amal_salat_ghafila,ERF,92,ar,104,100,0,erf746 erf5 MAFATIH10313/2622,spacing/spelling only
+amal_085,ERF,98,ar,700,100,0,erf839 erf322 erf294,spacing/spelling only
+mulhaq_c606,ERF,97,ar,100,87,11,erf471 erf385 erf381,ERF 471 splits words across lines; text identical
+ghusl_mayyit,ERF,97,fa,168,98,3,erf583 erf590 erf387,spacing/spelling only
+mulhaq_c620,ERF,97,ar,740,100,0,erf42 MAFATIH10313/73 MAFATIH10313/74,spacing/spelling only
+mulhaq_c628,ERF,99,ar,309,100,0,erf485 erf493 erf122,spacing/spelling only
+mulhaq_c640,ERF,98,ar,47,100,0,erf693 MahdiMedia5/33269 MahdiMedia5/35432,spacing/spelling only
+mulhaq_c632,ERF,99,ar,586,100,0,erf487 erf488 erf232,spacing/spelling only
+mulhaq_b515,ERF,95,fa,407,100,0,erf351 erf349 erf350,spacing/spelling only
+mulhaq_b523,ERF,93,ar,10,100,0,erf355 MahdiMedia5/44290 MahdiMedia5/44054,spacing/spelling only
+mulhaq_b517,ERF,97,ar,101,100,0,erf352 erf349 MahdiMedia5/2761,spacing/spelling only
+amal_001,ERF,97,ar,23,100,0,erf82 erf1008 MAFATIH10313/2584,spacing/spelling only
+mulhaq_bismillah_door,ERF,93,fa,86,100,0,erf567 erf294 erf281,spacing/spelling only
+amal_156,ERF,97,ar,337,100,0,erf879 MahdiMedia5/39948 MahdiMedia5/16151,spacing/spelling only
+amal_169,ERF,90,ar,491,100,0,erf159 MAFATIH10313/1960 erf893,spacing/spelling only
+amal_178,ERF,96,ar,849,100,1,erf162 erf163 MahdiMedia5/40933,spacing/spelling only
+amal_183,ERF,94,fa,338,100,0,erf165 erf897 erf105,spacing/spelling only
+amal_167,ERF,97,ar,1224,100,0,erf158 erf892 MAFATIH10313/790,spacing/spelling only
+amal_046,ERF,95,ar,569,100,0,erf105 MahdiMedia5/3759 MahdiMedia5/35734,spacing/spelling only
+amal_ch_294,TG2,98,ar,10,100,0,MAFATIH10313/1702,spacing/spelling only
+mulhaq_c670,ERF,98,ar,63,100,0,erf509 MahdiMedia5/13355 MahdiMedia5/13834,spacing/spelling only
+kafan_mayyit,ERF,91,ar,26,92,0,erf582 MahdiMedia5/44290 MahdiMedia5/44054,spacing/spelling only
+mulhaq_b603,ERF,99,fa,616,100,0,erf437 erf20 erf25,spacing/spelling only
+amal_249,ERF,98,ar,22,100,0,snap:erf_386-387.txt erf386 MahdiMedia5/642,spacing/spelling only
+mulhaq_ar_kayfiyat_layl,TG1,99,ar,168,100,0,MahdiMedia5/10 MahdiMedia5/46715 MahdiMedia5/46674,spacing/spelling only
+amal_072,ERF,98,ar,41,100,0,erf113 erf645 MahdiMedia5/4846,spacing/spelling only
+mulhaq_d654,ERF,96,fa,164,100,0,erf563 erf564 erf339,spacing/spelling only
+mulhaq_b501,ERF,99,ar,412,100,0,erf339 erf148 MAFATIH10313/1685,spacing/spelling only
+mulhaq_c684,ERF,98,ar,179,100,0,erf516 erf514 MAFATIH10313/1960,spacing/spelling only
+mulhaq_c686,ERF,98,ar,143,100,0,erf517 erf514 MahdiMedia5/27850,spacing/spelling only
+mulhaq_d620,ERF,98,ar,153,100,0,erf520 erf514 MAFATIH10313/62,spacing/spelling only
+mulhaq_d622,ERF,98,ar,171,100,0,erf521 erf514,spacing/spelling only
+mulhaq_c688,ERF,99,ar,206,100,0,erf518 erf514,spacing/spelling only
+mulhaq_b565,ERF,96,ar,42,95,0,erf388 erf345 erf19,spacing/spelling only
+amal_ch_276,ERF,98,ar,33,100,0,erf374 erf372 MahdiMedia5/28134,spacing/spelling only
+amal_199,ERF,91,ar,52,100,0,erf173 MahdiMedia5/18331 MahdiMedia5/43760,spacing/spelling only
+mulhaq_c550,ERF,97,ar,99,97,0,erf438 erf439 erf440,spacing/spelling only
+mulhaq_namaz_aarabi,ERF,96,ar,81,100,0,erf411 erf148 erf430,spacing/spelling only
+amal_namaz_hussein,ERF,94,ar,359,98,5,erf998 erf25 MahdiMedia5/209,spelling variants (سماك/أسألك)
+amal_namaz_mahdi,ERF,99,ar,93,100,0,erf25 erf26 MahdiMedia5/528,spacing/spelling only
+mulhaq_c556,ERF,97,ar,184,100,0,erf442 erf232 erf439,spacing/spelling only
+amal_namaz_sadiq,ERF,91,ar,61,100,0,erf607 erf25 MahdiMedia5/206,spacing/spelling only
+amal_namaz_jafar,ERF,97,ar,223,97,7,erf27 MahdiMedia5/483 erf25,"ERF glosses (known, s-manual)"
+amal_namaz_rasul,ERF,97,ar,128,100,0,erf22 MahdiMedia5/201 erf2,spacing/spelling only
+mulhaq_c558,ERF,90,ar,49,100,0,erf443 erf487 erf93,spacing/spelling only
+amal_180,ERF,98,ar,432,100,0,erf162 erf163 snap:erf_386-387.txt,spacing/spelling only
+mulhaq_namaz_rizq,ERF,97,ar,90,100,0,erf428 erf429 erf88,spacing/spelling only
+amal_ch_297,TG,98,ar,61,100,0,MAFATIH10313/2679 MAFATIH10313/260 MAFATIH10313/1490,spacing/spelling only
+mulhaq_c564,ERF,96,fa,70,100,0,erf447 erf25 erf900,spacing/spelling only
+amal_ch_319,TG2,96,ar,18,100,0,MAFATIH10313/488 MAFATIH10313/487 MAFATIH10313/1567,spacing/spelling only
+mulhaq_namaz_dayn,ERF,96,ar,65,100,0,erf424 MahdiMedia5/24324 MahdiMedia5/14591,spacing/spelling only
+amal_namaz_kamele_jome,ERF,97,ar,11,73,0,erf20 erf784 erf25,spacing/spelling only
+mulhaq_c554,ERF,97,ar,16,100,0,erf441 erf25 erf26,spacing/spelling only
+tg_MAFATIH10313_11,TG2,97,ar,17,100,0,MAFATIH10313/11 erf978 erf297,spacing/spelling only
+tg_MahdiMedia5_17,TG1,97,ar,34,100,0,MahdiMedia5/23 MahdiMedia5/17 MahdiMedia5/26,spacing/spelling only
+tg_MahdiMedia5_100,TG1,96,ar,142,100,0,MahdiMedia5/435 MahdiMedia5/100 MahdiMedia5/12306,spacing/spelling only
+tg_MAFATIH10313_162,TG2,98,fa,111,100,0,MAFATIH10313/162 MAFATIH10313/161 MAFATIH10313/456,spacing/spelling only
+tg_MAFATIH10313_195,TG2,98,ar,19,100,0,MAFATIH10313/202 MAFATIH10313/195 erf152,spacing/spelling only
+tg_MAFATIH10313_205,TG2,97,fa,126,90,12,MAFATIH10313/205 MAFATIH10313/1545 MAFATIH10313/122,translation line of the Arabic dhikr
+tg_MAFATIH10313_278,TG2,93,fa,35,100,0,MAFATIH10313/1544 MAFATIH10313/278 erf643,spacing/spelling only
+tg_MAFATIH10313_324,TG2,91,fa,60,100,0,MAFATIH10313/324 MAFATIH10313/1617 MAFATIH10313/2805,spacing/spelling only
+tg_MahdiMedia5_483,TG1,99,ar,354,100,0,MahdiMedia5/483 erf27 MahdiMedia5/1227,spacing/spelling only
+tg_MAFATIH10313_525,TG2,94,fa,37,97,0,MAFATIH10313/525 MAFATIH10313/1734 MAFATIH10313/1634,spacing/spelling only
+tg_MAFATIH10313_743,TG2,97,fa,54,80,11,MAFATIH10313/743 MAFATIH10313/1846 MAFATIH10313/93,translation line
+tg_MAFATIH10313_842,TG2,99,ar,89,100,0,MAFATIH10313/842 MAFATIH10313/1987 MAFATIH10313/1960,spacing/spelling only
+tg_MAFATIH10313_871,TG2,94,fa,48,100,0,MAFATIH10313/871 MAFATIH10313/1563 MAFATIH10313/293,spacing/spelling only
+tg_MAFATIH10313_1022,TG2,98,ar,123,100,0,MAFATIH10313/1022 MahdiMedia5/1252 MahdiMedia5/27716,spacing/spelling only
+tg_MAFATIH10313_1170,TG2,94,ar,8,100,0,MAFATIH10313/1170,spacing/spelling only
+tg_MAFATIH10313_1454,TG2,92,fa,76,97,2,MAFATIH10313/1454 MAFATIH10313/2673 MAFATIH10313/1482,spacing/spelling only
+tg_MAFATIH10313_1488,TG2,91,ar,28,100,0,MAFATIH10313/1488 erf381 erf482,spacing/spelling only
+tg_MAFATIH10313_1573,TG2,94,ar,75,100,0,MAFATIH10313/1573 erf114 MahdiMedia5/24550,spacing/spelling only
+tg_MAFATIH10313_1650,TG2,96,fa,87,100,0,MAFATIH10313/1650 MAFATIH10313/441 MAFATIH10313/1622,spacing/spelling only
+tg_MAFATIH10313_1692,TG2,96,fa,36,100,0,MAFATIH10313/1693 MAFATIH10313/1692 MAFATIH10313/483,spacing/spelling only
+tg_MahdiMedia5_1733,TG2,92,ar,762,100,0,MAFATIH10313/34 MahdiMedia5/1733 MahdiMedia5/1836,spacing/spelling only
+tg_MAFATIH10313_1742,TG2,95,ar,141,99,0,MAFATIH10313/1742 MAFATIH10313/527 erf143,spacing/spelling only
+tg_MahdiMedia5_1785,TG1,99,ar,628,100,0,MahdiMedia5/1785 MAFATIH10313/77 MahdiMedia5/1786,spacing/spelling only
+tg_MAFATIH10313_2035,TG2,94,fa,78,100,0,MAFATIH10313/2035 MAFATIH10313/2354 MAFATIH10313/1829,spacing/spelling only
+tg_MAFATIH10313_2037,TG2,99,fa,236,100,1,MAFATIH10313/2037 MAFATIH10313/2872 MAFATIH10313/2679,spacing/spelling only
+tg_MAFATIH10313_2223,TG2,95,ar,97,100,0,MAFATIH10313/2223 erf259 snap:erf_253-259.txt,spacing/spelling only
+tg_MahdiMedia5_2225,TG1,97,ar,323,100,0,MahdiMedia5/2225 MahdiMedia5/2258 MahdiMedia5/34172,spacing/spelling only
+tg_MAFATIH10313_2233,TG2,98,fa,162,100,0,MAFATIH10313/2233 MAFATIH10313/2822 MAFATIH10313/2850,spacing/spelling only
+tg_MAFATIH10313_2281,TG2,96,fa,122,100,0,MAFATIH10313/2281 erf19 erf340,spacing/spelling only
+tg_MAFATIH10313_2679,TG2,96,ar,231,100,0,MAFATIH10313/1490 MAFATIH10313/2679 MAFATIH10313/260,spacing/spelling only
+tg_MAFATIH10313_2786,TG2,99,ar,19,100,0,MAFATIH10313/2786,spacing/spelling only
+tg_MAFATIH10313_2850,TG2,98,fa,241,99,2,MAFATIH10313/2850 erf271 erf965,spacing/spelling only
+tg_MAFATIH10313_2931,ERF,91,ar,52,100,0,erf173 MahdiMedia5/18331 MahdiMedia5/43760,spacing/spelling only
+tg_MahdiMedia5_4708,TG1,96,ar,166,100,0,MahdiMedia5/4708 MahdiMedia5/24073 MahdiMedia5/24064,spacing/spelling only
+tg_MahdiMedia5_5151,TG1,98,ar,56,100,0,MahdiMedia5/5151 MahdiMedia5/37515 MahdiMedia5/24507,spacing/spelling only
+tg_MahdiMedia5_7447,TG1,91,ar,96,100,0,MahdiMedia5/7447 MahdiMedia5/41139 MahdiMedia5/16893,spacing/spelling only
+tg_MahdiMedia5_14591,TG1,98,ar,428,100,0,MahdiMedia5/14591 MahdiMedia5/4974 MahdiMedia5/24324,spacing/spelling only
+tg_MahdiMedia5_14691,TG1,96,ar,69,100,0,MahdiMedia5/14691 MAFATIH10313/509 erf870,spacing/spelling only
+tg_MahdiMedia5_21789,TG1,98,ar,64,100,0,MahdiMedia5/21789 MahdiMedia5/2225 MahdiMedia5/2258,spacing/spelling only
+tg_MahdiMedia5_24064,TG1,98,ar,404,100,0,MahdiMedia5/24073 MahdiMedia5/36920 MahdiMedia5/24064,spacing/spelling only
+tg_MahdiMedia5_24603,TG1,97,ar,318,100,0,MahdiMedia5/37673 MahdiMedia5/37663 MahdiMedia5/24614,spacing/spelling only
+tg_MahdiMedia5_35017,TG1,96,ar,249,100,0,MahdiMedia5/35017 MahdiMedia5/22596 MahdiMedia5/3197,spacing/spelling only
+tg_MahdiMedia5_35716,TG1,98,ar,228,100,0,MahdiMedia5/35716 MahdiMedia5/35727 MahdiMedia5/13597,spacing/spelling only
+tg_MahdiMedia5_40307,TG1,96,ar,402,100,0,MahdiMedia5/157 MahdiMedia5/40664 MahdiMedia5/40307,spacing/spelling only
+ziyarat_niyabat,ERF,94,ar,488,99,1,erf339 MAFATIH10313/478 MAFATIH10313/1685,spacing/spelling only
+ziyarat_askari,TG2,92,ar,1248,100,2,erf304 MAFATIH10313/1071 MAFATIH10313/67,spacing/spelling only
+ziyarat_hussein_doshanbe,ERF,98,ar,147,100,0,erf35 MahdiMedia5/38377 MahdiMedia5/38078,spacing/spelling only
+ziyarat_hussein_arafa,ERF,98,ar,961,100,0,erf271 snap:erf_253-259.txt erf259,spacing/spelling only
+ziyarat_kazem_reza_jawad_hadi,ERF,99,ar,119,97,0,erf37 MahdiMedia5/2466 MahdiMedia5/10813,spacing/spelling only
+ch_ziyarat_mahdi_friday,TG1,96,ar,166,100,0,MahdiMedia5/194 MahdiMedia5/37950 MahdiMedia5/10655,spacing/spelling only
+ziyarat_aminullah,ERF,95,ar,242,100,0,erf218 MAFATIH10313/2636 MAFATIH10313/2635,spacing/spelling only
+ziyarat_anbia,TG2,95,ar,1055,99,11,MAFATIH10313/550 MAFATIH10313/3099 erf327,Isa hadith = ERF 331 (owner-approved s14)
+ziyarat_jamie_kabira,ERF,96,ar,1315,100,0,erf318 erf214 erf226,spacing/spelling only
+ziyarat_ch_007,TG2,98,ar,402,100,1,MAFATIH10313/2369 MahdiMedia5/9286 erf326,spacing/spelling only
+ziyarat_fatima_yekshanbe,ERF,96,ar,102,100,0,erf33 MahdiMedia5/38035 MahdiMedia5/16887,spacing/spelling only
+ziyarat_abdulazim,TG2,95,ar,417,100,0,MAFATIH10313/550 MAFATIH10313/3099 erf327,spacing/spelling only
+ziyarat_masumeh,TG2,98,ar,398,100,0,MahdiMedia5/9286 erf326 MAFATIH10313/550,spacing/spelling only
+ziyarat_salman,TG2,98,ar,768,100,0,MAFATIH10313/966 MAFATIH10313/2131 erf290,spacing/spelling only
+ziyarat_ch_011,Y13,96,ar,134,98,3,https://yamani13.com/faraj/ erf31 MAFATIH10313/3010,spacing/spelling only
+ziyarat_sayyid_muhammad,ERF,99,ar,162,100,0,erf308 erf981 erf263,spacing/spelling only
+ziyarat_shuhada_uhud,TG2,95,ar,223,100,0,MAFATIH10313/545 erf206 erf661,spacing/spelling only
+ziyarat_ashura,Y13,95,ar,632,100,0,https://yamani13.com/ahoora/ erf273 MAFATIH10313/95,spacing/spelling only
+ziyarat_kazemain,ERF,98,ar,2424,99,10,erf282 erf284 MAFATIH10313/2131,"bracketed variant (المعظلات), hamza spelling"
+ziyarat_muslim_aqil,ERF,99,ar,473,99,2,erf241 erf263 MahdiMedia5/17218,spacing/spelling only
+ziyarat_salawat_hujaj,,99,ar,1129,99,1,erf322 erf667 MahdiMedia5/1179,spacing/spelling only
+ziyarat_fazilat_reza,ERF,96,ar,10,0,10,erf293,Arabic field holds ordinal labels (اول..دهم) only; layout
+tg_MAFATIH10313_714,TG2,96,ar,3042,100,0,erf226 MAFATIH10313/757 MAFATIH10313/762,spacing/spelling only
+tg_MAFATIH10313_1517,TG2,99,fa,382,100,0,MAFATIH10313/1517 erf31 erf195,spacing/spelling only
+tg_MAFATIH10313_2390,TG2,96,ar,330,100,0,MAFATIH10313/2390 MAFATIH10313/1214 erf197,spacing/spelling only
+tg_MahdiMedia5_7037,TG1,99,ar,96,100,0,MahdiMedia5/7036 MahdiMedia5/7037 MahdiMedia5/35364,spacing/spelling only
+sah_ziyarat_sajjad,SAH,98,ar,45,29,32,sah293 MAFATIH10313/1836 erf320,Sahifa PDF text layer scrambled; verified s42g (sorted-letter compare 98%)
+sah_shahadat_zahra,SAH,99,ar,117,32,80,sah274 MahdiMedia5/18249 MahdiMedia5/42927,Sahifa PDF text layer scrambled; verified s42g (sorted-letter compare 99%)
