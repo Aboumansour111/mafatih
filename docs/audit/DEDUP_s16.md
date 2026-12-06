@@ -936,3 +936,7 @@ Owner: «Telegram versions have priority; anything from erfan that conflicts goe
 ### s31 batch 5 — standalone-du'a rule
 - dua_azkar_ruzane «اذکار و اعمال عبادی روزانه» (channel list post MAFATIH10313/103, machine translation): morning du'a (item 10) → tg_MAFATIH10313_25 «دعای صبحگاه», «يا من أرجوه» (item 11, with its mid-instruction) → tg_MAFATIH10313_1335, afternoon/evening du'a (item 12) → tg_MAFATIH10313_24 «دعای شامگاه»; the numbered headings «۱۰- هنگام صبح:» etc. kept + «ر.ک.». Lost: only the container's AI translation of those du'as and its wording of the beard instruction (1335 has the channel's own wording and translation).
 - nawafil_yawmiyya: the sunrise/sunset du'as section (32–39) → amal_tolue_ghorub (ERF 378 verbatim; every line verified inside it).
+
+### s31 wrap-up
+- dupstats docs/audit/DUPLICATES_s31 (after batch 5): 20 exact groups (50 items, 30 redundant; s30 26/36); 7 near-duplicate pairs (s30 10); item-level redundant Arabic 7.1% (s30 8.2%); shared 8-gram text 40.1% (s30 41.1%).
+- Manifest: 1972 data rows × 11: ok 1289, fixed 191, review 10, deleted 482 (1490 live). Handoff: docs/audit/HANDOFF_PROMPT_s32.txt (adds the owner's 07:28 Telegram-repost merge rule).
