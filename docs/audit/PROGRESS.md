@@ -279,17 +279,18 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s40 Q3: namaz_kazem renamed + moved to ziyarat/ائمه (owner-approved الف) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s40: ziyarat_wareth = ERF 259 verbatim (from mutlaqa block); mutlaqa 26–49 → ر.ک. | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s40: mulhaq_ar_rizq old-print ERF 428–442 block → ر.ک. (standalone rule) | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s40: repost merge tg_MahdiMedia5_20055 → 38146 | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 331 | 850 | 80 | 1261 |
+| ok | 331 | 849 | 80 | 1260 |
 | fixed | 73 | 124 | 30 | 227 |
 | review | 0 | 0 | 0 | 0 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 220 | 259 | 23 | 502 |
+| deleted | 220 | 260 | 23 | 503 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 
