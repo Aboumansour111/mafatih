@@ -23,3 +23,8 @@
 3. **بازسازی `mulhaq_ar_kursi`:** ترجمه‌ها روی عربی اشتباه جابه‌جا شده‌اند (بخش‌های ۴، ۹، ۱۱، ۱۳، ۱۹، ۲۰ و …). از erfan.ir/mafatih732، 539، 541، 737 و t.me/MAFATIH10313/1545 و 495 درست کن.
 4. **ترجمه‌های ماشینی:** ۳۱۰ بخش بدون منبع فارسی در کش (فهرست در RECHECK_s44.csv با class=ai_no_source). برای هر کدام در کانال MAFATIH10313، erfan.ir و yamani13.com دوباره جستجو کن؛ اگر ترجمهٔ منبع پیدا شد عیناً جایگزین کن (پشتیبان در `docs/audit/replaced/`، یادداشت در manifest). ۴۷ مورد ai_source_avail باقی‌مانده دستی بازبینی شوند؛ استخراج خودکار قابل اعتماد نبود.
 5. فقط با دستور مالک: ساخت APK جدید و ادغام PR #4.
+
+
+## Update s45 (2026-12-06)
+Done: amal_ch_275 deleted; mulhaq_ar_kursi → «ر.ک.» khawas_surahs; dua_makarim & dua_meraj re-split with source translations. See RECHECK_s45.md. Head after s45: see git log.
+Still open: tg_MAFATIH10313_665 keep/delete (default keep); remaining AI translations have no Persian source (search again only if a new source appears); APK build and PR #4 merge only on owner order.
