@@ -955,3 +955,8 @@ Owner: «Telegram versions have priority; anything from erfan that conflicts goe
 - deleted sajda_shukr → mulhaq_b549 (old-edition copy of 370+371; Arabic differs only by Persian instructions inside it and «رئوف/رؤوف»; lost only old-edition Persian wording and the note «پس از نمازها مستحب است.»).
 - deleted amal_168 «دعای آمرزش در شب‌های جمعه و شب عرفه» → amal_268 (whole-page copy of ERF 768 «دعاهای شب جمعه» = amal_268 act 6; the title names «اللهم من تعبّأ…», standalone tg_MAFATIH10313_839 — owner Q5 policy).
 - amal_268 act 6: du'as 1–2 → tg_MahdiMedia5_9294 (post holds both; du'a 2's ERF Arabic has «بعملي»/«بذنوبي» not in the post → Telegram rule), du'a 3 → tg_MAFATIH10313_839 (ERF letters all inside it); lead-ins kept + «ر.ک.». Lost: Ansarian translations of the three du'as (translation-only).
+
+### s32 batch 3 — Ramadan after-prayer du'as (ERF 109 / 830, post MAFATIH10313/1333)
+- amal_060 «… یا علی یا عظیم» (shifted/mismatched scrape) = ERF 109 lead-in + du'a verbatim; amal_061 «… اللهم ادخل علی اهل القبور السرور» (shifted scrape) = whole ERF 830 verbatim. Both letter-identical to the Arabic of post 1333.
+- dua_baad_fariza_ramadan (ERF 109 slice): the three du'as removed (hajj → amal_062 yamani13 «دعای حج بیتک الحرام», ERF letters inside it; «یا علی…» → amal_060; «اهل القبور…» → amal_061); lead-ins kept + «ر.ک.». Lost: the Ansarian translation of the hajj du'a (amal_062 keeps yamani13's).
+- amal_ch_279 (post 1333 itself: the three du'as, Arabic only; hajj du'a with «[فِی طَاعَتِکَ]», which amal_062 lacks) left unchanged — open for s33.
