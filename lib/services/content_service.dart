@@ -3,6 +3,7 @@ import 'dart:isolate';
 
 import 'package:flutter/services.dart';
 
+import '../data/duplicate_aliases.dart';
 import '../models/amal.dart';
 import '../models/category.dart';
 import '../models/dua.dart';
@@ -50,7 +51,13 @@ List<Dua> _parseDuas(String jsonString, String correctionsString) {
   final List<dynamic> jsonList = json.decode(jsonString);
   final Map<String, dynamic> corrections = json.decode(correctionsString);
 
-  final correctedList = jsonList.map((item) {
+  final correctedList = jsonList
+      .where(
+        (item) =>
+            item is! Map<String, dynamic> ||
+            !removedDuplicateKeys.contains('dua:${item['id']}'),
+      )
+      .map((item) {
     if (item is Map<String, dynamic>) {
       final correction = corrections[item['id']];
       if (correction is Map<String, dynamic>) {
@@ -80,7 +87,13 @@ List<Amal> _parseAmals(String jsonString) {
   }
 
   return sortByPersianTitle(
-    jsonList.map((item) => Amal.fromJson(item)),
+    jsonList
+        .where(
+          (item) =>
+              item is! Map<String, dynamic> ||
+              !removedDuplicateKeys.contains('amal:${item['id']}'),
+        )
+        .map((item) => Amal.fromJson(item)),
     (a) => a.title,
   );
 }
@@ -88,7 +101,13 @@ List<Amal> _parseAmals(String jsonString) {
 List<Ziyarat> _parseZiyarat(String data) {
   final List<dynamic> jsonResult = json.decode(data);
   return sortByPersianTitle(
-    jsonResult.map((item) => Ziyarat.fromJson(item)),
+    jsonResult
+        .where(
+          (item) =>
+              item is! Map<String, dynamic> ||
+              !removedDuplicateKeys.contains('ziyarat:${item['id']}'),
+        )
+        .map((item) => Ziyarat.fromJson(item)),
     (z) => z.title,
   );
 }

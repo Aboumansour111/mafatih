@@ -167,3 +167,9 @@ const Map<String, String> duplicateAliases = {
   'amal:amal_076': 'dua:dua_sahar_ramadan_yamani',
   'dua:dua_qamus_sayfi': 'dua:dua_qamus',
 };
+
+/// Content keys ('dua:<id>', 'amal:<id>', 'ziyarat:<id>') of the removed
+/// exact-duplicate items. ContentService filters these out at load time
+/// until the JSON files themselves are physically cleaned with
+/// tools/dedupe_exact_duplicates.py.
+final Set<String> removedDuplicateKeys = duplicateAliases.keys.toSet();
