@@ -779,3 +779,11 @@ Owner answer 2026-12-06 06:08 («بله») to s26 Q1: in tg_MAFATIH10313_714 (Gh
 - Manifest: ok 1419, fixed 147, review 13, deleted 385 (1579 live).
 - Open owner question: delete amal_184 «دعای مباهله» (partial copy of ERF 165; only extra = «فَاسْتَجِبْ لِى كَما» that ERF drops once) in favour of amal_183 (= ERF 165 verbatim)?
 - Handoff: docs/audit/HANDOFF_PROMPT_s28.txt.
+
+## s28 (2026-12-06)
+
+Mubahala question (amal_184 vs amal_183) still unanswered → not acted on.
+
+### Batch 1 (ERF 159)
+- amal_169 «فضیلت و اعمال روز عرفه» (amals/ذی‌الحجه): the three «[دعای بالا تا آخر/پایان دعا]» markers moved from separate translation-only sections to the end of the preceding Arabic, as on the page (Arabic… [marker] translation). ediff vs ERF 159: src_cov 1.000; only remaining extras are two AI renderings of inline Arabic («ستایش ویژهٔ خداست», «خدایا، تویی خدا…»; allowed). amal_arafah's app note moved here (fixed; backup replaced/amal_169.json).
+- amal_arafah «اعمال روز عرفه (۹ ذی‌الحجه)» (generic «اعمال ماهانه») → amal_169: second copy of the same page lacking the page opening; Arabic ⊆ K (modulo the moved markers); the two «lacking» Persian lines (Mu'awiya b. Wahb / Ibn Tawus) are in K letter-for-letter, only line breaks differ; no refs.
