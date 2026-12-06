@@ -827,3 +827,8 @@ Mubahala question (amal_184 vs amal_183) still unanswered → not acted on.
 - Sahifa 2: tg_MahdiMedia5_75, 2116 → 29091; 3: 125 → 2155; 8: 362, 2340 → 27632; 9: 406, 2377 → 27671; 10: 460, 2414 → 27707; 11: 497, 2449 → 27741; 15: 675, 2606 → 27886; 18: 822, 2746 → 28000; 19: 854, 2849 → 28036; 21: 1069 → 28221; 23: 1130 → 28333; 24: 1160 → 28370; 25: 1188 → 28407; 26: 1214 → 28448; 28: 1287 → 28523; 29: 1305 → 28560; 30: 1321 → 28597; 34: 1405 → 42399; 35: 1426 → 28714; 36: 1533 → 45503; 38: 1446 → 28752; 41: 1515 → 28826; 53: 1548 → 29018; 54: 1594 → 29054.
 - Skipped: Sahifa 6 (tg_MahdiMedia5_2260 vs 27596) and 16 (707 vs 27927) — the newer item holds only the first part of the post pair; the rest of the du'a is in the next post (27597 «القسم الثاني», 27928) and only in the older item → keeper must first be completed from those posts (batch 2).
 - Sahifa 39 (dua_sahifa_39 vs tg_MahdiMedia5_28788) is not a repost pair — left for a separate check.
+
+### s29 batch 2 — Sahifa 6 and 16 keepers completed, older reposts deleted
+- tg_MahdiMedia5_27596 (Sahifa 6) held only post 27596; appended sections 12–22 of the du'a with Arabic verbatim from MahdiMedia5/27597 («القسم الثاني», header/footer stripped; letters equal), split on tg_MahdiMedia5_2260's boundaries with 2260's Persian translation (fixed; backup replaced/). Then tg_MahdiMedia5_2260 → 27596.
+- tg_MahdiMedia5_27927 (Sahifa 16) likewise completed from MahdiMedia5/27928 (sections from «سبحانك ما أعجب…» to «…على كل شيء قدير»), translation from tg_MahdiMedia5_707 (fixed). Then tg_MahdiMedia5_707 → 27927.
+- Lost (translation-only, owner rule 23:34): the older posts' own Persian wording of the first part, and 2260's header line «الدعاء السادس: دعائه(ع) عند الصباح والمساء» (K has its own header).
