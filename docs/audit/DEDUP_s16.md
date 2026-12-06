@@ -1001,3 +1001,7 @@ Raw posts MAFATIH10313/78 (2021-12-19 16:05 Tehran; standalone post, Arabic only
 
 ### batch 2 — حرز حضرت فاطمه (tgconf dua_ch_032 / tg_MAFATIH10313_131)
 ERF 499 (dua_ch_032 section 3) reads «بِرَحْمَتِكَ أَسْتَغِيثُ»; the channel post MAFATIH10313/131 (2021-12-20 12:50 Tehran) reads «بِرَحْمَتِكَ اسْتَغْنَيْتُ» — an Arabic difference, so the Telegram rule makes the post text authoritative; the post is already its own item tg_MAFATIH10313_131 (letter-identical, with translation). Standalone-du'a rule: section 3 removed from dua_ch_032 and its heading «دوم: حرز حضرت فاطمه (عَلَيهَا السَّلَامُ):» now ends «ر.ک. «حرز حضرت فاطمه علیها السلام» (tg_MAFATIH10313_131)». Intro and first du'a unchanged. Backup with the ERF reading and Ansarian translation: docs/audit/replaced/dua_ch_032.s34.json.
+
+### s34 wrap-up
+- dupstats docs/audit/DUPLICATES_s34: 19 exact groups (47 items, 28 redundant); 4 near-duplicate pairs; item-level redundant Arabic 6.7%; shared 8-gram text 39.3% (unchanged from s33).
+- Manifest: 1976 data rows × 11: ok 1275, fixed 202, review 10, deleted 489 (1487 live). Handoff: docs/audit/HANDOFF_PROMPT_s35.txt. Owner questions (c644; 1335 vs dua_ya_man_arju) still unanswered — not acted on; no new question. Short session (daily budget 85% at start).
