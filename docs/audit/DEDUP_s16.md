@@ -900,3 +900,7 @@ Method (/workspace/work/s29/sdsplit.py): the container K keeps the act's lead-in
 ### s30 batch 4 — standalone-du'a rule
 - amal_034 «اعمال مشترک ماه شعبان» (ERF 99): Salawat Sha'baniyya (sections 23–26) removed — standalone dua_salawat_shabaniya (yamani13.com/shabaniye, Arabic letter-identical); lead-in «در هر روز شعبان در وقت زوال … بخواند:» kept + «ر.ک. «صلوات شعبانیه» (آیتم جداگانه در بخش ادعیه / صلوات)». Deleted amal_040 «صلوات هر روز ماه شعبان» → dua_salawat_shabaniya (same Arabic + translation; its only extra line is that lead-in, which stays in amal_034).
 - taqibat_subh «تعقیب نماز صبح» (ERF 8): the du'a «أَصْبَحْتُ اللّٰهُمَّ مُعْتَصِماً بِذِمَامِكَ…» (section 12) removed — standalone dua_ch_017 (MAFATIH10313/1016; letter-identical Arabic); «ر.ک. «دعای امام‌علی(ع) در صبح و عصر» (آیتم جداگانه در بخش ادعیه / مناسبتی)». Lost: the Ansarian translation of that du'a (dua_ch_017 has the channel's translation; translation-only).
+
+### s30 wrap-up
+- dupstats docs/audit/DUPLICATES_s30 (after batch 4): 26 exact groups (62 items, 36 redundant; s29 27/37); 10 near-duplicate pairs (s29 10); item-level redundant Arabic 8.2% (s29 8.4%); shared 8-gram text 41.1% (s29 41.6%). Top cluster now amal_034 ⊃ near-copy of munajat_shabaniyeh (next standalone-du'a step).
+- Manifest: 1972 data rows × 11: ok 1308, fixed 183, review 10, deleted 471 (1501 live). Handoff: docs/audit/HANDOFF_PROMPT_s31.txt.
