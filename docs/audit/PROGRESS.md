@@ -222,6 +222,7 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s28 batch3: ziyarat_ch_009 = Telegram posts; amal_031/217/ch_286 = whole ERF page; mulhaq_d634 -> c628 | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s28 batch4: 8 ERFSURVEY items = ERF page verbatim; bayn_tulu_ghurub non-source line removed | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s28 batch5: Mubahala split per owner — amal_183 acts only, amal_184 full du'a, amal_mubahila deleted | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s28 wrap-up: dupstats DUPLICATES_s28; handoff s29 | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
@@ -248,5 +249,5 @@ python3 match.py                         # تطبیق؛ ردیف‌های fixed 
 - روش تطبیق: نرمال‌سازی (حذف اعراب/تطویل/نیم‌فاصله، ی/ک، أإآ→ا، ة→ه)، شینگل ۴کلمه‌ای، پیدا کردن متراکم‌ترین خوشه در هر منبع. `match_percent` = درصدی از متن منبعِ هم‌تراز که در اپ هست (ok ≥۹۵، incomplete ۵۰–۹۵، review کمتر از ۵۰ یا تطبیق ضعیف). اگر منبع لینک‌شده نزدیک به بهترین باشد ترجیح دارد؛ در notes «not the linked source» یعنی منبع دیگری بهتر بود.
 - محدودیت‌ها: لایه متن PDF صحیفه حروف داخل لیگاتورها را جابه‌جا می‌کند (املهدویه، امحد)؛ برای SAH کلمات با حروف مرتب‌شده مقایسه می‌شوند (فقط برای تطبیق، نه برای کپی متن — برای انتقال متن از صحیفه باید متن را از نسخه دیگر یا OCR گرفت). اگر اپ فقط انتهای یک متن را نداشته باشد و منبع صفحه‌ای مشترک بین چند مورد باشد، ممکن است ok گزارش شود. ردیف‌های review و no_source بررسی دستی لازم دارند.
 
-**قدم بعدی:** s28: tgconf / Telegram instruction pairs
+**قدم بعدی:** s29: owner Q1 (4 repost pairs); standalone-du'a rule; DUPLICATES_s28 clusters
 - محدودیت‌های splice: فقط بین سطرهای منطبق درج می‌کند (انتهای گم‌شده و مقدمه بیش از ۳۰ کلمه را review می‌کند)؛ سطر فارسی را فقط وقتی درج می‌کند که بعد از عربیِ گم‌شده بیاید (وگرنه نسخه دیگر ترجمه است)؛ عربی بدون اعراب، سطرهای دارای عدد یا «:» و سطرهای فقط‌فارسی را اعمال نمی‌کند. کش منابع باید از قبل ساخته شده باشد (`fetch_sources.py`).

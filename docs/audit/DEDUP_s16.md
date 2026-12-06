@@ -813,3 +813,9 @@ Mubahala question (amal_184 vs amal_183) still unanswered → not acted on.
 - Translation: ERF 165 wording kept per owner (differs from ERF 897 only «به همه عزتت» vs «به همه توانمندی‌ات» in one paragraph).
 - amal_mubahila «اعمال روز مباهله (۲۴ ذی‌الحجه)» (generic «اعمال ماهانه»; = ERF 165 opening through the first du'a section) deleted → amal_183: after the split every line is in amal_183 or amal_184; no refs.
 - Rule going forward (owner): when a du'a exists only inside a larger page, give it its own standalone item with its own title and remove it from the larger item, so both are independent.
+
+### s28 wrap-up
+- dupstats docs/audit/DUPLICATES_s28 (after batch 5): 40 exact groups (91 items, 51 extra copies; s27 40/51 — s28's deletions were not in exact-identical groups); 61 near pairs (s27 71); item-level redundant Arabic 12.3% (s27 13.4%); shared 8-gram text 45.8% (s27 46.7%).
+- Manifest: ok 1393, fixed 164, review 13, deleted 394 (1570 live).
+- Open owner question: four MAFATIH10313 repost pairs with identical Arabic but different translation/instruction wording (259/1482, 264/1507, 531/1747, 616/1852) — delete the older posts?
+- Handoff: docs/audit/HANDOFF_PROMPT_s29.txt (carries the owner's 95% budget stop rule and the new standalone-du'a rule).
