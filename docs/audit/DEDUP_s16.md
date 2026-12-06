@@ -993,3 +993,8 @@ Owner: «Telegram versions have priority; anything from erfan that conflicts goe
 ### s33 wrap-up
 - dupstats docs/audit/DUPLICATES_s33 (after batch 3): 19 exact groups (47 items, 28 redundant; s32 20/30); 4 near-duplicate pairs (s32 5); item-level redundant Arabic 6.7% (s32 6.8%); shared 8-gram text 39.3% (s32 39.5%).
 - Manifest: 1976 data rows × 11: ok 1275, fixed 202, review 10, deleted 489 (1487 live). Handoff: docs/audit/HANDOFF_PROMPT_s34.txt. Owner questions (c644; 1335 vs dua_ya_man_arju) still unanswered — not acted on; no new question.
+
+## s34
+
+### batch 1 — «یا من تحل» (dua_sahifeh_7 / tg_MAFATIH10313_87): reviewed, both kept
+Raw posts MAFATIH10313/78 (2021-12-19 16:05 Tehran; standalone post, Arabic only, «#توصیه سیداحمدالحسن ع») and /87 (16:21; item 8 of the numbered daily-acts list of posts 85–86, with its own Persian translation; its trailing line «9-قرائت دعای امام حسین…» belongs to tg_MAFATIH10313_88). dua_sahifeh_7 Arabic = post 78 letter for letter (keeps ERF 61 intro + existing translation, since the post has none); tg_MAFATIH10313_87 = post 87 letter for letter. The posts differ in the Arabic itself («فهِيَ/وَ هِيَ», «سُنَنِكَ [سُنَّتِكَ]/سُنَّتِكَ», «الصِّعَابُ/الصِّعَابَ», bracketed/unbracketed ending), in translation and in context → not a repost; Telegram rule already satisfied for both. No text change; manifest notes only.
