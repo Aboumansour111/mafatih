@@ -251,17 +251,18 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s32 wrap-up: dupstats DUPLICATES_s32; handoff prompt s33 | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s33 batch1: amal_062 Arabic from post MAFATIH10313/1333 (Telegram rule, [في طاعتك]); amal_ch_279 du'as removed (standalone rule, ر.ک. amal_060/061/062) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s33 batch2: mulhaq_ar_dua_baad_layl merged into tg_MAFATIH10313_342 (repost merge) and deleted | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s33 batch3: Sahm al-Layl repost merge (tg_MAFATIH10313_2813 -> tg_MahdiMedia5_37683) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 337 | 857 | 83 | 1277 |
-| fixed | 71 | 109 | 21 | 201 |
+| ok | 335 | 857 | 83 | 1275 |
+| fixed | 72 | 109 | 21 | 202 |
 | review | 3 | 5 | 2 | 10 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 214 | 251 | 23 | 488 |
+| deleted | 215 | 251 | 23 | 489 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 
