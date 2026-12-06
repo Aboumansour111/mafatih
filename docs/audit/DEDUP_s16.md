@@ -738,3 +738,10 @@ Searched the full MAFATIH10313 channel (posts 1–3268 indexed from t.me/s pages
 - dupstats docs/audit/DUPLICATES_s26 (after batch 3): 42 exact groups (95 items, 53 extra copies; s25 44/55); 79 near pairs (s25 81); item-level redundant Arabic 14.4% (s25 15.3%); shared 8-gram text 48.0% (s25 49.0%).
 - Open owner question: keep the Uhud passage in tg_MAFATIH10313_714 day 13 (absent from post 757's Arabic, translated in post 758)?
 - Handoff: docs/audit/HANDOFF_PROMPT_s27.txt.
+
+## s27 (2026-12-06)
+
+Owner answer 2026-12-06 06:08 («بله») to s26 Q1: in tg_MAFATIH10313_714 (Ghadiriya, day 13) the passage «و يوم أحد ﴿إذ يصعدون…﴾ … ونصر بك الخاذلين» STAYS (absent from the Arabic of post 757 but translated by the channel itself in post 758; also in Mafatih). No text change; recorded in manifest.
+
+### Batch 1
+- khawas_ayat → khawas_surahs: both are the same composite of Mafatih chapter 6 «باب ششم: خواص بعضی سوره و آیات وغیره» (ERF property pages ~530–600). khawas_ayat = the keeper's first 55 of 67 sections (only the last section is cut short), X⊆K, lacks 0, no refs. Keeper title → source heading «خواص بعضی سوره و آیات و غیره». (The title «خواص بعضی از آیات سوره بقره / آیت‌الکرسی / سوره اخلاص» = ERF 595/596/597 are small separate pages, not these items.)
