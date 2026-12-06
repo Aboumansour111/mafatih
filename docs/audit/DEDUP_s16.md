@@ -878,3 +878,11 @@ Method (/workspace/work/s29/sdsplit.py): the container K keeps the act's lead-in
 - Manifest: ok 1316, fixed 172, review 13, deleted 463 (1501 live).
 - Open owner questions: (1, from s28) four MAFATIH10313 repost pairs 259/1482, 264/1507, 531/1747, 616/1852; (2, new) three MahdiMedia5 repost pairs where the older post has a small extra: 26442/40541 (four footnote citations), 116/1179 (heading «في يوم الأربعاء»), 1724/20055 (caption «حافظوا على صلاة الليل»).
 - Handoff: docs/audit/HANDOFF_PROMPT_s30.txt (carries the 95% budget rule and the standalone-du'a rule).
+
+## s30 (2026-12-06; owner «Hark s30», notes «s30: …»)
+
+### s30 batch 1 — hours of the day (ERF 392–404) and «نماز وحشت» (owner Q5 policy + standalone-du'a rule)
+- dua_saa_at_yawm «ادعیه ساعات روز» (اعمال روزانه) was titled with the 12-hour chapter (ERF 392) but carried only the hour-9 du'a (ERF 401). Now: the chapter's intro paragraph verbatim from ERF 392 + note «ر.ک. «دعای ساعت اول» تا «دعای ساعت دوازدهم» (آیتم‌های جداگانه در بخش ملحقات)». (fixed)
+- mulhaq_b577 «دعای ساعت ششم» carried the tail of hour 2 and hours 3–6 → now verbatim ERF 398 (hour 6 only). mulhaq_b573 «دعای ساعت چهارم» verbatim ERF 396 («[بالا آمدن روز]» restored, non-source header dropped).
+- New verbatim items (amals/ملحقات, whole ERF page, letter-identical): mulhaq_erf394 «دعای ساعت دوم», mulhaq_erf395 «دعای ساعت سوم», mulhaq_erf399 «هفتم», mulhaq_erf400 «هشتم», mulhaq_erf401 «نهم» (the du'a formerly in dua_saa_at_yawm), mulhaq_erf402 «دهم», mulhaq_erf404 «دوازدهم». The hour block in amals.json is now in hour order 1–12 (b571, erf394, erf395, b573, b575, b577, erf399, erf400, erf401, erf402, b579, erf404).
+- namaz_wahshat «نماز وحشت» (duas/روزانه): mislabeled — the six weekday du'as (each a standalone item; Arabic identical except one extra basmala) + «فصل چهارم: فضیلت و اعمال شب و روز جمعه» in an older Persian wording. New item amal_erf18 «فضیلت شب و روز جمعه» (amals/جمعه و ایام هفته) = verbatim ERF 18; Friday-night acts = amal_268 (ERF 19). Deleted → mulhaq_namaz_laylat_dafn (the real «نماز لیلة الدفن», ERF 413). Lost: only the older Persian wording (translation-only); no refs.

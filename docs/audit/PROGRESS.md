@@ -232,17 +232,18 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s29 batch7: dua_afzayesh_rizq = MAFATIH10313/116 verbatim; amal_ch_278 and mislabeled amal_242 deleted | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s29 batch8: standalone-du'a rule — 6 du'as removed from adhkar_sobh_sham/taqibat_mushtarak/amal_230/adab_namaz | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s29 wrap-up: dupstats DUPLICATES_s29; handoff prompt s30 | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s30 دستهٔ ۱: ساعات روز (ERF 392–404، ۷ آیتم تازه، b577/b573/dua_saa_at_yawm عین منبع)؛ آیتم تازهٔ amal_erf18 «فضیلت شب و روز جمعه»؛ حذف namaz_wahshat (برچسب اشتباه) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 346 | 887 | 83 | 1316 |
-| fixed | 64 | 87 | 21 | 172 |
-| review | 3 | 8 | 2 | 13 |
+| ok | 345 | 886 | 83 | 1314 |
+| fixed | 64 | 97 | 21 | 182 |
+| review | 3 | 7 | 2 | 12 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 208 | 232 | 23 | 463 |
+| deleted | 209 | 232 | 23 | 464 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 
