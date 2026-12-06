@@ -1020,3 +1020,7 @@ ERF 499 (dua_ch_032 section 3) reads «بِرَحْمَتِكَ أَسْتَغِ
 
 ### batch 4 — tgconf tg_MahdiMedia5_35267 / amal_044
 - Post MahdiMedia5/35267 (2026-01-22) = tg item word-for-word. ERF 104 copy of «اللّٰهُمَّ إِنِّى أَسْأَلُكَ بِحَقِّ الْمَوْلُودِ…» in amal_044 differs in Arabic («طَلِبَةٍ/طَلِبَته», «نَنْتَظِرُ/نَنْظُرُ», «مُسِيءٍ») → Telegram rule + standalone-dua rule: dua sections removed, intro ends with «ر.ک.»; Imam Husayn's Ashura dua and Ibn Ayyash note stay. Backup replaced/amal_044.s35.json.
+
+### batch 5 — tgconf tg_MahdiMedia5_3758 / tg_MahdiMedia5_35716 / amal_049
+- amal_049 «زیارت امام زمان در شب نیمه شعبان» (ERF 105) vs the dua inside two channel posts: posts lack «هٰذِهِ» after «لَيْلَتِنا» and differ in other readings → Telegram rule: amal_049 Arabic = newest post MahdiMedia5/35716 (2026-02-02) word-for-word; posts are Arabic-only → Ansarian translation kept. Status fixed.
+- Standalone-dua rule: the dua removed from tg_MahdiMedia5_35716 (sections 16 tail–20) and tg_MahdiMedia5_3758 (10–14); intros «أن يدعو بهذا الدعاء…» kept with «ر.ک.». 3758 (2023-03-07) and 35716 are not reposts (different intro/list texts) → both kept. 3758's only dua reading difference: no «عَنْ» in «الْمَسْتُورِ عَنْ عَوالِمِهِمْ». Backups replaced/*.s35.json.
