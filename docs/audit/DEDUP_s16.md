@@ -872,3 +872,9 @@ Method (/workspace/work/s29/sdsplit.py): the container K keeps the act's lead-in
 - amal_230 «تعقیب نماز ظهر» (ERF 3): sections 50–55 removed → dua_tulu_ghurub «دعاهای زمان طلوع و غروب آفتاب» (= ERF 10, the du'a's own page; K's numbered «1-/2-» translation lines lost: translation-only).
 - adab_namaz «آداب نماز» (ERF 345): takbir du'as (10–14) → mulhaq_b507 «دعای تکبیرات»; qunut words (24–26 after the first removal) → dua_qunut «دعاهای قنوت» (ERF 347).
 - Skipped (different sources/contexts): amal_ch_306 in dua_taqib_sobh_ahmad (posts 114 vs 1019; K has its own instruction «و نیز این دعا را بخوان:»), dua_ch_017 (post 1016) in taqibat_subh (ERF 8), amal_tolue_ghorub in nawafil_yawmiyya (the next K section starts mid-sentence «ادامه می دهی تا العلیّ العظیم.» — boundary unclear).
+
+### s29 wrap-up
+- dupstats docs/audit/DUPLICATES_s29 (after batch 8): 27 exact groups (64 items, 37 extra copies; s28 40/51); 10 near pairs (s28 61); item-level redundant Arabic 8.4% (s28 12.3%); shared 8-gram text 41.6% (s28 45.8%).
+- Manifest: ok 1316, fixed 172, review 13, deleted 463 (1501 live).
+- Open owner questions: (1, from s28) four MAFATIH10313 repost pairs 259/1482, 264/1507, 531/1747, 616/1852; (2, new) three MahdiMedia5 repost pairs where the older post has a small extra: 26442/40541 (four footnote citations), 116/1179 (heading «في يوم الأربعاء»), 1724/20055 (caption «حافظوا على صلاة الليل»).
+- Handoff: docs/audit/HANDOFF_PROMPT_s30.txt (carries the 95% budget rule and the standalone-du'a rule).
