@@ -819,3 +819,11 @@ Mubahala question (amal_184 vs amal_183) still unanswered → not acted on.
 - Manifest: ok 1393, fixed 164, review 13, deleted 394 (1570 live).
 - Open owner question: four MAFATIH10313 repost pairs with identical Arabic but different translation/instruction wording (259/1482, 264/1507, 531/1747, 616/1852) — delete the older posts?
 - Handoff: docs/audit/HANDOFF_PROMPT_s29.txt (carries the owner's 95% budget stop rule and the new standalone-du'a rule).
+
+## s29 (2026-12-06, owner «Hark s29», notes «s29: …»)
+
+### s29 batch 1 — MahdiMedia5 Sahifa repost groups (owner repost policy s22 Q5: older deleted, newer kept)
+32 deletions, keeper = highest post number of each group (same text, Arabic identical except the post header/citation line «كتاب»/channel promo «لا تفوتك أدعية الصحيفة…», a bismillah, trivial spelling «دعاؤه/الدعاء»; X's translation a different wording = translation-only per owner rule 2026-12-05 23:34; no notes; no refs):
+- Sahifa 2: tg_MahdiMedia5_75, 2116 → 29091; 3: 125 → 2155; 8: 362, 2340 → 27632; 9: 406, 2377 → 27671; 10: 460, 2414 → 27707; 11: 497, 2449 → 27741; 15: 675, 2606 → 27886; 18: 822, 2746 → 28000; 19: 854, 2849 → 28036; 21: 1069 → 28221; 23: 1130 → 28333; 24: 1160 → 28370; 25: 1188 → 28407; 26: 1214 → 28448; 28: 1287 → 28523; 29: 1305 → 28560; 30: 1321 → 28597; 34: 1405 → 42399; 35: 1426 → 28714; 36: 1533 → 45503; 38: 1446 → 28752; 41: 1515 → 28826; 53: 1548 → 29018; 54: 1594 → 29054.
+- Skipped: Sahifa 6 (tg_MahdiMedia5_2260 vs 27596) and 16 (707 vs 27927) — the newer item holds only the first part of the post pair; the rest of the du'a is in the next post (27597 «القسم الثاني», 27928) and only in the older item → keeper must first be completed from those posts (batch 2).
+- Sahifa 39 (dua_sahifa_39 vs tg_MahdiMedia5_28788) is not a repost pair — left for a separate check.
