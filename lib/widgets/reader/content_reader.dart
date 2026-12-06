@@ -405,7 +405,7 @@ class _ContentReaderState extends State<ContentReader> {
             text: section.translation,
             palette: palette,
             fontFamily: uiFont,
-            fontSize: _fontSize * 0.64,
+            fontSize: _fontSize * 0.72,
           )
         : _wrapPage(
             _buildDuaSection(section, index, palette, uiFont, arabicFont),
@@ -1296,29 +1296,52 @@ class _InstructionNote extends StatelessWidget {
     final size = math.max(13.0, fontSize);
 
     return Container(
-      padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
+      padding: const EdgeInsets.fromLTRB(16, 12, 16, 14),
       decoration: BoxDecoration(
         color: palette.noteBackground,
         borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: palette.noteBorder),
+        border: Border.all(color: palette.noteBorder, width: 1.4),
       ),
       child: Row(
         textDirection: TextDirection.rtl,
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Padding(
-            padding: EdgeInsets.only(top: size * 0.35),
-            child: Icon(
-              Icons.info_outline_rounded,
-              size: 18,
+          // Accent bar so explanations stand out from translations,
+          // especially in night mode.
+          Container(
+            width: 4,
+            decoration: BoxDecoration(
               color: palette.noteIcon,
+              borderRadius: BorderRadius.circular(2),
             ),
           ),
-          const SizedBox(width: 10),
+          const SizedBox(width: 12),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
+                Row(
+                  textDirection: TextDirection.rtl,
+                  children: [
+                    Icon(
+                      Icons.info_rounded,
+                      size: 16,
+                      color: palette.noteIcon,
+                    ),
+                    const SizedBox(width: 6),
+                    Text(
+                      'توضیح',
+                      textDirection: TextDirection.rtl,
+                      style: TextStyle(
+                        fontFamily: fontFamily,
+                        fontSize: math.max(12.0, size * 0.85),
+                        fontWeight: FontWeight.w700,
+                        color: palette.noteIcon,
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 6),
                 for (final line in lines)
                   if (_url.hasMatch(line))
                     Text(
@@ -1342,6 +1365,7 @@ class _InstructionNote extends StatelessWidget {
                         fontFamily: fontFamily,
                         fontSize: size,
                         height: 1.95,
+                        fontWeight: FontWeight.w600,
                         color: palette.noteText,
                       ),
                     ),
