@@ -974,3 +974,10 @@ Owner: «Telegram versions have priority; anything from erfan that conflicts goe
 ### s32 wrap-up
 - dupstats docs/audit/DUPLICATES_s32 (after batch 5): 20 exact groups (50 items, 30 redundant; s31 20/30); 5 near-duplicate pairs (s31 7); item-level redundant Arabic 6.8% (s31 7.1%); shared 8-gram text 39.5% (s31 40.1%).
 - Manifest: 1976 data rows × 11: ok 1280, fixed 199, review 10, deleted 487 (1489 live; 4 new rows dua_erf59/60/64/65). Handoff: docs/audit/HANDOFF_PROMPT_s33.txt. Owner question c644 (s31) still unanswered — not acted on; new question: 1335 vs dua_ya_man_arju.
+
+## s33
+
+### batch 1 — Ramadan after-prayer du'as (post MAFATIH10313/1333)
+- amal_062 «دعای حج بیتک الحرام» (fixed): Telegram rule — post 1333 has «أَنْ تُطِیلَ عُمُرِی [فِی طَاعَتِکَ]» where the yamani13/old copy had «عمري(عمري)» (the only non-spelling difference; «الآخرة» ligature is spelling). Arabic now verbatim from the post, split over the 9 existing translation lines (post has no translation → existing translation kept); the duplicate yamani13 Arabic block (section 1, «همراه با ترجمه») removed; intro line kept. Backup docs/audit/replaced/amal_062.s33.json.
+- amal_ch_279 «دعاهای پس از نماز در ماه رمضان» (fixed): standalone-du'a rule — its three du'as removed: hajj → amal_062 (now verbatim post), «یا علی یا عظیم» → amal_060 and «اهل القبور» → amal_061 (Arabic letter-for-letter equal to the post). Post heading, the three 🎁 headings and footer kept; note «ر.ک.». Nothing lost. Backup docs/audit/replaced/amal_ch_279.s33.json.
+- Reviewed, kept: amal_rajab_yamani / amal_ch_336 (both yamani13.com/rajab) — different presentations of the Rajab adhkar, each with lines the other lacks (amal_ch_336: per-day counts «… بار در روز»; amal_rajab_yamani: the verses' Arabic and the fasting/istighfar lines) → not a duplicate under the owner rules.
