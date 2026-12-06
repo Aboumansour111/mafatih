@@ -270,12 +270,13 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b4: Q3-8 ziyarat_wareth + Qummi commentary ERF 259 | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b5: Q3-9 sah_ziyarat_kazim poem harakat fixed | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b6: Q3-2 namaz_kazem rebuilt verbatim ERF 282–284 | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s39 b7: Q3-5 hajat prayer split from amal_salat_kusuf → new amal_erf430 (ERF 430) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 331 | 851 | 80 | 1262 |
-| fixed | 74 | 116 | 29 | 219 |
+| fixed | 74 | 117 | 29 | 220 |
 | review | 0 | 3 | 0 | 3 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
