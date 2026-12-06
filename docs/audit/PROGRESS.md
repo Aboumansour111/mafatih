@@ -266,13 +266,14 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s38 پایان: DUPLICATES_s38 (۶٫۰٪)، HANDOFF_PROMPT_s39، s38kit | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b1: Q1 dua_sahifeh_7 merged into tg_MAFATIH10313_87 (owner-approved) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b2: Q2 dua_jome_mafatih verse translations = erfan book 131 p.18–23 word-for-word (fixed) | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s39 b3: Q3-1/3/7 dua_afzal_zikr ok, mulhaq_safe_thief ok (translation completed, tanzil Ansarian), amal_qiraat_sur_khas sec0 only | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 330 | 850 | 80 | 1260 |
-| fixed | 73 | 115 | 27 | 215 |
-| review | 2 | 5 | 2 | 9 |
+| ok | 331 | 851 | 80 | 1262 |
+| fixed | 73 | 116 | 27 | 216 |
+| review | 1 | 3 | 2 | 6 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
