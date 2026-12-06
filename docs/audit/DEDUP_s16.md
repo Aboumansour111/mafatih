@@ -1044,3 +1044,6 @@ ERF 499 (dua_ch_032 section 3) reads «بِرَحْمَتِكَ أَسْتَغِ
 
 ### batch 2 — nawafil_yawmiyya (Q5)
 - nawafil_yawmiyya «نوافل یومیه» = old-print copy (ص 1505–1520) of ERF 374–386. New verbatim-ERF items (amals/amal): amal_erf375 «دعای «اللهم رب هذه الدعوة التامه» برای بعد از نماز ظهر» (اعمال روزانه), amal_erf376 «آداب و تعقیبات و نافله نماز عصر» (نمازهای مستحب), amal_erf377 «دعای خروج از مسجد» (اعمال روزانه), amal_erf380 «آداب و تعقیبات نماز عشا» (نمازهای مستحب). Other pages already standalone (374 amal_ch_276, 378 amal_tolue_ghorub, 379 amal_ch_286, 381–382 adab_nawm_mulhaq, 383 awdha_ihtilam, 384 mulhaq_b559, 385 mulhaq_b561, 386 amal_249; sec 1 = taqibat_mushtarak). nawafil_yawmiyya deleted (char-12-gram coverage of every Arabic section ≥0.59–1.0; gaps = old-print variants only). No code refs.
+
+### batch 3 — mulhaq_c644 «ترجمه_ماشینی» flag vs ERF 493
+- Only two Arabic lines have no Ansarian translation in ERF 493. «اللهم لاتجعلني من المعارين…»: ERF gives only the «یعنی:» gloss → the non-source AI line was removed and the gloss is now its translation (= ERF). «آمِینَ رَبَّ الْعالَمِینَ»: no ERF translation → AI line kept per rule → flag stays true (correct).
