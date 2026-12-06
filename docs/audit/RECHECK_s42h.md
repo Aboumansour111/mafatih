@@ -9,3 +9,10 @@ After the full erfan.ir/mafatih1..1100 crawl + full Telegram caches, every live 
   mulhaq_c600/c608/aqiq/b545/c594/c596/b597/c642, amal_123, amal_182, mulhaq_namaz_istiqa,
   tg_MAFATIH10313_744/747/789/804/825/854/1223/1367/1951 (Persian-only, 68–93%), sah_ziyarat_kazim (Sahifa, check PDF visually).
 manifest match_percent was NOT overwritten (it remains containment vs the row's own source_url).
+
+## s42i — individual review of the 30 rows (2026-12-06)
+- 28 rows: differences are spacing / ZWNJ / joined letters (e.g. «لاتکبر», «حم عسق» spelled out) / section layout only → text matches source.
+- tg_MAFATIH10313_804: only the owner-approved «ر.ک.» note.
+- sah_ziyarat_kazim: poem verified on Sahifa PDF p.294 → identical.
+- OPEN (owner decision): tg_MAFATIH10313_747 says «دعای مربوط (که در پست قبلی کانال آمده)»; that du'a
+  (سبحان ذی العز الشامخ المنیف…, Mafatih erf157 / TG MahdiMedia5/203) is not in the app.
