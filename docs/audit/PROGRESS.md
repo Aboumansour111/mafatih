@@ -277,6 +277,7 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s40 Q1: mulhaq_b553 deleted (owner-approved الف) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s40 Q2: amal_salat_kusuf deleted; new amal_erf431–434 verbatim ERF (owner-approved الف) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s40 Q3: namaz_kazem renamed + moved to ziyarat/ائمه (owner-approved الف) | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s40: ziyarat_wareth = ERF 259 verbatim (from mutlaqa block); mutlaqa 26–49 → ر.ک. | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
