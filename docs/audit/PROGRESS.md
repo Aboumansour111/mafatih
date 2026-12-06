@@ -269,13 +269,14 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b3: Q3-1/3/7 dua_afzal_zikr ok, mulhaq_safe_thief ok (translation completed, tanzil Ansarian), amal_qiraat_sur_khas sec0 only | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b4: Q3-8 ziyarat_wareth + Qummi commentary ERF 259 | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b5: Q3-9 sah_ziyarat_kazim poem harakat fixed | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s39 b6: Q3-2 namaz_kazem rebuilt verbatim ERF 282–284 | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 331 | 851 | 80 | 1262 |
-| fixed | 73 | 116 | 29 | 218 |
-| review | 1 | 3 | 0 | 4 |
+| fixed | 74 | 116 | 29 | 219 |
+| review | 0 | 3 | 0 | 3 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
