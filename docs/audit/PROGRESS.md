@@ -246,17 +246,18 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s32 batch1: Arafa part 2 (post 40542) appended to tg_MahdiMedia5_40541; 1335/dua_ya_man_arju checked (Arabic letter-identical, both kept) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s32 batch2: sajda-shukr chapter ERF 368–371 (b549/b551/amal_235 verbatim, sajda_shukr deleted, nawafil cut); amal_168 deleted, amal_268 Friday du'as → standalone TG items | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s32 batch3: Ramadan after-prayer du'as amal_060/061 verbatim ERF 109/830; dua_baad_fariza_ramadan → ر.ک. | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s32 batch4: dua_maqatel = Maqatil only (post 68 Arabic + ERF 58); 4 new standalone ERF du'as (59/60/64/65); mulhaq_ch_khatm_muqatil deleted | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 339 | 862 | 83 | 1284 |
-| fixed | 66 | 107 | 21 | 194 |
+| ok | 338 | 861 | 83 | 1282 |
+| fixed | 71 | 107 | 21 | 199 |
 | review | 3 | 5 | 2 | 10 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 213 | 248 | 23 | 484 |
+| deleted | 213 | 249 | 23 | 485 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 
@@ -272,5 +273,5 @@ python3 match.py                         # تطبیق؛ ردیف‌های fixed 
 - روش تطبیق: نرمال‌سازی (حذف اعراب/تطویل/نیم‌فاصله، ی/ک، أإآ→ا، ة→ه)، شینگل ۴کلمه‌ای، پیدا کردن متراکم‌ترین خوشه در هر منبع. `match_percent` = درصدی از متن منبعِ هم‌تراز که در اپ هست (ok ≥۹۵، incomplete ۵۰–۹۵، review کمتر از ۵۰ یا تطبیق ضعیف). اگر منبع لینک‌شده نزدیک به بهترین باشد ترجیح دارد؛ در notes «not the linked source» یعنی منبع دیگری بهتر بود.
 - محدودیت‌ها: لایه متن PDF صحیفه حروف داخل لیگاتورها را جابه‌جا می‌کند (املهدویه، امحد)؛ برای SAH کلمات با حروف مرتب‌شده مقایسه می‌شوند (فقط برای تطبیق، نه برای کپی متن — برای انتقال متن از صحیفه باید متن را از نسخه دیگر یا OCR گرفت). اگر اپ فقط انتهای یک متن را نداشته باشد و منبع صفحه‌ای مشترک بین چند مورد باشد، ممکن است ok گزارش شود. ردیف‌های review و no_source بررسی دستی لازم دارند.
 
-**قدم بعدی:** s32 batch4: dua_maqatel (Mafatih chapter copy)
+**قدم بعدی:** s32 batch5
 - محدودیت‌های splice: فقط بین سطرهای منطبق درج می‌کند (انتهای گم‌شده و مقدمه بیش از ۳۰ کلمه را review می‌کند)؛ سطر فارسی را فقط وقتی درج می‌کند که بعد از عربیِ گم‌شده بیاید (وگرنه نسخه دیگر ترجمه است)؛ عربی بدون اعراب، سطرهای دارای عدد یا «:» و سطرهای فقط‌فارسی را اعمال نمی‌کند. کش منابع باید از قبل ساخته شده باشد (`fetch_sources.py`).
