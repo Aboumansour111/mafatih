@@ -940,3 +940,9 @@ Owner: «Telegram versions have priority; anything from erfan that conflicts goe
 ### s31 wrap-up
 - dupstats docs/audit/DUPLICATES_s31 (after batch 5): 20 exact groups (50 items, 30 redundant; s30 26/36); 7 near-duplicate pairs (s30 10); item-level redundant Arabic 7.1% (s30 8.2%); shared 8-gram text 40.1% (s30 41.1%).
 - Manifest: 1972 data rows × 11: ok 1289, fixed 191, review 10, deleted 482 (1490 live). Handoff: docs/audit/HANDOFF_PROMPT_s32.txt (adds the owner's 07:28 Telegram-repost merge rule).
+
+## s32
+
+### s32 batch 1 — Arafa part 2; «يا من أرجوه»
+- tg_MahdiMedia5_40541 «اعمال روز عرفه (نهم ذی‌الحجه)» is «القسم الأول»; post MahdiMedia5/40542 «القسم الثاني» was not in the app → appended verbatim: heading; act «- الدعاء : (٦)» with «ر.ک.» to tg_MAFATIH10313_839 «دعای «اللهم من تعبّأ و تهیّأ»» (standalone-du'a rule; the 40542 Arabic of the du'a is letter-for-letter inside 839, which only adds bracketed variant readings); the Husayn-on-Arafa line (ر.ک. dua_arafa_hussein / tg_MahdiMedia5_7038) and «دعاء(٤٧) للإمام السجاد ع يوم عرفة.(٨)» verbatim with machine translation (flag ترجمه_ماشینی); sources [7]–[8] verbatim. No standalone Sahifa-47 item exists in the app (not created).
+- tg_MAFATIH10313_1335 vs dua_ya_man_arju: Arabic letter-identical (only diacritics/spacing and the «﷽» glyph differ) → Telegram rule's «Arabic differs» case does not apply; each holds unique lines (1335: channel translation and wording of the beard instruction; dua_ya_man_arju: ERF 86 Ibn Tawus intro, «راوی گفت…», Ansarian translation) → both kept; owner question in the s33 handoff.
