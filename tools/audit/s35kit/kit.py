@@ -56,3 +56,45 @@ def madd(row):
 def backup(i,it,tag='s35'):
     p=R+f'/docs/audit/replaced/{i}.{tag}.json'
     json.dump(it,open(p,'w'),ensure_ascii=False,indent=2)
+
+# s36: ERF page text -> sections (Arabic/Persian pairing)
+def erf_text(n):
+    import subprocess
+    from bs4 import BeautifulSoup
+    p=f'/tmp/erf{n}.html'
+    if not os.path.exists(p): subprocess.run(['curl','-sL','-A','Mozilla/5.0',f'https://erfan.ir/mafatih{n}/','-o',p])
+    s=BeautifulSoup(open(p).read(),'lxml')
+    title=(s.find('h1') or s.title).get_text(strip=True)
+    return title,"\n".join(x.get_text("\n",strip=True) for x in s.select("section.js_MafatidText"))
+_HX=re.compile('[\u064B-\u0650\u0652]')
+def _isar(l):
+    if l.startswith('«') and l.endswith('»'): return False
+    if l in('﴾','﴿'): return True
+    return len(_HX.findall(l))>=3 and not re.search('[پچژگک]|ی',l)
+def erf_sections(t):
+    lines=[l.strip() for l in t.split('\n') if l.strip() and not l.startswith('پخش صوت')]
+    blocks=[]
+    for l in lines:
+        k='A' if (_isar(l) or l.startswith('، اللّٰهُمَّ')) else 'P'
+        if blocks and blocks[-1][0]==k: blocks[-1][1].append(l)
+        else: blocks.append([k,[l]])
+    def join(ls,k):
+        out=ls[0]
+        for l in ls[1:]:
+            if k=='A': sep='' if (l=='﴾' or out.endswith('﴿') or (out.endswith('﴾') and l.startswith('،'))) else ' '
+            else: sep='\n' if (out.endswith(('.',':','؛','!')) and not l.startswith('«')) else ' '
+            out+=sep+l
+        return out
+    secs=[];i=0
+    while i<len(blocks):
+        k,ls=blocks[i]
+        if k=='A':
+            tl=blocks[i+1][1] if i+1<len(blocks) else []
+            # translation = as many leading P lines as there were A lines (verse pairs), at least one
+            na=max(1,len([l for l in ls if l not in('﴾','﴿')])) if any(' / ' in l or True for l in ls) else 1
+            na=1 if not tl else min(na,len(tl)) if all(len(l)<120 for l in ls) and len(ls)>1 else 1
+            secs.append({'arabic':join(ls,'A'),'translation':join(tl[:na],'P') if tl else ''})
+            if tl[na:]: secs.append({'arabic':'','translation':join(tl[na:],'P')})
+            i+=2
+        else: secs.append({'arabic':'','translation':join(ls,'P')}); i+=1
+    return secs
