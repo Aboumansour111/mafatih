@@ -1,0 +1,11 @@
+# s42h — re-check of live rows with match < 90% (2026-12-06)
+After the full erfan.ir/mafatih1..1100 crawl + full Telegram caches, every live row with match_percent < 90 was re-scored by
+4-gram coverage of its Arabic (or Persian when Arabic < 8 words) against ALL cached sources (RECHECK_s42h.csv).
+- 347 rows: 317 >=95% covered, 10 at 90–94%, 20 below 90%.
+- So most "<90%" rows were "source page larger / text split over several pages/posts", not real text differences.
+- Spot checks: dua_joshane_kabir (94), dua_mujir (89), ziyarat_askariyain (92): remaining gaps are spacing only
+  (source writes «یاعزیزا», «یامصور»; hamza splits «ءَ ادخل»).
+- Still to review individually: azkar_baad_namaz, dua_ch_041, dua_meraj_khawas, dua_shifa_sar, dua_salat_ghaniya, amal_121,
+  mulhaq_c600/c608/aqiq/b545/c594/c596/b597/c642, amal_123, amal_182, mulhaq_namaz_istiqa,
+  tg_MAFATIH10313_744/747/789/804/825/854/1223/1367/1951 (Persian-only, 68–93%), sah_ziyarat_kazim (Sahifa, check PDF visually).
+manifest match_percent was NOT overwritten (it remains containment vs the row's own source_url).
