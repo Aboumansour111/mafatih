@@ -1,0 +1,30 @@
+{
+  "file": "amals",
+  "index": 946,
+  "item": {
+    "id": "tg_MahdiMedia5_4642",
+    "title": "نماز شب سیزدهم ماه رمضان",
+    "category": "amal",
+    "subcategory": "رمضان",
+    "type": "عمل",
+    "source": "کانال الأعمال العبادية (@MahdiMedia5)",
+    "source_url": "https://t.me/MahdiMedia5/4642",
+    "telegram_link": "t.me/MahdiMedia5/4642",
+    "status": "افزوده‌شده از کانال تلگرام",
+    "sections": [
+      {
+        "arabic": "صلاة الليلة الثالثة عشرة من رمضان:",
+        "translation": "نماز شب سیزدهم رمضان:"
+      },
+      {
+        "arabic": "أربع ركعات في كل منها الحمد والتوحيد خمساً وعشرون مرّة.",
+        "translation": "چهار رکعت، در هر کدام (یک بار) حمد و بیست و پنج بار توحید."
+      },
+      {
+        "arabic": "مفاتيح الجنان",
+        "translation": "مفاتیح الجنان"
+      }
+    ],
+    "note": ""
+  }
+}

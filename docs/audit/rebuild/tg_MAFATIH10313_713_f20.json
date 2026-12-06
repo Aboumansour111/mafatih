@@ -1,0 +1,27 @@
+{
+ "file": "duas",
+ "id": "tg_MAFATIH10313_713",
+ "doc": "docs/audit/rebuild/src/tg_MAFATIH10313_716_769_788.txt",
+ "replace": [
+  37,
+  37
+ ],
+ "note": "s11: item (faraz series MAFATIH10313/713–788) lacked three passages; inserted verbatim from the channel posts (snapshot docs/audit/rebuild/src/tg_MAFATIH10313_716_769_788.txt): faraz 20 (post 788, «اللهم إني أدرأ بك في نحر فلان…»)",
+ "sections": [
+  {
+   "arabic": "",
+   "translation": "فراز ۲۰"
+  },
+  {
+   "arabic": [
+    "اَللّهُمَّ اِنّی أَدْرَاُ بِک",
+    "وَحَسْبُنَا اللّهُ وَنِعْمَ الْوَکیلُ."
+   ],
+   "translation": [
+    "خدایا! من به مدد",
+    "چه نیکو وکیلی است"
+   ]
+  }
+ ],
+ "start": "https://t.me/MAFATIH10313/788"
+}

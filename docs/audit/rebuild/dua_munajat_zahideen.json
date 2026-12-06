@@ -1,0 +1,46 @@
+{
+"file": "duas",
+"id": "dua_munajat_zahideen",
+"doc": "docs/audit/cache/erfan/80.txt",
+"replace": "all",
+"note": "s16: owner-approved 2026-12-05 — item held the wrong text, «مناجات تائبین» (ERF 66; same text as munajat_taebin); rebuilt verbatim from its own Munajat Khamsa Ashar page ERF 80 (https://erfan.ir/mafatih80/), Arabic + Ansarian translation, 3 sections; replaced text kept in docs/audit/replaced/dua_munajat_zahideen.json and still present in other items",
+"sections": [
+{
+"arabic": [
+"المناجاة الخامسة عشرة:",
+"الرَّحْمَنِ الرَّحِيمِ"
+],
+"translation": [
+"به نام خدا که",
+"همیشگی است؛"
+]
+},
+{
+"arabic": [
+"إِلٰهِى أَسْكَنْتَنا داراً حَفَرَتْ لَنا حُفَرَ",
+"حُلَّالَهَا، الْمَحْشُوَّةُ بِالْآفاتِ، الْمَشْحُونَةُ بِالنَّكَبَاتِ ."
+],
+"translation": [
+"معبودم، ما را در خانه‌ای ساکن",
+"آکنده به آفت‌هاست، انباشته از نکبت‌هاست،"
+]
+},
+{
+"arabic": [
+"إِلٰهِى فَزَهِّدْنا فِيها، وَسَلِّمْنا مِنْها بِتَوْفِيقِكَ",
+"يَا أَرْحَمَ الرَّاحِمِينَ، وَيَا أَكْرَمَ الْأَكْرَمِينَ."
+],
+"translation": [
+"خدایا ما را به دنیا بی‌رغبت",
+"مهربان‌ترین مهربانان و ای گرامی‌ترین گرامیان."
+]
+}
+],
+"manifest": {
+"source_code": "ERF",
+"source_url": "https://erfan.ir/mafatih80/",
+"match_percent": "100",
+"translation": "present"
+},
+"erfan_id": "80"
+}

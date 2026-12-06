@@ -1,0 +1,50 @@
+{
+ "file": "ziyarat",
+ "id": "ziyarat_qobur_momenin",
+ "doc": "docs/audit/cache/erfan/329.txt",
+ "after": -1,
+ "note": "added the missing tail of ERF 329 verbatim (from «سید ابن طاووس فرموده است...یازده مرتبه» through «...به آن نیازمندم»): Kamil al-Ziyarat hadith, Rawandi «و لا تزرهم احیانا باللیل», Shahid's «اللهم انی اسالک بحق محمد...ان لا تعذب هذا المیت», Jami al-Akhbar narrations on sadaqa for the dead; section 0: completed truncated sentence «ممکن است برای خواننده باشد... نقل می‌شود» verbatim; quote marks «»؛ trimmed from the Rawandi phrase. Sections 7-8 (duplicate narration + orphan Persian «ای خدا ای که شایسته پرستشی...») left untouched",
+ "sections": [
+  {
+   "arabic": "",
+   "translation": [
+    "سید ابن طاووس فرموده است",
+    "چنان که به حضرت ابوذر فرمود:"
+   ]
+  },
+  {
+   "arabic": [
+    "وَ لا تَزُرْهُمْ",
+    "بِاللَّیْلِ"
+   ],
+   "translation": [
+    "آنان را احیاناً",
+    "در شب زیارت مکن"
+   ]
+  },
+  {
+   "arabic": "",
+   "translation": [
+    "در مجموعه‌ی شیخ شهید",
+    "سه مرتبه نمی‌گوید:"
+   ]
+  },
+  {
+   "arabic": [
+    "اللّٰهُمَّ إِنِّي أَسْأَلُكَ بِحَقِّ مُحَمَّدٍ",
+    "هٰذَا الْمَيِّتَ"
+   ],
+   "translation": [
+    "خدایا از تو می‌خواهم",
+    "این مرده را عذاب نکنی"
+   ]
+  },
+  {
+   "arabic": "",
+   "translation": [
+    "مگر اینکه‌ خدای تعالی",
+    "به آن نیازمندم"
+   ]
+  }
+ ]
+}

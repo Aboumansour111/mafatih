@@ -1,0 +1,6 @@
+{"file":"duas","id":"dua_fakk_al_sihr","doc":"docs/audit/cache/erfan/838.txt","after":-1,
+"note":"last section (Ramadan dua «اللهم صل علی محمد وآل محمد وارزقنا فی شهرنا هذا الجد...», ERF 838) was cut at «...واسرافیل [وعزرائیل]،» followed by a scraped tooltip «<A title=...» (removed); added the rest of that dua verbatim from ERF 838 («وجمیع الملائکة المقربین؛ ورب ابراهیم... وذریتی») with translations. Rest of this composite item not verified (no_source)",
+"sections":[
+{"arabic":["وَجَمِيعِ الْمَلائِكَةِ الْمُقَرَّبِينَ","الْمُقَرَّبِينَ"],"translation":["و تمام فرشتگان مقرّب","و تمام فرشتگان مقرّب"]},
+{"arabic":["وَرَبَّ إِبْراهِيمَ وَإِسْمٰعِيلَ","وَإِخْوانِى وَذُرِّيَّتِى"],"translation":["و پروردگار ابراهیم و اسماعیل","برادران و فرزندانم"]}
+]}

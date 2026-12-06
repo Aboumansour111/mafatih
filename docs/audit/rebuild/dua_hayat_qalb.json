@@ -1,0 +1,33 @@
+{
+ "file": "amals",
+ "id": "dua_hayat_qalb",
+ "doc": "docs/audit/cache/erfan/531.txt",
+ "replace": "all",
+ "note": "s13: real source ERF 531 «دعا برای زنده شدن دل» (from «مجتنی»); old text was a paraphrased summary of it — rebuilt verbatim from ERF 531",
+ "sections": [
+  {
+   "arabic": "",
+   "translation": [
+    "و نیز در کتاب «مجتنی» آمده",
+    "این کلمات را به او آموخت:"
+   ]
+  },
+  {
+   "arabic": [
+    "يَا حَيُّ يَا قَيُّوْمُ يَا لَاإِلٰهَ",
+    "اللّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ."
+   ],
+   "translation": [
+    "ای زنده‌، ای پاینده‌ای که نیست",
+    "درود فرست بر محمّد و خاندانش."
+   ]
+  },
+  {
+   "arabic": "",
+   "translation": [
+    "آن شخص گفت:",
+    "پس خدا قلبم را زنده گردانید."
+   ]
+  }
+ ]
+}

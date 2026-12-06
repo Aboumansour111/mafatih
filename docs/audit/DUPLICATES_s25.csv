@@ -1,0 +1,778 @@
+cluster,file,id,title,arabic_norm_chars,chars_in_text_shared_with_other_items,redundant_chars_vs_first_occurrence,dup_sections,relations
+1,ziyarat,ziyarat_ch_001,زیارت غدیریه,14486,10954,525,0,near>=90%:tg_MAFATIH10313_714(94%) | contained:tg_MAFATIH10313_797(7%)
+1,ziyarat,tg_MAFATIH10313_714,زیارت غدیریه (زیارت امیرالمؤمنین علیه‌السلام در روز غدیر),14448,10958,10958,1,near>=90%:ziyarat_ch_001(94%) | contained:tg_MAFATIH10313_797(8%)
+2,amals,amal_184,دعای مباهله,4202,3371,1899,15,near>=90%:amal_183(100%) | contained:amal_mubahila(12%)
+2,amals,amal_183,فضیلت و اعمال روز مباهله,4188,3360,3360,15,near>=90%:amal_184(100%) | contained:amal_mubahila(12%)
+3,ziyarat,ziyarat_hasan_hussein_doshanbe,زیارت امام حسن و حسین (ع) در روز دوشنبه,6104,4892,1728,10,contained:ziyarat_hussein_doshanbe(31%) | near>=90%:ziyarat_ch_010(96%) | contained:tg_MAFATIH10313_1452(24%) | contained:ziyarat_kazem_reza_jawad_hadi(25%)
+3,ziyarat,ziyarat_ch_010,زیارت‌نامهٔ امام حسن مجتبی⁽ع⁾,3852,3088,3088,10,near>=90%:ziyarat_hasan_hussein_doshanbe(96%) | contained:ziyarat_hussein_doshanbe(33%) | contained:ziyarat_kazem_reza_jawad_hadi(27%)
+4,duas,tg_MahdiMedia5_604,صحیفه سجادیه – دعای ۱۳: دعای طلب حاجات,1938,1555,129,13,near>=90%:tg_MahdiMedia5_2528(97%) | near>=90%:tg_MahdiMedia5_27814(97%)
+4,duas,tg_MahdiMedia5_27814,صحیفه سجادیه – دعای ۱۳: در طلب حاجات,1910,1532,1532,13,near>=90%:tg_MahdiMedia5_604(97%) | near>=90%:tg_MahdiMedia5_2528(97%)
+4,duas,tg_MahdiMedia5_2528,صحیفه سجادیه – دعای سیزدهم: در طلب حاجات,1892,1516,1516,9,near>=90%:tg_MahdiMedia5_604(97%) | near>=90%:tg_MahdiMedia5_27814(97%)
+5,duas,dua_hadith_kisa_yamani,حدیث کساء,3671,2937,2937,2,near>=90%:hadith_kisa(97%)
+5,duas,hadith_kisa,حدیث شریف کساء,3663,2937,2730,2,near>=90%:dua_hadith_kisa_yamani(97%)
+6,duas,tg_MahdiMedia5_992,دعای امیرالمؤمنین (ع) در روز پنجشنبه,3314,2574,203,15,near>=90%:tg_MahdiMedia5_8477(98%)
+6,duas,tg_MahdiMedia5_8477,دعای امیرالمؤمنین (ع) در روز پنجشنبه,3304,2574,2574,15,near>=90%:tg_MahdiMedia5_992(98%)
+7,ziyarat,ph_سلام_سید_احمد_الحسن_ع_بر_امام_حسین_ع,سلام سید احمد الحسن (ع) بر امام حسین (ع),1151,931,212,0,near>=90%:ziyarat_salam_ahmad_alhasan_husayn(97%) | contained:tg_MahdiMedia5_8361(97%) | contained:tg_MahdiMedia5_17267(93%)
+7,ziyarat,ziyarat_salam_ahmad_alhasan_husayn,سلام سید احمد الحسن ع بر حسین ع,1113,900,900,0,near>=90%:ph_سلام_سید_احمد_الحسن_ع_بر_امام_حسین_ع(97%) | near>=90%:tg_MahdiMedia5_8361(94%) | near>=90%:tg_MahdiMedia5_17267(91%)
+7,ziyarat,tg_MahdiMedia5_8361,سلام امام احمدالحسن بر امام حسین (ع),1099,891,891,13,contained:ph_سلام_سید_احمد_الحسن_ع_بر_امام_حسین_ع(97%) | near>=90%:ziyarat_salam_ahmad_alhasan_husayn(94%) | contained:tg_MahdiMedia5_17267(96%)
+7,ziyarat,tg_MahdiMedia5_17267,سلام امام احمد الحسن بر جدش امام حسین (ع),1027,832,832,13,contained:ph_سلام_سید_احمد_الحسن_ع_بر_امام_حسین_ع(93%) | near>=90%:ziyarat_salam_ahmad_alhasan_husayn(91%) | contained:tg_MahdiMedia5_8361(96%)
+8,duas,tg_MahdiMedia5_635,صحیفه سجادیه – دعای ۱۴: دعا هنگام ستم دیدن,1652,1323,196,12,near>=90%:tg_MahdiMedia5_2569(96%) | near>=90%:tg_MahdiMedia5_27850(97%)
+8,duas,tg_MahdiMedia5_27850,صحیفه سجادیه – دعای ۱۴: هنگام ستم دیدن,1624,1300,1300,12,near>=90%:tg_MahdiMedia5_635(97%) | near>=90%:tg_MahdiMedia5_2569(96%)
+8,duas,tg_MahdiMedia5_2569,صحیفه سجادیه – دعای چهاردهم: هنگام ستم دیدن,1606,1284,1284,6,near>=90%:tg_MahdiMedia5_635(96%) | near>=90%:tg_MahdiMedia5_27850(96%)
+9,amals,mulhaq_ar_aqib_shaf,عقیب نماز شفع,3639,2479,2479,20,near>=90%:mulhaq_ar_witr(93%) | mostly-contained>=95%:dua_ayat_mulk(75%)
+9,amals,mulhaq_ar_witr,دعا در وتر,3141,2479,124,20,near>=90%:mulhaq_ar_aqib_shaf(93%) | mostly-contained>=95%:dua_ayat_mulk(81%)
+10,duas,tg_MahdiMedia5_260,دعای ششم صحیفهٔ سجادیه: دعای صبح و شام,2795,2278,81,24,near>=90%:tg_MahdiMedia5_2260(98%) | mostly-contained>=95%:tg_MahdiMedia5_27596(67%)
+10,duas,tg_MahdiMedia5_2260,صحیفه سجادیه – دعای ششم: دعای صبح و شام,2749,2239,2239,23,near>=90%:tg_MahdiMedia5_260(98%) | mostly-contained>=95%:tg_MahdiMedia5_27596(67%)
+11,amals,tg_MahdiMedia5_38916,اعمال چهل روز ذی‌القعده و دههٔ اول ذی‌الحجه (سفارش سید احمد الحسن (ع)),2527,1967,1967,19,near>=90%:tg_MahdiMedia5_25353(97%) | contained:tg_MAFATIH10313_616(35%) | contained:tg_MAFATIH10313_1852(35%) | contained:amal_160(8%)
+11,amals,tg_MahdiMedia5_25353,اعمال چهل روز (ذی‌القعده و دهه اول ذی‌الحجه),2449,1967,856,19,near>=90%:tg_MahdiMedia5_38916(97%) | contained:tg_MAFATIH10313_616(36%) | contained:tg_MAFATIH10313_1852(36%) | contained:amal_160(8%)
+12,duas,tg_MahdiMedia5_28370,صحیفه سجادیه – دعای ۲۴: دعا برای پدر و مادر,2341,1892,1892,18,near>=90%:tg_MahdiMedia5_1160(98%)
+12,duas,tg_MahdiMedia5_1160,دعای ۲۴ صحیفه سجادیه: دعا برای پدر و مادر,2300,1857,67,18,near>=90%:tg_MahdiMedia5_28370(98%)
+13,duas,tg_MahdiMedia5_9411,دعای یمانی (سید احمدالحسن),1216,927,927,5,contained:tg_MahdiMedia5_1560(95%) | near>=90%:tg_MahdiMedia5_2548(91%)
+13,duas,tg_MahdiMedia5_2548,دعای یمانی سید احمد الحسن (ع) (از خطبه حج),1167,908,883,1,near>=90%:tg_MahdiMedia5_1560(93%) | near>=90%:tg_MahdiMedia5_9411(91%)
+13,duas,tg_MahdiMedia5_1560,دعای یمانی سید احمد الحسن (ع),1101,902,78,4,near>=90%:tg_MahdiMedia5_2548(93%) | contained:tg_MahdiMedia5_9411(95%)
+14,duas,tg_MahdiMedia5_28221,صحیفه سجادیه – دعای ۲۱: هنگام اندوه و نگرانی از گناهان,2262,1810,1810,17,near>=90%:tg_MahdiMedia5_1069(97%)
+14,duas,tg_MahdiMedia5_1069,صحیفه سجادیه – دعای ۲۱: دعا هنگام اندوه و نگرانی از گناهان,2244,1775,140,17,near>=90%:tg_MahdiMedia5_28221(97%)
+15,duas,tg_MahdiMedia5_28407,صحیفه سجادیه – دعای ۲۵: دعا برای فرزندان,2228,1829,1829,16,near>=90%:tg_MahdiMedia5_1188(97%)
+15,duas,tg_MahdiMedia5_1188,دعای ۲۵ صحیفه سجادیه: دعا برای فرزندان,2210,1794,80,16,near>=90%:tg_MahdiMedia5_28407(97%)
+16,duas,tg_MahdiMedia5_125,دعای سوم صحیفهٔ سجادیه: صلوات بر حاملان عرش و فرشتگان مقرب,2195,1810,77,17,near>=90%:tg_MahdiMedia5_2155(98%)
+16,duas,tg_MahdiMedia5_2155,صحیفه سجادیه – دعای سوم: درود بر حاملان عرش و فرشتگان مقرّب,2154,1775,1775,16,near>=90%:tg_MahdiMedia5_125(98%)
+17,duas,tg_MahdiMedia5_675,صحیفه سجادیه – دعای ۱۵: دعا هنگام بیماری یا گرفتاری,1101,884,76,8,near>=90%:tg_MahdiMedia5_2606(95%) | near>=90%:tg_MahdiMedia5_27886(93%)
+17,duas,tg_MahdiMedia5_27886,صحیفه سجادیه – دعای ۱۵: هنگام بیماری یا گرفتاری,1073,861,861,7,near>=90%:tg_MahdiMedia5_675(93%) | near>=90%:tg_MahdiMedia5_2606(93%)
+17,duas,tg_MahdiMedia5_2606,صحیفه سجادیه – دعای پانزدهم: هنگام بیماری یا اندوه و بلا,1055,845,845,5,near>=90%:tg_MahdiMedia5_675(95%) | near>=90%:tg_MahdiMedia5_27886(93%)
+18,amals,tg_MahdiMedia5_14591,اعمال شب قدر,2171,1697,1697,15,near>=90%:tg_MahdiMedia5_4974(99%)
+18,amals,tg_MahdiMedia5_4974,اعمال شب قدر,2124,1697,525,15,near>=90%:tg_MahdiMedia5_14591(99%)
+19,duas,tg_MahdiMedia5_362,دعای هشتم صحیفهٔ سجادیه: پناه بردن از ناخوشایندی‌ها و اخلاق بد,1081,876,81,9,near>=90%:tg_MahdiMedia5_2340(94%) | near>=90%:tg_MahdiMedia5_27632(98%)
+19,duas,tg_MahdiMedia5_27632,صحیفه سجادیه – دعای هشتم: پناه بردن از ناخوشایندی‌ها و اخلاق بد,1076,872,872,9,near>=90%:tg_MahdiMedia5_362(98%) | near>=90%:tg_MahdiMedia5_2340(96%)
+19,duas,tg_MahdiMedia5_2340,صحیفه سجادیه – دعای هشتم: پناه بردن از ناخوشی‌ها و اخلاق بد,1035,837,837,8,near>=90%:tg_MahdiMedia5_362(94%) | near>=90%:tg_MahdiMedia5_27632(96%)
+20,amals,tg_MahdiMedia5_44243,دعای حزین (دعای امام سجاد (ع) پس از نماز شب),1047,766,0,4,near>=90%:tg_MAFATIH10313_984(96%) | near>=90%:tg_MahdiMedia5_1109(96%)
+20,duas,tg_MAFATIH10313_984,دعای حزین,990,785,766,2,near>=90%:tg_MahdiMedia5_44243(96%) | exact:tg_MahdiMedia5_1109(100%)
+20,duas,tg_MahdiMedia5_1109,دعای حزین (دعای امام زین‌العابدین (ع) پس از نماز شب),990,785,785,4,near>=90%:tg_MahdiMedia5_44243(96%) | exact:tg_MAFATIH10313_984(100%)
+21,duas,tg_MahdiMedia5_854,صحیفه سجادیه – دعای ۱۹: دعای طلب باران,1010,818,102,10,near>=90%:tg_MahdiMedia5_2849(94%) | near>=90%:tg_MahdiMedia5_28036(98%)
+21,duas,tg_MahdiMedia5_28036,صحیفه سجادیه – دعای ۱۹: طلب باران پس از خشکسالی,1005,814,814,10,near>=90%:tg_MahdiMedia5_854(98%) | near>=90%:tg_MahdiMedia5_2849(96%)
+21,duas,tg_MahdiMedia5_2849,صحیفه سجادیه – دعای نوزدهم: طلب باران پس از خشکسالی,964,779,779,9,near>=90%:tg_MahdiMedia5_854(94%) | near>=90%:tg_MahdiMedia5_28036(96%)
+22,duas,tg_MahdiMedia5_28788,صحیفه سجادیه – دعای ۳۹: طلب عفو و رحمت,2009,1592,1592,2,near>=90%:dua_sahifa_39(96%)
+22,duas,dua_sahifa_39,دعای ۳۹ صحیفه سجادیه — طلب عفو و رحمت,1891,1508,33,1,near>=90%:tg_MahdiMedia5_28788(96%)
+23,duas,tg_MahdiMedia5_406,دعای نهم صحیفهٔ سجادیه: اشتیاق به طلب آمرزش,955,769,76,7,near>=90%:tg_MahdiMedia5_2377(94%) | near>=90%:tg_MahdiMedia5_27671(94%)
+23,duas,tg_MahdiMedia5_27671,صحیفه سجادیه – دعای نهم: اشتیاق به طلب آمرزش,927,746,746,7,near>=90%:tg_MahdiMedia5_406(94%) | near>=90%:tg_MahdiMedia5_2377(95%)
+23,duas,tg_MahdiMedia5_2377,صحیفه سجادیه – دعای نهم: اشتیاق به طلب آمرزش,909,730,730,6,near>=90%:tg_MahdiMedia5_406(94%) | near>=90%:tg_MahdiMedia5_27671(95%)
+24,amals,tg_MahdiMedia5_26442,اعمال روز عرفه (نهم ذی‌الحجه),1952,1433,1433,10,contained:tg_MahdiMedia5_7026(96%) | near>=90%:tg_MahdiMedia5_40541(95%)
+24,amals,tg_MahdiMedia5_40541,اعمال روز عرفه (نهم ذی‌الحجه),1820,1433,1433,10,contained:tg_MahdiMedia5_7026(99%) | near>=90%:tg_MahdiMedia5_26442(95%)
+25,amals,amal_rajab_yamani,اعمال ماه رجب,1838,1412,1409,0,near>=90%:amal_ch_336(90%) | contained:tg_MAFATIH10313_538(27%) | contained:amal_ch_295(25%) | contained:amal_ch_281(25%) | contained:amal_ch_289(25%) | contained:tg_MAFATIH10313_264(21%) | contained:tg_MAFATIH10313_1507(21%)
+25,amals,amal_ch_336,اذکار و آیات توصیه‌شده سید احمدالحسن,1773,1391,529,3,near>=90%:amal_rajab_yamani(90%) | contained:tg_MAFATIH10313_538(28%) | contained:amal_ch_295(26%) | contained:amal_ch_281(26%) | contained:amal_ch_289(26%) | contained:tg_MAFATIH10313_264(22%) | contained:tg_MAFATIH10313_1507(22%)
+26,duas,tg_MahdiMedia5_460,دعای دهم صحیفهٔ سجادیه: پناه بردن به خدای متعال,837,677,81,7,near>=90%:tg_MahdiMedia5_2414(93%) | near>=90%:tg_MahdiMedia5_27707(93%)
+26,duas,tg_MahdiMedia5_27707,صحیفه سجادیه – دعای دهم: پناه بردن به خدای متعال,809,654,654,7,near>=90%:tg_MahdiMedia5_460(93%) | near>=90%:tg_MahdiMedia5_2414(91%)
+26,duas,tg_MahdiMedia5_2414,صحیفه سجادیه – دعای دهم: پناه بردن به خدای متعال,791,638,638,6,near>=90%:tg_MahdiMedia5_460(93%) | near>=90%:tg_MahdiMedia5_27707(91%)
+27,duas,tg_MahdiMedia5_497,صحیفه سجادیه – دعای ۱۱: دعای امام سجاد (ع) برای عاقبت به خیری,820,666,92,6,near>=90%:tg_MahdiMedia5_2449(92%) | near>=90%:tg_MahdiMedia5_27741(93%)
+27,duas,tg_MahdiMedia5_27741,صحیفه سجادیه – دعای ۱۱: در طلب عاقبت به خیری,792,643,643,6,near>=90%:tg_MahdiMedia5_497(93%) | near>=90%:tg_MahdiMedia5_2449(91%)
+27,duas,tg_MahdiMedia5_2449,صحیفه سجادیه – دعای یازدهم: در طلب عاقبت به خیری,774,627,627,4,near>=90%:tg_MahdiMedia5_497(92%) | near>=90%:tg_MahdiMedia5_27741(91%)
+28,amals,mulhaq_c628,فصل پنجم: دعاهای وارده برای رزق و روزی,1557,1241,1241,5,near>=90%:mulhaq_d634(96%)
+28,amals,mulhaq_d634,دعا رزق و غیره,1556,1241,27,5,near>=90%:mulhaq_c628(96%)
+29,duas,tg_MahdiMedia5_28333,صحیفه سجادیه – دعای ۲۳: درخواست عافیت و شکر آن,1562,1269,1269,11,near>=90%:tg_MahdiMedia5_1130(98%)
+29,duas,tg_MahdiMedia5_1130,دعای ۲۳ صحیفه سجادیه: درخواست عافیت و شکر آن,1521,1234,75,11,near>=90%:tg_MahdiMedia5_28333(98%)
+30,duas,munajat_taebin,مناجات تائبین (توبه‌کنندگان),1363,1079,745,5,near>=90%:ph_مناجات_خمس_عشر(92%)
+30,duas,ph_مناجات_خمس_عشر,مناجات خمس عشر,1339,1036,1036,1,near>=90%:munajat_taebin(92%)
+31,amals,amal_ch_273,اذکار مستحب نمازهای یومیه,1352,1033,126,9,near>=90%:ch_مستحبات_نمازهای_یومیه(98%)
+31,amals,ch_مستحبات_نمازهای_یومیه,مستحبات نمازهای یومیه,1338,1033,1033,9,near>=90%:amal_ch_273(98%)
+32,duas,tg_MahdiMedia5_29091,صحیفه سجادیه – دعای دوم: صلوات بر رسول خدا (ص),1371,1102,1102,10,contained:tg_MahdiMedia5_75(99%) | near>=90%:tg_MahdiMedia5_2116(97%)
+32,duas,tg_MahdiMedia5_2116,صحیفه سجادیه – دعای دوم: صلوات بر رسول خدا (ص),1330,1067,1067,4,contained:tg_MahdiMedia5_75(98%) | near>=90%:tg_MahdiMedia5_29091(97%)
+33,duas,tg_MahdiMedia5_16298,دعای دهه اول ذی‌الحجه,1285,1033,309,2,near>=90%:tg_MahdiMedia5_26480(98%)
+33,duas,tg_MahdiMedia5_26480,دعای دههٔ اول ذی‌الحجه,1285,1033,1033,2,near>=90%:tg_MahdiMedia5_16298(98%)
+34,duas,tg_MahdiMedia5_116,صلوات بر امام کاظم، رضا، جواد و هادی (ع) در روز چهارشنبه,1276,969,0,7,near>=90%:tg_MahdiMedia5_1179(95%)
+34,duas,tg_MahdiMedia5_1179,صلوات بر امام کاظم، امام رضا، امام جواد و امام هادی (ع),1275,969,969,7,near>=90%:tg_MahdiMedia5_116(95%)
+35,duas,tg_MahdiMedia5_29054,صحیفه سجادیه – دعای ۵۴: برای برطرف شدن اندوه‌ها,1293,1039,1039,13,near>=90%:tg_MahdiMedia5_1594(95%)
+35,duas,tg_MahdiMedia5_1594,دعای ۵۴ صحیفه سجادیه: برای برطرف شدن اندوه‌ها,1275,1004,107,13,near>=90%:tg_MahdiMedia5_29054(95%)
+36,amals,tg_MahdiMedia5_35017,اعمال شب بیست‌وهفتم رجب (شب مبعث),1294,1011,1011,8,near>=90%:tg_MahdiMedia5_22596(97%)
+36,amals,tg_MahdiMedia5_22596,اعمال شب ۲۷ رجب (شب مبعث),1261,1011,671,8,near>=90%:tg_MahdiMedia5_35017(97%)
+37,amals,tg_MahdiMedia5_2226,نمازهای روایت‌شده در شب‌های ماه رجب,1188,897,218,7,contained:amal_195(11%) | near>=90%:tg_MahdiMedia5_12510(96%) | contained:mulhaq_b523(5%) | contained:dua_qabl_nawm(5%)
+37,amals,tg_MahdiMedia5_12510,نمازهای شب‌های ماه رجب,1156,899,899,7,contained:amal_195(11%) | near>=90%:tg_MahdiMedia5_2226(96%) | contained:mulhaq_b523(5%) | contained:dua_qabl_nawm(5%)
+38,ziyarat,tg_MahdiMedia5_13369,زیارت امام سجاد (ع),1107,830,830,0,contained:tg_MAFATIH10313_1453(95%) | near>=90%:tg_MahdiMedia5_8190(91%)
+38,ziyarat,tg_MahdiMedia5_8190,زیارت امام زین‌العابدین (ع),1105,830,830,2,contained:tg_MAFATIH10313_1453(95%) | near>=90%:tg_MahdiMedia5_13369(91%)
+39,amals,amal_040,صلوات هر روز ماه شعبان,1097,894,894,4,contained:amal_034(32%) | exact:dua_salawat_shabaniya(100%)
+39,duas,dua_salawat_shabaniya,صلوات شعبانیه,1097,894,894,4,contained:amal_034(32%) | exact:amal_040(100%)
+40,duas,tg_MahdiMedia5_37683,دعای سهم اللیل,1127,826,826,1,near>=90%:tg_MAFATIH10313_2813(92%)
+40,duas,tg_MAFATIH10313_2813,دعای «تیر شب» برای حاجات دشوار,1038,838,21,1,near>=90%:tg_MahdiMedia5_37683(92%)
+41,amals,amal_ch_285,نافله نماز عشاء (وتیره),1087,851,788,5,near>=90%:tg_MAFATIH10313_458(92%) | contained:dua_zikr_akhir_panjshanbe(31%)
+41,amals,tg_MAFATIH10313_458,اعمال شب جمعه,1030,830,830,6,near>=90%:amal_ch_285(92%) | contained:dua_zikr_akhir_panjshanbe(33%)
+42,duas,dua_qamus,دعای قاموس,1067,852,425,0,near>=90%:tg_MAFATIH10313_124(95%)
+42,duas,tg_MAFATIH10313_124,دعای قاموس (سیفی صغیر),1028,833,833,0,near>=90%:dua_qamus(95%)
+43,duas,dua_sahifeh_7,دعای هفتم صحیفه سجادیه,1019,787,787,0,contained:amal_ch_270(63%) | near>=90%:tg_MAFATIH10313_87(93%)
+43,duas,tg_MAFATIH10313_87,دعای «یا من تحل به عقد المکاره» برای گشایش در گرفتاری‌ها,1014,771,771,0,near>=90%:dua_sahifeh_7(93%)
+44,amals,amal_059,دعای بعد از هر نماز واجب در ماه رمضان: اللهم ارزقنی حج بیتک الحرام,987,748,549,0,near>=90%:amal_062(97%)
+44,amals,amal_062,دعای حج بیتک الحرام,987,788,788,0,near>=90%:amal_059(97%)
+45,duas,tg_MahdiMedia5_45503,صحیفه سجادیه – دعای ۳۶: هنگام دیدن ابر و برق و شنیدن رعد,1075,852,852,6,near>=90%:tg_MahdiMedia5_1533(91%)
+45,duas,tg_MahdiMedia5_1533,دعای ۳۶ صحیفه سجادیه: هنگام دیدن ابر و برق و شنیدن رعد,974,771,0,4,near>=90%:tg_MahdiMedia5_45503(91%)
+46,duas,tg_MahdiMedia5_28597,صحیفه سجادیه – دعای ۳۰: یاری خواستن برای ادای دین,934,753,753,8,near>=90%:tg_MahdiMedia5_1321(93%)
+46,duas,tg_MahdiMedia5_1321,دعای ۳۰ صحیفه سجادیه: یاری خواستن برای ادای دین,916,737,86,8,near>=90%:tg_MahdiMedia5_28597(93%)
+47,duas,tg_MahdiMedia5_822,صحیفه سجادیه – دعای ۱۸: دعا هنگام دفع خطر یا برآمدن حاجت,482,379,105,4,near>=90%:tg_MahdiMedia5_28000(95%)
+47,duas,tg_MahdiMedia5_28000,صحیفه سجادیه – دعای ۱۸: هنگام دفع خطر یا برآمدن حاجت,477,375,375,4,near>=90%:tg_MahdiMedia5_822(95%) | near>=90%:tg_MahdiMedia5_2746(93%)
+47,duas,tg_MahdiMedia5_2746,صحیفه سجادیه – دعای هجدهم: هنگام دفع بلا یا برآمدن حاجت,436,340,340,2,near>=90%:tg_MahdiMedia5_28000(93%)
+48,amals,tg_MahdiMedia5_35165,اعمال ماه شعبان,952,724,724,4,near>=90%:tg_MahdiMedia5_13759(95%)
+48,amals,tg_MahdiMedia5_13759,اعمال آغاز ماه شعبان و فضیلت صدقه,908,724,384,4,near>=90%:tg_MahdiMedia5_35165(95%)
+49,duas,tg_MahdiMedia5_28448,صحیفه سجادیه – دعای ۲۶: دعا برای همسایگان و دوستان,912,755,755,7,near>=90%:tg_MahdiMedia5_1214(91%)
+49,duas,tg_MahdiMedia5_1214,دعای ۲۶ صحیفه سجادیه: دعا برای همسایگان و دوستان,894,739,74,7,near>=90%:tg_MahdiMedia5_28448(91%)
+50,duas,tg_MahdiMedia5_28523,صحیفه سجادیه – دعای ۲۸: پناه بردن به خداوند,900,733,733,7,near>=90%:tg_MahdiMedia5_1287(92%)
+50,duas,tg_MahdiMedia5_1287,دعای ۲۸ صحیفه سجادیه: پناه بردن به خداوند,882,698,37,7,near>=90%:tg_MahdiMedia5_28523(92%)
+51,duas,tg_MahdiMedia5_29018,صحیفه سجادیه – دعای ۵۳: فروتنی در برابر خداوند,894,734,734,8,near>=90%:tg_MahdiMedia5_1548(95%)
+51,duas,tg_MahdiMedia5_1548,دعای ۵۳ صحیفه سجادیه: در فروتنی در برابر خداوند,853,699,47,8,near>=90%:tg_MahdiMedia5_29018(95%)
+52,duas,dua_ayat_rizq,آیات طلب روزی (طلاق ۲–۳),840,673,0,3,contained:dua_maqatel(23%) | exact:zekr_afzayesh_rizq_2(100%)
+52,duas,zekr_afzayesh_rizq_2,ذکر جهت افزایش رزق و روزی,840,673,673,3,exact:dua_ayat_rizq(100%) | contained:dua_maqatel(23%)
+53,amals,mulhaq_ar_dua_baad_layl,دعا بعد از نماز شب و فجر,419,331,0,1,exact:dua_ch_022(100%) | exact:tg_MAFATIH10313_342(100%)
+53,duas,dua_ch_022,دعا برای بخشش حق الناس,419,331,331,1,exact:mulhaq_ar_dua_baad_layl(100%) | exact:tg_MAFATIH10313_342(100%)
+53,duas,tg_MAFATIH10313_342,دعای امام احمد الحسن (ع) برای آمرزش گناهان,419,331,331,0,exact:mulhaq_ar_dua_baad_layl(100%) | exact:dua_ch_022(100%)
+54,ziyarat,tg_MahdiMedia5_8441,زیارت حضرت رقیه (ع),841,652,280,0,near>=90%:tg_MahdiMedia5_13677(93%)
+54,ziyarat,tg_MahdiMedia5_13677,زیارت حضرت رقیه بنت الحسین (ع),836,652,652,0,near>=90%:tg_MahdiMedia5_8441(93%)
+55,amals,tg_MAFATIH10313_531,اعمال شب یکم شوال (شب عید فطر),823,639,211,7,exact:tg_MAFATIH10313_1747(100%)
+55,amals,tg_MAFATIH10313_1747,اعمال شب یکم شوال (شب عید فطر),823,639,639,7,exact:tg_MAFATIH10313_531(100%)
+56,amals,amal_241,دعای روز چهارشنبه,740,583,0,0,exact:dua_chaharshanbe(100%) | contained:namaz_wahshat(23%)
+56,duas,dua_chaharshanbe,دعای روز چهارشنبه,740,583,583,2,exact:amal_241(100%) | contained:namaz_wahshat(23%)
+57,duas,tg_MahdiMedia5_28714,صحیفه سجادیه – دعای ۳۵: در رضا هنگام نگریستن به اهل دنیا,750,601,601,5,near>=90%:tg_MahdiMedia5_1426(91%)
+57,duas,tg_MahdiMedia5_1426,دعای ۳۵ صحیفه سجادیه: در رضا هنگام نگریستن به اهل دنیا,732,585,101,4,near>=90%:tg_MahdiMedia5_28714(91%)
+58,duas,tg_MahdiMedia5_737,برترین ذکر به فرمودهٔ امام مهدی (ع),364,288,288,3,contained:tg_MahdiMedia5_48(99%) | contained:ph_بهترین_ذکر(38%) | near>=90%:tg_MahdiMedia5_35227(92%)
+58,amals,tg_MahdiMedia5_48,برترین ذکر,360,288,81,3,contained:ph_بهترین_ذکر(38%) | contained:tg_MahdiMedia5_737(99%) | near>=90%:tg_MahdiMedia5_35227(93%)
+58,duas,tg_MahdiMedia5_35227,برترین ذکر به فرمودهٔ امام مهدی (ع),354,263,263,3,near>=90%:tg_MahdiMedia5_48(93%) | contained:ph_بهترین_ذکر(38%) | near>=90%:tg_MahdiMedia5_737(92%)
+59,amals,tg_MahdiMedia5_12512,فضیلت ماه رجب و روزه آن,751,516,516,4,near>=90%:tg_MahdiMedia5_2145(92%)
+59,amals,tg_MahdiMedia5_2145,از فضائل اعمال ماه رجب,709,516,0,4,near>=90%:tg_MahdiMedia5_12512(92%)
+60,amals,tg_MahdiMedia5_18,چرا هنگام ذکر و استغفار خمیازه می‌آید؟,649,509,37,2,near>=90%:tg_MahdiMedia5_5278(94%)
+60,amals,tg_MahdiMedia5_5278,علت خمیازه و اشک هنگام ذکر و استغفار,616,509,509,1,near>=90%:tg_MahdiMedia5_18(94%)
+61,amals,amal_237,دعای روز شنبه,609,483,0,0,exact:dua_shanbe(100%)
+61,duas,dua_shanbe,دعای روز شنبه,609,483,483,0,exact:amal_237(100%)
+62,amals,amal_ch_295,اعمال درمان پریشانی و ترس مداوم,299,245,245,1,contained:mulhaq_ar_adhkar_nawm(28%) | contained:amal_ch_336(26%) | exact:amal_ch_281(100%) | contained:amal_ch_270(19%) | exact:amal_ch_289(100%) | contained:amal_rajab_yamani(25%) | contained:tg_MahdiMedia5_1288(47%) | contained:tg_MahdiMedia5_1785(15%) | contained:dua_azkar_ruzane(14%)
+62,amals,amal_ch_281,اعمال فع شیاطین و گشایش زندگی زناشویی,299,245,245,1,contained:mulhaq_ar_adhkar_nawm(28%) | contained:amal_ch_336(26%) | exact:amal_ch_295(100%) | contained:amal_ch_270(19%) | exact:amal_ch_289(100%) | contained:amal_rajab_yamani(25%) | contained:tg_MahdiMedia5_1288(47%) | contained:tg_MahdiMedia5_1785(15%) | contained:dua_azkar_ruzane(14%)
+62,amals,amal_ch_289,اعمال گشایش روابط زناشویی و دفع بسته شدن زوجین,299,245,245,1,contained:mulhaq_ar_adhkar_nawm(28%) | contained:amal_ch_336(26%) | exact:amal_ch_295(100%) | exact:amal_ch_281(100%) | contained:amal_ch_270(19%) | contained:amal_rajab_yamani(25%) | contained:tg_MahdiMedia5_1288(47%) | contained:tg_MahdiMedia5_1785(15%) | contained:dua_azkar_ruzane(14%)
+63,amals,mulhaq_c664,حرز امام رضا (عَلَيهِ السَّلَامُ) و حکایت عجایب آن,588,472,0,1,exact:mulhaq_c662(100%)
+63,amals,mulhaq_c662,رقعة الجیب,588,472,472,1,exact:mulhaq_c664(100%)
+64,amals,tg_MAFATIH10313_616,آیاتی از سورهٔ شعراء (۶۹ تا ۸۹) ویژهٔ چلهٔ روزهٔ روح,557,450,450,0,contained:amal_ch_272(79%) | contained:amal_ch_274(64%) | contained:amal_ch_271(51%) | contained:amal_ch_332(60%) | contained:mulhaq_hirz_nabi(17%) | contained:mulhaq_ch_khatm_fatiha(21%) | exact:tg_MAFATIH10313_1852(100%) | contained:tg_MahdiMedia5_25353(36%) | contained:tg_MahdiMedia5_38916(35%)
+64,amals,tg_MAFATIH10313_1852,آیاتی از سورهٔ شعراء (برای چلهٔ روزهٔ روح),557,450,450,0,contained:amal_ch_272(79%) | contained:amal_ch_274(64%) | contained:amal_ch_271(51%) | contained:amal_ch_332(60%) | contained:mulhaq_hirz_nabi(17%) | contained:mulhaq_ch_khatm_fatiha(21%) | exact:tg_MAFATIH10313_616(100%) | contained:tg_MahdiMedia5_25353(36%) | contained:tg_MahdiMedia5_38916(35%)
+65,amals,amal_um_dawood,اعمال أم داود (نیمه رجب),548,446,0,2,exact:amal_026(100%)
+65,amals,amal_026,اعمال روز نیمه رجب,548,446,446,2,exact:amal_um_dawood(100%)
+66,amals,tg_MahdiMedia5_12514,استغفار در ماه رجب,464,363,353,3,near>=90%:tg_MahdiMedia5_2191(91%)
+66,amals,tg_MahdiMedia5_2191,استغفارهای ماه رجب,458,353,91,2,near>=90%:tg_MahdiMedia5_12514(91%)
+67,amals,tg_MAFATIH10313_1522,نماز شب بیست‌وسوم ماه شعبان,216,177,0,1,exact:tg_MAFATIH10313_1641(100%) | exact:tg_MAFATIH10313_1669(100%)
+67,amals,tg_MAFATIH10313_1641,نماز شب چهاردهم ماه رمضان,216,177,177,1,exact:tg_MAFATIH10313_1522(100%) | exact:tg_MAFATIH10313_1669(100%)
+67,amals,tg_MAFATIH10313_1669,نماز شب نوزدهم ماه رمضان,216,177,177,1,exact:tg_MAFATIH10313_1522(100%) | exact:tg_MAFATIH10313_1641(100%)
+68,amals,tg_MAFATIH10313_1475,نماز شب دوازدهم ماه شعبان,173,142,0,1,exact:tg_MAFATIH10313_1530(100%) | exact:tg_MAFATIH10313_1549(100%)
+68,amals,tg_MAFATIH10313_1530,نماز شب بیست‌وپنجم ماه شعبان,173,142,142,1,exact:tg_MAFATIH10313_1475(100%) | exact:tg_MAFATIH10313_1549(100%)
+68,amals,tg_MAFATIH10313_1549,نماز شب بیست‌ونهم ماه شعبان,173,142,142,1,exact:tg_MAFATIH10313_1475(100%) | exact:tg_MAFATIH10313_1530(100%)
+69,duas,dua_tahsin,دعای تحصین,332,279,279,1,contained:ph_دعای_تحصنت(96%) | exact:dua_tahsin_ahmad(100%)
+69,duas,dua_tahsin_ahmad,دعای تحصین با خط منسوب به سید احمد الحسن (ع),332,279,279,1,contained:ph_دعای_تحصنت(96%) | exact:dua_tahsin(100%)
+70,duas,dua_dafe_tab,دعای دفع تب,330,265,196,1,exact:ph_دعای_نور(100%)
+70,duas,ph_دعای_نور,دعای نور,330,265,265,1,exact:dua_dafe_tab(100%)
+71,duas,dua_laylat_mabit,دعای امیرالمؤمنین (ع) شب مَبیت — هر صبح و شام,328,249,249,1,near>=90%:mulhaq_safe_morning(93%) | contained:khawas_ayat(15%) | contained:khawas_surahs(12%)
+71,amals,mulhaq_safe_morning,ایمنی از سوختن و هر بدی در صبح و شام,327,243,40,0,near>=90%:dua_laylat_mabit(93%)
+72,amals,tg_MAFATIH10313_1343,مستحبات افطار,162,129,129,3,exact:tg_MAFATIH10313_1572(100%) | exact:tg_MAFATIH10313_2749(100%) | contained:amal_066(82%)
+72,amals,tg_MAFATIH10313_1572,اعمال شب‌های ماه رمضان (آداب افطار),162,129,129,3,exact:tg_MAFATIH10313_1343(100%) | exact:tg_MAFATIH10313_2749(100%) | contained:amal_066(82%)
+72,amals,tg_MAFATIH10313_2749,اعمال مشترک شب‌های ماه رمضان (آداب افطار),162,129,129,3,exact:tg_MAFATIH10313_1343(100%) | exact:tg_MAFATIH10313_1572(100%) | contained:amal_066(82%)
+73,amals,tg_MahdiMedia5_1724,فضیلت نماز شب با اخلاص (صف‌های فرشتگان),354,281,269,1,near>=90%:tg_MahdiMedia5_20055(90%)
+73,amals,tg_MahdiMedia5_20055,پاداش نماز شب,324,256,238,2,near>=90%:tg_MahdiMedia5_1724(90%) | contained:tg_MahdiMedia5_38146(98%)
+74,amals,tg_MahdiMedia5_968,نماز شب پنجشنبه (روایت دوم),320,257,232,0,contained:tg_MahdiMedia5_1190(97%) | exact:tg_MahdiMedia5_10388(100%)
+74,amals,tg_MahdiMedia5_10388,نماز شب پنجشنبه,320,257,257,2,exact:tg_MahdiMedia5_968(100%) | contained:tg_MahdiMedia5_1190(97%)
+75,amals,amal_ch_297,نماز شب شانزدهم ماه مبارک شعبان روایت‌شده از رسول الله (ص) در کتاب بلد الامین,298,238,238,1,contained:mulhaq_ch_khatm_fatiha(12%) | near>=90%:tg_MAFATIH10313_538(91%) | contained:tg_MAFATIH10313_2679(40%) | contained:dua_ayat_baad_fariza(14%) | contained:dua_ch_044(34%) | contained:namaz_jafar_tayyar(33%)
+75,amals,tg_MAFATIH10313_538,می‌خواهم وضعیتم را بدانم (توصیه به آیة‌الکرسی),298,238,238,1,contained:mulhaq_ch_azkar_daily(50%) | contained:mulhaq_ar_adhkar_nawm(31%) | contained:amal_ch_336(28%) | contained:amal_rajab_yamani(27%) | contained:mulhaq_ar_kursi_hasad(70%) | mostly-contained>=95%:mulhaq_ch_khatm_fatiha(12%) | contained:mulhaq_ar_kursi(17%) | near>=90%:amal_ch_297(91%) | contained:amal_ch_283(69%) | contained:tg_MahdiMedia5_516(33%) | contained:tg_MahdiMedia5_1288(52%) | contained:tg_MahdiMedia5_1733(15%) | contained:tg_MahdiMedia5_1785(17%) | contained:tg_MahdiMedia5_4758(58%) | contained:tg_MahdiMedia5_5466(66%) | contained:dua_azkar_ruzane(16%)
+76,amals,tg_MahdiMedia5_894,نماز شب سه‌شنبه (روایت دوم),271,218,218,1,contained:tg_MahdiMedia5_1132(96%) | exact:tg_MahdiMedia5_10328(100%)
+76,amals,tg_MahdiMedia5_10328,نماز شب سه‌شنبه,271,218,218,2,exact:tg_MahdiMedia5_894(100%) | contained:tg_MahdiMedia5_1132(96%)
+77,amals,mulhaq_namaz_dayn,نماز قضای دین و کفایت ظلم سلطان,269,205,71,2,exact:dua_qadha_hajat_40(100%)
+77,duas,dua_qadha_hajat_40,دعا برای قضای حاجت (۴۰ روز),269,205,205,2,exact:mulhaq_namaz_dayn(100%)
+78,amals,amal_adeya_baad_salat_layl,ادعیه بعد از نماز شب (هدایت و روزی),130,109,0,1,exact:amal_249(100%) | exact:amal_nawafil_salat_layl(100%)
+78,amals,amal_249,فضیلت نماز شب,130,109,109,1,exact:amal_adeya_baad_salat_layl(100%) | exact:amal_nawafil_salat_layl(100%)
+78,amals,amal_nawafil_salat_layl,نوافل و صلاة اللیل (نماز شب),130,109,109,1,exact:amal_adeya_baad_salat_layl(100%) | exact:amal_249(100%)
+79,amals,amal_199,نحسی ماه صفر و راه رفع آن,255,204,99,1,exact:tg_MAFATIH10313_2931(100%) | contained:tg_MahdiMedia5_42598(70%)
+79,amals,tg_MAFATIH10313_2931,ذکر روزانهٔ ماه صفر,255,204,204,1,exact:amal_199(100%) | contained:tg_MahdiMedia5_42598(70%)
+80,amals,tg_MAFATIH10313_1466,نماز شب نهم ماه شعبان,120,98,0,1,exact:tg_MAFATIH10313_1510(100%) | exact:tg_MAFATIH10313_1527(100%)
+80,amals,tg_MAFATIH10313_1510,نماز شب بیستم ماه شعبان,120,98,98,1,exact:tg_MAFATIH10313_1466(100%) | exact:tg_MAFATIH10313_1527(100%)
+80,amals,tg_MAFATIH10313_1527,نماز شب بیست‌وچهارم ماه شعبان,120,98,98,1,exact:tg_MAFATIH10313_1466(100%) | exact:tg_MAFATIH10313_1510(100%)
+81,duas,dua_zahra_seshanbe,دعای حضرت زهرا (س) در روز سه‌شنبه,219,179,0,0,exact:tg_MahdiMedia5_7404(100%) | contained:tg_MahdiMedia5_17146(97%) | contained:tg_MahdiMedia5_39905(89%)
+81,duas,tg_MahdiMedia5_7404,دعای حضرت فاطمه (ع) در روز سه‌شنبه,219,179,179,1,exact:dua_zahra_seshanbe(100%) | contained:tg_MahdiMedia5_17146(97%) | contained:tg_MahdiMedia5_39905(89%)
+82,amals,tg_MAFATIH10313_264,نماز شب نوزدهم ماه شعبان,217,172,172,1,contained:amal_ch_336(22%) | contained:amal_rajab_yamani(21%) | exact:tg_MAFATIH10313_1507(100%)
+82,amals,tg_MAFATIH10313_1507,نماز شب نوزدهم ماه شعبان,217,172,172,1,contained:amal_ch_336(22%) | contained:amal_rajab_yamani(21%) | exact:tg_MAFATIH10313_264(100%)
+83,duas,dua_zahra_doshanbe,دعای حضرت زهرا (س) در روز دوشنبه,169,136,0,1,exact:tg_MahdiMedia5_7568(100%) | contained:tg_MahdiMedia5_17458(97%)
+83,duas,tg_MahdiMedia5_7568,دعای حضرت فاطمه (ع) در روز دوشنبه,169,136,136,1,exact:dua_zahra_doshanbe(100%) | contained:tg_MahdiMedia5_17458(97%)
+84,amals,mulhaq_d648,تفال به قرآن مجید و استخاره به آن,84,68,0,1,exact:mulhaq_tafaul_quran(100%) | exact:mulhaq_dua_istiqa_quran(100%)
+84,amals,mulhaq_tafaul_quran,تفال و استخاره به قرآن,84,68,68,1,exact:mulhaq_d648(100%) | exact:mulhaq_dua_istiqa_quran(100%)
+84,amals,mulhaq_dua_istiqa_quran,دعای استخاره به قرآن,84,68,68,1,exact:mulhaq_d648(100%) | exact:mulhaq_tafaul_quran(100%)
+85,amals,amal_065,آداب افطار کردن و افطاری دادن,159,129,0,3,exact:amal_ramadan_iftar(100%)
+85,amals,amal_ramadan_iftar,اعمال افطار,159,129,129,3,exact:amal_065(100%)
+86,amals,amal_174,اعمال روز عید قربان,155,124,0,1,exact:amal_175(100%)
+86,amals,amal_175,تکبیرهای عید قربان,155,124,124,1,exact:amal_174(100%)
+87,amals,tg_MAFATIH10313_1472,نماز شب یازدهم ماه شعبان,148,118,118,1,contained:tg_MAFATIH10313_1019(16%) | contained:tg_MAFATIH10313_1020(28%) | contained:tg_MAFATIH10313_1023(44%) | exact:tg_MAFATIH10313_1518(100%)
+87,amals,tg_MAFATIH10313_1518,نماز شب بیست‌ودوم ماه شعبان,148,118,118,1,contained:tg_MAFATIH10313_1019(16%) | contained:tg_MAFATIH10313_1020(28%) | contained:tg_MAFATIH10313_1023(44%) | exact:tg_MAFATIH10313_1472(100%)
+88,amals,amal_054,اعمال روزهای آخر ماه شعبان,65,51,0,1,exact:amal_ch_312(100%) | exact:tg_MAFATIH10313_276(100%) | contained:dua_afzal_zikr(2%)
+88,amals,amal_ch_312,امام رضا (ع) فرمودند در روزهای پایانی ماه شعبان، این دعا را زیاد زمزمه کنید,65,51,51,1,exact:amal_054(100%) | exact:tg_MAFATIH10313_276(100%) | contained:dua_afzal_zikr(2%)
+88,amals,tg_MAFATIH10313_276,عمل باقیماندهٔ ماه شعبان,65,51,51,1,exact:amal_054(100%) | exact:amal_ch_312(100%) | contained:dua_afzal_zikr(2%)
+89,amals,tg_MAFATIH10313_803,ذکر ایام عید قربان,119,95,95,1,contained:tg_MAFATIH10313_182(29%) | exact:tg_MAFATIH10313_804(100%)
+89,amals,tg_MAFATIH10313_804,اعمال روز عید قربان,119,95,95,1,contained:tg_MAFATIH10313_182(29%) | exact:tg_MAFATIH10313_803(100%)
+90,amals,tg_MAFATIH10313_259,نماز شب چهاردهم ماه شعبان,109,92,0,1,exact:tg_MAFATIH10313_1482(100%)
+90,amals,tg_MAFATIH10313_1482,نماز شب چهاردهم ماه شعبان,109,92,92,1,exact:tg_MAFATIH10313_259(100%)
+91,amals,tg_MahdiMedia5_4880,نماز شب بیستم ماه رمضان,28,0,0,0,exact:tg_MahdiMedia5_4986(100%) | exact:tg_MahdiMedia5_5022(100%)
+91,amals,tg_MahdiMedia5_4986,نماز شب بیست‌وسوم ماه رمضان,28,0,0,0,exact:tg_MahdiMedia5_4880(100%) | exact:tg_MahdiMedia5_5022(100%)
+91,amals,tg_MahdiMedia5_5022,نماز شب بیست‌وچهارم ماه رمضان,28,0,0,0,exact:tg_MahdiMedia5_4880(100%) | exact:tg_MahdiMedia5_4986(100%)
+92,amals,mulhaq_namaz_parents,نماز برای والدین و اولاد و اموات,52,42,0,1,contained:mulhaq_namaz_laylat_dafn(61%) | contained:namaz_mayyit_full(88%) | exact:namaz_mayyit(100%)
+92,amals,namaz_mayyit,نماز میت و آداب اموات,52,42,42,1,exact:mulhaq_namaz_parents(100%) | contained:mulhaq_namaz_laylat_dafn(61%) | contained:namaz_mayyit_full(88%)
+93,amals,mulhaq_b523,فضیلت تسبیحات اربعه,49,40,40,1,contained:amal_arafah(3%) | contained:amal_132(10%) | contained:amal_195(60%) | contained:amal_025(32%) | contained:mulhaq_bayn_ghurub_nawm(8%) | contained:amal_002(1%) | contained:amal_taqibat_moshtarak(1%) | contained:amal_009(13%) | contained:hirz_safar(17%) | contained:mulhaq_c620(2%) | contained:mulhaq_b553(10%) | contained:amal_169(3%) | contained:amal_namaz_jafar(5%) | contained:tg_MahdiMedia5_286(6%) | contained:tg_MahdiMedia5_319(4%) | contained:tg_MahdiMedia5_483(3%) | contained:tg_MahdiMedia5_803(5%) | contained:tg_MAFATIH10313_1019(4%) | contained:tg_MahdiMedia5_2226(5%) | contained:tg_MahdiMedia5_2317(4%) | contained:tg_MahdiMedia5_2570(4%) | contained:tg_MAFATIH10313_2641(43%) | contained:tg_MahdiMedia5_12510(5%) | contained:tg_MahdiMedia5_22112(3%) | contained:dua_azkar_baad_fajr(14%) | exact:dua_qabl_nawm(100%) | contained:dua_azkar_ruzane(2%) | contained:dua_taqib_sobh_ahmad(6%) | contained:taqibat_mushtarak(2%) | contained:tg_MAFATIH10313_36(12%)
+93,duas,dua_qabl_nawm,اذکار قبل از خواب,49,40,40,1,contained:amal_arafah(3%) | contained:amal_132(10%) | contained:amal_195(60%) | contained:amal_025(32%) | contained:mulhaq_bayn_ghurub_nawm(8%) | contained:amal_002(1%) | contained:amal_taqibat_moshtarak(1%) | contained:amal_009(13%) | contained:hirz_safar(17%) | contained:mulhaq_c620(2%) | contained:mulhaq_b553(10%) | exact:mulhaq_b523(100%) | contained:amal_169(3%) | contained:amal_namaz_jafar(5%) | contained:tg_MahdiMedia5_286(6%) | contained:tg_MahdiMedia5_319(4%) | contained:tg_MahdiMedia5_483(3%) | contained:tg_MahdiMedia5_803(5%) | contained:tg_MAFATIH10313_1019(4%) | contained:tg_MahdiMedia5_2226(5%) | contained:tg_MahdiMedia5_2317(4%) | contained:tg_MahdiMedia5_2570(4%) | contained:tg_MAFATIH10313_2641(43%) | contained:tg_MahdiMedia5_12510(5%) | contained:tg_MahdiMedia5_22112(3%) | contained:dua_azkar_baad_fajr(14%) | contained:dua_azkar_ruzane(2%) | contained:dua_taqib_sobh_ahmad(6%) | contained:taqibat_mushtarak(2%) | contained:tg_MAFATIH10313_36(12%)
+94,amals,tg_MahdiMedia5_14540,نماز شب بیست‌ویکم ماه رمضان,42,35,0,0,exact:tg_MahdiMedia5_14571(100%)
+94,amals,tg_MahdiMedia5_14571,نماز شب بیست‌ودوم ماه رمضان,42,35,35,0,exact:tg_MahdiMedia5_14540(100%)
+95,amals,amal_019,ثواب حج و عمره در ماه رجب,38,31,31,1,exact:amal_014(100%)
+95,amals,amal_014,نمازی برابر با شصت حج و شصت عمره در ماه رجب,38,31,31,1,exact:amal_019(100%)
+96,amals,amal_197,اعمال ساعات آخر روز عاشورا,34,0,0,1,exact:mulhaq_c648(100%)
+96,amals,mulhaq_c648,دعای امام حسین (عَلَيهِ السَّلَامُ) در روز عاشورا,34,0,0,1,exact:amal_197(100%)
+97,amals,amal_164,دعای امان از شر ستمگر,34,0,0,1,exact:amal_159(100%)
+97,amals,amal_159,فضیلت و اعمال دهه اول ذی‌الحجه,34,0,0,1,exact:amal_164(100%)
+98,duas,dua_tasbih_zahra,تسبیح حضرت زهرا (س),28,0,0,0,exact:tasbihat_zahra(100%)
+98,duas,tasbihat_zahra,تسبیحات حضرت زهرا (س),28,0,0,0,exact:dua_tasbih_zahra(100%)
+99,amals,amal_219,اعمال روز بیستم جمادی‌الآخر، روز ولادت حضرت فاطمه زهرا(س),11,0,0,0,exact:amal_188(100%) | exact:amal_102(100%)
+99,amals,amal_188,اعمال شب اول محرم,11,0,0,0,exact:amal_219(100%) | exact:amal_102(100%)
+99,amals,amal_102,اعمال شب سیزدهم رمضان,11,0,0,0,exact:amal_219(100%) | exact:amal_188(100%)
+100,amals,amal_104,اعمال شب نیمه رمضان,22,0,0,0,exact:amal_mawlid_nabi(100%)
+100,amals,amal_mawlid_nabi,اعمال میلاد پیامبر (ص),22,0,0,0,exact:amal_104(100%)
+101,amals,adab_istiqa,آداب استخاره,18,0,0,0,exact:mulhaq_b593(100%)
+101,amals,mulhaq_b593,معنی استخاره و کیفیت آن,18,0,0,0,exact:adab_istiqa(100%)
+102,amals,amal_213,اعمال روز هفدهم ربیع‌الاول,18,0,0,0,exact:amal_214(100%)
+102,amals,amal_214,روزه هفدهم ربیع‌الاول,18,0,0,0,exact:amal_213(100%)
+,ziyarat,ziyarat_amir_mutlaqa,زیارات مطلقه امیرالمؤمنین (ع),25241,9114,3957,42,mostly-contained>=95%:ziyarat_fazilat_amir(39%) | contained:ziyarat_dua_baad_amir(20%) | contained:ziyarat_sar_hussein_najaf(7%)
+,amals,mulhaq_c644,فصل دهم: ذکر سی دعای مختصر برای حوائج دنیا وآخرت,17006,3037,1798,3,contained:mulhaq_c646(4%) | contained:mulhaq_c650(2%) | contained:mulhaq_c652(3%)
+,ziyarat,ziyarat_rasul_baeed,زیارت رسول خدا (ص) از بعید,15747,2893,2815,4,
+,ziyarat,ziyarat_masjid_kufa,اعمال مسجد کوفه,13941,1365,1183,1,
+,ziyarat,ziyarat_kazemain,زیارت کاظمین (ع),11764,7699,7660,26,mostly-contained>=95%:namaz_kazem(77%) | contained:ziyarat_masjid_boratha(1%)
+,ziyarat,ziyarat_sahib_zaman,زیارات حضرت صاحب‌الامر (عج),11026,6514,4641,15,mostly-contained>=95%:ziyarat_ale_yasin(45%)
+,ziyarat,ziyarat_imam_reza,زیارت امام رضا (ع),8961,1781,1643,1,
+,amals,mulhaq_daf_tab_ch,دعای دفع تب (کانال),8819,5456,2677,7,contained:dua_ch_042(24%)
+,ziyarat,ziyarat_adab_sardab,آداب سرداب مطهر,8670,4767,647,9,
+,duas,tg_MAFATIH10313_713,دعای جوشن صغیر,8323,3657,3545,3,contained:tg_MAFATIH10313_788(6%)
+,ziyarat,ziyarat_hussein_mutlaqa,زیارات مطلقه امام حسین (ع),8212,3854,2516,1,
+,amals,mulhaq_c680,ادعیة الوسائل الی المسائل و آن ده مناجات است,8108,6041,0,13,contained:mulhaq_c686(17%) | contained:mulhaq_c682(16%) | contained:mulhaq_d626(17%) | contained:mulhaq_d620(18%) | contained:mulhaq_d622(20%) | contained:mulhaq_c688(23%) | contained:mulhaq_c684(21%) | contained:mulhaq_erf524(13%)
+,duas,dua_ch_025,دعای قنوت امام محمد جواد علیه السلام,7482,2633,2629,1,contained:dua_hifz_1(20%)
+,duas,namaz_kazem,نماز امام کاظم (ع),7159,5652,317,25,mostly-contained>=95%:ziyarat_kazemain(77%)
+,duas,dua_ism_azam_amir,دعای اسم اعظم امیرالمؤمنین (ع) — هر روز,6448,4726,554,26,
+,duas,dua_asharat,دعای عشرات,6428,3058,3051,7,contained:tg_MAFATIH10313_893(3%)
+,amals,mulhaq_hirz_nabi,حرز پیامبر اکرم (ص),6334,4287,1145,10,contained:dua_ch_042(29%) | contained:tg_MAFATIH10313_616(17%) | contained:tg_MAFATIH10313_1852(17%)
+,amals,amal_167,فضیلت و اعمال شب عرفه,6307,3317,2186,8,contained:dua_ch_042(27%) | mostly-contained>=95%:dua_musa(59%)
+,ziyarat,ziyarat_fazilat_amir,فضیلت زیارت امیرالمؤمنین (ع),6296,5007,5007,36,mostly-contained>=95%:ziyarat_amir_mutlaqa(39%)
+,duas,dua_sayfi_saghir,دعای سیفی صغیر,6237,4444,4047,27,
+,duas,dua_maqatel,دعا مقاتل,6195,3076,1826,8,contained:dua_ayat_rizq(23%) | contained:zekr_afzayesh_rizq_2(23%)
+,amals,amal_002,اعمال مشترک ماه رجب,6001,4864,338,22,contained:amal_009(15%) | contained:amal_016(8%) | contained:amal_195(3%) | mostly-contained>=95%:amal_003(45%) | contained:amal_004(6%) | contained:amal_005(49%) | contained:amal_012(1%) | contained:dua_ya_man_arju(12%) | contained:mulhaq_b523(1%) | contained:dua_qabl_nawm(1%) | mostly-contained>=95%:amal_006(28%) | contained:ziyarat_masjid_saasa(1%)
+,duas,dua_afzal_zikr,افضل ذکر (توصیه امام مهدی ع),5816,2346,2272,5,contained:amal_054(2%) | contained:amal_ch_312(2%) | contained:tg_MAFATIH10313_276(2%) | contained:amal_052(7%)
+,amals,amal_230,تعقیب نماز ظهر,5792,4366,1162,28,contained:dua_tulu_ghurub(25%) | contained:amal_232(23%) | contained:taqibat_zuhr(22%) | contained:taqibat_maghrib(37%) | contained:tg_MAFATIH10313_893(3%) | contained:taqibat_isha(17%)
+,duas,salawat_zarrab,صلوات ابوالحسن ضراب اصفهانی,5697,3466,1471,6,contained:ziyarat_rasul_shanbe(51%)
+,duas,namaz_wahshat,نماز وحشت,5615,3846,3817,8,contained:amal_242(46%) | contained:amal_241(23%) | contained:amal_239(34%) | mostly-contained>=95%:amal_240(25%) | contained:dua_panjshanbe(25%) | contained:dua_chaharshanbe(23%) | contained:dua_seshanbe(25%)
+,duas,khawas_surahs,خواص بعضی سوره‌ها,5462,3563,3468,29,contained:khawas_ayat(89%) | contained:dua_laylat_mabit(12%) | mostly-contained>=95%:mulhaq_dua_faraj_afat(14%) | contained:mulhaq_d650(3%) | contained:mulhaq_dua_ghaybat2(5%)
+,ziyarat,ziyarat_hussein_nisf_shaban,زیارت امام حسین (ع) — نیمه شعبان,5261,2123,2093,6,contained:ziyarat_hussein_nisf_rajab(49%)
+,duas,dua_makarim,دعای مکارم الاخلاق (صحیفه سجادیه، دعای ۲۰),5245,104,0,1,
+,duas,dua_samat,دعای سمات,5129,1986,417,5,
+,amals,amal_034,اعمال مشترک ماه شعبان,5074,4042,0,18,contained:amal_040(32%) | contained:dua_salawat_shabaniya(32%) | contained:amal_035(3%) | mostly-contained>=95%:munajat_shabaniyeh(86%)
+,duas,amal_ruz_jome,اعمال و دعاهای روز جمعه,5034,3433,1140,11,mostly-contained>=95%:dua_ch_001(68%)
+,ziyarat,ziyarat_anbia,زیارت انبیا و امامزادگان,5028,3751,1115,21,contained:ziyarat_abdulazim(71%) | contained:ziyarat_masumeh(68%)
+,amals,amal_178,فضیلت و اعمال روز عید غدیر,4838,2504,507,7,contained:amal_180(66%)
+,ziyarat,ziyarat_hussein_arafa,زیارت امام حسین (ع) — روز عرفه,4805,3364,2510,2,
+,ziyarat,ziyarat_adab_hussein,آداب زیارت امام حسین (ع),4767,1053,738,1,
+,amals,amal_171,زیارت امام حسین(ع) در روز عرفه,4736,3059,254,2,
+,amals,amal_046,فضیلت و اعمال شب نیمه شعبان,4635,3348,2652,13,contained:amal_051(51%) | contained:amal_048(2%) | contained:amal_052(10%) | contained:amal_049(28%)
+,duas,nawafil_yawmiyya,نوافل یومیه,4603,2325,2303,14,contained:amal_235(44%)
+,amals,mulhaq_ch_khatm_fatiha,ختم دسته جمعی سوره فاتحه,4546,3115,2302,11,contained:tg_MAFATIH10313_616(21%) | contained:tg_MAFATIH10313_1852(21%) | contained:amal_ch_297(12%) | mostly-contained>=95%:tg_MAFATIH10313_538(12%) | contained:tg_MAFATIH10313_1545(34%) | contained:mulhaq_c610(13%) | contained:amal_160(4%)
+,amals,amal_taqibat_moshtarak,تعقیبات مشترک نمازها (کامل),4358,2326,838,4,contained:amal_baad_tasbih_zahra(25%) | contained:mulhaq_b523(1%) | contained:dua_qabl_nawm(1%) | contained:amal_hafizeh_baad_namaz(7%)
+,ziyarat,ziyarat_askari_panjshanbe,زیارت امام حسن عسکری (ع) — پنجشنبه,4345,3429,2608,12,mostly-contained>=95%:dua_sabah_ali(82%) | contained:ziyarat_mahdi_jome(35%)
+,duas,khawas_ayat,خواص بعضی آیات,4324,3371,3040,28,contained:khawas_surahs(89%) | contained:dua_laylat_mabit(15%) | mostly-contained>=95%:mulhaq_dua_faraj_afat(17%) | contained:mulhaq_d650(4%) | contained:mulhaq_dua_ghaybat2(6%)
+,duas,tg_MahdiMedia5_28674,صحیفه سجادیه – دعای ۳۲: پس از نماز شب در اعتراف به گناه,4302,138,138,1,
+,duas,dua_daily_ramadan_yamani,دعاهای هر روز ماه رمضان,4190,3451,2888,30,contained:dua_ramadan_24(6%) | contained:dua_ramadan_10(6%) | contained:dua_ramadan_22(7%) | contained:dua_ramadan_2(5%) | contained:dua_ramadan_26(5%) | contained:dua_ramadan_6(6%) | contained:dua_ramadan_3(6%) | contained:dua_ramadan_12(7%) | contained:dua_ramadan_15(4%) | contained:dua_ramadan_21(8%) | contained:dua_ramadan_5(6%) | contained:dua_ramadan_13(6%) | contained:dua_ramadan_25(4%) | contained:dua_ramadan_1(8%) | contained:dua_ramadan_27(7%) | contained:dua_ramadan_18(6%) | contained:dua_ramadan_23(5%) | contained:dua_ramadan_7(5%) | contained:dua_ramadan_14(5%) | contained:dua_ramadan_11(5%) | contained:dua_ramadan_28(7%) | contained:dua_ramadan_19(5%) | contained:dua_ramadan_4(6%) | contained:dua_ramadan_17(8%) | contained:dua_ramadan_9(6%) | contained:dua_ramadan_30(7%) | contained:dua_ramadan_20(6%) | contained:dua_ramadan_8(5%) | contained:dua_ramadan_29(5%) | contained:dua_ramadan_16(5%)
+,ziyarat,ziyarat_shuhada_karbala,زیارت شهدای کربلا,4139,2756,2509,21,
+,ziyarat,ziyarat_masjid_sahla,اعمال مسجد سهله,4085,736,654,4,
+,ziyarat,ziyarat_rawda,اعمال روضه منوره,4054,2323,202,5,
+,amals,amal_salat_kusuf,صلاة الکسوف (نماز آیات),4036,2780,2536,16,
+,duas,tg_MahdiMedia5_1338,دعای ۳۱ صحیفه سجادیه: دعای توبه,4002,45,45,1,
+,duas,dua_sabah,دعای صبحگاه,3992,2734,1742,1,contained:dua_hijab_ali(48%)
+,ziyarat,ziyarat_amir_yekshanbe,زیارت امیرالمؤمنین (ع) — یکشنبه,3965,3152,3152,9,contained:ziyarat_hussein_doshanbe(32%) | contained:ziyarat_kazem_reza_jawad_hadi(26%)
+,amals,mulhaq_c620,فصل اول:ادعیه صبح و شام,3892,1498,386,2,contained:amal_195(4%) | contained:mulhaq_b523(2%) | contained:dua_qabl_nawm(2%)
+,duas,munajat_shabaniyeh,مناجات شعبانیه,3820,3023,3018,13,mostly-contained>=95%:amal_034(86%)
+,duas,tg_MahdiMedia5_1261,دعای ۲۷ صحیفه سجادیه: دعا برای مرزداران,3770,1631,97,14,mostly-contained>=95%:tg_MahdiMedia5_37366(65%)
+,duas,dua_ayat_baad_fariza,آیات بعد از هر فریضه (صحیفه مهدویه),3735,2699,2690,3,contained:amal_ch_297(14%)
+,amals,mulhaq_ar_rizq,برای طلب روزی (کانال اعمال),3703,2545,350,16,
+,duas,tg_MahdiMedia5_707,صحیفه سجادیه – دعای ۱۶: دعای طلب عفو از گناهان,3700,1561,81,15,mostly-contained>=95%:tg_MahdiMedia5_27927(69%)
+,amals,mulhaq_darman_faramushi,درمان فراموشی,3565,2583,905,5,contained:tg_MAFATIH10313_1545(39%) | contained:mulhaq_c610(15%)
+,duas,taqibat_mushtarak,تعقیبات مشترکه نمازها,3518,2372,2246,14,contained:mulhaq_b531(13%) | contained:mulhaq_b521(7%) | contained:mulhaq_b517(25%) | contained:mulhaq_b523(2%) | contained:dua_qabl_nawm(2%) | contained:mulhaq_b527(20%)
+,amals,tg_MahdiMedia5_40907,اعمال عید غدیر,3505,2391,1762,12,
+,duas,dua_azkar_ruzane,اذکار و اعمال عبادی روزانه (توصیه سید احمد الحسن ع),3419,2710,2279,14,mostly-contained>=95%:dua_azkar_baad_fajr(21%) | mostly-contained>=95%:mulhaq_ch_azkar_daily(40%) | contained:tg_MAFATIH10313_538(16%) | contained:amal_ch_295(14%) | contained:amal_ch_281(14%) | contained:amal_ch_289(14%) | mostly-contained>=95%:amal_yusuf_zendan(5%) | contained:tg_MAFATIH10313_25(17%) | contained:dua_ya_man_arju(20%) | contained:mulhaq_b523(2%) | contained:dua_qabl_nawm(2%) | contained:tg_MAFATIH10313_24(16%)
+,amals,mulhaq_adhkar_sobh_sham,اذکار و دعاهای هر صبح و شام,3240,1798,154,10,contained:mulhaq_b569(23%) | contained:mulhaq_b567(29%)
+,ziyarat,ziyarat_ale_yasin,زیارت آل یاسین,3225,2617,2617,6,mostly-contained>=95%:ziyarat_sahib_zaman(45%)
+,duas,dua_sabah_ali,دعای صباح,3131,2402,187,8,mostly-contained>=95%:ziyarat_askari_panjshanbe(82%)
+,amals,amal_268,اعمال و دعاهای شب جمعه,3124,2159,68,12,contained:amal_168(64%) | contained:dua_zikr_akhir_panjshanbe(12%) | contained:dua_jome_ghadah_rida(19%)
+,duas,dua_eid_fitr,دعای عید فطر,3053,2076,2035,4,
+,amals,amal_140,اعمال شب عید فطر,3005,2053,86,5,contained:amal_141(6%)
+,amals,amal_096,اعمال روز اول رمضان,2993,2310,45,1,
+,amals,mulhaq_ar_kursi,خواندن آیة‌الکرسی,2904,2213,848,16,contained:tg_MAFATIH10313_538(17%)
+,duas,dua_ch_001,صلوات ضراب اصفهانی,2871,2351,2351,5,mostly-contained>=95%:amal_ruz_jome(68%)
+,amals,mulhaq_c632,فصل هفتم :دعا های وارده برای دفع غم واندوه وخوف,2866,715,562,2,contained:mulhaq_c636(11%)
+,duas,tg_MAFATIH10313_2072,دعای سید احمد الحسن(ع): «قُلْ مَا يَعْبَأُ بِكُمْ رَبِّي لَوْلَا دُعَاؤُكُمْ»,2831,2144,2144,1,
+,amals,tg_MahdiMedia5_24619,اعمال روز عید فطر و احکام نماز عید,2822,2031,2031,8,
+,ziyarat,ziyarat_munajat_kufa,مناجات امیرالمؤمنین در مسجد کوفه,2763,1668,1668,1,
+,amals,amal_196,اعمال روز عاشورا,2737,433,0,1,
+,duas,dua_musa,دعای حضرت موسی,2708,2193,2193,6,mostly-contained>=95%:amal_167(59%)
+,duas,tg_MahdiMedia5_45,دعای اول صحیفهٔ سجادیه: حمد و ستایش خدا,2687,107,72,1,
+,ziyarat,ziyarat_dua_baad_amir,دعای بعد از زیارت امیرالمؤمنین (ع),2654,2086,300,8,contained:ziyarat_amir_mutlaqa(20%) | contained:ziyarat_sar_hussein_najaf(48%)
+,ziyarat,tg_MahdiMedia5_452,سلام و صلوات بر امام کاظم، رضا، جواد و هادی (ع),2625,2142,0,1,contained:tg_MahdiMedia5_10178(100%)
+,ziyarat,tg_MahdiMedia5_10178,صلوات و سلام بر امامان در روز چهارشنبه,2599,2142,2142,1,contained:tg_MahdiMedia5_452(100%)
+,duas,tg_MahdiMedia5_46023,صحیفه سجادیه – دعای ۴۹: دفع نیرنگ و سختی دشمنان,2563,344,344,2,
+,ziyarat,ziyarat_wada_aemma,زیارت وداع ائمه,2550,992,992,2,
+,duas,tg_MahdiMedia5_104,دعای روز چهارشنبه,2509,2014,92,5,contained:tg_MahdiMedia5_948(100%)
+,duas,tg_MahdiMedia5_45904,صحیفه سجادیه – دعای ۴۶: روز عید فطر و روز جمعه,2507,296,296,2,
+,amals,tg_MahdiMedia5_7056,اعمال عید قربان و نماز عید,2506,1947,505,12,
+,duas,tg_MahdiMedia5_1100,صحیفه سجادیه – دعای ۲۲: دعا هنگام سختی و دشواری کارها,2506,37,37,1,
+,duas,tg_MahdiMedia5_948,دعای روز چهارشنبه,2488,2014,2014,5,contained:tg_MahdiMedia5_104(100%)
+,ziyarat,ziyarat_idhn_dukhul,اذن دخول حرم‌های شریفه,2441,190,120,1,
+,amals,tg_MahdiMedia5_203,نماز حضرت فاطمهٔ زهرا (س) در روز جمعه,2413,902,902,1,
+,amals,amal_169,فضیلت و اعمال روز عرفه,2389,1882,1882,12,contained:amal_arafah(99%) | contained:mulhaq_b523(3%) | contained:dua_qabl_nawm(3%)
+,amals,amal_arafah,اعمال روز عرفه (۹ ذی‌الحجه),2347,1882,265,12,contained:amal_169(99%) | contained:mulhaq_b523(3%) | contained:dua_qabl_nawm(3%)
+,amals,amal_086,دعای اللهم انی اسالک من فضلک,2314,509,222,1,
+,amals,amal_180,نماز روز عید غدیر,2310,1879,1879,5,contained:amal_178(66%)
+,duas,tg_MahdiMedia5_27777,صحیفه سجادیه – دعای ۱۲: اعتراف و طلب توبه,2310,117,117,1,
+,ziyarat,ziyarat_niyabat,آداب زیارت به نیابت,2208,899,890,1,
+,duas,tg_MahdiMedia5_32343,صحیفه سجادیه – دعای ۳۷: اعتراف به کوتاهی در ادای شکر,2192,87,72,1,
+,duas,namaz_shab,نماز شب (تهجد),2187,1239,1233,7,
+,duas,tg_MahdiMedia5_45823,صحیفه سجادیه – دعای ۴۴: هنگام ورود ماه رمضان,2166,143,143,2,
+,duas,taqibat_subh,تعقیب نماز صبح,2161,1686,1658,10,contained:tg_MAFATIH10313_893(8%)
+,amals,tg_MahdiMedia5_22112,اعمال ایام البیض و شب نیمه ماه رجب,2144,1348,1348,9,mostly-contained>=95%:tg_MahdiMedia5_2570(87%) | contained:mulhaq_b523(3%) | contained:dua_qabl_nawm(3%) | contained:amal_laylat_nisf_month(4%)
+,amals,tg_MahdiMedia5_24064,اعمال شب پانزدهم ماه رمضان,2133,1606,845,1,mostly-contained>=95%:dua_ch_013(68%)
+,amals,mulhaq_b501,مطلب هشتم: آداب زیارت به نیابت,2124,804,65,1,
+,duas,dua_ayat_mulk,آیه ملک (آل عمران ۲۶),2085,1640,1640,14,mostly-contained>=95%:mulhaq_ar_witr(81%) | mostly-contained>=95%:mulhaq_ar_aqib_shaf(75%)
+,amals,amal_ch_332,چلّه ی نماز موسویه ( واعدنا ),2061,1640,1640,9,contained:amal_ch_274(95%) | mostly-contained>=95%:amal_ch_272(77%) | contained:tg_MAFATIH10313_616(60%) | contained:tg_MAFATIH10313_1852(60%) | contained:amal_160(14%)
+,amals,tg_MahdiMedia5_23646,اعمال شب اول ماه رمضان,2059,1393,643,2,
+,ziyarat,ziyarat_abdulazim,زیارت حضرت عبدالعظیم حسنی,2018,1602,1602,8,contained:ziyarat_anbia(71%)
+,duas,tg_MahdiMedia5_135,دعای شب پنجشنبه,1995,1599,145,6,contained:tg_MahdiMedia5_969(100%)
+,duas,tg_MahdiMedia5_969,دعای شب پنجشنبه,1979,1599,1599,6,contained:tg_MahdiMedia5_135(100%)
+,duas,tg_MahdiMedia5_27486,صحیفه سجادیه – دعای ۵۱: دعا در تضرع و فروتنی,1970,87,87,1,
+,duas,tg_MahdiMedia5_27927,صحیفه سجادیه – دعای ۱۶: طلب عفو از گناهان,1968,1557,1557,15,mostly-contained>=95%:tg_MahdiMedia5_707(69%)
+,duas,tg_MahdiMedia5_27418,صحیفه سجادیه – دعای چهارم: صلوات بر پیروان و تصدیق‌کنندگان رسولان,1954,77,77,1,
+,amals,amal_005,دعاهای امام زمان(عج) برای ماه رجب,1953,1597,1597,5,contained:amal_002(49%)
+,duas,tg_MahdiMedia5_37366,دعای امام سجاد (ع) برای مرزداران (اهل الثغور),1950,1575,1575,13,mostly-contained>=95%:tg_MahdiMedia5_1261(65%)
+,duas,dua_ahd,دعای عهد,1947,1504,1469,1,
+,amals,tg_MahdiMedia5_22611,اعمال روز ۲۷ رجب (روز مبعث),1942,533,533,1,
+,duas,tg_MahdiMedia5_27965,صحیفه سجادیه – دعای ۱۷: پناه بردن به خدا از شیطان,1937,101,101,1,
+,amals,amal_namaz_hussein,نماز امام حسین (ع),1932,852,120,1,
+,amals,tg_MahdiMedia5_40307,اعمال روز پنجشنبه,1917,1502,1502,9,contained:tg_MahdiMedia5_157(100%) | mostly-contained>=95%:tg_MahdiMedia5_983(41%)
+,amals,tg_MahdiMedia5_519,اعمال روز جمعه,1902,927,139,4,contained:amal_ghusl_jome(12%)
+,amals,tg_MahdiMedia5_157,نمازهای روز پنجشنبه,1900,1502,82,8,contained:tg_MahdiMedia5_40307(100%) | mostly-contained>=95%:tg_MahdiMedia5_983(41%)
+,ziyarat,ziyarat_masumeh,زیارت حضرت معصومه (س),1877,1480,1480,7,contained:ziyarat_anbia(68%)
+,amals,amal_003,دعاهای هر روز ماه رجب,1870,1533,1520,3,mostly-contained>=95%:amal_002(45%) | contained:amal_004(19%) | contained:ziyarat_masjid_saasa(2%)
+,amals,amal_156,فضیلت و اعمال روز دحوالارض,1862,1394,32,1,
+,ziyarat,dua_ahd_ziy,دعای عهد,1846,518,518,1,
+,amals,adab_namaz,آداب نماز,1834,781,0,4,contained:dua_qunut(29%)
+,amals,tg_MahdiMedia5_7026,اعمال روز عرفه,1783,1433,472,8,contained:tg_MahdiMedia5_26442(96%) | contained:tg_MahdiMedia5_40541(99%)
+,ziyarat,ziyarat_rasul_shanbe,زیارت رسول خدا (ص) — شنبه,1777,1398,1398,4,contained:salawat_zarrab(51%)
+,ziyarat,ziyarat_hussein_nisf_rajab,زیارت امام حسین (ع) — نیمه رجب,1731,1382,525,6,contained:ziyarat_hussein_nisf_shaban(49%)
+,ziyarat,ziyarat_fazilat_madina,فضیلت زیارت پیامبر و فاطمه و ائمه بقیع,1717,1072,1072,2,
+,duas,tg_MahdiMedia5_27523,صحیفه سجادیه – دعای ۵۲: اصرار در درخواست از خدای متعال,1705,150,150,1,
+,amals,tg_MahdiMedia5_2570,اعمال شب سیزدهم، ایام البیض و شب نیمه رجب,1697,1348,110,9,mostly-contained>=95%:tg_MahdiMedia5_22112(87%) | contained:mulhaq_b523(4%) | contained:dua_qabl_nawm(4%) | contained:amal_laylat_nisf_month(5%)
+,amals,amal_020,اعمال شب اول ماه رجب,1666,307,188,2,contained:amal_021(18%)
+,amals,tg_MahdiMedia5_32797,حرزهای امام صادق، امام رضا، امام جواد و امام هادی (ع),1657,1298,1298,5,contained:tg_MahdiMedia5_1180(99%) | mostly-contained>=95%:dua_ch_007(58%)
+,amals,tg_MahdiMedia5_319,نمازهای شب دوشنبه,1650,823,383,2,contained:amal_195(8%) | contained:mulhaq_b523(4%) | contained:dua_qabl_nawm(4%)
+,amals,mulhaq_b577,دعای ساعت ششم,1648,678,670,1,contained:mulhaq_b575(30%)
+,duas,dua_ch_023,دعای شب سی‌ام ماه رمضان,1635,1281,1281,5,
+,amals,tg_MahdiMedia5_1180,حرزهای امام صادق، امام رضا، امام جواد و امام هادی (ع),1621,1298,847,5,contained:tg_MahdiMedia5_32797(99%) | mostly-contained>=95%:dua_ch_007(59%)
+,amals,amal_051,بهترین دعا برای شب نیمه شعبان,1587,1290,0,9,contained:amal_046(51%)
+,amals,amal_055,دعای شب آخر شعبان و شب اول رمضان,1586,825,0,4,
+,ziyarat,tg_MAFATIH10313_2390,زیارت حضرت فاطمه زهرا (س),1586,1143,1143,1,
+,amals,tg_MAFATIH10313_141,بسته خیرات هدیه به اموات (ختم روز پنج‌شنبه),1557,820,726,1,contained:tg_MAFATIH10313_1588(17%)
+,amals,tg_MahdiMedia5_24603,اعمال شب عید فطر,1549,845,845,5,mostly-contained>=95%:tg_MahdiMedia5_12513(17%)
+,amals,tg_MahdiMedia5_2225,لیلة الرغائب: فضیلت و نماز آن,1547,291,101,1,
+,amals,tg_MahdiMedia5_2317,تعقیب نماز صبح و اذکار پس از نماز فجر (روایت‌شده از امام احمد الحسن (ع)),1539,830,759,2,contained:mulhaq_b523(4%) | contained:dua_qabl_nawm(4%)
+,amals,amal_145,اعمال روز عید فطر,1535,758,53,1,contained:amal_147(40%)
+,duas,tg_MahdiMedia5_27561,صحیفه سجادیه – دعای پنجم: دعا برای خود و اهل ولایتش,1529,77,77,1,
+,amals,amal_ch_271,اعمال ذی‌القعده و ذی‌الحجه (توصیه یمانی),1518,1187,619,3,contained:tg_MAFATIH10313_616(51%) | contained:tg_MAFATIH10313_1852(51%)
+,duas,tg_MahdiMedia5_27596,صحیفه سجادیه – دعای ششم: دعای صبح و شام,1504,1224,1224,12,mostly-contained>=95%:tg_MahdiMedia5_260(67%) | mostly-contained>=95%:tg_MahdiMedia5_2260(67%)
+,amals,tg_MAFATIH10313_1019,نافله و تعقیبات نماز صبح,1495,922,592,6,contained:tg_MAFATIH10313_1472(16%) | contained:tg_MAFATIH10313_1518(16%) | contained:mulhaq_b523(4%) | contained:dua_qabl_nawm(4%)
+,amals,tg_MahdiMedia5_389,نمازهای روز سه‌شنبه,1473,386,167,2,
+,duas,tg_MahdiMedia5_369,دعای شب سه‌شنبه,1473,66,66,1,
+,amals,tg_MahdiMedia5_176,اعمال شب جمعه,1462,1012,190,7,
+,amals,amal_168,دعای آمرزش در شب‌های جمعه و شب عرفه,1436,1148,1148,7,contained:amal_268(64%)
+,duas,dua_ch_003,دعای اللهم من تعبأ وتهیأ,1429,790,748,3,
+,duas,tg_MahdiMedia5_453,تسبیح روز چهارشنبه,1424,1126,53,6,contained:tg_MahdiMedia5_1172(99%) | contained:tg_MahdiMedia5_20040(99%)
+,duas,tg_MahdiMedia5_75,دعای دوم صحیفهٔ سجادیه: صلوات بر رسول خدا,1418,1139,114,11,contained:tg_MahdiMedia5_29091(99%) | contained:tg_MahdiMedia5_2116(98%)
+,amals,tg_MahdiMedia5_41139,اعمال روز مباهله (۲۴ ذی‌الحجه),1417,1077,1077,6,
+,duas,tg_MahdiMedia5_20040,تسبیح روز چهارشنبه,1406,1126,1126,9,contained:tg_MahdiMedia5_453(99%) | contained:tg_MahdiMedia5_1172(100%)
+,amals,mulhaq_dua_tamjid,دعای تمجید حق تعالی,1402,998,399,3,contained:mulhaq_b583(28%) | contained:mulhaq_b585(28%) | mostly-contained>=95%:dua_tamjid(68%)
+,duas,namaz_hussein,نماز امام حسین (ع),1399,811,811,1,
+,duas,tg_MahdiMedia5_1172,تسبیح روز چهارشنبه,1390,1112,1112,9,contained:tg_MahdiMedia5_453(99%) | contained:tg_MahdiMedia5_20040(100%)
+,amals,tg_MahdiMedia5_516,اعمال صبح روز جمعه,1385,517,437,1,contained:tg_MAFATIH10313_538(33%)
+,duas,tg_MahdiMedia5_320,دعای شب دوشنبه,1356,1082,125,7,contained:tg_MahdiMedia5_607(99%)
+,duas,namaz_jafar_tayyar,نماز جعفر طیار,1352,1058,1058,9,contained:dua_ch_044(100%) | contained:amal_ch_297(33%)
+,duas,dua_ch_044,دعای دکتر علاء سالم,1346,1058,913,9,contained:namaz_jafar_tayyar(100%) | contained:amal_ch_297(34%)
+,ziyarat,ziyarat_rasul,زیارت رسول خدا (ص),1343,788,363,3,
+,amals,tg_MahdiMedia5_38824,اعمال شب جمعه,1338,807,807,7,
+,duas,tg_MahdiMedia5_607,دعای شب دوشنبه,1334,1082,1082,7,contained:tg_MahdiMedia5_320(99%)
+,amals,tg_MahdiMedia5_30025,اعمال روز هفدهم ربیع‌الاول (میلاد پیامبر اکرم (ص) و امام صادق (ع)),1326,848,848,8,mostly-contained>=95%:tg_MahdiMedia5_9648(85%) | contained:tg_MAFATIH10313_1588(21%)
+,amals,tg_MahdiMedia5_3197,اعمال شب بیست و هفتم رجب (شب مبعث),1316,650,164,1,
+,amals,tg_MahdiMedia5_40706,اعمال روز جمعه,1305,958,958,6,contained:amal_ghusl_jome(17%)
+,amals,tg_MahdiMedia5_367,نمازهای شب سه‌شنبه,1263,542,212,3,contained:tg_MahdiMedia5_1132(32%)
+,amals,tg_MahdiMedia5_803,تعقیب نماز صبح و اذکار پیش از طلوع آفتاب,1263,765,759,7,contained:mulhaq_b523(5%) | contained:dua_qabl_nawm(5%)
+,duas,tg_MahdiMedia5_27453,صحیفه سجادیه – دعای ۵۰: دعا در ترس از خدا,1263,153,143,1,
+,amals,amal_235,سجده شکر پس از نماز و هنگام نعمت,1241,957,447,10,contained:nawafil_yawmiyya(44%)
+,duas,taqibat_maghrib,تعقیب نماز مغرب,1235,961,961,8,contained:amal_230(37%) | contained:amal_232(74%)
+,duas,sajda_shukr,ذکرهای سجده شکر,1231,959,959,11,
+,amals,mulhaq_b549,دعاهای سجده شکر,1214,744,372,5,contained:mulhaq_b545(17%)
+,amals,amal_122,اعمال شب بیست و سوم ماه رمضان,1180,744,744,3,contained:amal_123(21%)
+,duas,dua_ch_004,دعای هر روز ماه رجب,1167,934,934,3,contained:ziyarat_masjid_saasa(3%)
+,duas,tg_MAFATIH10313_1340,دعای پیش از افطار,1163,230,154,2,contained:tg_MAFATIH10313_1341(14%)
+,amals,amal_ch_274,اعمال چهل روز,1162,928,714,6,contained:amal_ch_332(95%) | contained:tg_MAFATIH10313_616(64%) | contained:tg_MAFATIH10313_1852(64%) | contained:amal_160(16%)
+,amals,amal_namaz_fatima,نماز حضرت زهرا (س),1161,902,154,1,
+,duas,tg_MahdiMedia5_32913,صحیفه سجادیه – دعای ۴۳: هنگام دیدن هلال ماه,1143,685,685,1,
+,amals,mulhaq_c688,مناجات طلب روزی,1131,926,926,2,contained:mulhaq_c680(23%)
+,amals,amal_namaz_jafar,نماز جعفر طیار,1128,709,231,1,contained:mulhaq_b523(5%) | contained:dua_qabl_nawm(5%)
+,duas,salawat_jome,صلوات‌های مخصوص روز جمعه,1128,885,885,1,
+,amals,tg_MahdiMedia5_133,نمازهای شب پنجشنبه,1123,477,32,3,contained:tg_MahdiMedia5_710(40%) | contained:tg_MahdiMedia5_1190(42%)
+,amals,tg_MAFATIH10313_2679,اعمال شب پانزدهم ماه شعبان,1082,812,812,5,contained:amal_ch_297(40%)
+,amals,tg_MahdiMedia5_82,نمازهای شب چهارشنبه,1072,461,0,2,contained:tg_MahdiMedia5_1163(26%)
+,amals,tg_MahdiMedia5_10699,نمازهای شب یکشنبه,1068,355,355,1,
+,amals,tg_MahdiMedia5_9648,اعمال روز هفدهم ربیع‌الاول,1049,848,188,8,mostly-contained>=95%:tg_MahdiMedia5_30025(85%) | contained:tg_MAFATIH10313_1588(26%)
+,amals,amal_006,زیارت رجبیه (الحمدلله الذی اشهدنا),1036,851,851,4,mostly-contained>=95%:amal_002(28%)
+,ziyarat,ziyarat_ch_009,زیارت امام علی (ع) و حضرت زهرا (س) در روز یکشنبه,1022,508,321,1,contained:ziyarat_fatima_yekshanbe(71%)
+,amals,amal_laylat_qadr,اعمال شب‌های قدر,1020,687,665,2,contained:amal_112(31%)
+,amals,tg_MahdiMedia5_24308,اعمال ویژه شب بیست‌وسوم ماه رمضان (شب قدر),1013,632,629,4,contained:tg_MAFATIH10313_1588(26%)
+,ziyarat,tg_MAFATIH10313_1453,زیارت امام سجاد (ع),1012,830,0,2,contained:tg_MahdiMedia5_8190(95%) | contained:tg_MahdiMedia5_13369(95%)
+,ziyarat,tg_MahdiMedia5_305,سلام و صلوات بر صدیقهٔ زهرا (س) در روز یکشنبه,1003,783,498,6,contained:tg_MahdiMedia5_1090(98%) | mostly-contained>=95%:tg_MahdiMedia5_17078(71%)
+,duas,dua_ch_042,دعای حضرت یونس علیه السلام,997,802,802,2,contained:mulhaq_hirz_nabi(29%) | contained:mulhaq_daf_tab_ch(24%) | contained:amal_167(27%)
+,duas,dua_taqib_sobh_ahmad,تعقیب نماز صبح (روایت سید احمد الحسن ع),977,722,722,3,contained:amal_ch_306(45%) | contained:mulhaq_b523(6%) | contained:dua_qabl_nawm(6%)
+,amals,tg_MahdiMedia5_286,اذکار پس از نماز صبح و پیش از طلوع آفتاب,975,707,481,7,contained:mulhaq_b523(6%) | contained:dua_qabl_nawm(6%)
+,ziyarat,ziyarat_mahdi_jome,زیارت حضرت صاحب‌الزمان (عج) — جمعه,967,767,767,3,contained:ziyarat_askari_panjshanbe(35%)
+,amals,mulhaq_c684,منا جات استقاله (چشم پوشی),965,787,787,2,contained:mulhaq_c680(21%)
+,amals,mulhaq_ch_azkar_daily,اذکار روزانه (کانال),959,779,0,2,contained:tg_MAFATIH10313_538(50%) | mostly-contained>=95%:dua_azkar_ruzane(40%)
+,amals,amal_015,دعای آمرزش گناهان در ماه رجب,958,768,768,6,contained:dua_ya_man_arju(57%)
+,ziyarat,tg_MahdiMedia5_1090,سلام و صلوات بر حضرت صدیقه زهرا (س) در روز یکشنبه,957,783,783,6,contained:tg_MahdiMedia5_305(98%) | mostly-contained>=95%:tg_MahdiMedia5_17078(74%)
+,amals,tg_MahdiMedia5_2224,فضائل روزه ماه رجب,955,241,241,2,
+,amals,tg_MahdiMedia5_290,نمازهای روز یکشنبه,926,725,69,3,contained:tg_MahdiMedia5_592(99%)
+,amals,mulhaq_b509,فضیلت تعقیب,921,712,488,6,
+,amals,tg_MahdiMedia5_592,نماز روز یکشنبه,906,725,725,3,contained:tg_MahdiMedia5_290(99%)
+,amals,amal_ch_272,اعمال چله موسویه,898,712,126,4,mostly-contained>=95%:amal_ch_332(77%) | contained:tg_MAFATIH10313_616(79%) | contained:tg_MAFATIH10313_1852(79%)
+,amals,tg_MahdiMedia5_103,نمازهای روز چهارشنبه,897,295,0,1,
+,ziyarat,ziyarat_qobur_momenin,زیارت قبور مؤمنان,893,705,705,7,
+,amals,ziyarat_ahl_qubur_adab,آداب زیارت اهل قبور,881,547,70,3,
+,ziyarat,ziyarat_sar_hussein_najaf,زیارت سر امام حسین (ع) نزد قبر امیرالمؤمنین,876,699,699,3,contained:ziyarat_dua_baad_amir(48%) | contained:ziyarat_amir_mutlaqa(7%)
+,amals,mulhaq_d622,مناجات طلب حج,875,705,705,2,contained:mulhaq_c680(20%)
+,amals,tg_MahdiMedia5_4708,اعمال شب نیمه ماه رمضان,872,585,0,1,
+,duas,dua_afzayesh_rizq,دعای افزایش رزق مادی و معنوی,871,710,710,1,contained:amal_ch_278(78%) | contained:amal_ch_284(98%)
+,amals,tg_MahdiMedia5_391,عوذهٔ روز سه‌شنبه,865,700,99,1,contained:tg_MahdiMedia5_659(99%)
+,amals,amal_049,زیارت امام زمان در شب نیمه شعبان,858,715,0,2,contained:amal_046(28%)
+,amals,tg_MAFATIH10313_1545,درمان کمر درد (از سید احمد الحسن(ع)),853,671,671,3,contained:mulhaq_ch_khatm_fatiha(34%) | contained:mulhaq_darman_faramushi(39%) | contained:mulhaq_c610(50%)
+,duas,tg_MahdiMedia5_42596,صحیفه سجادیه – دعای ۴۰: هنگام شنیدن خبر مرگ یا یاد مرگ,844,142,142,1,
+,duas,dua_seshanbe,دعای روز سه‌شنبه,837,660,660,3,contained:amal_240(100%) | contained:namaz_wahshat(25%)
+,amals,mulhaq_d620,مناجات طلب توبه,829,677,677,2,contained:mulhaq_c680(18%)
+,duas,dua_panjshanbe,دعای روز پنجشنبه,818,645,645,2,contained:amal_242(65%) | contained:namaz_wahshat(25%)
+,duas,tg_MahdiMedia5_42399,صحیفه سجادیه – دعای ۳۴: هنگام گرفتاری یا دیدن رسوایی گنهکار,817,673,673,4,contained:tg_MahdiMedia5_1405(94%)
+,amals,tg_MahdiMedia5_35715,عبادت در شب نیمه شعبان,810,92,92,1,contained:tg_MahdiMedia5_23163(20%)
+,amals,adab_nawm_mulhaq,آداب خواب (ملحقات),809,571,0,4,contained:mulhaq_b561(38%) | contained:awdha_ihtilam(15%)
+,amals,mulhaq_c686,مناجات سفر,804,662,662,2,contained:mulhaq_c680(17%)
+,amals,tg_MAFATIH10313_1020,نافله و تعقیبات نماز ظهر,792,609,609,1,contained:tg_MAFATIH10313_1472(28%) | contained:tg_MAFATIH10313_1518(28%)
+,duas,tg_MahdiMedia5_32489,دعای سریع‌الاجابه,769,598,598,1,contained:tg_MahdiMedia5_13471(99%) | mostly-contained>=95%:mulhaq_c650(31%)
+,amals,mulhaq_c682,مناجات استخاره,767,634,634,1,contained:mulhaq_c680(16%)
+,duas,dua_tulu_ghurub,دعاهای زمان طلوع و غروب آفتاب,767,591,591,4,contained:amal_230(25%)
+,duas,tg_MahdiMedia5_13471,دعای سریع‌الاجابه,752,598,454,1,contained:tg_MahdiMedia5_32489(99%) | mostly-contained>=95%:mulhaq_c650(31%)
+,amals,tg_MahdiMedia5_100,اذکار روز چهارشنبه (تعقیب نماز صبح و مغرب),749,467,252,2,
+,amals,mulhaq_bayn_ghurub_nawm,اعمال مابین غروب تا خواب,745,589,589,2,contained:mulhaq_b523(8%) | contained:dua_qabl_nawm(8%)
+,duas,tg_MahdiMedia5_27103,صحیفه سجادیه – دعای ۳۳: دعای استخاره,737,178,152,1,
+,amals,amal_232,تعقیب نماز مغرب,733,574,574,8,contained:amal_230(23%) | contained:taqibat_maghrib(74%)
+,amals,dua_tamjid,دعای تمجید روزانه,727,577,577,1,mostly-contained>=95%:mulhaq_dua_tamjid(68%)
+,duas,dua_hifz_1,دعاء للحفظ,726,554,149,1,contained:dua_ch_025(20%)
+,duas,tg_MahdiMedia5_1405,دعای ۳۴ صحیفه سجادیه: هنگام گرفتاری یا دیدن رسوایی گنهکار,724,597,34,3,contained:tg_MahdiMedia5_42399(94%)
+,amals,amal_109,اعمال مشترک شب‌های قدر,722,578,578,2,contained:amal_112(42%)
+,amals,tg_MahdiMedia5_4758,فضیلت خواندن آیة‌الکرسی,720,286,267,2,contained:tg_MAFATIH10313_538(58%)
+,amals,mulhaq_c622,فصل دوم :بعضی از دعاهای وقت خوابیدن و بیدار شدن,718,396,359,3,contained:mulhaq_b555(77%)
+,ziyarat,ziyarat_hussein_doshanbe,زیارت امام حسین (ع) — دوشنبه,716,570,570,2,contained:ziyarat_hasan_hussein_doshanbe(31%) | contained:ziyarat_amir_yekshanbe(32%) | contained:ziyarat_ch_010(33%)
+,duas,tg_MahdiMedia5_27871,مناجات پانزدهم: مناجات زاهدین,704,318,318,1,
+,amals,tg_MAFATIH10313_535,اعمال روز عید فطر,703,418,300,2,
+,amals,tg_MahdiMedia5_292,عوذهٔ روز یکشنبه,700,556,0,1,contained:tg_MahdiMedia5_1084(99%)
+,amals,amal_114,احیای شب قدر,698,561,0,3,contained:amal_115(80%) | contained:amal_112(43%)
+,amals,amal_baad_tasbih_zahra,دعای بعد از تسبیحات حضرت زهرا,697,572,572,2,contained:amal_taqibat_moshtarak(25%)
+,amals,mulhaq_d626,مناجات شکر خدا,697,550,550,1,contained:mulhaq_c680(17%)
+,amals,tg_MahdiMedia5_1084,عوذه روز یکشنبه,685,556,556,1,contained:tg_MahdiMedia5_292(99%)
+,amals,mulhaq_taawidh_sahr,تعویذ بطلان سحر,677,348,245,3,contained:mulhaq_c610(61%) | contained:dua_daf_sharr(31%)
+,duas,taqibat_zuhr,تعقیب نماز ظهر,672,522,522,2,contained:amal_230(22%)
+,amals,tg_MahdiMedia5_728,نماز روز پنجشنبه,669,503,492,2,
+,amals,mulhaq_b503,فصل اول: اعمال مابین الطلوعین,667,262,179,1,
+,duas,dua_ch_018,دعای یا من ارجوه,665,488,488,1,
+,amals,amal_ch_275,نافله نماز صبح,663,504,304,3,contained:amal_ghusl_jome(29%) | contained:tg_MAFATIH10313_460(97%)
+,duas,dua_daim_fadl,ذکر یا دائم الفضل (شب جمعه و عید),656,464,464,6,
+,amals,tg_MahdiMedia5_4238,اعمال سحرهای ماه رمضان,646,188,188,2,contained:tg_MAFATIH10313_1588(39%)
+,amals,tg_MAFATIH10313_182,نماز عیدین (فطر و قربان),644,360,193,1,contained:tg_MAFATIH10313_803(29%) | contained:tg_MAFATIH10313_804(29%)
+,duas,tg_MahdiMedia5_245,تسبیح روز شنبه,643,494,0,2,contained:tg_MahdiMedia5_1052(97%) | contained:tg_MahdiMedia5_1253(97%)
+,amals,adab_wudu,آداب وضو,636,36,36,1,
+,amals,tg_MAFATIH10313_1742,اعمال شب آخر ماه رمضان,635,408,408,2,
+,duas,tg_MahdiMedia5_28752,صحیفه سجادیه – دعای ۳۸: عذرخواهی از حقوق بندگان,633,505,505,6,
+,amals,tg_MAFATIH10313_460,اعمال روز جمعه,632,504,504,4,contained:amal_ghusl_jome(31%) | contained:amal_ch_275(97%)
+,duas,tg_MahdiMedia5_28560,صحیفه سجادیه – دعای ۲۹: هنگام تنگی روزی,632,514,514,5,
+,amals,tg_MahdiMedia5_2179,استغفار و دعای امام سجاد (ع) در آغاز ماه رجب,631,387,313,1,
+,amals,tg_MahdiMedia5_20687,اعمال روز جمعه,624,446,380,2,contained:amal_ghusl_jome(32%)
+,amals,hirz_ayn,حرز چشم‌زخم,622,481,0,4,contained:dua_hirz_amir(98%)
+,duas,tg_MahdiMedia5_28826,صحیفه سجادیه – دعای ۴۱: درخواست پوشش و نگهداری,619,508,508,6,
+,amals,amal_132,اعمال شب آخر رمضان,617,331,40,3,contained:mulhaq_b523(10%) | contained:dua_qabl_nawm(10%) | contained:amal_133(41%)
+,duas,tg_MahdiMedia5_1446,دعای ۳۸ صحیفه سجادیه: عذرخواهی از حقوق بندگان,615,470,37,6,
+,duas,tg_MahdiMedia5_1305,دعای ۲۹ صحیفه سجادیه: هنگام تنگی روزی,614,479,37,4,
+,duas,tg_MahdiMedia5_1052,تسبیح روز شنبه,611,494,494,2,contained:tg_MahdiMedia5_245(97%) | contained:tg_MahdiMedia5_1253(99%)
+,amals,dafn_mayyit,آداب دفن میت,603,313,170,2,contained:mulhaq_ahkam_dafn(47%)
+,amals,amal_223,اعمال عید نوروز,603,438,0,2,contained:tg_MAFATIH10313_1680(87%)
+,duas,tg_MahdiMedia5_1515,دعای ۴۱ صحیفه سجادیه: درخواست پوشش و نگهداری,601,492,88,6,
+,duas,dua_hirz_amir,حرز امیرالمؤمنین (ع) — وسعت رزق و دفع شر,600,481,481,4,contained:hirz_ayn(98%)
+,amals,tg_MahdiMedia5_9294,دعای شب جمعه در سجده آخر نافله عشا,599,344,344,1,
+,ziyarat,tg_MAFATIH10313_797,زیارت غدیریه – فراز ۱۹: لعن غاصبان حق ولی خدا,594,473,473,1,contained:ziyarat_ch_001(7%) | contained:tg_MAFATIH10313_714(8%)
+,amals,amal_082,اعمال و دعاهای مشترک روزهای رمضان,591,185,39,2,contained:amal_087(42%)
+,amals,mulhaq_b553,فصل سوم: اعمال مابین غروب آفتاب تا وقت خواب,590,460,441,5,contained:mulhaq_b541(39%) | contained:mulhaq_b523(10%) | contained:dua_qabl_nawm(10%)
+,amals,tg_MahdiMedia5_5466,خواندن آیة‌الکرسی هفت بار پیش از خواب به مدت چهل روز,584,286,286,2,contained:tg_MAFATIH10313_538(66%)
+,ziyarat,tg_MahdiMedia5_29260,سلام بر رسول خدا (ص) در سالروز رحلت,581,440,440,1,
+,ziyarat,tg_MahdiMedia5_17078,زیارت حضرت فاطمه زهرا (س) در روز یکشنبه,577,458,458,4,mostly-contained>=95%:tg_MahdiMedia5_305(71%) | mostly-contained>=95%:tg_MahdiMedia5_1090(74%)
+,amals,tg_MahdiMedia5_2383,سفارش به نماز شب و دعا برای مؤمنان,569,388,213,3,contained:tg_MahdiMedia5_7088(63%)
+,amals,tg_MahdiMedia5_5258,اعمال شب و روز عید فطر,569,370,75,2,
+,amals,amal_ch_286,نافله نماز مغرب,563,371,272,3,
+,amals,amal_ch_283,نماز لیلة‌الدفن,562,417,371,2,contained:tg_MAFATIH10313_538(69%) | contained:tg_MAFATIH10313_1588(42%)
+,amals,amal_ch_287,نماز شب هشتم ماه مبارک شعبان,558,405,91,2,contained:tg_MAFATIH10313_1491(65%) | contained:tg_MAFATIH10313_1535(80%)
+,amals,amal_ch_278,دعا ی افزایش رزق مادی و معنوی,557,453,0,1,contained:amal_ch_284(76%) | contained:dua_afzayesh_rizq(78%)
+,amals,amal_tolue_ghorub,دعاهای وقت طلوع و غروب آفتاب,552,205,57,1,
+,amals,tg_MahdiMedia5_352,حرز امام حسن و امام حسین (ع),549,383,27,2,contained:tg_MahdiMedia5_5867(96%)
+,duas,azkar_masa,اذکار عصر و مغرب,549,432,330,4,
+,duas,tg_MAFATIH10313_798,دعای رسول الله (ص) در روز عرفه,547,87,87,1,
+,duas,tg_MahdiMedia5_4259,دعای هنگام افطار,546,425,425,2,contained:tg_MahdiMedia5_23670(99%)
+,amals,tg_MahdiMedia5_368,دعا مغز عبادت است,545,0,0,1,
+,amals,mulhaq_erf524,مناجات طلب حوائج,543,437,437,1,contained:mulhaq_c680(13%)
+,amals,tg_MahdiMedia5_26488,اعمال شب عید قربان (شب دهم ذی‌الحجه),540,244,244,1,mostly-contained>=95%:tg_MahdiMedia5_12513(45%)
+,amals,tg_MahdiMedia5_983,نماز روز پنجشنبه (روایت دوم),531,398,398,1,mostly-contained>=95%:tg_MahdiMedia5_157(41%) | mostly-contained>=95%:tg_MahdiMedia5_40307(41%)
+,amals,mulhaq_b567,دعا برای ایمنی از شر درندگان، گزندگان، شیطان، غولان و دزدان,530,418,418,3,contained:mulhaq_adhkar_sobh_sham(29%)
+,amals,tg_MahdiMedia5_23670,دعاهای هنگام افطار,530,425,129,2,contained:tg_MahdiMedia5_4259(99%)
+,amals,tg_MahdiMedia5_7447,اعمال روز مباهله,529,410,37,2,
+,amals,mulhaq_c592,برای گشایش در کار,519,275,49,1,
+,amals,tg_MahdiMedia5_11041,اذکار روز چهارشنبه,519,411,411,2,
+,ziyarat,tg_MahdiMedia5_7037,زیارت امام حسین (ع) در روز عرفه,518,383,383,1,
+,duas,tg_MahdiMedia5_291,تسبیح روز یکشنبه,515,386,108,1,contained:tg_MahdiMedia5_1083(97%) | contained:tg_MahdiMedia5_1275(96%)
+,duas,dua_shifa_sar,دعای شفا درد سر,507,97,96,1,
+,amals,amal_009,ثواب ذکر لا اله الا الله در ماه رجب,506,406,406,4,contained:amal_002(15%) | contained:amal_016(67%) | contained:amal_195(27%) | contained:amal_012(9%) | contained:mulhaq_b523(13%) | contained:dua_qabl_nawm(13%)
+,amals,mulhaq_c638,فصل هشتم : دعاهای وارده برای رفع دردها وبیماری ها,505,238,238,3,contained:dua_shifa_marad(60%)
+,duas,taqibat_isha,تعقیب نماز عشاء,500,381,381,1,contained:amal_230(17%)
+,amals,amal_salat_ghafila,صلاة الغفيلة (نماز غفیله),498,383,340,1,
+,amals,mulhaq_b527,دعای مکنون وفضیلت آن,497,407,98,2,contained:taqibat_mushtarak(20%)
+,amals,tg_MahdiMedia5_32698,حرز پیامبر (ص),493,0,0,1,
+,amals,tg_MahdiMedia5_5867,حرزهای امام حسن و امام حسین (ع),492,383,383,2,contained:tg_MahdiMedia5_352(96%)
+,amals,amal_225,اعمال ماه های رومی (شمسی),487,172,31,1,
+,duas,tg_MAFATIH10313_36,اذکار توصیه شده توسط سید یمانی ع برای حفظ,486,362,362,4,contained:mulhaq_b523(12%) | contained:dua_qabl_nawm(12%)
+,duas,tg_MahdiMedia5_1083,تسبیح روز یکشنبه,483,386,386,1,contained:tg_MahdiMedia5_291(97%) | contained:tg_MahdiMedia5_1275(99%)
+,amals,mulhaq_c572,ایضا برای رفع مرض,482,238,78,2,contained:mulhaq_c576(21%)
+,amals,mulhaq_b569,صلواتی که فضیلت بسیاری برای آن نقل شده,475,384,384,2,contained:mulhaq_adhkar_sobh_sham(23%)
+,amals,tg_MahdiMedia5_42598,ذکر روزانهٔ ماه صفر,475,204,204,1,contained:amal_199(70%) | contained:tg_MAFATIH10313_2931(70%)
+,amals,mulhaq_ar_taqib_asr,اذکار بعد از نماز عصر,474,345,0,1,contained:tg_MAFATIH10313_1588(48%)
+,amals,mulhaq_b507,دعای تکبیرات,471,359,359,2,
+,amals,tg_MAFATIH10313_1023,نافله و تعقیبات نماز مغرب,470,375,375,5,contained:tg_MAFATIH10313_1472(44%) | contained:tg_MAFATIH10313_1518(44%)
+,ziyarat,tg_MAFATIH10313_2248,زیارت رسول الله (ص),466,371,179,1,
+,amals,amal_115,دعای امام سجاد(ع) در شب قدر,465,373,373,1,contained:amal_114(80%)
+,duas,dua_shifa,دعای شفا,460,313,283,2,
+,amals,tg_MAFATIH10313_1680,اعمال روز نوروز,457,355,355,1,contained:amal_223(87%)
+,amals,mulhaq_b517,فضیلت حَمد و آیَةُ الکُرسی و آیه ی شهادت و آیه ملک بعد از هر نماز,451,351,280,2,contained:taqibat_mushtarak(25%)
+,amals,tg_MahdiMedia5_1852,نماز شب و نمازهای مستحب (چگونگی نماز شب),451,351,351,2,contained:tg_MahdiMedia5_136(98%)
+,amals,mulhaq_b555,دعاهای زمان خوابیدن و بیدار شدن,446,359,107,3,contained:mulhaq_c622(77%)
+,amals,tg_MAFATIH10313_842,اعمال شب عید غدیر,439,189,163,1,
+,amals,adab_bit_khala,آداب بیت‌الخلاء,438,82,0,1,
+,amals,mulhaq_adhkar_waswasa,اذکار حدیث نفس و دفع وسوسه,434,315,31,3,mostly-contained>=95%:mulhaq_b541(47%)
+,amals,tg_MahdiMedia5_136,سفارش به نمازهای مستحب: غفیله و نماز شب,434,351,30,2,contained:tg_MahdiMedia5_1852(98%)
+,amals,amal_217,اعمال ماه جمادی‌الآخر و نماز چهار رکعتی آن,432,279,162,3,
+,amals,tg_MAFATIH10313_1410,اعمال شب مبعث (۲۷ رجب),432,200,110,1,
+,duas,dua_azkar_baad_fajr,اذکار بعد از نماز صبح (توصیه سید احمد الحسن ع),432,341,290,6,mostly-contained>=95%:dua_azkar_ruzane(21%) | contained:mulhaq_b523(14%) | contained:dua_qabl_nawm(14%)
+,amals,tg_MahdiMedia5_2087,سفارش به دعا (دعا برای تمکین قائم آل محمد),429,301,0,1,contained:tg_MahdiMedia5_7145(94%)
+,amals,amal_256,اذکار بعد از نماز عصر,416,335,0,1,
+,duas,taqibat_asr,تعقیب نماز عصر,415,335,335,1,
+,amals,mulhaq_ar_taqib_sobh,تعقیب نماز صبح,412,248,0,1,
+,amals,amal_147,نماز عید فطر,408,332,332,1,contained:amal_145(40%)
+,amals,tg_MahdiMedia5_857,نماز شب دوشنبه (روایت دوم),393,287,287,2,
+,amals,tg_MahdiMedia5_7120,دعا برای چهل مؤمن,391,141,141,1,
+,amals,tg_MAFATIH10313_1535,نماز شب بیست‌وششم ماه شعبان,389,314,314,1,contained:amal_ch_287(80%) | contained:tg_MAFATIH10313_1491(84%) | contained:tg_MahdiMedia5_1785(21%)
+,amals,mulhaq_dua_faraj_afat,دعای فرج از آفات,388,279,57,1,mostly-contained>=95%:khawas_ayat(17%) | mostly-contained>=95%:khawas_surahs(14%)
+,amals,tg_MahdiMedia5_909,نماز روز سه‌شنبه,384,254,254,2,
+,amals,amal_shawal,اعمال ماه شوال,382,301,298,2,contained:amal_141(45%)
+,amals,tg_MahdiMedia5_7145,سفارش به دعا,381,301,301,1,contained:tg_MahdiMedia5_2087(94%)
+,amals,tg_MAFATIH10313_1347,اعمال هر شب ماه مبارک رمضان,375,177,158,3,contained:tg_MAFATIH10313_893(43%)
+,duas,zekr_dafe_vasvas,ذکر دفع وسوسه شیطان و خیالات نفسانی,371,296,296,3,
+,duas,dua_jome_ghadah_rida,دعای روز جمعه (هب لی الغداة رضاک),369,298,298,1,contained:amal_268(19%)
+,amals,tg_MahdiMedia5_637,نماز شب سه‌شنبه,367,268,268,1,
+,amals,tg_MahdiMedia5_3912,پاسداشت نماز شب در روایات,364,244,244,2,contained:tg_MahdiMedia5_1691(91%)
+,amals,dua_ya_man_arju,دعای یا من ارجوه,363,288,288,2,contained:amal_002(12%) | contained:amal_015(57%) | contained:dua_azkar_ruzane(20%)
+,amals,tg_MahdiMedia5_7225,سفارش به نماز شب و اهمیت نماز وتر,357,224,224,1,
+,amals,tg_MahdiMedia5_4973,تعیین شب قدر و قضای نمازها در آن,347,248,0,1,
+,amals,hirz_safar,حرز سفر,346,40,40,1,contained:mulhaq_b523(17%) | contained:dua_qabl_nawm(17%)
+,amals,tg_MahdiMedia5_825,نماز شب یکشنبه,346,278,23,1,contained:tg_MahdiMedia5_43875(98%)
+,amals,tg_MahdiMedia5_14691,وداع آخرین جمعه ماه رمضان,342,68,68,1,
+,amals,tg_MAFATIH10313_1427,اعمال مشترک ماه شعبان,340,196,183,2,contained:tg_MAFATIH10313_893(43%)
+,amals,mulhaq_b551,دعا برای برادران مومن در سجده,339,270,0,1,
+,amals,amal_rajab_ruz1,اعمال روز اول رجب,336,184,152,1,
+,amals,amal_136,دعای روز سی‌ام رمضان,335,259,259,2,contained:amal_137(96%)
+,amals,tg_MahdiMedia5_38146,فضیلت نماز شب,335,256,256,2,contained:tg_MahdiMedia5_20055(98%)
+,amals,tg_MahdiMedia5_902,بلند خواندن قرائت در نماز شب,330,136,37,1,
+,amals,tg_MahdiMedia5_12538,ذکر «استغفر الله و اسأله التوبة» در ماه رجب,330,271,271,2,
+,amals,mulhaq_c646,دعای (یا من اظهر الجمیل),328,262,0,1,contained:mulhaq_c644(4%)
+,amals,tg_MahdiMedia5_1454,سفارش سید احمد الحسن (ع) به نماز شب,323,259,259,2,contained:tg_MahdiMedia5_7088(89%)
+,duas,dua_qunut,دعاهای قنوت,314,251,251,2,contained:adab_namaz(29%)
+,amals,amal_137,دعای ختم قرآن,311,259,29,2,contained:amal_136(96%)
+,duas,tg_MAFATIH10313_24,دعای شامگاه,311,250,250,1,contained:dua_azkar_ruzane(16%)
+,amals,mulhaq_c610,برای دفع شیطان و جادوگران و جنیان,308,245,49,1,contained:mulhaq_taawidh_sahr(61%) | contained:mulhaq_ch_khatm_fatiha(13%) | contained:mulhaq_darman_faramushi(15%) | contained:tg_MAFATIH10313_1545(50%)
+,amals,tg_MahdiMedia5_1691,بر نماز شب مواظبت کنید,304,244,135,2,contained:tg_MahdiMedia5_3912(91%)
+,duas,tg_MahdiMedia5_24017,دعای روز سیزدهم ماه رمضان,304,149,137,2,
+,amals,tg_MahdiMedia5_21789,اعمال دیگر ماه رجب: زیارت امام رضا (ع) و عمره,300,221,221,1,
+,duas,tg_MahdiMedia5_14850,ذکر «سبحانه هو الله الواحد القهار» (برای ازدواج و حاجات دیگر),300,163,163,1,
+,duas,tg_MahdiMedia5_24051,دعای روز چهاردهم ماه رمضان,300,149,149,2,
+,amals,tg_MahdiMedia5_1792,شرف مؤمن نماز شب اوست,297,196,0,2,
+,amals,tg_MahdiMedia5_13,تعیین نیمه‌شب و بهترین وقت دعا,294,217,0,2,
+,amals,tg_MahdiMedia5_88,سفارش به نماز شب و گریه در آن,294,213,0,1,contained:tg_MahdiMedia5_7088(94%)
+,amals,tg_MahdiMedia5_2614,تعیین نیمه شب,294,241,195,2,contained:tg_MahdiMedia5_7089(86%)
+,amals,mulhaq_b575,دعای ساعت پنجم,293,241,54,1,contained:mulhaq_b577(30%)
+,duas,tg_MahdiMedia5_164,صلوات ویژهٔ امام حسن عسکری (ع),292,207,29,2,contained:tg_MahdiMedia5_10206(94%)
+,duas,tg_MahdiMedia5_30091,آیات برای افزایش روزی,292,205,205,1,
+,amals,tg_MahdiMedia5_710,نماز شب پنجشنبه,278,222,222,1,contained:tg_MahdiMedia5_133(40%)
+,amals,tg_MahdiMedia5_16981,تعیین نیمه شب و بهترین وقت نماز شب,276,211,211,2,
+,amals,tg_MahdiMedia5_20204,شرافت مؤمن در نماز شب,274,196,196,2,
+,duas,tg_MahdiMedia5_39905,دعای حضرت فاطمه زهرا (ع) در روز سه‌شنبه,270,194,194,1,contained:dua_zahra_seshanbe(89%) | contained:tg_MahdiMedia5_7404(89%) | contained:tg_MahdiMedia5_17146(92%)
+,amals,tg_MahdiMedia5_7172,سفارش به نماز شب,268,214,214,1,
+,amals,amal_mubahila,اعمال روز مباهله (۲۴ ذی‌الحجه),267,217,0,1,contained:amal_184(12%) | contained:amal_183(12%)
+,amals,mulhaq_c652,دعای الحاح,266,218,0,1,contained:mulhaq_c644(3%)
+,amals,tg_MahdiMedia5_7088,سفارش به نماز شب و دعا و گریه در آن,265,213,213,1,contained:tg_MahdiMedia5_88(94%) | contained:tg_MahdiMedia5_1009(79%) | contained:tg_MahdiMedia5_1454(89%) | contained:tg_MahdiMedia5_2383(63%)
+,amals,amal_182,صیغه عقد اخوت و برادری,264,209,0,1,
+,amals,amal_ch_306,دعا حجاب و محفوظ ماندن از شیاطین جنی,263,207,100,2,contained:dua_taqib_sobh_ahmad(45%)
+,amals,mulhaq_b531,دعای طول عمر,262,210,0,1,contained:taqibat_mushtarak(13%)
+,amals,tg_MahdiMedia5_4370,نماز شب پنجم ماه رمضان,260,184,104,3,
+,amals,amal_ch_338,ختم سوره فاتحه,257,209,37,2,
+,amals,tg_MahdiMedia5_693,نماز روز چهارشنبه,257,208,183,1,
+,amals,tg_MahdiMedia5_12537,استغفار با شهادت به توحید در ماه رجب,257,148,148,3,
+,duas,tg_MahdiMedia5_10206,صلوات مخصوص امام حسن عسکری (ع),254,207,207,2,contained:tg_MahdiMedia5_164(94%) | mostly-contained>=95%:ziyarat_salawat_hujaj(8%)
+,amals,mulhaq_d652,ذم تشبه به کفار و میل به آنها,251,197,0,2,contained:mulhaq_d656(45%)
+,amals,tg_MahdiMedia5_2157,ذکر استغفار ماه رجب,251,148,31,3,
+,amals,mulhaq_c574,ایضا دعاهای عافیت از علل و اسقام,248,173,173,1,
+,duas,tg_MahdiMedia5_39654,دعای حضرت فاطمه زهرا (ع) در روز چهارشنبه,248,158,158,1,contained:tg_MahdiMedia5_7430(89%)
+,amals,tg_MahdiMedia5_1132,نماز شب سه‌شنبه,242,193,193,2,contained:tg_MahdiMedia5_367(32%) | contained:tg_MahdiMedia5_894(96%) | contained:tg_MahdiMedia5_10328(96%)
+,amals,tg_MahdiMedia5_37077,دعای روز هجدهم ماه رمضان,241,162,149,1,
+,amals,tg_MahdiMedia5_504,سفارش به نماز شب,240,37,0,2,
+,amals,tg_MahdiMedia5_6919,روزه نُه روز اول ذی‌الحجه و سلام بر امام حسین (ع),240,165,0,2,
+,duas,tg_MahdiMedia5_987,خواندن آیات «و من یتق الله» هزار مرتبه,240,178,178,2,
+,amals,amal_218,اعمال روز سوم جمادی‌الآخر، روز شهادت حضرت فاطمه زهرا(س),238,162,0,1,
+,amals,amal_181,دعای روز عید غدیر هنگام ملاقات,238,199,0,1,
+,amals,amal_052,نمازهای شب نیمه شعبان,236,190,190,1,contained:amal_046(10%) | contained:dua_afzal_zikr(7%)
+,amals,tg_MahdiMedia5_22113,استحباب صدقه به جای روزه مستحب هنگام ناتوانی,235,166,0,1,
+,amals,tg_MahdiMedia5_16289,روزه نه روز اول ذی‌الحجه و سلام بر امام حسین (ع),233,165,165,2,
+,duas,khawas_yasin,خواص سوره یس,232,163,163,1,
+,amals,tg_MAFATIH10313_3122,نماز غُنیه,230,166,155,1,
+,duas,tg_MahdiMedia5_22198,ذکر خدا در هر حال,227,182,182,1,contained:ph_بهترین_ذکر(55%)
+,duas,dua_zikr_akhir_panjshanbe,ذکر آخر روز پنج‌شنبه,225,184,184,1,contained:amal_268(12%) | contained:amal_ch_285(31%) | contained:tg_MAFATIH10313_458(33%)
+,amals,tg_MahdiMedia5_37117,دعای روز نوزدهم ماه رمضان,224,147,147,1,
+,amals,tg_MahdiMedia5_3028,سفارش به نماز شب (دست‌کم دو رکعت),222,176,176,2,contained:tg_MahdiMedia5_1630(90%)
+,duas,tg_MahdiMedia5_14549,دعای روز بیست‌ویکم ماه رمضان,222,160,160,1,
+,amals,tg_MahdiMedia5_7089,تعیین نیمه شب و بهترین وقت نماز شب,221,180,180,2,contained:tg_MahdiMedia5_2614(86%)
+,duas,tg_MAFATIH10313_788,دعای جوشن صغیر – فراز ۲۰,219,176,176,1,contained:tg_MAFATIH10313_713(6%)
+,amals,amal_163,اعمال روز اول ذی‌الحجه,217,124,0,1,
+,amals,dua_shifa_marad,دعاهای برطرف شدن دردها و بیماری ها,216,171,0,3,contained:mulhaq_c638(60%)
+,amals,amal_004,دعای یا من یملک حوائج السائلین,216,178,178,1,contained:amal_002(6%) | contained:amal_003(19%)
+,amals,tg_MahdiMedia5_4232,نماز شب اول ماه رمضان,214,157,27,2,contained:tg_MahdiMedia5_13973(96%)
+,duas,tg_MahdiMedia5_14146,دعای روز هفتم ماه رمضان,213,70,70,1,
+,amals,mulhaq_b585,نامه یوشیع بن نون,212,171,171,1,contained:mulhaq_dua_tamjid(28%)
+,amals,tg_MahdiMedia5_37018,غسل شب هفدهم ماه رمضان,210,135,135,1,
+,duas,tg_MahdiMedia5_14259,دعای روز یازدهم ماه رمضان,210,154,154,1,
+,amals,mulhaq_b561,آداب سرمه کشیدن,209,167,167,1,contained:adab_nawm_mulhaq(38%)
+,amals,amal_112,قرآن به سر گرفتن,209,169,169,2,contained:amal_114(43%) | contained:amal_laylat_qadr(31%) | contained:amal_109(42%)
+,amals,mulhaq_ahkam_dafn,احکام دفن اموات,208,170,0,2,contained:dafn_mayyit(47%)
+,amals,mulhaq_b583,دعاهای ماثوره در هر روز,208,167,0,1,contained:mulhaq_dua_tamjid(28%)
+,duas,dua_hasadat,درمان حسادت و دفع سحر و طلسم,208,144,144,1,
+,duas,tg_MahdiMedia5_14833,تکبیرات و دعای عید فطر,208,105,105,2,
+,duas,tg_MahdiMedia5_14093,دعای روز پنجم ماه رمضان,206,110,110,1,
+,duas,tg_MahdiMedia5_7430,دعای حضرت فاطمه (ع) در روز چهارشنبه,197,158,0,1,contained:tg_MahdiMedia5_39654(89%)
+,amals,amal_021,اعمال روز اول ماه رجب,195,161,0,2,contained:amal_020(18%)
+,amals,tg_MahdiMedia5_13973,نماز شب اول ماه رمضان,195,157,157,2,contained:tg_MahdiMedia5_4232(96%)
+,amals,tg_MahdiMedia5_156,ذکر و تسبیح روز پنجشنبه,194,123,123,1,
+,duas,tg_MahdiMedia5_14173,دعای روز هشتم ماه رمضان,194,70,70,1,
+,amals,tg_MahdiMedia5_2049,بلند خواندن در نماز شب و دعای امام علی (ع),187,148,136,1,
+,amals,tg_MahdiMedia5_3360,صلوات بسیار در ماه شعبان,187,109,64,2,
+,amals,tg_MahdiMedia5_393,ذکری برای محافظت از شیطان,186,128,36,1,mostly-contained>=95%:tg_MahdiMedia5_668(80%)
+,duas,tg_MahdiMedia5_17458,دعای حضرت فاطمه زهرا (س) در روز دوشنبه,186,151,151,1,contained:dua_zahra_doshanbe(97%) | contained:tg_MahdiMedia5_7568(97%)
+,amals,tg_MahdiMedia5_17,ذکر و تسبیح روز یکشنبه,182,123,96,1,
+,duas,tg_MahdiMedia5_14005,دعای روز دوم ماه رمضان,181,109,109,1,
+,amals,amal_087,دعای هر روز ماه رمضان برای بخشش گناهان,180,146,146,1,contained:amal_082(42%)
+,amals,tg_MahdiMedia5_1630,نماز شب را ترک مکن,180,142,47,2,contained:tg_MahdiMedia5_3028(90%)
+,amals,mulhaq_c636,توسل به حضرت پیغمبر (صَلَّى اللّه عَلَيْهِ وَ آلِهِ وَسَلَّمَ) وعلی (عَلَيهِ …,178,141,36,1,contained:mulhaq_c632(11%)
+,amals,tg_MahdiMedia5_36,ذکر و تسبیح روز دوشنبه,178,123,123,1,
+,amals,tg_MahdiMedia5_23761,نماز شب پنجم ماه رمضان,176,141,141,2,
+,duas,dua_ramadan_21,دعای روز 21 رمضان,176,145,145,1,contained:dua_daily_ramadan_yamani(8%)
+,amals,amal_133,دعای وداع رمضان,175,141,141,2,contained:amal_132(41%)
+,amals,tg_MahdiMedia5_92,ذکر و تسبیح روز چهارشنبه,175,123,123,1,
+,amals,mulhaq_namaz_istiqa,نماز استخاره ذات الرقاع,173,0,0,1,
+,amals,tg_MahdiMedia5_1163,نماز شب چهارشنبه,173,137,137,1,contained:tg_MahdiMedia5_82(26%)
+,amals,tg_MahdiMedia5_6031,خواندن منظم سوره بقره,172,112,53,1,
+,duas,dua_ramadan_1,دعای روز 1 رمضان,172,141,141,1,contained:dua_daily_ramadan_yamani(8%)
+,duas,tg_MahdiMedia5_877,ذکر روز دوشنبه,172,115,115,1,
+,amals,tg_MahdiMedia5_373,سفارش به نماز شب، دست‌کم دو رکعت,171,82,0,1,
+,duas,dua_ramadan_17,دعای روز 17 رمضان,171,140,140,1,contained:dua_daily_ramadan_yamani(8%)
+,amals,amal_025,اعمال شب نیمه رجب,170,91,40,2,contained:mulhaq_b523(32%) | contained:dua_qabl_nawm(32%) | contained:amal_laylat_nisf_month(41%)
+,amals,tg_MahdiMedia5_2232,فضیلت نماز شب در روایات,169,97,97,2,
+,amals,amal_123,دعای سلامتی امام زمان(عج),168,137,48,1,contained:amal_122(21%)
+,amals,tg_MAFATIH10313_1588,نماز شب چهارم ماه رمضان,165,133,133,1,contained:mulhaq_ar_taqib_asr(48%) | contained:amal_ch_283(42%) | contained:tg_MAFATIH10313_141(17%) | contained:tg_MahdiMedia5_4238(39%) | contained:tg_MahdiMedia5_9648(26%) | contained:tg_MahdiMedia5_24308(26%) | contained:tg_MahdiMedia5_30025(21%)
+,amals,tg_MahdiMedia5_12513,چهار شب که شایسته است انسان خود را برای عبادت فارغ کند,165,131,105,2,mostly-contained>=95%:tg_MahdiMedia5_24603(17%) | mostly-contained>=95%:tg_MahdiMedia5_26488(45%)
+,duas,dua_ramadan_12,دعای روز 12 رمضان,164,136,136,1,contained:dua_daily_ramadan_yamani(7%)
+,amals,mulhaq_dua_ghaybat2,دعای «اللهم عرفنی نفسک» برای زمان غیبت,160,128,0,1,contained:khawas_ayat(6%) | contained:khawas_surahs(5%)
+,amals,tg_MahdiMedia5_1010,بهترین وقت نماز شب برای استجابت دعا,159,129,122,2,
+,amals,amal_hafizeh_baad_namaz,دعای تقویت حافظه بعد از نماز,158,126,126,1,contained:amal_taqibat_moshtarak(7%)
+,duas,dua_darman_faramoshi,درمان فراموشی,158,76,76,1,
+,amals,amal_008,استغفار مخصوص ماه رجب,157,126,0,2,
+,duas,dua_ramadan_30,دعای روز 30 رمضان,157,131,131,1,contained:dua_daily_ramadan_yamani(7%)
+,amals,tg_MAFATIH10313_1336,نماز لیلة الرغائب,149,72,61,1,
+,duas,dua_ramadan_27,دعای روز 27 رمضان,148,122,122,1,contained:dua_daily_ramadan_yamani(7%)
+,duas,dua_ramadan_5,دعای روز 5 رمضان,148,125,125,1,contained:dua_daily_ramadan_yamani(6%)
+,amals,tg_MahdiMedia5_12535,ذکر «سبحانه هو الله الواحد القهار» در ماه رجب,147,92,92,1,
+,duas,dua_ramadan_22,دعای روز 22 رمضان,146,120,120,1,contained:dua_daily_ramadan_yamani(7%)
+,duas,dua_ramadan_9,دعای روز 9 رمضان,146,122,122,1,contained:dua_daily_ramadan_yamani(6%)
+,duas,tg_MAFATIH10313_338,ذکر ویژهٔ تحویل سال نو,145,116,116,1,
+,duas,dua_ramadan_13,دعای روز 13 رمضان,143,119,119,1,contained:dua_daily_ramadan_yamani(6%)
+,duas,dua_ramadan_28,دعای روز 28 رمضان,143,117,117,1,contained:dua_daily_ramadan_yamani(7%)
+,duas,dua_ramadan_3,دعای روز 3 رمضان,143,118,118,1,contained:dua_daily_ramadan_yamani(6%)
+,duas,dua_ramadan_4,دعای روز 4 رمضان,143,118,118,1,contained:dua_daily_ramadan_yamani(6%)
+,amals,mulhaq_b541,دعا برای رفع پشیمانی و بیماری,142,111,111,1,mostly-contained>=95%:mulhaq_adhkar_waswasa(47%) | contained:mulhaq_b553(39%)
+,duas,dua_ramadan_10,دعای روز 10 رمضان,140,117,117,1,contained:dua_daily_ramadan_yamani(6%)
+,duas,dua_ramadan_6,دعای روز 6 رمضان,140,117,117,1,contained:dua_daily_ramadan_yamani(6%)
+,amals,mulhaq_b521,دعای شیبه هذلی,139,112,91,2,contained:taqibat_mushtarak(7%)
+,duas,dua_ramadan_14,دعای روز 14 رمضان,139,117,117,1,contained:dua_daily_ramadan_yamani(5%)
+,duas,dua_ramadan_20,دعای روز 20 رمضان,139,115,115,1,contained:dua_daily_ramadan_yamani(6%)
+,duas,dua_ramadan_18,دعای روز 18 رمضان,137,113,113,1,contained:dua_daily_ramadan_yamani(6%)
+,amals,tg_MahdiMedia5_1244,برای رهایی از شیطان,136,110,110,1,
+,duas,dua_ramadan_16,دعای روز 16 رمضان,136,114,114,1,contained:dua_daily_ramadan_yamani(5%)
+,amals,amal_ghusl_jome,غسل جمعه و دعای آن,134,108,30,1,contained:amal_ch_275(29%) | contained:tg_MAFATIH10313_460(31%) | contained:tg_MahdiMedia5_519(12%) | contained:tg_MahdiMedia5_20687(32%) | contained:tg_MahdiMedia5_40706(17%)
+,amals,mulhaq_b545,در فضیلت و کیفیت سجده شکر,133,107,0,1,contained:mulhaq_b549(17%)
+,amals,dua_daf_sharr,دعای دفع شر,131,103,103,2,contained:mulhaq_taawidh_sahr(31%)
+,amals,amal_160,نماز مشتمل بر آیه «و واعدنا موسی»,131,109,109,1,contained:amal_ch_274(16%) | contained:amal_ch_332(14%) | contained:mulhaq_ch_khatm_fatiha(4%) | contained:tg_MahdiMedia5_25353(8%) | contained:tg_MahdiMedia5_38916(8%)
+,duas,dua_ramadan_11,دعای روز 11 رمضان,130,108,108,1,contained:dua_daily_ramadan_yamani(5%)
+,duas,dua_ramadan_7,دعای روز 7 رمضان,130,108,108,1,contained:dua_daily_ramadan_yamani(5%)
+,amals,tg_MahdiMedia5_44244,سفارش امام صادق (ع) به نماز شب,126,97,97,1,contained:tg_MahdiMedia5_793(95%)
+,duas,dua_ramadan_24,دعای روز 24 رمضان,126,103,103,1,contained:dua_daily_ramadan_yamani(6%)
+,amals,amal_149,اعمال ماه ذی‌القعده,125,32,0,1,
+,amals,mulhaq_namaz_laylat_dafn,نماز لیلة الدفن,124,80,80,1,contained:mulhaq_namaz_parents(61%) | contained:namaz_mayyit(61%)
+,duas,dua_ramadan_29,دعای روز 29 رمضان,124,104,104,1,contained:dua_daily_ramadan_yamani(5%)
+,duas,dua_ramadan_2,دعای روز 2 رمضان,123,102,102,1,contained:dua_daily_ramadan_yamani(5%)
+,duas,tg_MahdiMedia5_13269,صلوات با تعجیل فرج (ماه شعبان),123,99,99,1,
+,duas,dua_ramadan_23,دعای روز 23 رمضان,122,101,101,1,contained:dua_daily_ramadan_yamani(5%)
+,amals,tg_MAFATIH10313_2641,اعمال شب پانزدهم ماه رجب,121,96,96,1,contained:mulhaq_b523(43%) | contained:dua_qabl_nawm(43%)
+,duas,dua_ramadan_19,دعای روز 19 رمضان,120,98,98,1,contained:dua_daily_ramadan_yamani(5%)
+,amals,tg_MahdiMedia5_11149,مواظبت بر نماز شب و دعا,117,52,52,1,
+,duas,dua_ramadan_26,دعای روز 26 رمضان,117,97,97,1,contained:dua_daily_ramadan_yamani(5%)
+,duas,dua_ramadan_8,دعای روز 8 رمضان,116,96,96,1,contained:dua_daily_ramadan_yamani(5%)
+,amals,mulhaq_d650,دعای رویت جهود و ترسا و گبر,115,94,0,1,contained:khawas_ayat(4%) | contained:khawas_surahs(3%)
+,amals,tg_MahdiMedia5_793,نماز شب، سنت پیامبر (ص),115,92,0,1,contained:tg_MahdiMedia5_44244(95%)
+,amals,amal_141,تکبیرهای عید فطر,114,91,91,1,contained:amal_140(6%) | contained:amal_shawal(45%)
+,amals,tg_MahdiMedia5_2048,نماز شب سنت پیامبر و راندن بیماری,114,83,78,1,
+,duas,dua_ramadan_25,دعای روز 25 رمضان,114,96,96,1,contained:dua_daily_ramadan_yamani(4%)
+,amals,mulhaq_dua_bala,دعا هنگام دیدن صاحبان بلا,112,66,34,1,
+,amals,tg_MahdiMedia5_23163,روز نیمه شعبان,112,92,0,1,contained:tg_MahdiMedia5_35715(20%)
+,duas,dua_ramadan_15,دعای روز 15 رمضان,108,91,91,1,contained:dua_daily_ramadan_yamani(4%)
+,duas,tg_MahdiMedia5_14665,دعای طلب فتح و فرج,105,0,0,1,
+,duas,tg_MahdiMedia5_11051,ذکر صلوات (هزار بار در روز),104,44,44,1,
+,amals,tg_MAFATIH10313_1341,ذکر جایگزین روزه ماه رجب,100,80,56,1,contained:tg_MAFATIH10313_1340(14%)
+,duas,ph_بهترین_ذکر,بهترین ذکر,100,81,81,1,contained:tg_MahdiMedia5_48(38%) | contained:tg_MahdiMedia5_737(38%) | contained:tg_MahdiMedia5_22198(55%) | contained:tg_MahdiMedia5_35227(38%)
+,amals,tg_MahdiMedia5_232,مداومت بر نماز شب و دعا,97,52,0,1,
+,amals,amal_035,بهترین دعا و ذکر ماه شعبان,93,77,77,1,contained:amal_034(3%)
+,amals,tg_MAFATIH10313_893,اعمال شب عاشوراء,93,71,71,1,contained:amal_230(3%) | contained:tg_MAFATIH10313_1347(43%) | contained:tg_MAFATIH10313_1427(43%) | contained:taqibat_subh(8%) | contained:dua_asharat(3%)
+,amals,amal_195,اعمال شب عاشورا,88,71,71,1,contained:amal_002(3%) | contained:amal_009(27%) | contained:mulhaq_c620(4%) | contained:tg_MahdiMedia5_319(8%) | contained:tg_MahdiMedia5_2226(11%) | contained:tg_MahdiMedia5_12510(11%) | contained:mulhaq_b523(60%) | contained:dua_qabl_nawm(60%)
+,amals,awdha_ihtilam,عوذه احتلام,87,71,71,1,contained:adab_nawm_mulhaq(15%)
+,amals,mulhaq_namaz_hajat_jome,نماز حاجت در شب جمعه و عید قربان,86,30,30,1,
+,amals,mulhaq_d656,مذمت تکیه به ظالم,83,65,65,1,contained:mulhaq_d652(45%)
+,amals,tg_MahdiMedia5_14604,بهترین عمل اکنون,83,54,54,1,contained:tg_MahdiMedia5_4983(80%)
+,amals,mulhaq_c576,دعای مادر برای مرض فرزند خود,79,65,65,1,contained:mulhaq_c572(21%)
+,amals,mulhaq_c554,نماز مسجد جمکران در قم,77,0,0,1,
+,amals,tg_MahdiMedia5_19174,ذکر شب جمعه,67,43,43,1,
+,amals,tg_MahdiMedia5_4983,بهترین عمل در شب قدر,65,54,0,1,contained:tg_MahdiMedia5_14604(80%)
+,amals,amal_048,بهترین عمل در شب نیمه شعبان,58,48,32,1,contained:amal_046(2%) | contained:tg_MahdiMedia5_3758(4%) | contained:tg_MahdiMedia5_18333(8%) | contained:tg_MahdiMedia5_35716(4%)
+,amals,amal_laylat_nisf_month,اعمال نیمه هر ماه,51,40,40,1,contained:amal_025(41%) | contained:tg_MahdiMedia5_2570(5%) | contained:tg_MahdiMedia5_22112(4%)
+,ziyarat,ziyarat_masjid_boratha,زیارت مسجد براثا,51,39,39,1,contained:ziyarat_kazemain(1%)
+,amals,amal_012,نمازی برای روز جمعه ماه رجب,43,36,36,1,contained:amal_002(1%) | contained:amal_009(9%) | contained:amal_016(16%)
+,amals,amal_017,اعمال لیله الرغائب,38,31,0,1,

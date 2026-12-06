@@ -1,0 +1,26 @@
+{
+"file": "amals",
+"id": "amal_012",
+"doc": "docs/audit/cache/erfan/801.txt",
+"replace": "all",
+"note": "s11: real source ERF 801 «نماز روز جمعه ماه رجب» (manifest pointed to ERF 797); text was complete but the intro sat after the Arabic in one Persian block — rebuilt verbatim from ERF 801 in source order (intro / dhikr / translation+rest)",
+"sections": [
+{
+"arabic": "",
+"translation": [
+"سید از پیامبر روایت کرده: هرکه",
+"سوره «توحید» سپس «ده بار» بگوید:"
+]
+},
+{
+"arabic": [
+"أَسْتَغْفِرُ اللّٰهَ الَّذِي لَاإِلٰهَ إِلّا هُوَ",
+"الَّذِي لَاإِلٰهَ إِلّا هُوَ وَأَسْأَلُهُ التَّوْبَةَ."
+],
+"translation": [
+"آمرزش می‌خواهم از خدایی که معبودی",
+"آمرزش پایان دهد... تا آخر حدیث."
+]
+}
+]
+}

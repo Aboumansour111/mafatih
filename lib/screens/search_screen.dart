@@ -131,6 +131,30 @@ class _SearchScreenState extends State<SearchScreen> {
     return _normalize(text).contains(_normalize(query));
   }
 
+
+  /// مسیر بخشِ هر نتیجه (مثلاً «اعمال • ماه رمضان») تا ردیف‌های هم‌نام از هم جدا شوند.
+  String _sectionPath(String fallback, String category, String subcategory) {
+    Category? cat;
+    for (final c in _categories) {
+      if (c.id == category) {
+        cat = c;
+        break;
+      }
+    }
+    final head = cat?.title ?? fallback;
+    var sub = subcategory.trim();
+    if (cat != null) {
+      for (final sc in cat.subcategories) {
+        if (sc.id == sub) {
+          sub = sc.title;
+          break;
+        }
+      }
+    }
+    if (sub.isEmpty) return head;
+    if (sub.contains(head)) return sub;
+    return '$head • $sub';
+  }
   void _search(String value) {
     final query = value.trim();
 
@@ -162,7 +186,7 @@ class _SearchScreenState extends State<SearchScreen> {
         results.add(
           SearchResult(
             title: dua.title,
-            subtitle: 'دعا',
+            subtitle: _sectionPath('دعا', dua.category, dua.subcategory),
             type: SearchResultType.dua,
             data: dua,
           ),
@@ -188,7 +212,7 @@ class _SearchScreenState extends State<SearchScreen> {
         results.add(
           SearchResult(
             title: amal.title,
-            subtitle: 'اعمال',
+            subtitle: _sectionPath('اعمال', amal.category, amal.subcategory),
             type: SearchResultType.amal,
             data: amal,
           ),
@@ -214,7 +238,7 @@ class _SearchScreenState extends State<SearchScreen> {
         results.add(
           SearchResult(
             title: ziyarat.title,
-            subtitle: 'زیارت',
+            subtitle: _sectionPath('زیارت', ziyarat.category, ziyarat.subcategory),
             type: SearchResultType.ziyarat,
             data: ziyarat,
           ),

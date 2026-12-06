@@ -1,0 +1,19 @@
+{
+ "file": "duas",
+ "id": "dua_ch_045",
+ "doc": "docs/audit/rebuild/src/y13_tazayeghat.txt",
+ "replace": "all",
+ "note": "s11: rebuilt verbatim from yamani13.com/tazayeghat (Arabic = same text as channel post MAFATIH10313/65 and SAH p.288–289; Persian = Y13 translation). Old item: Arabic was a re-vowelled copy, Persian covered only part, and section 3 («فتح لنا… لأموري المتضايقة… يا أرحم الراحمين») is in no source → dropped",
+ "sections": [
+  {
+   "arabic": [
+    "بسم الله الرحمن الرحیم الحمد لله",
+    "ظاهِرا و باطِنا"
+   ],
+   "translation": [
+    "بسم الله الرحمن الرحیم یا الله یا رحمن یا رحیم ای کسی",
+    "اول و آخر و ظاهر و باطن است."
+   ]
+  }
+ ]
+}

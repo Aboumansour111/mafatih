@@ -1,0 +1,38 @@
+{
+ "file": "amals",
+ "id": "mulhaq_c578",
+ "doc": "docs/audit/cache/erfan/458.txt",
+ "replace": "all",
+ "note": "s15: owner-delegated 2026-12-05 («هرکار صلاح میدونی انجام بده، فقط محتوا با منابع فرق نکنن»): rebuilt verbatim from ERF 458 «دعای درد دهان» (https://erfan.ir/mafatih458/) = Mafatih Bab 3 entry «برای درد دهان» (whole page, 3 sections). Old text (= first two duas of ERF 490, duplicate of mulhaq_c638) replaced; heading matches exactly; overlap with old text: same Sadiq narration «دست بر [جای درد] بگذار و بگو: بسم الله…»; this du'a («بسم الله الذي لا يضر مع اسمه داء…») is in no other app item",
+ "sections": [
+  {
+   "arabic": "",
+   "translation": [
+    "از حضرت صادق(علیه‌السلام) روایت شده:",
+    "بگذار و بگو:"
+   ]
+  },
+  {
+   "arabic": [
+    "بِسْمِ اللّٰه الرَّحْمٰنِ الرَّحِيمِ، بِسْمِ اللّٰه",
+    "وَفِي جَوَارِحِي كُلِّها."
+   ],
+   "translation": [
+    "به نام خدا که رحمتش بسیار",
+    "و پایم و در همه اعضایم."
+   ]
+  },
+  {
+   "arabic": "",
+   "translation": [
+    "که ان‌شاءالله‌ تعالى",
+    "شفا می‌یابی."
+   ]
+  }
+ ],
+ "manifest": {
+  "source_url": "https://erfan.ir/mafatih458/",
+  "match_percent": "100"
+ },
+ "erfan_id": "458"
+}

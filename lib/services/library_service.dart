@@ -284,7 +284,7 @@ class TodayPick {
       case DateTime.monday:
         return 'ziyarat:ziyarat_hasan_hussein_doshanbe';
       case DateTime.tuesday:
-        return 'ziyarat:ziyarat_sajjad_baqir_sadiq_seshanbe';
+        return 'ziyarat:tg_MAFATIH10313_1452';
       case DateTime.wednesday:
         return 'ziyarat:ziyarat_kazem_reza_jawad_hadi';
       case DateTime.thursday:
@@ -297,17 +297,17 @@ class TodayPick {
   /// اعمال ماه قمری جاری
   static String monthAmal(HijriDate h) {
     const ids = [
-      'amal_muharram',
-      'amal_safar',
+      'amal_187', // Muharram card -> Mafatih ERF 898 (amal_muharram deleted in s14: AI-made, no source)
+      'amal_199',
       'amal_rabi1',
       'amal_215',
       'amal_jamadi1',
-      'amal_jamadi2',
-      'amal_rajab_mushtarak',
-      'amal_shaban_mushtarak',
-      'amal_ramadan_mushtarak',
+      'amal_217',
+      'amal_002', // Rajab card -> full ERF 83 item (amal_rajab_mushtarak deleted in s15: truncated duplicate)
+      'amal_034', // Sha'ban card -> full ERF 99 item (amal_shaban_mushtarak deleted in s15: truncated duplicate)
+      'amal_082', // Ramadan card -> ERF 120 item (amal_ramadan_mushtarak deleted in s16: identical duplicate)
       'amal_shawal',
-      'amal_dhu_qada',
+      'amal_149', // Dhu'l-Qa'da card -> ERF 648 item (amal_dhu_qada deleted in s16b: identical cross-section duplicate)
       'amal_dhu_hijja_mushtarak',
     ];
     return 'amal:${ids[h.month - 1]}';

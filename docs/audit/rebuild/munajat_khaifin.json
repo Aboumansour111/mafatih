@@ -1,0 +1,76 @@
+{
+"file": "duas",
+"id": "munajat_khaifin",
+"doc": "docs/audit/cache/erfan/68.txt",
+"replace": "all",
+"note": "s16: owner-approved 2026-12-05 — item held the wrong text, «مناجات سفر» of ERF 517 (identical in 6 items); rebuilt verbatim from its own Munajat Khamsa Ashar page ERF 68 (https://erfan.ir/mafatih68/), Arabic + Ansarian translation, 6 sections; replaced text kept in docs/audit/replaced/munajat_khaifin.json and still present in other items",
+"sections": [
+{
+"arabic": [
+"المناجاة الثالثة: مناجاة",
+"الرَّحْمَنِ الرَّحِيمِ"
+],
+"translation": [
+"به نام خدا که",
+"همیشگی است؛"
+]
+},
+{
+"arabic": [
+"إِلٰهِى أَتَراكَ بَعْدَ الْإِيمانِ بِكَ تُعَذِّبُنِى",
+"حَاشَا لِوَجْهِكَ الْكَرِيمِ أَنْ تُخَيِّبَنِى ."
+],
+"translation": [
+"معبودم، آیا چنین می‌نمایی که پس",
+"به دور است که محرومم کنی،"
+]
+},
+{
+"arabic": [
+"لَيْتَ شِعْرِى أَلِلشَّقاءِ وَلَدَتْنِى أُمِّى؟ أَمْ",
+"بِذٰلِكَ عَيْنِى، وَتَطْمَئِنَّ لَهُ نَفْسِى ."
+],
+"translation": [
+"ای کاش می‌دانستم که آیا مادرم",
+"چشمم روشن و جانم آرام گیرد؟"
+]
+},
+{
+"arabic": [
+"إِلٰهِى هَلْ تُسَوِّدُ وُجُوهاً خَرَّتْ ساجِدَةً",
+"أَسْماعاً تَلَذَّذَتْ بِسَماعِ ذِكْرِكَ فِى إِرادَتِكَ؛"
+],
+"translation": [
+"معبودم، آیا چهره‌هایی که در برابر",
+"راه رضایت لذّت برده؟ ناشنوا می‌کنی؟"
+]
+},
+{
+"arabic": [
+"أَوْ تَغُلُّ أَكُفّاً رَفَعَتْهَا الْآمالُ إِلَيْكَ",
+"عَنِ النَّظَرِ إِلىٰ جَمِيلِ رُؤْيَتِكَ ."
+],
+"translation": [
+"یا دست‌هایی را که به امید",
+"نگاه به زیبایی دیدارت محروم مساز،"
+]
+},
+{
+"arabic": [
+"إِلٰهِى نَفْسٌ أَعْزَزْتَها بِتَوْحِيدِكَ كَيْفَ تُذِلُّها",
+"ما كَسَبَتْ وَهُمْ لَايُظْلَمُونَ ﴾ ."
+],
+"translation": [
+"معبودم، جانی را که به توحیدت",
+"و عقاب] مورد ستم قرار نمی‌گیرند"
+]
+}
+],
+"manifest": {
+"source_code": "ERF",
+"source_url": "https://erfan.ir/mafatih68/",
+"match_percent": "100",
+"translation": "present"
+},
+"erfan_id": "68"
+}

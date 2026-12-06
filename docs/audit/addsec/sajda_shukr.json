@@ -1,0 +1,36 @@
+{
+"file": "duas",
+"id": "sajda_shukr",
+"doc": "docs/audit/cache/erfan/370.txt",
+"after": -1,
+"note": "item ended at «...قوم عاد بود»; the rest of the sajda-shukr chapter in ERF 370 (author's note, dua for believing brothers in sajda «اللهم رب الفجر...», wiping after sajda «اللهم لک الحمد...») added verbatim; same text already in amal_235",
+"sections": [
+{
+"arabic": "",
+"translation": [
+"نویسنده گوید: ما در «مفاتیح» در",
+"در سجده دعا کنی و بگویی:"
+]
+},
+{
+"arabic": [
+"اللّٰهُمَّ رَبَّ الْفَجْرِ وَاللَّيَالِي الْعَشْرِ، وَالشَّفْعِ",
+"فَإِنَّكَ أَهْلُ التَّقْوَىٰ وَأَهْلُ الْمَغْفِرَةِ ."
+],
+"translation": [
+"ای پروردگار سپیده‌دم و شب‌های ده‌گانه",
+"راست و در هر مرتبه بگو:"
+]
+},
+{
+"arabic": [
+"اللّٰهُمَّ لَكَ الْحَمْدُ، لَاإِلٰهَ إِلّا أَنْتَ،",
+"مَا ظَهَرَ مِنْها وَمَا بَطَنَ ."
+],
+"translation": [
+"خدایا تو را ستایش، معبودی جز",
+"گشت را از من برطرف کن."
+]
+}
+]
+}

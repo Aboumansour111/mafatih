@@ -1,0 +1,29 @@
+{
+"file": "amals",
+"id": "amal_233",
+"doc": "docs/audit/cache/erfan/7.txt",
+"replace": [
+1,
+45
+],
+"note": "s14: owner-approved trim: heading sec 0 kept; rest = ERF 7 دعای رزق «اللهم انه لیس لی علم بموضع رزقی» + «مؤلف گوید» rebuilt verbatim; dropped the unrelated older-edition run (ERF 8, 10, 11–13)",
+"sections": [
+{
+"arabic": [
+"اللّٰهُمَّ إِنَّهُ لَيْسَ لِى عِلْمٌ بِمَوْضِعِ",
+"عَبْدِكَ بِفَضْلِكَ، إِنَّكَ ذُو فَضْلٍ عَظِيمٍ."
+],
+"translation": [
+"خدایا من نمی‌دانم روزی‌ام در کجاست",
+"تو صاحب بخشش بزرگ هستی."
+]
+},
+{
+"arabic": "",
+"translation": [
+"مؤلف گوید: این دعا",
+"اللّه» را در رکعت دیگر بخواند."
+]
+}
+]
+}

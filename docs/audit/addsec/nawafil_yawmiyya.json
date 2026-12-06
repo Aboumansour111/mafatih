@@ -1,0 +1,19 @@
+{
+"file": "duas",
+"id": "nawafil_yawmiyya",
+"doc": "docs/audit/cache/erfan/386.txt",
+"after": -1,
+"note": "last section ended with scraped «<P» (removed) right before the Prophet's words; the missing Arabic «وعلیک بصلاة اللیل... بصلاة الزوال» + translation added verbatim from ERF 386 (same end point as dua_qunut/amal_262)",
+"sections": [
+{
+"arabic": [
+"وعَلَيْكَ بِصَلاةِ الليْلِ",
+"وَعَلَيْكَ بِصَلاةِ الزَّوالِ،  وَعَلَيْكَ بِصَلاةِ الزَّوالِ،  وَعَلَيْكَ بِصَلاةِ الزَّوالِ."
+],
+"translation": [
+"بر تو باد به نماز شب و بر تو باد",
+"اوّل ظهر و بر تو باد به نماز اوّل ظهر و بر تو باد به نماز اوّل ظهر."
+]
+}
+]
+}
