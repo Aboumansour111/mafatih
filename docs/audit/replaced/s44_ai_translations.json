@@ -1,0 +1,18 @@
+[
+  {
+    "id": "adab_namaz",
+    "section": 17,
+    "old_translation": "از خدا طلب آمرزش می‌جویم و به سوی او باز می‌گردم.",
+    "new_translation": "از خدا، پروردگارم آمرزش می‌جویم و به‌سوی او مى‌پویم.",
+    "source": "https://erfan.ir/mafatih20/",
+    "note": "s44 owner-approved (handoff item: AI translation -> source translation) 2026-12-06"
+  },
+  {
+    "id": "mulhaq_namaz_hajat_jome",
+    "section": 3,
+    "old_translation": "هیچ نیرو و توانى جز از سوى خداوند بلندمرتبه و بزرگ نیست.",
+    "new_translation": "هیچ نیرو و توانى نیست جز به خداى بلندمرتبه بزرگ.",
+    "source": "https://erfan.ir/mafatih879/",
+    "note": "s44 owner-approved (handoff item: AI translation -> source translation) 2026-12-06"
+  }
+]
