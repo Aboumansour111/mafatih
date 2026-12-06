@@ -276,12 +276,13 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 end: DUPLICATES_s39, HANDOFF_PROMPT_s40, s39kit | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s40 Q1: mulhaq_b553 deleted (owner-approved الف) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s40 Q2: amal_salat_kusuf deleted; new amal_erf431–434 verbatim ERF (owner-approved الف) | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s40 Q3: namaz_kazem renamed + moved to ziyarat/ائمه (owner-approved الف) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 331 | 850 | 80 | 1261 |
-| fixed | 74 | 124 | 29 | 227 |
+| fixed | 73 | 124 | 30 | 227 |
 | review | 0 | 0 | 0 | 0 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
