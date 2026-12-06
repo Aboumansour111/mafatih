@@ -1030,3 +1030,14 @@ ERF 499 (dua_ch_032 section 3) reads «بِرَحْمَتِكَ أَسْتَغِ
 
 ### s35 wrap-up
 - All listed tgconf pairs closed. dupstats DUPLICATES_s35: 19 exact groups (28 redundant), 4 near pairs, item-level redundant Arabic 6.6%, shared 8-gram text 38.9%. New exact pair: amal_232 / taqibat_maghrib (both ERF 5) → s36 step 2. Kit copied to tools/audit/s35kit. Handoff: docs/audit/HANDOFF_PROMPT_s36.txt.
+
+## s38
+
+### batch 1 — remaining standalone-dua list (orph.py)
+- Deleted dua_ch_042 «دعای حضرت یونس» (Q5 mislabel: mid-dua fragment, exact inside amal_167 6–7 and mulhaq_daf_tab_ch 19–20; real text = tg_MAFATIH10313_138).
+- Deleted amal_078 «دعای سحر دیگر» → amal_079 (Arabic contiguous inside keeper; only abridged non-source translation).
+- Deleted mulhaq_c634 → mulhaq_c672 (letter-identical except «لااله» spacing; abridged translation).
+- dua_ch_025 sec 6 (= mulhaq_c672) → ر.ک.
+- mulhaq_dua_khatna (= ERF 557 verbatim): «بیست وششم» removed from khawas_surahs (30–31) and mulhaq_ar_kursi (42–43) → ر.ک. (misaligned heading «تفال به قرآن…» in mulhaq_ar_kursi kept).
+- amal_ch_270 (post, «اعمال قبل از خواب»): 🌟 Sahifa-7 block (= dua_sahifeh_7, word-identical) → ر.ک.; verses before/after kept.
+- amal_005 vs amal_003: no overlap (orph 0) → dropped from list.
