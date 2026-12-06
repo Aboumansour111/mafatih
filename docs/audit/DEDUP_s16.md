@@ -989,3 +989,7 @@ Owner: «Telegram versions have priority; anything from erfan that conflicts goe
 
 ### batch 3 — «سهم اللیل» / «تیر شب» (Telegram repost merge, two channels)
 - deleted tg_MAFATIH10313_2813 «دعای «تیر شب» برای حاجات دشوار» (post 2813, 27 Feb 2026, message of Sayyid Wathiq Husayni) → tg_MahdiMedia5_37683 «دعای سهم اللیل» (post 37683, 21 Mar 2026, newer): raw-post Arabic bodies string-identical (1499 chars). Merged verbatim into the keeper: the older post's Persian intro, its Persian translation of the body (keeper re-split on its paragraphs; the newer post has no translation, so the keeper's earlier non-post translation of body sections 3–5 was replaced), the line «(به‌جای کذا و کذا، حاجتت را طلب می‌کنی).» (moved from X's Arabic field to the translation field) and «(سید واثق حسینی: از شما درخواست دعا دارم.)». Newer post's heading, «وتطلب حاجتك.» and «المصدر: مصباح الكفعمي.» kept. Backups: docs/audit/deleted/tg_MAFATIH10313_2813.json, docs/audit/replaced/tg_MahdiMedia5_37683.s33.json.
+
+### s33 wrap-up
+- dupstats docs/audit/DUPLICATES_s33 (after batch 3): 19 exact groups (47 items, 28 redundant; s32 20/30); 4 near-duplicate pairs (s32 5); item-level redundant Arabic 6.7% (s32 6.8%); shared 8-gram text 39.3% (s32 39.5%).
+- Manifest: 1976 data rows × 11: ok 1275, fixed 202, review 10, deleted 489 (1487 live). Handoff: docs/audit/HANDOFF_PROMPT_s34.txt. Owner questions (c644; 1335 vs dua_ya_man_arju) still unanswered — not acted on; no new question.
