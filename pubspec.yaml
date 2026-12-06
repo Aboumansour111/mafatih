@@ -28,13 +28,17 @@ flutter:
 
   assets:
     - assets/images/
-    - lib/data/duas.json
+    - lib/data/duas_1.json
+    - lib/data/duas_2.json
+    - lib/data/duas_3.json
     - lib/data/dua_corrections.json
     - lib/data/title_corrections.json
     - lib/data/categories.json
     - lib/data/ziyarat.json
     - lib/data/quran.json
-    - lib/data/amals.json
+    - lib/data/amals_1.json
+    - lib/data/amals_2.json
+    - lib/data/amals_3.json
 
   # همه فونت‌ها داخل برنامه قرار دارند و بدون اینترنت کار می‌کنند (مجوز OFL)
   fonts:

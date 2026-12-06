@@ -15,23 +15,31 @@ class ContentService {
   // تجزیه JSON و مرتب‌سازی فارسی در یک Isolate جدا انجام می‌شود
   // تا رشته اصلی (UI) قفل نشود و برنامه روان بماند.
   Future<List<Dua>> loadDuas() async {
-    final String jsonString = await rootBundle.loadString('lib/data/duas.json');
+    // Cleaned data is split into parts (duas_1..3.json).
+    final List<String> jsonParts = await Future.wait([
+      rootBundle.loadString('lib/data/duas_1.json'),
+      rootBundle.loadString('lib/data/duas_2.json'),
+      rootBundle.loadString('lib/data/duas_3.json'),
+    ]);
     final String correctionsString =
         await rootBundle.loadString('lib/data/dua_corrections.json');
     final String titleCorrectionsString =
         await rootBundle.loadString('lib/data/title_corrections.json');
     return Isolate.run(
-      () => _parseDuas(jsonString, correctionsString, titleCorrectionsString),
+      () => _parseDuas(jsonParts, correctionsString, titleCorrectionsString),
     );
   }
 
   Future<List<Amal>> loadAmals() async {
-    final String jsonString = await rootBundle.loadString(
-      'lib/data/amals.json',
-    );
+    // Cleaned data is split into parts (amals_1..3.json).
+    final List<String> jsonParts = await Future.wait([
+      rootBundle.loadString('lib/data/amals_1.json'),
+      rootBundle.loadString('lib/data/amals_2.json'),
+      rootBundle.loadString('lib/data/amals_3.json'),
+    ]);
     final String titleCorrectionsString =
         await rootBundle.loadString('lib/data/title_corrections.json');
-    return Isolate.run(() => _parseAmals(jsonString, titleCorrectionsString));
+    return Isolate.run(() => _parseAmals(jsonParts, titleCorrectionsString));
   }
 
   Future<List<Category>> loadCategories() async {
@@ -72,13 +80,15 @@ dynamic _applyTitleCorrection(
 }
 
 List<Dua> _parseDuas(
-  String jsonString,
+  List<String> jsonParts,
   String correctionsString,
   String titleCorrectionsString,
 ) {
   final Map<String, dynamic> titleCorrections =
       json.decode(titleCorrectionsString);
-  final List<dynamic> jsonList = json.decode(jsonString);
+  final List<dynamic> jsonList = [
+    for (final part in jsonParts) ...(json.decode(part) as List<dynamic>),
+  ];
   final Map<String, dynamic> corrections = json.decode(correctionsString);
 
   final correctedList = jsonList
@@ -104,20 +114,12 @@ List<Dua> _parseDuas(
   );
 }
 
-List<Amal> _parseAmals(String jsonString, String titleCorrectionsString) {
+List<Amal> _parseAmals(List<String> jsonParts, String titleCorrectionsString) {
   final Map<String, dynamic> titleCorrections =
       json.decode(titleCorrectionsString);
-  final dynamic decoded = json.decode(jsonString);
-
-  final List<dynamic> jsonList;
-
-  if (decoded is List) {
-    jsonList = decoded;
-  } else if (decoded is Map<String, dynamic>) {
-    jsonList = decoded['items'] as List<dynamic>? ?? [];
-  } else {
-    throw const FormatException('فرمت amals.json نامعتبر است.');
-  }
+  final List<dynamic> jsonList = [
+    for (final part in jsonParts) ...(json.decode(part) as List<dynamic>),
+  ];
 
   return sortByPersianTitle(
     jsonList
