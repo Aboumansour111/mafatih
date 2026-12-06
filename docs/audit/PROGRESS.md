@@ -210,12 +210,13 @@
 | ۱۴۰۵/۰۹/۱۴ | Hark | s26 batch 3: ERF 413 fragments — namaz_mayyit, namaz_mayyit_full deleted (real text mulhaq_hanut_namaz); mulhaq_namaz_parents = ERF 415 | انجام شد |
 | ۱۴۰۵/۰۹/۱۴ | Hark | s26 wrap-up: dupstats DUPLICATES_s26; handoff prompt s27 | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s27 batch1: owner decision (714 day-13 passage stays) recorded; khawas_ayat deleted -> khawas_surahs (same chapter-6 composite, lacks 0); keeper takes source title | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s27 batch2: ziyarat_rawda = ERF 196 verbatim (ERF 198 part already in ziyarat_rasul_baeed) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
-| ok | 399 | 942 | 90 | 1431 |
-| fixed | 62 | 63 | 20 | 145 |
+| ok | 399 | 942 | 89 | 1430 |
+| fixed | 62 | 63 | 21 | 146 |
 | review | 3 | 8 | 2 | 13 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
@@ -236,5 +237,5 @@ python3 match.py                         # تطبیق؛ ردیف‌های fixed 
 - روش تطبیق: نرمال‌سازی (حذف اعراب/تطویل/نیم‌فاصله، ی/ک، أإآ→ا، ة→ه)، شینگل ۴کلمه‌ای، پیدا کردن متراکم‌ترین خوشه در هر منبع. `match_percent` = درصدی از متن منبعِ هم‌تراز که در اپ هست (ok ≥۹۵، incomplete ۵۰–۹۵، review کمتر از ۵۰ یا تطبیق ضعیف). اگر منبع لینک‌شده نزدیک به بهترین باشد ترجیح دارد؛ در notes «not the linked source» یعنی منبع دیگری بهتر بود.
 - محدودیت‌ها: لایه متن PDF صحیفه حروف داخل لیگاتورها را جابه‌جا می‌کند (املهدویه، امحد)؛ برای SAH کلمات با حروف مرتب‌شده مقایسه می‌شوند (فقط برای تطبیق، نه برای کپی متن — برای انتقال متن از صحیفه باید متن را از نسخه دیگر یا OCR گرفت). اگر اپ فقط انتهای یک متن را نداشته باشد و منبع صفحه‌ای مشترک بین چند مورد باشد، ممکن است ok گزارش شود. ردیف‌های review و no_source بررسی دستی لازم دارند.
 
-**قدم بعدی:** s27 batch2: ziyarat_rawda -> ERF 196 verbatim
+**قدم بعدی:** s27 batch3: ziyarat_sahib_zaman vs ziyarat_adab_sardab
 - محدودیت‌های splice: فقط بین سطرهای منطبق درج می‌کند (انتهای گم‌شده و مقدمه بیش از ۳۰ کلمه را review می‌کند)؛ سطر فارسی را فقط وقتی درج می‌کند که بعد از عربیِ گم‌شده بیاید (وگرنه نسخه دیگر ترجمه است)؛ عربی بدون اعراب، سطرهای دارای عدد یا «:» و سطرهای فقط‌فارسی را اعمال نمی‌کند. کش منابع باید از قبل ساخته شده باشد (`fetch_sources.py`).

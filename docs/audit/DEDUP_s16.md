@@ -745,3 +745,6 @@ Owner answer 2026-12-06 06:08 («بله») to s26 Q1: in tg_MAFATIH10313_714 (Gh
 
 ### Batch 1
 - khawas_ayat → khawas_surahs: both are the same composite of Mafatih chapter 6 «باب ششم: خواص بعضی سوره و آیات وغیره» (ERF property pages ~530–600). khawas_ayat = the keeper's first 55 of 67 sections (only the last section is cut short), X⊆K, lacks 0, no refs. Keeper title → source heading «خواص بعضی سوره و آیات و غیره». (The title «خواص بعضی از آیات سوره بقره / آیت‌الکرسی / سوره اخلاص» = ERF 595/596/597 are small separate pages, not these items.)
+
+### Batch 2
+- ziyarat_rawda (placeholder note «جای‌نگهدار», 17 sections) rebuilt = whole ERF 196 «اعمال روضه منوره رسول خدا(ص)» verbatim (7 sections, letters equal; title = source title; fixed). ERF 196's content is the ziyarat of Fatima at the Rawda; ERF 197 «زیارت حضرت فاطمه زهراء(س)» is the same text minus the opening sentence (2 letters differ) → no separate item needed. Removed: old sections 11–16 = «زیارت حضرت رسول از راه دور» (ERF 198; every line already in ziyarat_rasul_baeed, src_cov 1.000) and a scraped HTML tooltip fragment. Backup docs/audit/replaced/ziyarat_rawda.json.
