@@ -799,3 +799,9 @@ Mubahala question (amal_184 vs amal_183) still unanswered → not acted on.
 - ERF 485: mulhaq_c628 got the page's missing «و آن «پنج» دعاست: اول:» (now letters-equal); mulhaq_d634 «دعا رزق و غیره» (same page, jumbled with repeated translation blocks; every line in K) deleted → mulhaq_c628.
 - Not changed: amal_121 / amal_117 / amal_076 / amal_062 / amal_066 are yamani13 items (manifest Y13) whose stale erfan_id made them show up; the small-page items with src_cov 1.0 and in_src 0.6–0.9 (mulhaq_taawidh_ear, amal_146, mulhaq_khawas_qadr_tawhid_kursi, amal_201, amal_064, …) only add AI translations of inline Qur'an/Arabic (allowed).
 - split.py: reciter label now removed with the survey27 regex (the old one ate «يا م» in ERF 97) and fixsplit() moves trailing Arabic tokens («يا», «﴿», «بِسْمِ») from a translation to the next Arabic section.
+
+### Batch 4 (ERFSURVEY small pages)
+- Whole ERF page verbatim (every old line was on the page; items were incomplete and/or out of page order; titles match the pages): mulhaq_namaz_muhimmat (426), ruqya_hajat (337), amal_154 (153; Ibn Tawus's Arabic quote in arabic, its Persian in translation), mulhaq_namaz_gorosne (416), amal_206 (176), amal_016 (805), amal_164 (891; intro before the du'a as on the page). All ediff nops 0.
+- amal_003 «دعاهای هر روز ماه رجب» = ERF 83 span from the start through the 4th du'a «اللهم يا ذا المنن السابغة…» and the author's note («…مسجد صعصعه هم خوانده می‌شود.»), stopping before «پنجم:». The old item lacked the end of that du'a («وأحيني ما أحييتني موفوراً … كثيراً»), repeated the intro and had two paraphrased Persian lines.
+- mulhaq_bayn_tulu_ghurub: removed the non-source editorial line «جزئیات هر بخش در صفحات جداگانه عرفان آمده است.» (now = ERF 699).
+- Backups replaced/.
