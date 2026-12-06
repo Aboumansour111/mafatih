@@ -1041,3 +1041,6 @@ ERF 499 (dua_ch_032 section 3) reads «بِرَحْمَتِكَ أَسْتَغِ
 - mulhaq_dua_khatna (= ERF 557 verbatim): «بیست وششم» removed from khawas_surahs (30–31) and mulhaq_ar_kursi (42–43) → ر.ک. (misaligned heading «تفال به قرآن…» in mulhaq_ar_kursi kept).
 - amal_ch_270 (post, «اعمال قبل از خواب»): 🌟 Sahifa-7 block (= dua_sahifeh_7, word-identical) → ر.ک.; verses before/after kept.
 - amal_005 vs amal_003: no overlap (orph 0) → dropped from list.
+
+### batch 2 — nawafil_yawmiyya (Q5)
+- nawafil_yawmiyya «نوافل یومیه» = old-print copy (ص 1505–1520) of ERF 374–386. New verbatim-ERF items (amals/amal): amal_erf375 «دعای «اللهم رب هذه الدعوة التامه» برای بعد از نماز ظهر» (اعمال روزانه), amal_erf376 «آداب و تعقیبات و نافله نماز عصر» (نمازهای مستحب), amal_erf377 «دعای خروج از مسجد» (اعمال روزانه), amal_erf380 «آداب و تعقیبات نماز عشا» (نمازهای مستحب). Other pages already standalone (374 amal_ch_276, 378 amal_tolue_ghorub, 379 amal_ch_286, 381–382 adab_nawm_mulhaq, 383 awdha_ihtilam, 384 mulhaq_b559, 385 mulhaq_b561, 386 amal_249; sec 1 = taqibat_mushtarak). nawafil_yawmiyya deleted (char-12-gram coverage of every Arabic section ≥0.59–1.0; gaps = old-print variants only). No code refs.
