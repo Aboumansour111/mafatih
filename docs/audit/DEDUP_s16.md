@@ -764,3 +764,12 @@ Owner answer 2026-12-06 06:08 («بله») to s26 Q1: in tg_MAFATIH10313_714 (Gh
 - tg_MahdiMedia5_604 and tg_MahdiMedia5_2528 → tg_MahdiMedia5_27814 (Sahifa 13): Arabic identical apart from header/citation, channel promo and a bismillah absent from the newer post; translations differ only in wording.
 - tg_MahdiMedia5_992 → tg_MahdiMedia5_8477 (Imam Ali's Thursday du'a, newer post 9058–9059): X differs by typos/omission («الغزة»/«الغرة», missing «والحساب», «إذا»/«إذ»), the line «الصحيفة العلوية», and its own translation wording.
 - Pending owner: amal_184 «دعای مباهله» vs amal_183 (= ERF 165 verbatim) — see s28 question.
+
+### ERFSURVEY_s27 (re-measured with fixed reciter-label handling; before batch 7)
+- docs/audit/ERFSURVEY_s27.tsv: 424 ok items with erfan_id (all pages cached): 286 letter-exact, 96 with 1–3 diff ops (s23 review: mostly AI translation of inline Arabic / label placement), 42 with >3 ops (s22: 54). Of the 42: 33 cover <90% of their page (mostly legitimate partial items of a long page, e.g. ziyarat_ale_yasin ⊂ ERF 310, mulhaq_b513 ⊂ ERF 350), 21 have <90% of their own text in the page (wrong erfan_id or mixed content: amal_121, amal_076, amal_117, amal_namaz_hussein, ziyarat_ch_009, amal_031, mulhaq_d634 …) → s28 work list.
+- Label fix: «پخش صوت: <name>» is removed with up to 5 undiacritized name words, stopping before the next diacritized word (the s26 ediff regex still ate the first letter of e.g. «يَا»).
+
+### Batch 7 (ERFSURVEY follow-ups, Q5 policy)
+- amal_059 → amal_062: same du'a (yamani13.com/hajebeyt); K = page verbatim (letters equal); X had «في عامي هذا وفي كل عام» moved to the end and lines reordered.
+- mulhaq_c648 «دعای امام حسین (ع) در روز عاشورا» → amal_196: real text of the title = «اللّهم أنت متعالي المكان…» (Imam Husayn's last du'a on Ashura) already in amal_044 (ERF 97). X held ERF 169 «شومی روز عاشورا», all in amal_196 (= ERF 903) except a non-ERF one-line Persian rendering of «اللهم العن قتلة الحسين».
+- amal_197 «اعمال ساعات آخر روز عاشورا» → amal_196: real text = ERF 172, already inside amal_196 (src_cov 1.000); X held the same ERF 169 copy.
