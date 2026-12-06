@@ -256,6 +256,7 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s35 دستهٔ ۱: tgconf شهدای احد/کربلا — عربی ziyarat_shuhada_uhud عین پست 545؛ تکرار احد از ziyarat_shuhada_karbala برداشته شد (review: برچسب‌اشتباه) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s35 دستهٔ ۲: tgconf غفیله — بخش غفیلهٔ taqibat_maghrib برداشته شد (ر.ک. namaz_ghufayla = پست 2622) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s35 دستهٔ ۳: tgconf دعای روز مبعث — دعا از amal_031 برداشته شد (ر.ک. tg_MahdiMedia5_13189) | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s35 دستهٔ ۴: tgconf دعای سوم شعبان — دعا از amal_044 برداشته شد (ر.ک. tg_MahdiMedia5_35267) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |

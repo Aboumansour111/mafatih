@@ -1017,3 +1017,6 @@ ERF 499 (dua_ch_032 section 3) reads «بِرَحْمَتِكَ أَسْتَغِ
 
 ### batch 3 — tgconf tg_MahdiMedia5_13189 / amal_031
 - Post MahdiMedia5/13189 (2024-02-08) = tg item word-for-word. ERF 97 copy inside amal_031 differs in Arabic (post lacks «الَّذِى أَكْرَمْتَنا بِهِ أَوَّلُ أَشْهُرِ الْحُرُمِ…», other readings) → Telegram rule + standalone-dua rule (as s34 batch 2): dua sections removed from amal_031, intro «هفتم…» ends «ر.ک. «دعای روز مبعث (۲۷ رجب)»»; «نویسنده گوید…» and «هشتم…» kept. Backup with ERF Arabic + Ansarian translation: replaced/amal_031.s35.json.
+
+### batch 4 — tgconf tg_MahdiMedia5_35267 / amal_044
+- Post MahdiMedia5/35267 (2026-01-22) = tg item word-for-word. ERF 104 copy of «اللّٰهُمَّ إِنِّى أَسْأَلُكَ بِحَقِّ الْمَوْلُودِ…» in amal_044 differs in Arabic («طَلِبَةٍ/طَلِبَته», «نَنْتَظِرُ/نَنْظُرُ», «مُسِيءٍ») → Telegram rule + standalone-dua rule: dua sections removed, intro ends with «ر.ک.»; Imam Husayn's Ashura dua and Ibn Ayyash note stay. Backup replaced/amal_044.s35.json.
