@@ -274,17 +274,18 @@
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b8: Q3-4 amal_010 source = ERF 799 (verbatim) | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 b9: ERF 382 → amal_erf382; adab_nawm_mulhaq 382–385 → ر.ک.; b559/awdha/b561 verified vs ERF 384/383/385 | انجام شد |
 | ۱۴۰۵/۰۹/۱۵ | Hark | s39 end: DUPLICATES_s39, HANDOFF_PROMPT_s40, s39kit | انجام شد |
+| ۱۴۰۵/۰۹/۱۵ | Hark | s40 Q1: mulhaq_b553 deleted (owner-approved الف) | انجام شد |
 
 ### آمار وضعیت (به‌روز در ۱۴۰۵/۰۹/۱۵)
 | status | duas | amals | ziyarat | جمع |
 |---|---|---|---|---|
 | ok | 331 | 850 | 80 | 1261 |
 | fixed | 74 | 120 | 29 | 223 |
-| review | 0 | 2 | 0 | 2 |
+| review | 0 | 1 | 0 | 1 |
 | incomplete | 0 | 0 | 0 | 0 |
 | no_source | 0 | 0 | 0 | 0 |
 | pending | 0 | 0 | 0 | 0 |
-| deleted | 220 | 257 | 23 | 500 |
+| deleted | 220 | 258 | 23 | 501 |
 
 منبع انتخاب‌شده: ERF ۶۴۹، TG1 ۴۳۹، TG2 ۳۸۴، Y13 ۱۰۱، SAH ۲۵، بدون منبع ۳۴۵. ستون translation: present ۱۵۸۲، AI ۱۰۱ (فیلد `ترجمه_ماشینی`)، fa_only ۲۶۰، needed (تک‌زبانه عربی) ۰.
 
