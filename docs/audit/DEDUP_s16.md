@@ -759,3 +759,8 @@ Owner answer 2026-12-06 06:08 («بله») to s26 Q1: in tg_MAFATIH10313_714 (Gh
 
 ### Batch 5
 - Du'a Hazin: tg_MAFATIH10313_984 Arabic already = post 984 verbatim; its Persian (5 paragraphs) replaced by the channel's own translation linked from the post («🔗 ترجمه» → telegra.ph «ترجمه دعای حزین»), verbatim (fixed). tg_MahdiMedia5_1109 (identical Arabic, also citing post 984; only its own non-channel translation + «منبع: مصباح المتهجد») deleted → 984.
+
+### Batch 6 (MahdiMedia5 reposts; owner repost policy s22 Q5: older deleted, newer kept)
+- tg_MahdiMedia5_604 and tg_MahdiMedia5_2528 → tg_MahdiMedia5_27814 (Sahifa 13): Arabic identical apart from header/citation, channel promo and a bismillah absent from the newer post; translations differ only in wording.
+- tg_MahdiMedia5_992 → tg_MahdiMedia5_8477 (Imam Ali's Thursday du'a, newer post 9058–9059): X differs by typos/omission («الغزة»/«الغرة», missing «والحساب», «إذا»/«إذ»), the line «الصحيفة العلوية», and its own translation wording.
+- Pending owner: amal_184 «دعای مباهله» vs amal_183 (= ERF 165 verbatim) — see s28 question.
