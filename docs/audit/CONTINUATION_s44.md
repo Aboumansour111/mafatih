@@ -35,3 +35,12 @@ Still open: tg_MAFATIH10313_665 keep/delete (default keep); remaining AI transla
 - Finding (owner decision): tg_MAFATIH10313_147 «دعای ایام‌البیض / دعای صحیفه جبرئیل» secs 7–25 AI. A full published Persian translation exists outside our approved sources (e.g. golzarenoor.com/a3mal-ayyam-al-bayz, setare.com «دعای صحیفه جبرئیل»), from Muhaj al-Da'awat. Options: الف replace from that translation verbatim; ب keep AI ⭐ until a source in erfan/yamani13/Telegram is found.
 - Still open: tg_MAFATIH10313_665 keep/delete (default keep).
 - Next: same Quran-API method for other items with full-verse sections whose translation is AI (search all items, not only RECHECK_s44 rows; only exact single-verse matches).
+
+## Update s46b–d (2026-12-07, owner orders)
+- tg_MAFATIH10313_665 «دعای دکتر علاء سالم» deleted (owner). tg_MAFATIH10313_147 secs 10,11,15,19,20,21: Muhaj translation verbatim (owner الف); other secs stay AI (Telegram Arabic differs from that recension).
+- Same-title cleanup (owner rule: same content → keep one; different → keep main + give the other a proper title):
+  - Deleted 10 reposts whose content is contained in the keeper (list + reasons in manifest notes; backups docs/audit/deleted/). Source-citation lines of deleted items appended to keepers where they had one.
+  - Retitled 82+ items (docs/audit/RETITLE_s46.csv): label = source (کانال مفاتیح یمانی / الأعمال العبادیة / مفاتیح الجنان / ملحقات / صحیفه مهدویه / یمانی ۱۳), «روایت وسائل الشیعه» / «روایت اقبال الاعمال» when the text says so, «مختصر» for a short Mafatih copy. Main famous items (e.g. dua_ahd) keep their plain title.
+  - Exact duplicate titles now: 0. Items: 1,426.
+- main = content-audit = b14aff7 (Kotlin build runs on push to main).
+- Possible next steps (ask owner): titles that differ only by a parenthesis (e.g. «دعای شفا» vs «دعای شفا (توصیه‌شده…)») were left as is; review label wording if the owner prefers different words.
