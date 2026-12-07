@@ -1,0 +1,616 @@
+{
+ "cont": {
+  "amal_256": [
+   "taqibat_asr",
+   0.9107142857142857
+  ],
+  "amal_008": [
+   "amal_002",
+   0.9705882352941176
+  ],
+  "amal_219": [
+   "amal_217",
+   1.0
+  ],
+  "amal_218": [
+   "amal_217",
+   0.9469387755102041
+  ],
+  "amal_125": [
+   "amal_109",
+   1.0
+  ],
+  "amal_074": [
+   "amal_073",
+   1.0
+  ],
+  "mulhaq_c610": [
+   "mulhaq_taawidh_sahr",
+   1.0
+  ],
+  "amal_035": [
+   "amal_034",
+   0.9760765550239234
+  ],
+  "amal_227": [
+   "amal_225",
+   0.9791666666666666
+  ],
+  "amal_048": [
+   "amal_046",
+   1.0
+  ],
+  "amal_233": [
+   "taqibat_isha",
+   0.9003021148036254
+  ],
+  "mulhaq_b511": [
+   "taqibat_mushtarak",
+   1.0
+  ],
+  "mulhaq_d648": [
+   "khawas_surahs",
+   0.9304347826086956
+  ],
+  "amal_141": [
+   "amal_140",
+   0.9605263157894737
+  ],
+  "mulhaq_c636": [
+   "mulhaq_c632",
+   1.0
+  ],
+  "amal_067": [
+   "amal_065",
+   0.9380530973451328
+  ],
+  "amal_010": [
+   "amal_002",
+   0.9791666666666666
+  ],
+  "amal_009": [
+   "amal_002",
+   1.0
+  ],
+  "amal_013": [
+   "amal_002",
+   0.972972972972973
+  ],
+  "mulhaq_d642": [
+   "khawas_surahs",
+   0.9
+  ],
+  "mulhaq_c654": [
+   "mulhaq_c644",
+   1.0
+  ],
+  "mulhaq_khawas_tawhid_100": [
+   "mulhaq_d658",
+   1.0
+  ],
+  "mulhaq_b541": [
+   "mulhaq_b533",
+   0.9776119402985075
+  ],
+  "amal_164": [
+   "amal_163",
+   1.0
+  ],
+  "amal_hafizeh_baad_namaz": [
+   "amal_taqibat_moshtarak",
+   1.0
+  ],
+  "mulhaq_b539": [
+   "mulhaq_b533",
+   1.0
+  ],
+  "amal_yusuf_zendan": [
+   "amal_taqibat_moshtarak",
+   0.9552238805970149
+  ],
+  "dua_daf_sharr": [
+   "mulhaq_taawidh_sahr",
+   1.0
+  ],
+  "mulhaq_d650": [
+   "khawas_surahs",
+   0.9397590361445783
+  ],
+  "mulhaq_c650": [
+   "mulhaq_c644",
+   0.9934426229508196
+  ],
+  "amal_123": [
+   "amal_122",
+   1.0
+  ],
+  "mulhaq_b521": [
+   "taqibat_mushtarak",
+   1.0
+  ],
+  "mulhaq_b543": [
+   "mulhaq_b533",
+   1.0
+  ],
+  "mulhaq_c576": [
+   "mulhaq_c572",
+   1.0
+  ],
+  "amal_133": [
+   "amal_132",
+   0.9738219895287958
+  ],
+  "amal_087": [
+   "amal_082",
+   1.0
+  ],
+  "mulhaq_dua_ghaybat2": [
+   "khawas_surahs",
+   0.9459459459459459
+  ],
+  "amal_050": [
+   "amal_046",
+   1.0
+  ],
+  "mulhaq_d652": [
+   "khawas_surahs",
+   0.9107142857142857
+  ],
+  "amal_179": [
+   "amal_178",
+   0.9615384615384616
+  ],
+  "amal_146": [
+   "amal_145",
+   0.9692307692307692
+  ],
+  "amal_106": [
+   "amal_104",
+   1.0
+  ],
+  "amal_049": [
+   "amal_046",
+   0.9585365853658536
+  ],
+  "amal_113": [
+   "amal_109",
+   1.0
+  ],
+  "mulhaq_b547": [
+   "amal_235",
+   0.9897610921501706
+  ],
+  "amal_036": [
+   "amal_034",
+   0.9910714285714286
+  ],
+  "amal_ch_323": [
+   "tg_MAFATIH10313_36",
+   0.94
+  ],
+  "mulhaq_b569": [
+   "mulhaq_adhkar_sobh_sham",
+   0.992619926199262
+  ],
+  "amal_182": [
+   "amal_178",
+   0.9899665551839465
+  ],
+  "amal_ghusl_jome": [
+   "amal_ruz_jome",
+   0.9655172413793104
+  ],
+  "amal_110": [
+   "amal_109",
+   1.0
+  ],
+  "mulhaq_c614": [
+   "mulhaq_taawidh_sahr",
+   1.0
+  ],
+  "mulhaq_b519": [
+   "mulhaq_b517",
+   1.0
+  ],
+  "mulhaq_b515": [
+   "taqibat_mushtarak",
+   0.9761904761904762
+  ],
+  "mulhaq_b523": [
+   "taqibat_mushtarak",
+   0.9496124031007752
+  ],
+  "mulhaq_b509": [
+   "taqibat_mushtarak",
+   0.9910714285714286
+  ],
+  "mulhaq_b525": [
+   "taqibat_mushtarak",
+   0.9712230215827338
+  ],
+  "mulhaq_b517": [
+   "taqibat_mushtarak",
+   0.9964221824686941
+  ],
+  "mulhaq_b535": [
+   "mulhaq_b533",
+   1.0
+  ],
+  "amal_112": [
+   "amal_109",
+   0.9569377990430622
+  ],
+  "mulhaq_b595": [
+   "adab_istiqa",
+   1.0
+  ],
+  "amal_249": [
+   "namaz_shab",
+   1.0
+  ],
+  "amal_098": [
+   "amal_096",
+   0.9523809523809523
+  ],
+  "mulhaq_d654": [
+   "khawas_surahs",
+   0.9210526315789473
+  ],
+  "mulhaq_c684": [
+   "mulhaq_c680",
+   1.0
+  ],
+  "mulhaq_c682": [
+   "mulhaq_c680",
+   1.0
+  ],
+  "mulhaq_c686": [
+   "mulhaq_c680",
+   1.0
+  ],
+  "mulhaq_d626": [
+   "mulhaq_c680",
+   1.0
+  ],
+  "mulhaq_d620": [
+   "mulhaq_c680",
+   0.989247311827957
+  ],
+  "mulhaq_d622": [
+   "mulhaq_c680",
+   1.0
+  ],
+  "mulhaq_c688": [
+   "mulhaq_c680",
+   1.0
+  ],
+  "mulhaq_d624": [
+   "mulhaq_c680",
+   0.9210526315789473
+  ],
+  "mulhaq_erf524": [
+   "mulhaq_c680",
+   1.0
+  ],
+  "amal_228": [
+   "amal_227",
+   1.0
+  ],
+  "amal_038": [
+   "amal_034",
+   0.9512195121951219
+  ],
+  "amal_180": [
+   "amal_178",
+   0.9955022488755623
+  ],
+  "amal_134": [
+   "amal_138",
+   1.0
+  ],
+  "amal_221": [
+   "amal_220",
+   0.9555555555555556
+  ],
+  "amal_111": [
+   "amal_109",
+   0.96
+  ],
+  "amal_105": [
+   "amal_138",
+   1.0
+  ],
+  "amal_147": [
+   "amal_145",
+   1.0
+  ],
+  "amal_namaz_kamele_jome": [
+   "amal_ruz_jome",
+   0.9950738916256158
+  ],
+  "amal_052": [
+   "amal_046",
+   1.0
+  ],
+  "amal_016": [
+   "amal_002",
+   0.9539951573849879
+  ],
+  "amal_011": [
+   "amal_002",
+   1.0
+  ],
+  "amal_012": [
+   "amal_016",
+   1.0
+  ],
+  "tg_MahdiMedia5_728": [
+   "tg_MahdiMedia5_40307",
+   0.9656357388316151
+  ],
+  "tg_MahdiMedia5_1691": [
+   "tg_MahdiMedia5_3912",
+   0.9148936170212766
+  ],
+  "tg_MAFATIH10313_2579": [
+   "dua_daim_fadl",
+   1.0
+  ],
+  "tg_MAFATIH10313_2931": [
+   "tg_MahdiMedia5_42598",
+   0.9624060150375939
+  ],
+  "tg_MahdiMedia5_4880": [
+   "tg_MahdiMedia5_14571",
+   1.0
+  ],
+  "tg_MahdiMedia5_4983": [
+   "tg_MahdiMedia5_14604",
+   0.92
+  ],
+  "tg_MahdiMedia5_4986": [
+   "tg_MahdiMedia5_4880",
+   1.0
+  ],
+  "tg_MahdiMedia5_5022": [
+   "tg_MahdiMedia5_4880",
+   1.0
+  ],
+  "tg_MahdiMedia5_14540": [
+   "tg_MahdiMedia5_14571",
+   1.0
+  ],
+  "tg_MahdiMedia5_14571": [
+   "tg_MahdiMedia5_14540",
+   1.0
+  ],
+  "azkar_baad_namaz": [
+   "mulhaq_b517",
+   1.0
+  ],
+  "dua_azkar_baad_fajr": [
+   "dua_azkar_ruzane",
+   0.9531914893617022
+  ],
+  "azkar_masa": [
+   "amal_ruz_jome",
+   0.9843478260869565
+  ],
+  "dua_qabl_nawm": [
+   "khawas_surahs",
+   0.9205298013245033
+  ],
+  "dua_tasbih_zahra": [
+   "taqibat_mushtarak",
+   0.9886547811993517
+  ],
+  "khawas_kursi": [
+   "khawas_hamd_tawhid",
+   1.0
+  ],
+  "khawas_qadr": [
+   "khawas_surahs",
+   0.9166666666666666
+  ],
+  "dua_baraat_al_dhimma": [
+   "mulhaq_b533",
+   1.0
+  ],
+  "dua_majlis_hussein": [
+   "ziyarat_adab_hussein",
+   0.9856850715746421
+  ],
+  "dua_ch_013": [
+   "tg_MahdiMedia5_24064",
+   0.9541284403669725
+  ],
+  "dua_ramadan_1": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_10": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_11": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_12": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_13": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_14": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_15": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_16": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_17": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_18": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_19": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_2": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_20": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_21": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_22": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_23": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_24": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_25": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_26": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_27": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_28": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_29": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_3": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_30": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_4": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_5": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_6": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_7": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_8": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ramadan_9": [
+   "dua_daily_ramadan_yamani",
+   1.0
+  ],
+  "dua_ch_012": [
+   "amal_156",
+   0.9352750809061489
+  ],
+  "dua_ch_011": [
+   "tg_MahdiMedia5_23646",
+   0.9127906976744186
+  ],
+  "dua_zikr_akhir_panjshanbe": [
+   "amal_268",
+   0.9914529914529915
+  ],
+  "zekr_dafe_vasvas": [
+   "mulhaq_adhkar_waswasa",
+   0.9127272727272727
+  ],
+  "dua_la_hawla": [
+   "mulhaq_b533",
+   1.0
+  ],
+  "dua_meraj_shan": [
+   "mulhaq_khawas_meraj",
+   1.0
+  ],
+  "dua_salawat_wali_amr": [
+   "ziyarat_salawat_hujaj",
+   1.0
+  ],
+  "tg_MAFATIH10313_788": [
+   "tg_MAFATIH10313_713",
+   0.9516129032258065
+  ],
+  "tg_MahdiMedia5_885": [
+   "dua_zahra_doshanbe",
+   0.9036144578313253
+  ],
+  "tg_MahdiMedia5_7430": [
+   "tg_MahdiMedia5_39654",
+   0.9
+  ],
+  "ziyarat_ale_yasin": [
+   "ziyarat_sahib_zaman",
+   0.9906542056074766
+  ],
+  "ziyarat_salman": [
+   "ziyarat_kazemain",
+   0.906832298136646
+  ],
+  "ziyarat_wada_aemma": [
+   "ziyarat_adab_hussein",
+   0.9742268041237113
+  ],
+  "ziyarat_munajat_kufa": [
+   "ziyarat_masjid_kufa",
+   1.0
+  ],
+  "tg_MAFATIH10313_797": [
+   "tg_MAFATIH10313_714",
+   0.9289940828402367
+  ]
+ },
+ "both": [
+  [
+   "tg_MahdiMedia5_14540",
+   "tg_MahdiMedia5_14571",
+   1.0,
+   1.0
+  ]
+ ]
+}
