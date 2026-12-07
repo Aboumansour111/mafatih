@@ -44,3 +44,11 @@ Still open: tg_MAFATIH10313_665 keep/delete (default keep); remaining AI transla
   - Exact duplicate titles now: 0. Items: 1,426.
 - main = content-audit = b14aff7 (Kotlin build runs on push to main).
 - Possible next steps (ask owner): titles that differ only by a parenthesis (e.g. «دعای شفا» vs «دعای شفا (توصیه‌شده…)») were left as is; review label wording if the owner prefers different words.
+
+## s46v–s46y (2026-12-07)
+- s46v: amal_082 — erfan «[کلیک کنید]» links replaced by «ر.ک.» lines to amal_083/084/085/086 (only page with such links: erfan 120).
+- s46w: salawat_zarrab trimmed to its own chapter (secs 0–7); Fasl-5 intro moved to ziyarat_rasul_shanbe; dua_ch_001 deleted (= salawat_zarrab); tg_MAFATIH10313_724 deleted (= _2113, retitled «روزهٔ اولین و آخرین پنجشنبهٔ ماه»).
+- s46x: dua_ch_045 merged into dua_ya_man_iza; ziyarat_qobur_momenin deleted (⊂ ziyarat_ahl_qubur_adab, retitled «ثواب و آداب زیارت قبور مؤمنان»).
+- s46y: ziyarat_anbia trimmed to unique parts (prophets' graves, Imamzadeh Hamza, Isa hadith).
+- Policy kept: legitimate sub-items (namaz_kazem ⊂ ziyarat_kazemain, ziyarat_masjid_boratha, ziyarat_masumeh, ziyarat_abdulazim, khawas_* inside larger khawas, dua_tasbih_zahra ⊂ taqibat_mushtarak) stay as separate entries for findability.
+- Pending owner decision: add missing erfan chapters 81, 334, 230, 338, 108, 332.
