@@ -51,4 +51,5 @@ Still open: tg_MAFATIH10313_665 keep/delete (default keep); remaining AI transla
 - s46x: dua_ch_045 merged into dua_ya_man_iza; ziyarat_qobur_momenin deleted (⊂ ziyarat_ahl_qubur_adab, retitled «ثواب و آداب زیارت قبور مؤمنان»).
 - s46y: ziyarat_anbia trimmed to unique parts (prophets' graves, Imamzadeh Hamza, Isa hadith).
 - Policy kept: legitimate sub-items (namaz_kazem ⊂ ziyarat_kazemain, ziyarat_masjid_boratha, ziyarat_masumeh, ziyarat_abdulazim, khawas_* inside larger khawas, dua_tasbih_zahra ⊂ taqibat_mushtarak) stay as separate entries for findability.
-- Pending owner decision: add missing erfan chapters 81, 334, 230, 338, 108, 332.
+- s46z: added (owner-approved) dua_munajat_manzum_amir (erf81), ziyarat_jamia_hame_aemma (334), ziyarat_amir_mabath (230), dua_asr_ghaybat (338), amal_wada_ramadan_sadiq (332). erf108 already = amal_056 (Persian-heavy, missed by Arabic-only scan), not re-added.
+- Stats after s46z: 1403 items; 140 (10%) are >=90% contained in another item (mostly sub-items of compilations); 3 pairs near-identical both ways. List: /workspace/work/dupstats.json (recompute with whole-text bigrams, not Arabic-only).
