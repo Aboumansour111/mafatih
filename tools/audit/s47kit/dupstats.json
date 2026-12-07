@@ -85,7 +85,7 @@
    1.0
   ],
   "mulhaq_khawas_tawhid_100": [
-   "khawas_hamd_tawhid",
+   "mulhaq_d658",
    1.0
   ],
   "mulhaq_b541": [
@@ -297,7 +297,7 @@
    1.0
   ],
   "amal_228": [
-   "amal_227",
+   "amal_225",
    1.0
   ],
   "amal_038": [
@@ -365,7 +365,7 @@
    0.9624060150375939
   ],
   "tg_MahdiMedia5_4880": [
-   "tg_MahdiMedia5_4986",
+   "tg_MahdiMedia5_14540",
    1.0
   ],
   "tg_MahdiMedia5_4983": [
@@ -373,11 +373,11 @@
    0.92
   ],
   "tg_MahdiMedia5_4986": [
-   "tg_MahdiMedia5_14571",
+   "tg_MahdiMedia5_4880",
    1.0
   ],
   "tg_MahdiMedia5_5022": [
-   "tg_MahdiMedia5_4986",
+   "tg_MahdiMedia5_4880",
    1.0
   ],
   "tg_MahdiMedia5_14540": [
@@ -599,6 +599,10 @@
   "ziyarat_wada_aemma": [
    "ziyarat_adab_hussein",
    0.9742268041237113
+  ],
+  "ziyarat_fazilat_reza": [
+   "ziyarat_imam_reza",
+   1.0
   ],
   "ziyarat_munajat_kufa": [
    "ziyarat_masjid_kufa",
