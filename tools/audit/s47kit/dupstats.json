@@ -85,7 +85,7 @@
    1.0
   ],
   "mulhaq_khawas_tawhid_100": [
-   "khawas_hamd_tawhid",
+   "mulhaq_d658",
    1.0
   ],
   "mulhaq_b541": [
@@ -185,7 +185,7 @@
    0.9897610921501706
   ],
   "amal_036": [
-   "amal_034",
+   "amal_035",
    0.9910714285714286
   ],
   "amal_ch_323": [
@@ -341,7 +341,7 @@
    0.9539951573849879
   ],
   "amal_011": [
-   "amal_002",
+   "amal_016",
    1.0
   ],
   "amal_012": [
@@ -365,7 +365,7 @@
    0.9624060150375939
   ],
   "tg_MahdiMedia5_4880": [
-   "tg_MahdiMedia5_5022",
+   "tg_MahdiMedia5_14540",
    1.0
   ],
   "tg_MahdiMedia5_4983": [
@@ -373,11 +373,11 @@
    0.92
   ],
   "tg_MahdiMedia5_4986": [
-   "tg_MahdiMedia5_4880",
+   "tg_MahdiMedia5_14540",
    1.0
   ],
   "tg_MahdiMedia5_5022": [
-   "tg_MahdiMedia5_4880",
+   "tg_MahdiMedia5_14540",
    1.0
   ],
   "tg_MahdiMedia5_14540": [
@@ -618,12 +618,6 @@
   ]
  },
  "both": [
-  [
-   "tg_MahdiMedia5_4880",
-   "tg_MahdiMedia5_5022",
-   1.0,
-   1.0
-  ],
   [
    "tg_MahdiMedia5_14540",
    "tg_MahdiMedia5_14571",
