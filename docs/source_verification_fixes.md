@@ -26,3 +26,9 @@
   empty-Arabic placeholders), 85 unverified_no_source. Generic split/hide
   recommendations NOT applied pending owner decision.
 - Final report: mafatih-source-verification.csv (1,686 rows after deletion).
+
+## Final cleanup phase (2026-12-07)
+- All 280 remaining items (85 unverified_no_source, 180 major_diff, 15 not_found incl. amal_102) processed in 8 batches with web/book/channel source searches; per-item evidence in mafatih-source-verification.csv notes.
+- 56 placeholder/duplicate/fake items deleted with favorites aliases (incl. amal_muharram, ziyarat_askari_panjshanbe; library_service references updated). One split (Sunday/Monday dua of Imam Ali). Total content 1686 -> 1631.
+- Completions materialized verbatim from source pages (erfan/anhar/hawzah/bonyadhad) for truncated items; composites/excerpts retitled to honest scope; wrong source links corrected/cleared; amal_102 verified against Mafatih-derived copies (erfan mafatih126 body still not retrievable).
+- Remaining honest gaps: 10 unverified_no_source (channel compilations, components classical), 181 minor_diff, dua_zikr_wahid_qahhar munajat 6-15 not duplicated (exists as ph_مناجات_خمس_عشر).
