@@ -85,7 +85,7 @@
    1.0
   ],
   "mulhaq_khawas_tawhid_100": [
-   "mulhaq_d658",
+   "khawas_hamd_tawhid",
    1.0
   ],
   "mulhaq_b541": [
@@ -185,7 +185,7 @@
    0.9897610921501706
   ],
   "amal_036": [
-   "amal_035",
+   "amal_034",
    0.9910714285714286
   ],
   "amal_ch_323": [
@@ -297,7 +297,7 @@
    1.0
   ],
   "amal_228": [
-   "amal_225",
+   "amal_227",
    1.0
   ],
   "amal_038": [
@@ -365,7 +365,7 @@
    0.9624060150375939
   ],
   "tg_MahdiMedia5_4880": [
-   "tg_MahdiMedia5_14540",
+   "tg_MahdiMedia5_5022",
    1.0
   ],
   "tg_MahdiMedia5_4983": [
@@ -584,6 +584,10 @@
    "tg_MahdiMedia5_39654",
    0.9
   ],
+  "ziyarat_masjid_saasa": [
+   "ziyarat_masjid_sahla",
+   1.0
+  ],
   "ziyarat_ale_yasin": [
    "ziyarat_sahib_zaman",
    0.9906542056074766
@@ -614,6 +618,12 @@
   ]
  },
  "both": [
+  [
+   "tg_MahdiMedia5_4880",
+   "tg_MahdiMedia5_5022",
+   1.0,
+   1.0
+  ],
   [
    "tg_MahdiMedia5_14540",
    "tg_MahdiMedia5_14571",
