@@ -124,3 +124,8 @@ Review only (owner 15:04): no item text, manifest row or data file changed; main
 - dup.py: 1397 items, 181 (13.0%) ≥90% inside another (unchanged); ident.py: only Telegram-night pairs 4880/4986/5022 and 14540/14571 (kept). docs/audit/DUPSTATS_s54.json; raw outputs docs/audit/scan_s54/.
 - Open: QUESTIONS_s54 Q1.
 
+
+## s55 (2026-12-07)
+- پاسخ صاحب کار به QUESTIONS_s54 پرسش ۱ = الف (15:11): manifest ردیف tg_MAFATIH10313_893 منبع ERF 680 → TG، source_url → https://t.me/MAFATIH10313/893؛ یادداشت s55 در notes؛ پشتیبان replaced/tg_MAFATIH10313_893.s55manifest.csv.
+- JSON آیتم (هر دو کپی) از قبل source/source_url تلگرامی داشت → داده تغییر نکرد، cmp یکسان؛ فقط docs، main جلو نرفت (main همچنان f480b00، بدون APK تازه).
+- پرسش باز: هیچ.
