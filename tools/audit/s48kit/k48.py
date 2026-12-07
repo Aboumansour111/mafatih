@@ -21,3 +21,15 @@ def delete(L,i,why,tag='s48'):
     json.dump(L[i][1],open(R+f'/docs/audit/deleted/{i}.json','w'),ensure_ascii=False,indent=2)
     del L[i]; mset(i,status='deleted',addnote=f'{tag}: DELETED — '+why+'; backup docs/audit/deleted/'+i+'.json')
 def note(t): return {'arabic':'','translation':t}
+import kit as _kit
+_orig_isar=_kit._isar
+def _isar2(l):
+    if _orig_isar(l): return True
+    if l.startswith('«'): return False
+    letters=len(re.findall('[\u0621-\u064A\u06CC\u06A9]',l)); h=len(re.findall('[\u064B-\u0652]',l))
+    return letters>0 and h/letters>0.45
+def erf_sections3(t):
+    """erf_sections2 + standalone Arabic lines written with Persian ی/ک (high harakat density) counted as Arabic."""
+    _kit._isar=_isar2
+    try: return erf_sections2(t)
+    finally: _kit._isar=_orig_isar
