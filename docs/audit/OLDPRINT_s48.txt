@@ -1,0 +1,44 @@
+0.70 1.00 mulhaq_taawidh_ear | تعویذ ناشنوایی گوش | ERF 457 دعا و وردهای ناشنوایی گوش | ph=False | item_link=https://erfan.ir/mafatih457/
+0.71 0.81 azkar_baad_namaz | اذکار بعد از نماز | ERF 353 فضیلت خواندن آیت‌الکرسی بعد از هر نماز | ph=True | item_link=None
+0.72 0.88 ziyarat_jamie_other | زیارات جامعه دیگر | ERF 320 زیارت جامعه دیگر | ph=True | item_link=None
+0.73 0.78 ziyarat_jamie_saghira | زیارت جامعه صغیره | ERF 317 زیارت جامعه صغیره | ph=False | item_link=None
+0.73 0.81 dua_salawat_wali_amr | صلوات بر ولی امر منتظر (ع) | ERF 676 صلوات بر امام زمان(ع) | ph=True | item_link=None
+0.76 0.81 dua_aliya_mazamin | دعای عالیه المضامین (بعد از زیارت) | ERF 335 دعایی با مضامین بسیار عالی که بعد از زیارت هر امامی خوانده می شود | ph=False | item_link=None
+0.76 0.82 dua_ism_azam_amir | آیات اسم اعظم | ERF 51 آیات اسم اعظم | ph=True | item_link=None
+0.77 0.79 dua_yastashir | دعای یستشیر | ERF 45 دعای یستشیر | ph=True | item_link=None
+0.78 0.70 mulhaq_c608 | برای خون دماغ | ERF 472 درمان خون دماغ | ph=False | item_link=https://erfan.ir/mafatih472/
+0.78 0.78 ziyarat_niyabat | آداب زیارت به نیابت | ERF 339 آداب زیارت به نیابت و از طرف دیگران | ph=False | item_link=None
+0.78 0.84 munajat_moftagherin | مناجات مفتقرین (نیازمندان) | ERF 76 مناجات یازدهم: مناجات مفتقرین | راز و نیاز نیازمندان | ph=False | item_link=https://erfan.ir/mafatih76/
+0.79 0.76 ziyarat_muslim_aqil | زیارت مسلم بن عقیل | ERF 241 زیارت جناب مسلم بن عقیل(ع) | ph=True | item_link=None
+0.79 0.80 ziyarat_masjid_boratha | زیارت مسجد براثا | ERF 287 تاریخ و فضیلت مسجد براثا | ph=False | item_link=None
+0.79 0.82 dua_samat | دعای سمات | ERF 43 دعای سمات | ph=True | item_link=None
+0.79 0.84 ziyarat_ch_012 | دعای علقمه (صفوان) | ERF 274 دعای بعد از زیارت عاشورا معروف به دعای علقمه | ph=False | item_link=None
+0.79 0.85 munajat_mohebbin | مناجات محبین (شیفتگان) | ERF 74 مناجات نهم: مناجات محبین | راز و نیاز شیفتگان و عاشقان | ph=False | item_link=None
+0.79 0.85 munajat_moridin | مناجات مریدین (ارادتمندان) | ERF 73 مناجات هشتم: مناجات مریدین | راز و نیاز ارادتمندان | ph=True | item_link=None
+0.79 0.86 ziyarat_baqi | زیارت ائمه بقیع (ع) | ERF 201 زیارت ائمه بقیع(ع) | ph=False | item_link=None
+0.79 1.00 mulhaq_khawas_qadr_tawhid_kursi | خواص قدر و توحید و آیة‌الکرسی | ERF 535 خواص سوره قدر | ph=False | item_link=https://erfan.ir/mafatih535/
+0.81 0.88 munajat_motieen | مناجات مطیعین (فرمانبران) | ERF 72 مناجات هفتم: مناجات مطيعين لله | راز و نیاز فرمانبران و اهل اطاعت خدا | ph=False | item_link=None
+0.82 0.87 dua_shanbe | دعای روز شنبه | ERF 11 دعای روز شنبه | ph=False | item_link=None
+0.82 0.87 ziyarat_sar_hussein_najaf | زیارت سر امام حسین (ع) نزد قبر امیرالمؤمنین | ERF 217 زیارت سر امام حسین(ع) نزد قبر امیرالمومنین(ع) و در مسجد حنانه | ph=True | item_link=None
+0.82 0.88 dua_sabah_ali | دعای صباح | ERF 40 دعای صباح امیرالمومنین (ع) | ph=False | item_link=None
+0.83 0.87 dua_joshan_saghir | دعای جوشن صغیر | ERF 49 دعای جوشن صغیر | ph=True | item_link=None
+0.83 0.87 dua_majlis_hussein | دعا در مجالس امام حسین (ع) | ERF 248 ارزش دعا در حرم امام حسین(ع) | ph=False | item_link=None
+0.83 0.87 zekr_afzayesh_rizq_1 | ذکر افزایش رزق و روزی | ERF 485 دعاهای رزق و روزی | ph=False | item_link=None
+0.84 0.84 dua_mujir | دعای مجیر | ERF 46 دعای مجیر | ph=False | item_link=https://erfan.ir/mafatih46/
+0.84 0.87 dua_panjshanbe | دعای روز پنجشنبه | ERF 16 دعای روز پنج‌شنبه | ph=True | item_link=None
+0.84 0.90 munajat_motavasselin | مناجات متوسلین (توسل‌جویان) | ERF 75 مناجات دهم: مناجات متوسلین | راز و نیاز توسل‌کنندگان | ph=False | item_link=https://erfan.ir/mafatih75/
+0.85 0.70 taqibat_zuhr | تعقیب نماز ظهر (مختصر) | ERF 3 تعقیبات نماز ظهر | ph=False | item_link=None
+0.85 0.76 mulhaq_taawidh_shaqiqa | تعویذ درد شقیقه | ERF 456 دعا و وردهای درد شقیقه | ph=False | item_link=https://erfan.ir/mafatih456/
+0.85 0.88 mulhaq_b587 | دعای (اعددت لکل هول) و فضیلت آن | ERF 409 دعای «اعددت لکل هول» و فضیلت آن | ph=False | item_link=https://erfan.ir/mafatih409/
+0.85 0.91 dua_rizq | دعای رزق | ERF 529 دعای توسعه در رزق | ph=True | item_link=None
+0.86 0.94 dua_qabl_nawm | اذکار قبل از خواب | ERF 547 چهار توصيه مهم پيامبر(ص) به حضرت فاطمه(س) برای قبل از خواب | ph=False | item_link=https://erfan.ir/mafatih547/
+0.87 0.72 amal_dhu_hijja_mushtarak | اعمال مشترکه ماه ذی‌الحجه | ERF 890 ذکر «لا اله الا الله» مخصوص دهه اول ذی الحجه | ph=False | item_link=https://erfan.ir/mafatih890/
+0.87 0.92 ziyarat_wada_aemma | وداع امام حسین (ع) | ERF 251 زیارت وداع امام حسین(ع) | ph=True | item_link=None
+0.87 0.99 mulhaq_namaz_hajat_jome | نماز حاجت در شب جمعه و عید قربان | ERF 435 نماز حاجت در شب جمعه و شب عید قربان | ph=False | item_link=https://erfan.ir/mafatih435/
+0.88 0.81 mulhaq_c616 | برای دفع وسوسه شیطان | ERF 478 دعای دفع وسوسه شيطان | ph=False | item_link=https://erfan.ir/mafatih478/
+0.88 0.84 amal_namaz_hussein | نماز امام حسین (ع) | ERF 998 دعای بعد از نماز امام حسین(علیه السلام) | ph=True | item_link=https://erfan.ir/mafatih998/
+0.88 0.88 dua_joshane_kabir | دعای جوشن کبیر | ERF 48 دعای جوشن کبیر | ph=True | item_link=None
+0.88 0.91 munajat_rajin | مناجات راجین (امیدواران) | ERF 69 مناجات چهارم: مناجات راجین | راز و نیاز امیدواران | ph=False | item_link=None
+0.88 0.92 dua_seshanbe | دعای روز سه‌شنبه | ERF 14 دعای روز سه‌ شنبه | ph=False | item_link=None
+0.89 0.92 munajat_raghebin | مناجات راغبین (دلدادگان) | ERF 70 مناجات پنجم: مناجات راغبین | راز و نیاز مشتاقان و دلدادگان | ph=False | item_link=https://erfan.ir/mafatih70/
+0.89 1.00 amal_201 | روز سوم صفر | ERF 656 اعمال روز سوم ماه صفر | ph=False | item_link=https://erfan.ir/mafatih656/
