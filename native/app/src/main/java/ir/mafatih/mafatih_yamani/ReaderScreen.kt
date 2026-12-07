@@ -445,12 +445,13 @@ private fun InstructionNote(text: String, palette: ReaderPalette, ui: FontFamily
     val size = max(13f, fontSize)
     Row(
         modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(palette.noteBackground)
-            .border(1.dp, palette.noteBorder, RoundedCornerShape(14.dp)).padding(horizontal = 16.dp, vertical = 14.dp),
+            .border(1.5.dp, palette.noteBorder, RoundedCornerShape(14.dp)).padding(horizontal = 16.dp, vertical = 14.dp),
         verticalAlignment = Alignment.Top,
     ) {
         Icon(Icons.Outlined.Info, null, tint = palette.noteIcon, modifier = Modifier.padding(top = (size * 0.35f).dp).size(18.dp))
         Spacer(Modifier.width(10.dp))
         Column(Modifier.weight(1f)) {
+            Text("توضیح", fontFamily = ui, fontSize = max(11f, size * 0.78f).sp, fontWeight = FontWeight.ExtraBold, color = palette.noteIcon, modifier = Modifier.fillMaxWidth().padding(bottom = 4.dp))
             for (l in lines) {
                 if (URL_LINE.matches(l)) {
                     Text(l, textAlign = TextAlign.Right, fontSize = 11.sp, lineHeight = 1.8.em, color = palette.muted, style = LocalTextStyle.current.copy(textDirection = TextDirection.Ltr), modifier = Modifier.fillMaxWidth())

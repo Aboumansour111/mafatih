@@ -207,17 +207,17 @@ class ReaderPalette(
     companion object {
         val light = ReaderPalette(
             false, Color(0xfffcfbf8), Color(0xff15211e), Color(0xff4d5b57), Color(0xff88928e), Color(0xffa8842f),
-            Color(0xff0b6457), Color(0xffecf3f0), Color(0x2e0b6457), Color(0xff2a4540), Color(0xff0b6457),
+            Color(0xff0b6457), Color(0xffe3efe9), Color(0x8c0b6457), Color(0xff1d3a34), Color(0xff0b6457),
             listOf(Color(0xff0f7364), Color(0xff073f38)), Color(0xffffffff),
         )
         val sepia = ReaderPalette(
             false, Color(0xfff8f2e6), Color(0xff2a1f15), Color(0xff665441), Color(0xff978670), Color(0xffa27b27),
-            Color(0xff0b6457), Color(0xffefe4cd), Color(0x40a27b27), Color(0xff4a3c2b), Color(0xff8f6a1c),
+            Color(0xff0b6457), Color(0xffeedfc0), Color(0x99a27b27), Color(0xff3f3020), Color(0xff8f6a1c),
             listOf(Color(0xff0d6559), Color(0xff06352f)), Color(0xfffffaf1),
         )
         val night = ReaderPalette(
             true, Color(0xff0b1513), Color(0xffeee4c8), Color(0xffa9b9b3), Color(0xff74877f), Color(0xffd6b14e),
-            Color(0xff4db6ac), Color(0xff13231f), Color(0x33d6b14e), Color(0xffc9d6d1), Color(0xffd6b14e),
+            Color(0xff4db6ac), Color(0xff2a2515), Color(0x99d6b14e), Color(0xffecd9a4), Color(0xffd6b14e),
             listOf(Color(0xff10302a), Color(0xff07110f)), Color(0xff12211e),
         )
 
