@@ -135,3 +135,7 @@ Review only (owner 15:04): no item text, manifest row or data file changed; main
 - tg_MAFATIH10313_2579 = عیناً پست 2579 (حدیث «چهار شب» که پست 800 / dua_daim_fadl هم با آن شروع می‌شود). فقط manifest source_url آن 800 است → QUESTIONS_s56 پرسش ۱.
 - dua_ch_011 = عیناً پست 286 (= دعای عرفان ۱۰۷ / amal_055)؛ tg_MahdiMedia5_23646 اعمال شب اول رمضان با همان دعا؛ هر دو تلگرامی و درست → QUESTIONS_s56 پرسش ۲.
 - پرسش باز: QUESTIONS_s56 (۱، ۲).
+
+## s57 (2026-12-07)
+- پاسخ صاحب کار به QUESTIONS_s56 (15:47): پرسش ۱ = الف → فقط manifest ردیف tg_MAFATIH10313_2579 source_url 800 → https://t.me/MAFATIH10313/2579 (پشتیبان replaced/tg_MAFATIH10313_2579.s57manifest.csv، یادداشت s57). JSON آیتم از قبل 2579 بود → داده تغییر نکرد، main جلو نرفت (همچنان f480b00، بدون APK تازه). پرسش ۲ = الف → dua_ch_011 / tg_MahdiMedia5_23646 بدون تغییر.
+- پرسش باز: هیچ.

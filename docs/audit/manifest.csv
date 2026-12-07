@@ -1645,7 +1645,7 @@ amals,tg_MAFATIH10313_2480,مردم بندگان دنیا هستند,maaref,TG2,
 amals,tg_MahdiMedia5_2507,حرز امام حسن عسکری (ع) (الأعمال العبادیة),other,TG1,https://t.me/MahdiMedia5/2507,100,ok,present,,auto: containment 100%; s46d: retitled «حرز امام حسن عسکری (ع)» → «حرز امام حسن عسکری (ع) (الأعمال العبادیة)» (same title as a different-content item; owner rule 2026-12-07)
 amals,tg_MahdiMedia5_2570,اعمال شب سیزدهم، ایام البیض و شب نیمه رجب,amal,TG1,https://t.me/MahdiMedia5/2570,100,ok,present,,auto: containment 100%
 amals,tg_MAFATIH10313_2577,توصیه‌های سید احمد الحسن (ع) برای ماه رجب,amal,TG2,https://t.me/MAFATIH10313/2577,100,ok,fa_only,,auto: containment 100%
-amals,tg_MAFATIH10313_2579,اعمال شب یکم ماه رجب,amal,TG2,https://t.me/MAFATIH10313/800,100,ok,fa_only,,"auto: containment 100%, not the linked source"
+amals,tg_MAFATIH10313_2579,اعمال شب یکم ماه رجب,amal,TG2,https://t.me/MAFATIH10313/2579,100,ok,fa_only,,"auto: containment 100%, not the linked source; s57: owner answer 2026-12-07 15:47 to QUESTIONS_s56 Q1 = الف: manifest source_url https://t.me/MAFATIH10313/800 → https://t.me/MAFATIH10313/2579 (item JSON already linked 2579); text/data unchanged"
 amals,tg_MAFATIH10313_2606,پیام سید احمد الحسن (ع) دربارهٔ ضریح و خانهٔ رسول خدا (ص),maaref,TG2,https://t.me/MAFATIH10313/2606,100,ok,fa_only,,auto: containment 100%
 amals,tg_MahdiMedia5_2614,تعیین نیمه شب,maaref,TG1,https://t.me/MahdiMedia5/2614,100,ok,present,,auto: containment 63%
 amals,tg_MAFATIH10313_2628,روزهٔ ایام البیض ماه رجب,amal,TG2,https://t.me/MAFATIH10313/2628,100,ok,fa_only,,auto: containment 100%
