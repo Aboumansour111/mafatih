@@ -1,0 +1,3 @@
+items 1397 contained>=90% 181 13.0% mutual 2
+('tg_MahdiMedia5_4880', 'tg_MahdiMedia5_5022', 1.0, 1.0)
+('tg_MahdiMedia5_14540', 'tg_MahdiMedia5_14571', 1.0, 1.0)

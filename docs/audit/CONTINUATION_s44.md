@@ -116,3 +116,11 @@ Batch on content-audit (verified via API, ref + parent a58fc39): 89bcbaa (+ docs
 - Owner answers (14:54, all ⭐) to QUESTIONS_s52: Q1 = الف: dua_sayfi_saghir manifest translation AI → present, item flag «ترجمه_ماشینی» removed. Q2 = الف: khawas_surahs keeps erfan 735–738, 598, 600 (no change). Q3 = الف: dua_hijab_ali, ziyarat_anbia status → «کامل — عربی از کانال، ترجمه از عرفان» (manifest translation present → no AI label); dua_ahd_ziy stale «جای‌نگهدار» note removed, status untouched. Text unchanged everywhere; backups docs/audit/replaced/*.s53meta.json. Decisions recorded at the end of QUESTIONS_s52.md.
 - Task 2 not run (s52 just ran scan2/cls/titles; /tmp erfan cache was empty; small session by owner request). dup.py: 1397 items, 181 (13.0%) ≥90% inside another (unchanged); ident.py: only the Telegram-night pairs tg_MahdiMedia5_4880/4986/5022 and 14540/14571 (kept). docs/audit/DUPSTATS_s53.json.
 - Open: no owner questions pending.
+
+## s54 (2026-12-07)
+Review only (owner 15:04): no item text, manifest row or data file changed; main untouched (= content-audit f480b00 before the docs commit). /tmp erfan cache re-fetched (1–1049), /tmp/erfbg.pkl rebuilt (needs `pip install beautifulsoup4 lxml` in a fresh sandbox).
+- scan2.py 19 lines, cls.py 4, titles.py 57: all chapters / sub-items / Telegram or Yamani items / earlier owner decisions (amal_laylat_nisf_month sub-part, amal_146 = ERF 877, namaz_shab = ERF 386+387, tg_1452/1565 Telegram text, mulhaq_c600/d658, dua_ch_032, khawas_surahs). No scraper markers. lib/data = assets (cmp).
+- New: tg_MAFATIH10313_893 manifest source ERF 680 (35%) but item is Telegram 893 → QUESTIONS_s54 Q1.
+- dup.py: 1397 items, 181 (13.0%) ≥90% inside another (unchanged); ident.py: only Telegram-night pairs 4880/4986/5022 and 14540/14571 (kept). docs/audit/DUPSTATS_s54.json; raw outputs docs/audit/scan_s54/.
+- Open: QUESTIONS_s54 Q1.
+

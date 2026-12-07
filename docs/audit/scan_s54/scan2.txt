@@ -1,0 +1,22 @@
+0.90 0.89 mulhaq_c600 | برای جرب و دمل و قوباء | ERF 468 دعای درمان جرب (گری) و دمل (جوش) و قوباء (کنده شدن پوست) | ph=False | item_link=https://erfan.ir/mafatih468/
+0.68 1.00 mulhaq_d658 | خواص قل هواللّه احد و رقعه زراعتها | ERF 572 خواص خواندن سوره «قل هو الله احد» | ph=False | item_link=https://erfan.ir/mafatih572/
+0.08 0.90 amal_namaz_hussein | نماز امام حسین (ع) | ERF 604 نماز امام حسین (ع) | ph=False | item_link=https://erfan.ir/mafatih604/
+NOERF dua_ayat_baad_fariza آیات بعد از هر فریضه (صحیفه مهدویه) https://t.me/MAFATIH10313/34
+0.51 0.85 dua_ch_032 | دعای پیامبر (ص) برای امور دشوار (و حرز حضرت فاطمه — ر.ک.) | ERF 708 دعایی که پیامبر(ص) برای امور دشوار به امام علی (ع) آموخت | ph=True | item_link=https://erfan.ir/mafatih708/
+0.01 1.00 khawas_surahs | خواص بعضی سوره و آیات و غیره | ERF 535 خواص سوره قدر | ph=False | item_link=https://erfan.ir/mafatih535/
+0.12 1.00 khawas_hamd_tawhid | خواص حمد و توحید | ERF 731 خواص سوره توحید و کافرون | ph=False | item_link=https://erfan.ir/mafatih731/
+NOERF dua_jome_mafatih سوره‌های ملک، نبأ و اعلی (با فضیلت) https://api.alquran.cloud/v1/surah/67,78,87 (quran-simple)
+NOERF dua_salat_ghaniya صلاة الغنیة https://t.me/MahdiMedia5/1846
+0.28 1.00 namaz_shab | نماز شب (تهجد) | ERF 386 فضیلت نماز شب | ph=False | item_link=None
+0.66 1.00 ziyarat_masjid_sahla | اعمال مسجد سهله | ERF 243 فضیلت و اعمال مسجد سهله | ph=False | item_link=https://erfan.ir/mafatih243/
+0.56 1.00 ziyarat_hussein_mutlaqa | زیارات مطلقه امام حسین (ع) | ERF 253 زیارت امام حسین(ع) / زیارت‌نامه اول | ph=False | item_link=None
+0.48 1.00 ziyarat_amir_mutlaqa | زیارات مطلقه امیرالمؤمنین (ع) | ERF 214 زیارت اول امیرالمومنین حضرت امام علی(ع) | ph=False | item_link=https://erfan.ir/mafatih214/
+0.72 1.00 ziyarat_askari | زیارت امام حسن عسکری (ع) | ERF 304 زیارت مخصوص امام حسن عسکری(ع) | ph=False | item_link=https://erfan.ir/mafatih304/
+0.22 0.99 ziyarat_hussein_nisf_shaban | زیارت امام حسین (ع) — نیمه شعبان | ERF 268 زیارت امام حسین(ع) در نیمه شعبان | ph=False | item_link=https://erfan.ir/mafatih268/
+0.33 1.00 ziyarat_imam_reza | زیارت امام رضا (ع) | ERF 294 کیفیت زیارت امام هشتم، حضرت امام رضا(ع) | ph=False | item_link=https://erfan.ir/mafatih294/
+0.70 0.98 ziyarat_rasul_shanbe | زیارت رسول خدا (ص) — شنبه | ERF 31 زیارت روز شنبه‌ حضرت رسول خدا (ص) | ph=False | item_link=https://erfan.ir/mafatih31/
+0.33 1.00 ziyarat_askariyain | زیارت عسکریین و سرداب سامرا | ERF 302 زیارت مشترک امامین عسکریین، حضرت هادى(ع) و امام حسن عسکرى(ع) | ph=False | item_link=https://erfan.ir/mafatih302/
+0.04 1.00 ziyarat_kazemain | زیارت کاظمین (ع) | ERF 281 فضيلت و کیفیت زيارت كاظمين، امام کاظم(ع) و امام جواد(ع) | ph=False | item_link=https://erfan.ir/mafatih281/
+0.54 0.99 namaz_kazem | زیارت مخصوص امام موسی کاظم و امام جواد (ع) | ERF 282 زیارت مخصوص امام موسی کاظم(ع) | ph=False | item_link=https://erfan.ir/mafatih282/
+0.60 0.54 tg_MAFATIH10313_1452 | زیارت روز سه‌شنبه امام سجاد، امام باقر و امام صادق (ع) | ERF 36 زیارت روز سه شنبه امام سجاد امام باقر و امام صادق (ع) | ph=False | item_link=https://t.me/MAFATIH10313/1452
+0.62 0.55 tg_MAFATIH10313_1565 | زیارت امام حسن عسکری(ع) در روز پنجشنبه | ERF 38 زیارت روز پنج‌شنبه امام حسن عسکری (ع) | ph=False | item_link=https://t.me/MAFATIH10313/1565

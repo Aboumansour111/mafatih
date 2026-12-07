@@ -1,0 +1,4 @@
+NOERF dua_ayat_baad_fariza nofa=0 mt=True عرفان / ترجمه انصاریان (مفاتیح الجنان) https://t.me/MAFATIH10313/34
+0.51 0.85 ERF708 dua_ch_032 nofa=0 mt=False عرفان / ترجمه انصاریان (مفاتیح الجنان)
+NOERF dua_jome_mafatih nofa=0 mt=False مفاتیح الجنان (ترجمه انصاریان) — بخش سوره‌ها: https://erfan.ir/book/book/131/18 https://api.alquran.cloud/v1/surah/67,78,87 (quran-simple)
+NOERF dua_salat_ghaniya nofa=0 mt=True عرفان / ترجمه انصاریان (مفاتیح الجنان) https://t.me/MahdiMedia5/1846
