@@ -129,3 +129,9 @@ Review only (owner 15:04): no item text, manifest row or data file changed; main
 - پاسخ صاحب کار به QUESTIONS_s54 پرسش ۱ = الف (15:11): manifest ردیف tg_MAFATIH10313_893 منبع ERF 680 → TG، source_url → https://t.me/MAFATIH10313/893؛ یادداشت s55 در notes؛ پشتیبان replaced/tg_MAFATIH10313_893.s55manifest.csv.
 - JSON آیتم (هر دو کپی) از قبل source/source_url تلگرامی داشت → داده تغییر نکرد، cmp یکسان؛ فقط docs، main جلو نرفت (main همچنان f480b00، بدون APK تازه).
 - پرسش باز: هیچ.
+
+## s56 (2026-12-07)
+- دستور صاحب کار 15:45 (دو مورد DUPSTATS_s54): بررسی شد، هیچ متن اشتباهی نبود؛ داده تغییر نکرد، main جلو نرفت (همچنان f480b00).
+- tg_MAFATIH10313_2579 = عیناً پست 2579 (حدیث «چهار شب» که پست 800 / dua_daim_fadl هم با آن شروع می‌شود). فقط manifest source_url آن 800 است → QUESTIONS_s56 پرسش ۱.
+- dua_ch_011 = عیناً پست 286 (= دعای عرفان ۱۰۷ / amal_055)؛ tg_MahdiMedia5_23646 اعمال شب اول رمضان با همان دعا؛ هر دو تلگرامی و درست → QUESTIONS_s56 پرسش ۲.
+- پرسش باز: QUESTIONS_s56 (۱، ۲).
