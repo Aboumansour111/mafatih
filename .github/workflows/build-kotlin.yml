@@ -4,7 +4,11 @@ on:
   workflow_dispatch:
   push:
     branches:
+      - main
       - kotlin-rewrite
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -66,3 +70,12 @@ jobs:
           path: native/app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
           retention-days: 14
+
+      - name: Publish APK as a pre-release (for direct download)
+        if: github.ref_name == 'main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: kotlin-build-${{ github.run_number }}
+          name: Mafatih Yamani Kotlin build ${{ github.run_number }} (${{ github.ref_name }})
+          prerelease: true
+          files: native/app/build/outputs/apk/release/app-release.apk
