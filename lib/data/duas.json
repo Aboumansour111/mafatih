@@ -92,7 +92,9 @@
       }
     ],
     "subcategory": "روزانه",
-    "status": "متن کامل کلمه به کلمه"
+    "status": "متن کامل کلمه به کلمه",
+    "source_url": "https://erfan.ir/mafatih29/",
+    "erfan_id": "29"
   },
   {
     "id": "dua_qabl_nawm",
@@ -1625,7 +1627,7 @@
   },
   {
     "id": "dua_ch_032",
-    "title": "حرز حضرت فاطمه زهرا سلام الله علیها",
+    "title": "دعای پیامبر (ص) برای امور دشوار (و حرز حضرت فاطمه — ر.ک.)",
     "category": "duas",
     "subcategory": "مناسبتی",
     "telegram_link": "t.me/MAFATIH10313",
@@ -1958,7 +1960,6 @@
     "title": "خواص حمد و توحید",
     "category": "other",
     "source": "عرفان / ترجمه انصاریان (مفاتیح الجنان)",
-    "note": "جای‌نگهدار — محتوا بعداً از ملحقات مفاتیح تکمیل می‌شود.",
     "sections": [
       {
         "arabic": "",
@@ -6984,7 +6985,9 @@
       }
     ],
     "subcategory": "مناسبتی",
-    "status": "کامل — ترجمه انصاریان از عرفان"
+    "status": "کامل — ترجمه انصاریان از عرفان",
+    "source_url": "https://erfan.ir/mafatih148/",
+    "erfan_id": "148"
   },
   {
     "id": "dua_faraj",
@@ -9229,7 +9232,9 @@
       }
     ],
     "subcategory": "روزانه",
-    "status": "متن کامل کلمه به کلمه"
+    "status": "متن کامل کلمه به کلمه",
+    "source_url": "https://erfan.ir/mafatih442/",
+    "erfan_id": "442"
   },
   {
     "id": "namaz_amir",
