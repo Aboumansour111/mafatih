@@ -345,7 +345,7 @@
    1.0
   ],
   "amal_012": [
-   "amal_016",
+   "amal_002",
    1.0
   ],
   "tg_MahdiMedia5_728": [
@@ -365,7 +365,7 @@
    0.9624060150375939
   ],
   "tg_MahdiMedia5_4880": [
-   "tg_MahdiMedia5_14540",
+   "tg_MahdiMedia5_4986",
    1.0
   ],
   "tg_MahdiMedia5_4983": [
@@ -373,11 +373,11 @@
    0.92
   ],
   "tg_MahdiMedia5_4986": [
-   "tg_MahdiMedia5_14540",
+   "tg_MahdiMedia5_14571",
    1.0
   ],
   "tg_MahdiMedia5_5022": [
-   "tg_MahdiMedia5_14540",
+   "tg_MahdiMedia5_4986",
    1.0
   ],
   "tg_MahdiMedia5_14540": [
@@ -588,9 +588,13 @@
    "ziyarat_sahib_zaman",
    0.9906542056074766
   ],
-  "ziyarat_salman": [
+  "namaz_kazem": [
    "ziyarat_kazemain",
-   0.906832298136646
+   1.0
+  ],
+  "ziyarat_masjid_boratha": [
+   "ziyarat_kazemain",
+   1.0
   ],
   "ziyarat_wada_aemma": [
    "ziyarat_adab_hussein",
