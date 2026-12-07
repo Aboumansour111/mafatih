@@ -28,3 +28,10 @@
 ## Update s45 (2026-12-06)
 Done: amal_ch_275 deleted; mulhaq_ar_kursi → «ر.ک.» khawas_surahs; dua_makarim & dua_meraj re-split with source translations. See RECHECK_s45.md. Head after s45: see git log.
 Still open: tg_MAFATIH10313_665 keep/delete (default keep); remaining AI translations have no Persian source (search again only if a new source appears); APK build and PR #4 merge only on owner order.
+
+## Update s46 (2026-12-07)
+- Branch layout changed by owner: `main` is now the Kotlin app (was Flutter). Flutter app kept on `flutter-main` (= 2c54249). Muse's wrong Flutter commits kept only on `backup/main-before-revert-1d3a584`; never reapply. Push to `main` builds the Kotlin APK (build-kotlin.yml, pre-release kotlin-build-N). Keep working on `content-audit`; move it to `main` only on owner order.
+- Done: dua_ayat_baad_fariza — 26 Quran-verse sections: AI Persian replaced verbatim by Ansarian Quran translation (api.alquran.cloud edition fa.ansarian, exact verse match). Secs 0, 10 (partial verse 7:158), 30 (39:6 text variant), 45 still AI. Commit 9e97b6a.
+- Finding (owner decision): tg_MAFATIH10313_147 «دعای ایام‌البیض / دعای صحیفه جبرئیل» secs 7–25 AI. A full published Persian translation exists outside our approved sources (e.g. golzarenoor.com/a3mal-ayyam-al-bayz, setare.com «دعای صحیفه جبرئیل»), from Muhaj al-Da'awat. Options: الف replace from that translation verbatim; ب keep AI ⭐ until a source in erfan/yamani13/Telegram is found.
+- Still open: tg_MAFATIH10313_665 keep/delete (default keep).
+- Next: same Quran-API method for other items with full-verse sections whose translation is AI (search all items, not only RECHECK_s44 rows; only exact single-verse matches).
