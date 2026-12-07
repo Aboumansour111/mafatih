@@ -288,7 +288,7 @@ class TodayPick {
       case DateTime.wednesday:
         return 'ziyarat:ziyarat_kazem_reza_jawad_hadi';
       case DateTime.thursday:
-        return 'ziyarat:ziyarat_askari_panjshanbe';
+        return 'ziyarat:tg_MAFATIH10313_1565';
       default:
         return 'ziyarat:ziyarat_mahdi_jome';
     }
@@ -297,7 +297,7 @@ class TodayPick {
   /// اعمال ماه قمری جاری
   static String monthAmal(HijriDate h) {
     const ids = [
-      'amal_muharram',
+      'amal_187',
       'amal_safar',
       'amal_rabi1',
       'amal_215',
