@@ -1,17 +1,20 @@
 import sys,json
 sys.path.insert(0,'/workspace/work/mafatih-audit/tools/audit/s47kit')
 from kit import *
+def _kind(l):
+    import kit
+    return 'A' if (kit._isar(l) or l.startswith('، اللّٰهُمَّ')) else 'P'
 def erf_sections2(t):
-    """erf_sections with Quran-bracket lines ﴿ … ﴾ merged into the surrounding line (Arabic and Persian)."""
+    """erf_sections with Quran-bracket lines ﴿ … ﴾ merged into the neighbouring line(s) of the same kind (Arabic verse → Arabic, Persian verse translation → Persian)."""
     ls=[l.strip() for l in t.split('\n') if l.strip() and not l.startswith('پخش صوت')]
     out=[];i=0
     while i<len(ls):
-        if ls[i]=='﴿' and i+2<len(ls) and ls[i+2]=='﴾' and out:
-            m=out[-1]+' ﴿'+ls[i+1]+'﴾'
-            if i+3<len(ls) and ls[i+3] not in('﴿','﴾'):
-                nx=ls[i+3]; m+=('' if nx.startswith(('،',',','.')) else ' ')+nx; i+=4
-            else: i+=3
-            out[-1]=m
+        if ls[i]=='﴿' and i+2<len(ls) and ls[i+2]=='﴾':
+            k=_kind(ls[i+1]); u='﴿'+ls[i+1]+'﴾'; i+=3
+            if out and _kind(out[-1])==k and out[-1] not in('﴿','﴾'): out[-1]=out[-1]+' '+u
+            else: out.append(u)
+            if i<len(ls) and ls[i] not in('﴿','﴾') and _kind(ls[i])==k:
+                nx=ls[i]; out[-1]+=('' if nx.startswith(('،',',','.')) else ' ')+nx; i+=1
         else: out.append(ls[i]); i+=1
     return erf_sections('\n'.join(out))
 def delete(L,i,why,tag='s48'):
