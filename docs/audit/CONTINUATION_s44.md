@@ -110,3 +110,9 @@ Batches on content-audit (each verified via API, ref + parent): 1d3121b, 46ab37f
 - Task 2: manifest source_url synced to the item's own erfan link (item ≥0.94 there, manifest page ≤0.65): amal_043 102→103, amal_104 126→127, mulhaq_c596 726→727, amal_079 116→118, mulhaq_b509 678→349 (b4). scan2.py / cls.py / titles.py: rest = chapters, sub-items, Telegram/Yamani items or owner-held. No scraper markers («N», «پخش صوت», «کلیک کنید») left in any item.
 - Dup stats: dup.py 1397 items, 181 (13.0%) ≥90% inside another — the +27 since s51 are all the per-page khawas sub-items now contained in the rebuilt khawas_surahs (kept: sub-item rule). Mutual/identical: only Telegram nights tg_MahdiMedia5_4880/4986/5022 and 14540/14571 (kept). docs/audit/DUPSTATS_s52.json.
 - Open: QUESTIONS_s52 (Q1 dua_sayfi_saghir AI flag, Q2 khawas six extra pages, Q3 dua_hijab_ali / ziyarat_anbia / dua_ahd_ziy labels).
+
+## s53 (2026-12-07)
+Batch on content-audit (verified via API, ref + parent a58fc39): 89bcbaa (+ docs commit). Items stay 1397. Kit: tools/audit/s53kit/b1.py.
+- Owner answers (14:54, all ⭐) to QUESTIONS_s52: Q1 = الف: dua_sayfi_saghir manifest translation AI → present, item flag «ترجمه_ماشینی» removed. Q2 = الف: khawas_surahs keeps erfan 735–738, 598, 600 (no change). Q3 = الف: dua_hijab_ali, ziyarat_anbia status → «کامل — عربی از کانال، ترجمه از عرفان» (manifest translation present → no AI label); dua_ahd_ziy stale «جای‌نگهدار» note removed, status untouched. Text unchanged everywhere; backups docs/audit/replaced/*.s53meta.json. Decisions recorded at the end of QUESTIONS_s52.md.
+- Task 2 not run (s52 just ran scan2/cls/titles; /tmp erfan cache was empty; small session by owner request). dup.py: 1397 items, 181 (13.0%) ≥90% inside another (unchanged); ident.py: only the Telegram-night pairs tg_MahdiMedia5_4880/4986/5022 and 14540/14571 (kept). docs/audit/DUPSTATS_s53.json.
+- Open: no owner questions pending.
